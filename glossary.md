@@ -1,0 +1,37 @@
+# Working glossary
+
+Use natural English, full names and few honorifics. Preserve jokes through adaptation. Check official English spellings before finalizing provisional readings.
+
+| Japanese | English draft |
+|---|---|
+| ゴエモン | Goemon |
+| エビス丸 | Ebisumaru |
+| 遠山金衛門 | Kin'emon Toyama (Kin'emon on the nameplate) |
+| 火盗改 | Officer (short role label for the arresting officer) |
+| 奉行所 | Court (location sign) |
+| 金衛門 (きんえもん) | Kin'emon |
+| おみっちゃん | Omicchan (Omi in one tight line) |
+| おみつ | Omitsu |
+| おみつの父 | Omitsu's Father |
+| ヤエ | Yae |
+| 鈴 (すず) | Suzu |
+| 徳太郎 | Tokutaro |
+| ケン助 | Kensuke |
+| ほろほろ和尚 | Horohoro Monk |
+| Mr.五右衛門 | Mr. Goemon |
+| 和尚 | head monk |
+| 両 | ryo |
+| スーパー小判 | Super Koban |
+| ほろほろ寺 | Horohoro Temple |
+| 京 | Kyoto |
+| 御札 | talisman |
+| 妖怪 | monster |
+| 天狗面 | Tengu mask |
+| パワーグローブ | Power Glove |
+| サスケ | Sasuke |
+| 物知りじいさん | Wise Old Man |
+| 今右衛門 | Imaemon |
+| ケン助 | Kensuke |
+| みの | Straw Cape |
+| バレリーナドリル | Ballerina Drill |
+| ホニィー | Honyii! (Honyi in one five-glyph line) |

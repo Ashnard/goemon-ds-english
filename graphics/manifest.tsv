@@ -1,0 +1,226 @@
+section	file	name	width	height	copies	occurrences
+interface	START.png	START	128	32	1	0
+interface	MINIGAMES.png	MINIGAMES	120	32	1	1
+interface	BOSS + IMPACT.png	BOSS + IMPACT	133	32	1	2
+interface	OPTIONS.png	OPTIONS	128	32	1	3
+interface	Blank.png	Blank	64	32	1	4
+interface	PLAY.png	PLAY	64	32	1	5
+interface	Blank (2).png	Blank	48	16	1	6
+interface	SEND.png	SEND	64	32	1	7
+interface	Blank (3).png	Blank	64	16	1	8
+interface	BOSS.png	BOSS	80	32	1	9
+interface	IMPACT.png	IMPACT	96	32	1	10
+interface	SOUND.png	SOUND	80	32	1	11
+interface	Blank (4).png	Blank	64	32	1	12
+interface	NEW GAME.png	NEW GAME	80	16	1	13
+interface	Blank (5).png	Blank	48	16	1	14
+interface	ERASE.png	ERASE	48	16	1	15
+interface	COPY.png	COPY	64	16	1	16
+interface	AREA.png	AREA	48	16	1	17
+interface	NO.png	NO	64	16	1	18
+interface	YES.png	YES	64	16	1	19
+interface	FILE 1.png	FILE 1	72	24	1	20
+interface	FILE 2.png	FILE 2	72	24	1	21
+interface	FILE 3.png	FILE 3	72	24	1	22
+interface	SAVE.png	SAVE	32	32	1	23
+interface	ITEMS.png	ITEMS	32	32	1	24
+interface	MAP.png	MAP	32	32	1	25
+interface	HELP.png	HELP	32	32	1	26
+interface	TITLE.png	TITLE	32	32	1	27
+interface	VOL.png	VOL	64	32	1	28
+interface	MUSIC.png	MUSIC	64	32	1	29
+interface	EFFECTS.png	EFFECTS	96	32	1	30
+interface	VOICE.png	VOICE	64	32	1	31
+interface	STEREO.png	STEREO	80	32	1	32
+interface	MONO.png	MONO	80	32	1	33
+interface	RETURN TO TITLE.png	RETURN TO TITLE	160	32	1	34
+interface	RESTORE DEFAULTS.png	RESTORE DEFAULTS	160	32	1	35
+interface	DONE.png	DONE	48	32	1	36
+interface	MUSIC (2).png	MUSIC	80	32	1	37
+interface	EFFECTS (2).png	EFFECTS	80	32	1	38
+interface	VOICE (2).png	VOICE	80	32	1	39
+interface	B_ BACK.png	B_ BACK	64	16	1	40
+interface	GOEMON ONDO.png	GOEMON ONDO	128	32	1	41
+interface	GAME OVER.png	GAME OVER	192	32	1	42
+interface	Blank (6).png	Blank	192	8	1	43
+interface	CONTINUE.png	CONTINUE	96	32	1	44
+interface	CONTINUE (2).png	CONTINUE	96	32	1	45
+interface	QUIT.png	QUIT	96	32	1	46
+interface	QUIT (2).png	QUIT	96	32	1	47
+interface	BACK.png	BACK	48	16	2	48|49
+interface	TEST.png	TEST	48	32	1	50
+interface	SOUND OPTIONS.png	SOUND OPTIONS	160	32	1	51
+interface	STEREO - MONO.png	STEREO - MONO	192	32	1	52
+interface	MUSIC VOLUME.png	MUSIC VOLUME	192	32	1	53
+interface	EFFECTS VOLUME.png	EFFECTS VOLUME	192	32	1	54
+interface	VOICE VOLUME.png	VOICE VOLUME	192	32	1	55
+interface	RESTORE DEFAULTS (2).png	RESTORE DEFAULTS	192	32	1	56
+interface	BACK (2).png	BACK	96	32	1	57
+interface	IMPACT (2).png	IMPACT	160	48	1	58
+interface	QUARTH.png	QUARTH	160	48	1	59
+interface	EXIT.png	EXIT	80	32	1	60
+interface	IMPACT (3).png	IMPACT	160	48	1	61
+controls	Controls.png	Controls	256	192	1	0
+controls	Impact Controls.png	Impact Controls	256	192	1	1
+guides	SOUND TEST.png	SOUND TEST	256	192	1	0
+guides	PLAY MINIGAMES.png	PLAY MINIGAMES	256	192	1	1
+guides	SEND MINIGAMES.png	SEND MINIGAMES	256	192	1	2
+guides	BOSS BATTLES.png	BOSS BATTLES	256	192	1	3
+guides	IMPACT BATTLES.png	IMPACT BATTLES	256	192	1	4
+stations	Route Map 1.png	Route Map 1	256	192	1	0
+stations	Route Map 2.png	Route Map 2	256	192	1	1
+stations	Route Map 3.png	Route Map 3	256	192	1	2
+stations	Route Map 4.png	Route Map 4	256	192	1	3
+stations	Route Map 5.png	Route Map 5	256	192	1	4
+stations	Route Map 6.png	Route Map 6	256	192	1	5
+stations	Route Map 7.png	Route Map 7	256	192	1	6
+gear	PIPE.png	PIPE	64	64	1	992:528
+gear	COIN.png	COIN	64	64	1	992:2576
+gear	POWER GLOVE.png	POWER GLOVE	64	64	1	992:4624
+gear	NO GEAR.png	NO GEAR	64	64	4	992:6672|993:6672|994:6672|995:6672
+gear	SUPER COIN.png	SUPER COIN	64	64	1	992:8720
+gear	FAN.png	FAN	64	64	1	993:528
+gear	STAR.png	STAR	64	64	1	993:2576
+gear	DRILL.png	DRILL	64	64	1	993:4624
+gear	FART.png	FART	64	64	1	993:8720
+gear	BLADE.png	BLADE	64	64	1	994:528
+gear	GUN.png	GUN	64	64	1	994:2576
+gear	TAIL.png	TAIL	64	64	1	994:4624
+gear	GUN +.png	GUN +	64	64	1	994:8720
+gear	KUNAI.png	KUNAI	64	64	1	995:528
+gear	BOMB.png	BOMB	64	64	1	995:2576
+gear	BALL.png	BALL	64	64	1	995:4624
+gear	BOMB+.png	BOMB+	64	64	1	995:8720
+gear	RICE BALL.png	RICE BALL	64	64	1	996:1152
+gear	PLUM RICE.png	PLUM RICE	64	64	1	996:3200
+gear	FISH RICE.png	FISH RICE	64	64	1	996:5248
+gear	STRAW CAPE.png	STRAW CAPE	64	64	1	996:7296
+gear	COPPER.png	COPPER	64	64	1	996:9344
+gear	IRON.png	IRON	64	64	1	996:11392
+gear	SILVER.png	SILVER	64	64	1	996:13440
+gear	GOLD.png	GOLD	64	64	1	996:15488
+gear	NO ITEM.png	NO ITEM	64	64	1	996:17536
+gear	CHARM.png	CHARM	64	64	1	996:21632
+gear	IMPACT PAD.png	IMPACT PAD	64	64	1	996:23680
+gear	TENGU MASK.png	TENGU MASK	64	64	1	996:25728
+gear	PASS.png	PASS	64	64	1	996:27776
+gear	SCROLL.png	SCROLL	64	64	1	996:29824
+gear	RELIC.png	RELIC	64	64	1	996:31872
+gear	ORB.png	ORB	64	64	1	996:33920
+gear	SWORD.png	SWORD	64	64	1	996:35968
+gear	MIRROR.png	MIRROR	64	64	1	996:38016
+gear	PASS (2).png	PASS	64	64	1	996:42112
+gear	PASS (3).png	PASS	64	64	1	996:44160
+gear	LUCK.png	LUCK	64	64	1	996:19584
+gear	ART.png	ART	64	64	1	996:46208
+bosses	TOROKI.png	TOROKI	64	64	1	971:2312
+bosses	SUKEROKU.png	SUKEROKU	64	64	1	971:4360
+bosses	KARAKURI EL.png	KARAKURI EL	64	64	1	971:6408
+bosses	LANTERN GENIE.png	LANTERN GENIE	64	64	1	971:8456
+bosses	HANIWA DRAGON.png	HANIWA DRAGON	64	64	1	971:10504
+bosses	ONE-EYED PERRY.png	ONE-EYED PERRY	64	64	1	971:12552
+bosses	ADMIRAL PERRY.png	ADMIRAL PERRY	64	64	1	971:14600
+bosses	KIN'EMON TOYAMA.png	KIN'EMON TOYAMA	64	64	1	971:16648
+bosses	BOSS RUSH.png	BOSS RUSH	64	64	1	971:18696
+bosses	TENGU ROCK.png	TENGU ROCK	64	64	1	976:2280
+bosses	TENCHINKO.png	TENCHINKO	64	64	1	976:4328
+bosses	DYSON X.png	DYSON X	64	64	1	976:6376
+bosses	TENGU KING.png	TENGU KING	64	64	1	976:8424
+bosses	BOSS RUSH (2).png	BOSS RUSH	64	64	1	976:10472
+locations	HAGURE.png	HAGURE	61	132	1	0
+locations	JAIL.png	JAIL	61	132	1	1
+locations	TUNNEL.png	TUNNEL	61	132	1	2
+locations	COURT.png	COURT	61	132	1	3
+locations	HOROHORO.png	HOROHORO	61	132	1	4
+locations	TEMPLE.png	TEMPLE	61	132	1	5
+locations	CAVE.png	CAVE	61	132	1	6
+locations	CEMETERY.png	CEMETERY	61	132	1	7
+locations	TREASURY.png	TREASURY	61	132	1	8
+locations	GOEMON'S HOME.png	GOEMON'S|HOME	61	132	1	9
+locations	TEAHOUSE.png	TEAHOUSE	61	132	1	10
+locations	TOKUTARO.png	TOKUTARO	61	132	1	11
+locations	SHOP.png	SHOP	61	132	1	12
+locations	DINER.png	DINER	61	132	1	13
+locations	HOUSE.png	HOUSE	61	132	1	14
+locations	TEAHOUSE (2).png	TEAHOUSE	61	132	1	15
+locations	TENEMENT.png	TENEMENT	61	132	1	16
+locations	INN.png	INN	61	132	1	17
+locations	FORTUNES.png	FORTUNES	61	132	1	18
+locations	LUMBERYARD.png	LUMBERYARD	61	132	1	19
+locations	CLOTH SHOP.png	CLOTH SHOP	61	132	1	20
+locations	SOY SHOP.png	SOY SHOP	61	132	1	21
+locations	BATHS.png	BATHS	61	132	1	22
+locations	NIHONBASHI.png	NIHONBASHI	61	132	1	23
+locations	SHINAGAWA.png	SHINAGAWA	61	132	1	24
+locations	KAWASAKI.png	KAWASAKI	61	132	1	25
+locations	KANAGAWA.png	KANAGAWA	61	132	1	26
+locations	POTTERY.png	POTTERY	61	132	1	27
+locations	TENGU ROCK.png	TENGU ROCK	61	132	1	28
+locations	TOTSUKA.png	TOTSUKA	61	132	1	29
+locations	FUJISAWA.png	FUJISAWA	61	132	1	30
+locations	HIRATSUKA.png	HIRATSUKA	61	132	1	31
+locations	OISO.png	OISO	61	132	1	32
+locations	HODOGAYA.png	HODOGAYA	61	132	1	33
+locations	ODAWARA.png	ODAWARA	61	132	1	34
+locations	HAKONE GATE.png	HAKONE|GATE	61	132	1	35
+locations	MISHIMA.png	MISHIMA	61	132	1	36
+locations	TENGU HIDEOUT.png	TENGU|HIDEOUT	61	132	1	37
+locations	NUMAZU.png	NUMAZU	61	132	1	38
+locations	HARA.png	HARA	61	132	1	39
+locations	YOSHIHARA.png	YOSHIHARA	61	132	1	40
+locations	KANBARA.png	KANBARA	61	132	1	41
+locations	YUI GATE.png	YUI GATE	61	132	1	42
+locations	ELDER'S HOME.png	ELDER'S|HOME	61	132	1	43
+locations	WORKSHOP.png	WORKSHOP	61	132	1	44
+locations	OKITSU.png	OKITSU	61	132	1	45
+locations	EJIRI.png	EJIRI	61	132	1	46
+locations	FUCHU.png	FUCHU	61	132	1	47
+locations	HYOTTOKO.png	HYOTTOKO	61	132	1	48
+locations	MARIKO.png	MARIKO	61	132	1	49
+locations	OKABE.png	OKABE	61	132	1	50
+locations	FUJIEDA.png	FUJIEDA	61	132	1	51
+locations	TEAHOUSE (3).png	TEAHOUSE	61	132	1	52
+locations	SHIMADA.png	SHIMADA	61	132	1	53
+locations	KANAYA.png	KANAYA	61	132	1	54
+locations	NISSAKA.png	NISSAKA	61	132	1	55
+locations	KAKEGAWA.png	KAKEGAWA	61	132	1	56
+locations	FUKUROI.png	FUKUROI	61	132	1	57
+locations	GRANNY.png	GRANNY	61	132	1	58
+locations	MITSUKE.png	MITSUKE	61	132	1	59
+locations	ON BOARD.png	ON BOARD	61	132	1	60
+locations	DOCK.png	DOCK	61	132	1	61
+locations	HAMAMATSU.png	HAMAMATSU	61	132	1	62
+locations	MAISAKA.png	MAISAKA	61	132	1	63
+locations	ARAI GATE.png	ARAI GATE	61	132	1	64
+locations	SHIRASUKA.png	SHIRASUKA	61	132	1	65
+locations	FUTAGAWA.png	FUTAGAWA	61	132	1	66
+locations	YOSHIDA.png	YOSHIDA	61	132	1	67
+locations	GOYU.png	GOYU	61	132	1	68
+locations	AKASAKA.png	AKASAKA	61	132	1	69
+locations	FUJIKAWA.png	FUJIKAWA	61	132	1	70
+locations	OKAZAKI.png	OKAZAKI	61	132	1	71
+locations	NARUMI.png	NARUMI	61	132	1	72
+locations	CARP.png	CARP	61	132	1	73
+locations	MIYA.png	MIYA	61	132	1	74
+locations	YOKKAICHI.png	YOKKAICHI	61	132	1	75
+locations	ROOM I.png	ROOM I	61	132	1	76
+locations	ROOM HO.png	ROOM HO	61	132	1	77
+locations	ROOM TE.png	ROOM TE	61	132	1	78
+locations	KUWANA.png	KUWANA	61	132	1	79
+locations	ISHIYAKUSHI.png	ISHIYAKUSHI	61	132	1	80
+locations	SHONO.png	SHONO	61	132	1	81
+locations	KAMEYAMA.png	KAMEYAMA	61	132	1	82
+locations	SEKI.png	SEKI	61	132	1	83
+locations	OKAME.png	OKAME	61	132	1	84
+locations	SAKANOSHITA.png	SAKANOSHITA	61	132	1	85
+locations	TSUCHIYAMA.png	TSUCHIYAMA	61	132	1	86
+locations	MINAKUCHI.png	MINAKUCHI	61	132	1	87
+locations	KUSATSU.png	KUSATSU	61	132	1	88
+locations	OTSU.png	OTSU	61	132	1	89
+locations	ISHIBE.png	ISHIBE	61	132	1	90
+locations	SANJO.png	SANJO	61	132	1	91
+locations	KYOTO.png	KYOTO	61	132	1	92
+locations	EDO CASTLE.png	EDO CASTLE	61	132	1	93
+locations	TRAINING.png	TRAINING	61	132	1	94
+locations	SANJO BRIDGE.png	SANJO|BRIDGE	61	132	1	95
+title	Title Screen.png	Title Screen	256	192	1	0

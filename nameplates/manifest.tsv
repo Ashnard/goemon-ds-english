@@ -1,0 +1,103 @@
+file	name	width	pieces	copies	offsets
+Goemon.png	Goemon	48	16,32	1	0x23C8,0x2448
+Ebisumaru.png	Ebisumaru	48	16,32	2	0x73D0,0x7450|0xC6A9C,0xC6B1C
+Suzu.png	Suzu	16	16	1	0x14984
+Kin'emon.png	Kin'emon	64	32,32	1	0x76E50,0x76F50
+Officer.png	Officer	48	16,32	1	0xB698C,0xB6A0C
+Yae.png	Yae	32	32	2	0xA760|0xCB518
+Tokutaro.png	Tokutaro	48	16,32	1	0x11004,0x11084
+Omitsu.png	Omitsu	48	16,32	1	0x129DC,0x12A5C
+Omitsu's Father.png	Omitsu's Father	64	32,32	1	0x14518,0x14618
+Horohoro Monk.png	Horohoro Monk	64	32,32	1	0x1705C,0x1715C
+Mr. Goemon.png	Mr. Goemon	64	32,32	1	0x180F0,0x17FF0
+Sasuke.png	Sasuke	48	16,32	2	0xE754,0xE7D4|0xCED34,0xCEDB4
+Hirukomaru.png	Hirukomaru	48	16,32	1	0x19C70,0x19CF0
+Sasuke (2).png	Sasuke	32	32	1	0x1C6A4
+Local.png	Local	32	32	2	0x2328C|0x94218
+Mr. Kanda.png	Mr. Kanda	48	16,32	1	0x2338C,0x2340C
+Imagawa.png	Imagawa	48	16,32	1	0x2350C,0x2358C
+Wise Old Man.png	Wise Old Man	64	32,32	1	0x240B8,0x241B8
+Woman.png	Woman	32	32	1	0x2BF24
+Kamohei.png	Kamohei	48	16,32	1	0x2C690,0x2C710
+Old Man.png	Old Man	48	16,32	3	0x30F28,0x30FA8|0x954F4,0x95574|0x8BDD4,0x8BCD4
+Negisaku.png	Negisaku	48	16,32	1	0x31A80,0x31B00
+Child.png	Child	48	16,32	4	0x3654C,0x365CC|0x7C2EC,0x7C36C|0x82538,0x825B8|0x96B80,0x96C00
+Imaemon.png	Imaemon	48	16,32	1	0x36CB8,0x36D38
+Kamao.png	Kamao	32	32	1	0x37DA4
+Plasma.png	Plasma	48	16,32	1	0x3A18C,0x3A08C
+Drunk.png	Drunk	64	32,32	1	0x3EA0C,0x3EB0C
+Mean Old Man.png	Mean Old Man	64	32,32	1	0x3FE0C,0x3FF0C
+Porter.png	Porter	48	16,32	1	0x42148,0x421C8
+Peddler.png	Peddler	48	16,32	1	0x43E2C,0x43EAC
+Ox Driver.png	Ox Driver	48	16,32	1	0x45DE8,0x45CE8
+Bath Clerk.png	Bath Clerk	64	32,32	2	0x47368,0x47468|0xB85DC,0xB86DC
+Bath Owner.png	Bath Owner	64	32,32	2	0x48E90,0x48F90|0xB94D8,0xB95D8
+Mean Old Lady.png	Mean Old Lady	64	32,32	1	0x4A1E8,0x4A2E8
+Cook.png	Cook	64	32,32	2	0x4C210,0x4C310|0xBC60C,0xBC70C
+Guest.png	Guest	16	16	8	0x4DD24|0x4F420|0x50AB4|0x5181C|0x53580|0x546E4|0x6B7F8|0xBD8B4
+Tea Girl.png	Tea Girl	48	16,32	1	0x52658,0x526D8
+Bath Clerk (2).png	Bath Clerk	48	16,32	1	0x5540C,0x5548C
+Elder.png	Elder	32	32	1	0x557E4
+Hitoe.png	Hitoe	48	16,32	1	0x56650,0x566D0
+Innkeeper.png	Innkeeper	64	32,32	2	0x58A78,0x58B78|0xBA3D4,0xBA4D4
+Inn Clerk.png	Inn Clerk	48	16,32	2	0x5A1E0,0x5A260|0xBB790,0xBB810
+Hyottoko 2.png	Hyottoko 2	64	32,32	1	0x5BC20,0x5BB20
+Hyottoko 3.png	Hyottoko 3	64	32,32	1	0x5BD20,0x5BB20
+Hyottoko 6.png	Hyottoko 6	64	32,32	1	0x5C020,0x5BB20
+Hyottoko 4.png	Hyottoko 4	64	32,32	1	0x5BE20,0x5BB20
+Hyottoko 1.png	Hyottoko 1	64	32,32	1	0x5BA20,0x5BB20
+Hyottoko 5.png	Hyottoko 5	64	32,32	1	0x5BF20,0x5BB20
+Hyottoko Baby.png	Hyottoko Baby	64	32,32	1	0x5C120,0x5C220
+Trainee.png	Trainee	48	16,32	1	0x5CC84,0x5CD04
+Granny.png	Granny	48	16,32	1	0x5E748,0x5E7C8
+Yamanba.png	Yamanba	48	16,32	1	0x5FE5C,0x5FEDC
+Boatman.png	Boatman	32	32	1	0x61AC4
+Lord Masakado.png	Lord Masakado	64	32,32	1	0x62E94,0x62F94
+Susanoo.png	Susanoo	48	16,32	1	0x64234,0x642B4
+Amaterasu.png	Amaterasu	64	32,32	1	0x648D0,0x649D0
+Ooka Echizen.png	Ooka Echizen	64	32,32	1	0x66658,0x66758
+Ebisu.png	Ebisu	48	16,32	1	0x67BD8,0x67C58
+Cloth Dealer.png	Cloth Dealer	64	32,32	1	0x69894,0x69994
+Clothier.png	Clothier	64	32,32	1	0x6A850,0x6A950
+Sailor.png	Sailor	32	32	1	0x6C6B4
+Pupil.png	Pupil	32	32	2	0x6D784|0x6E62C
+Jurojin.png	Jurojin	48	16,32	1	0x6EAAC,0x6EB2C
+Guard.png	Guard	32	32	3	0x71324|0x7261C|0xC2A18
+Benzaiten.png	Benzaiten	48	16,32	1	0x729B0,0x72A30
+Jizo.png	Jizo	64	32,32	1	0x74958,0x74A58
+Local (2).png	Local	32	32	3	0x78548|0x799E0|0x7F200
+Girl.png	Girl	32	32	1	0x7B3B8
+Dandy.png	Dandy	64	32,32	1	0x7DB08,0x7DC08
+Nanny.png	Nanny	48	16,32	1	0x81034,0x810B4
+Hiker.png	Hiker	32	32	1	0x85CC0
+Girl (2).png	Girl	32	32	1	0x89448
+Bushi.png	Bushi	16	16	2	0x8E4F4|0xB5988
+Monk.png	Monk	48	16,32	1	0x8F328,0x8F3A8
+Courier.png	Courier	32	32	1	0x92BA0
+Ninja.png	Ninja	32	32	2	0x98070|0x99EB8
+Old Ninja.png	Old Ninja	48	16,32	1	0x9B5EC,0x9B66C
+Kunoichi.png	Kunoichi	48	16,32	1	0x9CC78,0x9CCF8
+Ninja Baby.png	Ninja Baby	64	32,32	1	0x9DB04,0x9DC04
+Magginesu.png	Magginesu	64	32,32	1	0xA0100,0xA0200
+Kurobee.png	Kurobee	48	16,32	1	0xA156C,0xA15EC
+Okame 2.png	Okame 2	64	32,32	1	0xA3F44,0xA4044
+Okame 3.png	Okame 3	64	32,32	1	0xA4144,0xA4244
+Okame 1.png	Okame 1	64	32,32	1	0xA3D44,0xA3E44
+Marble Red.png	Marble Red	64	32,32	1	0xA573C,0xA583C
+Marble Blue.png	Marble Blue	64	32,32	1	0xA593C,0xA5A3C
+Tengu Perry.png	Tengu Perry	64	32,32	1	0xA6E10,0xA6F10
+Lord.png	Lord	32	32	1	0xA7E68
+Lady Yuki.png	Lady Yuki	48	16,32	1	0xA91D4,0xA9254
+Bishamon.png	Bishamon	48	16,32	1	0xAA3D4,0xAA454
+Hotei.png	Hotei	48	16,32	1	0xACA70,0xAC970
+Fukurokuju.png	Fukurokuju	48	16,32	1	0xAE09C,0xAE11C
+Daikoku.png	Daikoku	48	16,32	1	0xAF688,0xAF708
+Lantern Genie.png	Lantern Genie	64	32,32	1	0xB1188,0xB1288
+New Age.png	New Age	48	16,32	1	0xBF688,0xBF708
+Bakataru Kato.png	Bakataru Kato	64	32,32	1	0xC119C,0xC129C
+Porter (2).png	Porter	48	16,32	1	0xC3FE8,0xC4068
+Nostra.png	Nostra	64	32,32	1	0xD0A1C,0xD0B1C
+Kensuke.png	Kensuke	40	8,32	1	0xD0020,0xD0060
+Marble Green.png	Marble Green	72	8,32,32	1	0xA5D7C,0xA5DBC,0xA5EBC
+Marble Yellow.png	Marble Yellow	72	8,32,32	1	0xA5B3C,0xA5B7C,0xA5C7C
+Marble Black.png	Marble Black	72	8,32,32	1	0xA5FBC,0xA5FFC,0xA60FC

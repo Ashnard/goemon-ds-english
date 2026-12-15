@@ -1,0 +1,189 @@
+"""Independently read back glyph metrics, pixels, dialogue and unchanged data."""
+from pathlib import Path
+from collections import Counter
+import struct
+import interface
+import sys
+import ndspy.rom
+from ndspy import _common
+import check as script_check
+from check_rom import ROOT, check
+from lettering import CHARS, tile
+from plates import plate_specs, plate_writes
+
+
+def records(data, start, stop):
+    while start < stop:
+        count, op = data[start:start+2]
+        yield start, op
+        start += 2+count*2
+    assert start == stop
+
+
+def check_rows(original, built, base, rows, allowed):
+    for start, end, expected in rows:
+        p, stop = base+start, base+end
+        allowed.append((p, stop))
+        original_speeds = []
+        for offset, op in records(original, p, stop):
+            assert op in (3, 5, 6, 7, 96, 97), hex(offset-base)
+            if op == 7:
+                n = original[offset]
+                assert n == 1
+                original_speeds.append(struct.unpack_from("<H", original, offset+2)[0])
+        speeds = []
+        text = ""
+        while p < stop:
+            n, op = built[p:p+2]
+            p += 2
+            args = struct.unpack_from(f"<{n}H", built, p)
+            p += 2*n
+            if op == 3:
+                assert n and min(args) >= 1500
+                text += "".join(CHARS[k-1500] for k in args)
+            elif op == 6 and not n:
+                text += "|"
+            elif op == 7:
+                assert n == 1
+                speeds.append(args[0])
+            else:
+                assert (op, args) == (5, (1,))
+        assert p == stop and text == expected and speeds == original_speeds
+
+
+def menu_chunks(data, start, stop, english):
+    p = start
+    out = []
+    while p < stop:
+        n, op = data[p], data[p+1]
+        assert p+2+2*n <= stop, hex(p)
+        chunk = bytes(data[p:p+2+2*n])
+        if op == 3 and english:
+            args = struct.unpack_from(f"<{n}H", data, p+2)
+            assert n and min(args) >= 1500
+            out.append((op, "".join(CHARS[k-1500] for k in args)))
+        else:
+            out.append((op, chunk))
+        p += 2+2*n
+    assert p == stop
+    return out
+
+
+def check_menus(original, built, base, items, allowed):
+    for start, end, labels in items:
+        p, stop = base+start, base+end
+        allowed.append((p, stop))
+        orig = menu_chunks(original, p, stop, False)
+        new = menu_chunks(built, p, stop, True)
+        assert len(orig) == len(new) and [t for op, t in new if op == 3] == labels
+        for (oop, oval), (bop, bval) in zip(orig, new):
+            assert oop == bop
+            if oop != 3:
+                assert oval == bval
+
+
+def verify(path):
+    check()
+    original = (ROOT/"rom/goemon.nds").read_bytes()
+    built = path.read_bytes()
+    assert len(original) == len(built)
+    fat = struct.unpack_from("<I", original, 0x48)[0]
+    def bounds(data, index):
+        return struct.unpack_from("<II", data, fat+index*8)
+    assert struct.unpack_from("<H", built, 0x15e)[0] == _common.crc16(built[:0x15e])
+    fs, fe = bounds(built, 1629)
+    ms, me = bounds(built, 1630)
+    assert struct.unpack_from("<I", built, 0x80)[0] == fe
+    assert struct.unpack_from("<I", built, ms+4)[0] == 1500+len(CHARS)
+    assert me-ms == 220+6*(1500+len(CHARS))
+    oldfs, oldfe = bounds(original, 1629)
+    oldms, oldme = bounds(original, 1630)
+    assert original[oldfs:oldfe-4] == built[fs:fs+oldfe-oldfs-4]
+    assert ms == oldms and original[ms+8:oldme-4] == built[ms+8:oldme-4]
+    assert len(set(tile(ch) for ch in CHARS)) == len(CHARS)
+    for i, ch in enumerate(CHARS, 1500):
+        pos, w, h = struct.unpack_from("<HHH", built, ms+216+i*6)
+        at = fs+32+pos*32
+        assert (w, h) == (8, 16) and at+64 <= fe
+        assert built[at:at+64] == tile(ch)
+    allowed = [(0x80, 0x84), (0x15e, 0x160), (fat+8*1629, fat+8*1631),
+               (ms+4, ms+8), (oldme-4, me), (fs, fe)]
+    base, _ = bounds(original, 1458)
+    portraits, _ = bounds(original, 985)
+    ui = interface.writes(ndspy.rom.NintendoDSRom(original).files)
+    for (index, offset), data in ui.items():
+        at = bounds(original,index)[0]+offset
+        assert built[at:at+len(data)] == data
+        allowed.append((at,at+len(data)))
+    print(f"{len(ui)} interface ranges verified")
+    specs = list(plate_specs())
+    # The other three OAM labels are already question marks.
+    assert Counter(row[1] for row in specs) == {16:11,32:25,40:1,48:49,64:41,72:3}
+    assert len({tuple(row[3]) for row in specs}) == len(specs)
+    for offset, part in plate_writes().items():
+        at = portraits+offset
+        assert built[at:at+len(part)] == part
+        if (at,at+len(part)) not in allowed:
+            allowed.append((at, at+len(part)))
+    untranslated = set()
+    for lo, hi in [(0x13c, 0x12b6), (0x12b8, 0x28bc)]:
+        untranslated.update(p for p, op in records(original, base+lo, base+hi) if op == 3)
+    court = []
+    for row in (ROOT/"translation/court.tsv").read_text(encoding="utf8").splitlines()[1:]:
+        a, b, expected = row.split("\t")
+        court.append((int(a, 16), int(b, 16), expected))
+        start, end = base+int(a, 16), base+int(b, 16)
+        for offset, op in records(original, start, end):
+            if op == 3:
+                untranslated.remove(offset)
+    check_rows(original, built, base, court, allowed)
+    assert not untranslated, [hex(p-base) for p in untranslated]
+
+    rom = ndspy.rom.NintendoDSRom(original)
+    covered = {}
+    extra = ROOT/"translation/dialogue.tsv"
+    extra_count = 0
+    if extra.exists():
+        by_file = {}
+        for row in extra.read_text(encoding="utf8").splitlines()[1:]:
+            name, a, b, expected = row.split("\t")
+            by_file.setdefault(name, []).append((int(a, 16), int(b, 16), expected))
+        for name, rows in by_file.items():
+            file_base = bounds(original, rom.filenames.idOf(name))[0]
+            check_rows(original, built, file_base, rows, allowed)
+            extra_count += len(rows)
+            covered.setdefault(name, []).extend((a, b) for a, b, expected in rows)
+
+    menus = ROOT/"translation/menus.tsv"
+    menu_count = 0
+    if menus.exists():
+        by_file = {}
+        for row in menus.read_text(encoding="utf8").splitlines()[1:]:
+            name, a, b, labels = row.split("\t")
+            by_file.setdefault(name, []).append((int(a, 16), int(b, 16), labels.split("|")))
+        for name, items in by_file.items():
+            file_base = bounds(original, rom.filenames.idOf(name))[0]
+            check_menus(original, built, file_base, items, allowed)
+            menu_count += len(items)
+            covered.setdefault(name, []).extend((a, b) for a, b, labels in items)
+
+    # Every text run found in a translated script must belong to a translated page/menu.
+    for name, ranges in covered.items():
+        file_base, file_end = bounds(original, rom.filenames.idOf(name))
+        for pos, ruby, jp in script_check.runs(original[file_base:file_end]):
+            # Sound test character inventory, indexed by position (includes digits).
+            if name=="ss_create_font.dat" and pos==0xb3c:
+                assert jp.endswith("0123456789")
+                continue
+            assert any(a <= pos < b for a, b in ranges), (name, hex(pos), jp)
+
+    cursor = 0
+    for a, b in sorted(allowed):
+        assert cursor <= a and original[cursor:a] == built[cursor:a]
+        cursor = b
+    assert original[cursor:] == built[cursor:]
+    print(f"{len(court)+extra_count} pages, {menu_count} menus, {len(specs)} plates and {len(CHARS)} glyphs verified. No unexpected writes.")
+
+
+if __name__ == "__main__":
+    verify(Path(sys.argv[1]) if sys.argv[1:] else ROOT/"build/goemon-court.nds")
