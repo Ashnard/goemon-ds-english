@@ -1,6 +1,7 @@
 """Build the A5EJ translation without overwriting any original glyph."""
 import struct
 import interface
+import storyart
 import ndspy.rom
 from ndspy import _common
 from check_rom import ROOT, check
@@ -10,9 +11,12 @@ from plates import plate_writes
 
 def page(lines, size, speed=b""):
     assert len(lines) <= 3 and max(map(len, lines)) <= 20, lines
+    assert len(lines) < 3 or len(lines[2]) <= 18, lines
     assert all(ch in CHARS for line in lines for ch in line), lines
     # Keep the run count low. Reuse short pauses for spare words.
-    extra = (size-len(speed))//2 - sum(map(len,lines)) - 2*len(lines)+1
+    # A leading bar in a storybook continuation starts a column
+    # without an empty text opcode.
+    extra = (size-len(speed))//2 - sum(map(len,lines)) - 2*len(lines)+1 + lines.count("")
     assert extra >= 0, (lines, extra)
     waits, extra = divmod(extra, 2)
     result = bytearray()
@@ -134,7 +138,10 @@ def build():
                 assert b <= fe-fs, (name, hex(a), hex(b))
                 rom[fs+a:fs+b] = menu_bytes(original, fs+a, fs+b, labels)
 
-    for (index, offset), data in interface.writes(rom_obj.files).items():
+    ui = interface.writes(rom_obj.files)
+    cards = storyart.writes(rom_obj.files)
+    assert ui.keys().isdisjoint(cards)
+    for (index, offset), data in (ui | cards).items():
         start, end = bounds(index)
         assert start <= start+offset <= end-len(data)
         rom[start+offset:start+offset+len(data)] = data

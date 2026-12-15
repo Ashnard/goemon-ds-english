@@ -1,10 +1,10 @@
 # Goemon DS (A5EJ)
 
-## Current build — Beta 1
+## Current build — Beta 3 preview
 
-Beta 2 is archived in `build/beta2/goemon-court.nds` and `build/beta2/goemon-court.xdelta`; the same files are in `build/`. The Beta 2 ROM has SHA-1 `edfd834502310156a25973fe142a1f11bda314d5`. The matching 163,756-byte xdelta has SHA-1 `ab324c46d8a04ea81552c35580b3c81ec8f6ffa9`, applies to the clean A5EJ dump and reapplies byte-identically; patch audit passed. Beta 1 remains archived in `build/beta1/` (SHA-1 `63f7e6a64a34f190df6292343b1bc7b931932b1e`). The earlier build (`b694c8320d5f355cf97e04ee9cf54166b0605a8c`, before the interface graphics pass) is archived in `build/before-ui/`; earlier builds are in `build/before-review/` and `build/demo/`. Screenshots for Beta 2 are in `docs/beta2.md`. The earlier build (`b694c8320d5f355cf97e04ee9cf54166b0605a8c`, before the interface graphics pass) is archived in `build/before-ui/`; earlier builds are in `build/before-review/` and `build/demo/`.
+[Build notes and emulator evidence](beta3.md) cover the English book, later towns, side scripts, chapter artwork and story revisions. Beta 2 remains archived in `build/beta2/` with source tag `beta2`. Earlier notes below describe historical builds.
 
-| Script group | English segments | Yes/No menus |
+| Script group | English segments | Choice blocks |
 |---|---:|---:|
 | Both hearings and other Chapter 1 story scripts | 204 | 1 |
 | Chapter 2 story scripts | 198 | 4 |
@@ -19,7 +19,10 @@ Beta 2 is archived in `build/beta2/goemon-court.nds` and `build/beta2/goemon-cou
 | Remaining Chapter 3 story scripts (a3_n4, n7, n9, n11, n13) | 228 | 1 |
 | Chapter 3 Hakone NPCs (town3_in and town3_n1–n5) | 128 | 2 |
 | Chapters 4–8, ending and goe12 story scripts | 1224 | 6 |
-| **Total** | **3007** | **56** |
+| Remaining towns, Chapters 4–7 | 496 | 12 |
+| Dojo, extra NPCs and Plasma | 105 | 6 |
+| Storybook, recaps and epilogue | 157 | 0 |
+| **Total** | **3765** | **74** |
 
 Rechecked the source glyph limit against the 1,500-entry Japanese table. This recovered the initial gray-block hint glyph. All translated files passed the script coverage and byte checks. The 130 English speaker layouts use 222 distinct tile ranges. Three question-mark labels remain unchanged. Some minor character readings and short job titles are provisional. The 16-pixel labels are particularly tight.
 

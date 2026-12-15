@@ -11,27 +11,27 @@ ss_demo_a1_n1.dat	069E	06E2	The guards will|come after us!
 ss_demo_a1_n1.dat	0722	0760	R-right!|Come on, Ebisumaru!
 ss_demo_a1_n1.dat	07A0	07CC	Hold on a second!
 ss_demo_a1_n2.dat	0270	02AC	Man, you saved us,|Yae!
-ss_demo_a1_n2.dat	02C4	031A	Framing Goemon as|a wanted criminal?!
+ss_demo_a1_n2.dat	02C4	031A	Putting you two on|the wanted list?!
 ss_demo_a1_n2.dat	0320	035C	What is this about?
-ss_demo_a1_n2.dat	0374	03F0	The magistrate went|on about theft and|crime notices...
+ss_demo_a1_n2.dat	0374	03F0	He said we sent|warnings before we|robbed folks...
 ss_demo_a1_n2.dat	0412	0448	We got you!|We got you!
 ss_demo_a1_n2.dat	04F8	0560	Ah!|Anyway, I'll look|into it further.
 ss_demo_a1_n2.dat	05B6	05F6	Here are your|weapons, Goemon.
 ss_demo_a1_n2.dat	06C2	0716	Goemon and Ebisumaru|got their weapons.
 ss_demo_a1_n2.dat	072A	07A4	Hold L and press the|D-pad to switch|weapons.
 ss_demo_a1_n2.dat	07AA	07D8	Use them with Y.
-ss_demo_a1_n2.dat	0876	0896	All yours, Yae!
+ss_demo_a1_n2.dat	0876	0896	Thanks, Yae!
 ss_demo_a1_n2.dat	0940	099E	Goemon, let's go|look for them too!
 ss_demo_a1_n2.dat	09B6	0A0E	Right, but first|let's go see|Omicchan.
-ss_demo_a1_n2.dat	0A18	0A78	Fill me in on the|whole situation.
+ss_demo_a1_n2.dat	0A18	0A78	Maybe she can fill|us in.
 ss_demo_a1_n3.dat	025A	02AE	Goemon and Ebisumaru|got their weapons.
 ss_demo_a1_n3.dat	02C2	0338	Hold L and press|left or right to|switch weapons.
 ss_demo_a1_n3.dat	033E	036C	Use them with Y.
 ss_demo_a1_n4.dat	01AA	01F6	Ah!|Goemon!|Are you all right?
-ss_demo_a1_n4.dat	02D6	0322	Man, somehow I|managed to escape.
+ss_demo_a1_n4.dat	02D6	0322	Whew! I barely|got away.
 ss_demo_a1_n4.dat	033A	036E	Yae here saved me.
 ss_demo_a1_n4.dat	0386	03E0	I wish I could clear|your names...
-ss_demo_a1_n4.dat	03EE	0464	I heard Horohoro|Temple got a crime|notice, but...
+ss_demo_a1_n4.dat	03EE	0464	I heard the thieves|sent Horohoro Temple|a warning...
 ss_demo_a1_n4.dat	0468	04E2	We could ambush|and catch the real|culprit ourselves!
 ss_demo_a1_n4.dat	04FA	052E	Oh!|What a great idea!
 ss_demo_a1_n4.dat	0546	059E	I won't forgive|the creeps who|set us up!
@@ -50,15 +50,15 @@ ss_demo_a1_n5.dat	0846	0860	Ebisumaru!
 ss_demo_a1_n5.dat	08A2	08C4	Ah! It's Goemon!
 ss_demo_a1_n5.dat	08FE	0932	Hey!|What's your deal?!
 ss_demo_a1_n5.dat	0970	09A6	I-I'm very sorry!
-ss_demo_a1_n5.dat	0A0E	0A4E	Ouch...! Too sudden!
+ss_demo_a1_n5.dat	0A0E	0A4E	Ow! What was that|for?!
 ss_demo_a1_n5.dat	0A6A	0AA0	Who are you, anyway?
 ss_demo_a1_n5.dat	0AFA	0B8A	I'm Suzu. I train|at this temple.
 ss_demo_a1_n5.dat	0B94	0BD2	I've heard of you!
 ss_demo_a1_n5.dat	0BEA	0C32	Is that so? We're|famous now, eh!
-ss_demo_a1_n5.dat	0C4A	0C8E	Why come to|Horohoro Temple?
+ss_demo_a1_n5.dat	0C4A	0C8E	Why are you here at|the temple?
 ss_demo_a1_n5.dat	0C9C	0D00	No way!|Are you here to rob|the temple?
 ss_demo_a1_n5.dat	0D72	0DEA	Hey, hey! We came|here to catch the|real culprit!
-ss_demo_a1_n5.dat	0E02	0E58	I see. Sorry for|my hasty mistake.
+ss_demo_a1_n5.dat	0E02	0E58	Oh! I was too quick|to judge.
 ss_demo_a1_n5.dat	0EB0	0F28	We wanna explain|what's up. Where's|the head monk?
 ss_demo_a1_n5.dat	0F40	0F8C	He should be here|somewhere...
 ss_demo_a1_n5.dat	0F90	0FFC	He's probably|hiding somewhere,|up to old tricks.
@@ -67,7 +67,7 @@ ss_demo_a1_n5.dat	1060	10B8	Oh well. Let's|go find the head|monk.
 ss_demo_a1_n6.dat	04B2	04D8	Huh? Goemon, eh?
 ss_demo_a1_n6.dat	04E2	0550	Here to steal the|temple's precious|treasure, huh!
 ss_demo_a1_n6.dat	055E	056C	Kyaa!!
-ss_demo_a1_n6.dat	05C6	05DE	Stumble!!
+ss_demo_a1_n6.dat	05C6	05DE	WHAM!!
 ss_demo_a1_n6.dat	0688	06A4	Oww, oww...
 ss_demo_a1_n6.dat	06B2	071A	S-Suzu! Hurry up|and drive these|rogues away!
 ss_demo_a1_n6.dat	0732	07DE	Head monk, they're|here to guard the|temple treasure.
@@ -91,7 +91,7 @@ ss_demo_a1_n7.dat	043C	04B0	So you're the ones|using our name to|commit crimes!
 ss_demo_a1_n7.dat	04C8	04F2	How should I know?!
 ss_demo_a1_n7.dat	04FC	054C	We took the loot,|just as promised!
 ss_demo_a1_n7.dat	058E	05DE	Boss! This mirror|must be worth a lot!
-ss_demo_a1_n7.dat	0618	066E	Us? Mistaken for|a bunch of paupers?
+ss_demo_a1_n7.dat	0618	066E	They mistook US for|those paupers?!
 ss_demo_a1_n7.dat	073A	074A	W-what?
 ss_demo_a1_n7.dat	0762	0780	It's shaking!
 ss_demo_a1_n7.dat	07A2	080A	Who is it?!|Why are you making|noise in my home?!
@@ -109,9 +109,9 @@ ss_demo_a1_n8.dat	0488	04E2	Shall we go back to|Kin'emon's place?
 ss_demo_a1_n8.dat	04FA	0590	Fine. We'll explain|it to Kin'emon and|get him to agree.
 ss_demo_a1_n9.dat	026A	0288	Ah!|Goemon!
 ss_demo_a1_n9.dat	02A0	02D6	Oh!|Tokutaro, that you?
-ss_demo_a1_n9.dat	02E0	032A	What's with that|big luggage?
+ss_demo_a1_n9.dat	02E0	032A	What's with the big|bundle?
 ss_demo_a1_n9.dat	0342	03B8	I'm going on a trip|to see the great|teacher in Kyoto.
-ss_demo_a1_n9.dat	03D0	0436	Kyoto? That's really|far away, isn't it.
+ss_demo_a1_n9.dat	03D0	0436	Kyoto? That's a long|way off, isn't it?
 ss_demo_a1_n9.dat	044E	0562	My letters worked!|A master painter|took me on! Yay!
 ss_demo_a1_n9.dat	057A	0636	Good for you! You've|worked hard. Don't|overdo it!
 ss_demo_a1_n9.dat	064E	06C2	Yeah, got it! I hope|I meet you guys on|the way!
@@ -129,7 +129,7 @@ ss_demo_a1_n10.dat	0262	02C8	Weren't you going|to catch the real|culprit?
 ss_demo_a1_n10.dat	02E0	0374	Head monk, got a|talisman to ward off|monsters?
 ss_demo_a1_n10.dat	0388	03E6	You need a talisman?|What's going on?
 ss_demo_a1_n10.dat	03FA	04A4	That old lady with|Tokutaro might be|a monster!
-ss_demo_a1_n10.dat	04B8	0576	You sealed a monster|temple with those?|Can we have some?
+ss_demo_a1_n10.dat	04B8	0576	Can we have some of|those seals you used|at the temple?
 ss_demo_a1_n10.dat	058A	05CA	I see. Take this,|all of you!
 ss_demo_a1_n10.dat	0662	06B8	Goemon and Ebisumaru|got the talismans.
 ss_demo_a1_n10.dat	0714	079A	Equip the talisman.|Face the monster|and press X.
@@ -140,7 +140,7 @@ ss_demo_a1_n11.dat	04DE	050E	Oh!|It's been ages!
 ss_demo_a1_n11.dat	053E	056A	Hey, it's Kensuke!
 ss_demo_a1_n11.dat	05A4	05F0	As usual, I'm|short on money.
 ss_demo_a1_n11.dat	05F8	0638	Buy this item|from me, please!
-ss_demo_a1_n11.dat	0668	06B4	Wait...!|Isn't that my|Super Koban!
+ss_demo_a1_n11.dat	0668	06B4	Wait... Isn't that|my Super Koban?!
 ss_demo_a1_n11.dat	06EE	073A	Please buy it from|me for 250 ryo.
 ss_demo_a1_n11.dat	076A	07A0	Buy it for 250 ryo?
 ss_demo_a1_n11.dat	0822	08B2	Not enough money.|Come back with 250|ryo, please.
@@ -150,7 +150,7 @@ ss_demo_a1_n11.dat	0A1C	0AAA	To use it, hold Y|to build up power,|then fire!
 ss_demo_a1_n11.dat	0AFC	0B46	Man, what a waste of|cash!
 ss_demo_a1_n11.dat	0B96	0BCC	Are you short|on cash?
 ss_demo_a1_n11.dat	0BD6	0C24	I'm not giving away|this Super Koban.
-ss_demo_a2_n1.dat	00CC	00DA	Later!
+ss_demo_a2_n1.dat	00CC	00DA	Yep!
 ss_demo_a2_n1.dat	0148	0180	You'll learn more|in town.
 ss_demo_a2_n1.dat	0388	0400	Hey, you lot. Did a|suspicious trio pass|through here?
 ss_demo_a2_n1.dat	0418	0434	Who're you?
@@ -159,16 +159,16 @@ ss_demo_a2_n1.dat	04B0	04D2	And Ebisumaru.
 ss_demo_a2_n1.dat	04EA	04FE	Howdy!
 ss_demo_a2_n1.dat	053C	05AE	They're a shady trio|posing as us. You|see them?
 ss_demo_a2_n1.dat	05F4	0666	They're the ones|who hurried right|past us.
-ss_demo_a2_n1.dat	06AA	06FC	Nearly ripped up our|precious cargo.
+ss_demo_a2_n1.dat	06AA	06FC	We nearly dropped|our precious cargo!
 ss_demo_a2_n1.dat	0706	0776	Lord Tengu trusted|us with this|precious cargo,
 ss_demo_a2_n1.dat	077E	07BA	No scratches|allowed!
-ss_demo_a2_n1.dat	07C4	07F6	Almost got scolded!
-ss_demo_a2_n1.dat	0834	0842	Later!
-ss_demo_a2_n1.dat	085A	089A	Where did they go,|those guys?
+ss_demo_a2_n1.dat	07C4	07F6	Ma'd have my hide!
+ss_demo_a2_n1.dat	0834	0842	Yep!
+ss_demo_a2_n1.dat	085A	089A	Which way'd they go?
 ss_demo_a2_n1.dat	08D4	0926	Probably headed off|toward town.
-ss_demo_a2_n1.dat	0930	0996	Beyond Tengu Rock|from here is a town,
+ss_demo_a2_n1.dat	0930	0996	There's a town just|past Tengu Rock.
 ss_demo_a2_n1.dat	099E	09C8	Ask around there.
-ss_demo_a2_n1.dat	09E0	09EE	Later!
+ss_demo_a2_n1.dat	09E0	09EE	Yep!
 ss_demo_a2_n1.dat	0A06	0A1E	Oh, sorry!
 ss_demo_a2_n1.dat	0A36	0A5A	Much obliged!
 ss_demo_a2_n2.dat	01F2	0234	Goemon Impact,|smash it!
@@ -187,10 +187,10 @@ ss_demo_a2_n2.dat	07EC	0832	Let's leave it and|hurry ahead.
 ss_demo_a2_n2.dat	0870	088C	Oh, right.
 ss_demo_a2_n8.dat	0310	034A	Impact Controller!
 ss_demo_a2_n8.dat	0400	045A	Goemon's team got|the Impact|Controller.
-ss_demo_a2_n8.dat	046E	04BA	Holding this item|gives a bonus.
+ss_demo_a2_n8.dat	046E	04BA	Just carrying it|does the trick.
 ss_demo_a2_n8.dat	0548	0580	Now we can save him!
 ss_demo_a2_n8.dat	0608	066A	Goemon, where are|we taking this|thing again?
-ss_demo_a2_n8.dat	0718	078C	You're a Kawasaki|guy, right? The spot|with Tengu Rock!
+ss_demo_a2_n8.dat	0718	078C	Kawasaki, you dope!|Remember Tengu Rock?
 ss_demo_a2_n8.dat	07F8	082E	Let's go, then!
 ss_demo_a2_n4.dat	0396	03C0	That does it. Pass!
 ss_demo_a2_n4.dat	03EA	0448	Goemon's crew got|the Believer's Jar!
@@ -911,14 +911,14 @@ ss_demo_a3_n2.dat	01E4	0242	No passes left.|Try again some|other time.
 ss_demo_a3_n2.dat	04AA	050A	That mask...|You're with the|Tengu cult too?
 ss_demo_a3_n2.dat	0510	0558	You came all this|way to see us?
 ss_demo_a3_n2.dat	055E	05DC	You folks came to|get a travel pass,|didn't you?
-ss_demo_a3_n2.dat	05F4	0604	We do.
+ss_demo_a3_n2.dat	05F4	0604	We did.
 ss_demo_a3_n2.dat	060C	0688	We've just gotta|get past the|Hakone barrier.
 ss_demo_a3_n2.dat	0692	06EE	Could you sell us|a travel pass?
 ss_demo_a3_n2.dat	0704	077E	I don't sell passes|to folks who don't|thank Lord Tengu.
-ss_demo_a3_n2.dat	0784	080E	But Tengu cult|members are fine.|I'll make it cheap.
+ss_demo_a3_n2.dat	0784	080E	For Tengu cult|members? I'll cut|you a deal.
 ss_demo_a3_n2.dat	0814	085C	50 ryo each.|Wanna buy one?
 ss_demo_a3_n2.dat	08A4	08CE	Short on cash?
-ss_demo_a3_n2.dat	08D4	0900	Come back later, ok?
+ss_demo_a3_n2.dat	08D4	0900	Come back later, OK?
 ss_demo_a3_n2.dat	0906	0966	Thanks! Come back|anytime you need|another.
 ss_demo_a3_n2.dat	098C	09D0	Come back anytime|you need.
 ss_demo_a3_n2.dat	09E2	0A02	Welcome back!
@@ -926,7 +926,7 @@ ss_demo_a3_n2.dat	0A18	0A8A	Sorry, could you|sell us one more|pass?
 ss_demo_a3_n2.dat	0AA0	0AD2	For you, no problem.
 ss_demo_a3_n2.dat	0AD8	0B20	50 ryo each.|Wanna buy one?
 ss_demo_a3_n2.dat	0B68	0B92	Short on cash?
-ss_demo_a3_n2.dat	0B98	0BC4	Come back later, ok?
+ss_demo_a3_n2.dat	0B98	0BC4	Come back later, OK?
 ss_demo_a3_n2.dat	0BCA	0BDA	Thanks!
 ss_demo_a3_n2.dat	0C0E	0C52	Come back anytime|you need.
 ss_demo_a3_n2.dat	0C68	0C78	......
@@ -941,7 +941,7 @@ ss_demo_a3_n5.dat	07E0	0812	Kiki! Who|are you?
 ss_demo_a3_n5.dat	0854	08A8	We found this|peach by the|river!
 ss_demo_a3_n5.dat	0912	0974	Keke! You came|to steal this big|peach!
 ss_demo_a3_n5.dat	09B6	09EC	Get lost!|You idiot!
-ss_demo_a3_n6.dat	020E	021C	Later.
+ss_demo_a3_n6.dat	020E	021C	Yep!
 ss_demo_a3_n6.dat	02EA	033A	Here, Negisaku!|Lift that side up!
 ss_demo_a3_n6.dat	06B6	06E4	I messed up bad.
 ss_demo_a3_n6.dat	0730	0776	Oh, Kamohei!|What's wrong?
@@ -949,19 +949,19 @@ ss_demo_a3_n6.dat	078A	07BE	Kamohei, what's|wrong?!
 ss_demo_a3_n6.dat	07D2	0808	Kamohei, what|happened?
 ss_demo_a3_n6.dat	081C	0886	Kamohei! Negisaku!|What are you two|doing here?
 ss_demo_a3_n6.dat	08C4	0928	I dropped our|important cargo|and broke it.
-ss_demo_a3_n6.dat	096A	09A8	It got broken|on me.
-ss_demo_a3_n6.dat	0A10	0A1E	Later.
+ss_demo_a3_n6.dat	096A	09A8	The nose broke off!
+ss_demo_a3_n6.dat	0A10	0A1E	Yep!
 ss_demo_a3_n6.dat	0A88	0ABE	You saw it?|Don't tell!
 ss_demo_a3_n6.dat	0B00	0B68	Keep this a|secret from Lord|Tengu, okay?
-ss_demo_a3_n6.dat	0BD2	0BE0	Later.
-ss_demo_a3_n6.dat	0C6E	0CE6	We're fine! We|don't know Lord|Tengu at all.
-ss_demo_a3_n6.dat	0CFA	0D7A	We don't know|anyone named Lord|Tengu. We're safe!
+ss_demo_a3_n6.dat	0BD2	0BE0	Yep!
+ss_demo_a3_n6.dat	0C6E	0CE6	Relax! We don't even|know Lord Tengu.
+ss_demo_a3_n6.dat	0CFA	0D7A	We don't know Lord|Tengu. You're safe!
 ss_demo_a3_n6.dat	0D8E	0DF6	This humble one|doesn't know Lord|Tengu, sir.
 ss_demo_a3_n6.dat	0E00	0E2A	No need to worry.
 ss_demo_a3_n6.dat	0E3E	0EE6	Secret? I don't|even know Lord|Tengu, so relax!
 ss_demo_a3_n6.dat	0F28	0F48	You saved us!
 ss_demo_a3_n6.dat	0F8A	0FDA	Here, Negisaku!|Lift that side up!
-ss_demo_a3_n6.dat	1030	103E	Later.
+ss_demo_a3_n6.dat	1030	103E	Yep!
 ss_demo_a3_n8.dat	0058	005E	OK
 ss_demo_a3_n8.dat	01CC	0224	The village is|on high alert|right now.
 ss_demo_a3_n8.dat	022A	0296	We can't let|strangers in.
@@ -971,21 +971,21 @@ ss_demo_a3_n8.dat	0536	058E	The village is|on high alert|right now.
 ss_demo_a3_n8.dat	0594	0600	We can't let|strangers in.
 ss_demo_a3_n8.dat	0616	067E	Please, we really|need that medicine!
 ss_demo_a3_n8.dat	0694	070E	Orders say never|let strangers in.
-ss_demo_a3_n8.dat	0714	0746	Please come back.
+ss_demo_a3_n8.dat	0714	0746	Try again later.
 ss_demo_a3_n8.dat	0830	086A	No luck, huh?|What now?
 ss_demo_a3_n8.dat	08A8	091C	Who knows this|village? Think!
 ss_demo_a3_n12.dat	00BE	00C6	Hmm
 ss_demo_a3_n12.dat	03CE	0406	Oh, what cute|folks.
 ss_demo_a3_n12.dat	0410	0442	This is our dojo.
 ss_demo_a3_n12.dat	044C	0488	This is no place|for you.
-ss_demo_a3_n12.dat	06AE	0706	Elder told me!|You're the plump|one!
+ss_demo_a3_n12.dat	06AE	0706	The elder told me!|You're the plump|one!
 ss_demo_a3_n12.dat	07D6	07EA	Huh? Me?
 ss_demo_a3_n12.dat	0802	0824	It must be you!
 ss_demo_a3_n12.dat	082A	0882	I'll teach you a|neat spell right|now.
 ss_demo_a3_n12.dat	08B2	08BC	Now!
 ss_demo_a3_n12.dat	08DC	08EC	Honyii!
-ss_demo_a3_n12.dat	09AA	09CA	Just my type!
-ss_demo_a3_n12.dat	09DE	0A56	This spell can|open a hole in|the ground to dig.
+ss_demo_a3_n12.dat	09AA	09CA	Just my style!
+ss_demo_a3_n12.dat	09DE	0A56	This spell lets you|burrow underground.
 ss_demo_a3_n12.dat	0A60	0ACC	You're sneaking|into the enemy|castle, right?
 ss_demo_a3_n12.dat	0AD6	0B4A	Then find a soft|spot in the rock|and dig there.
 ss_demo_a3_n12.dat	0B54	0B88	Enter from there.
@@ -995,10 +995,10 @@ ss_npc_town1_n1.dat	028C	02C6	Hey, hey! Is he a|bad guy?
 ss_npc_town1_n1.dat	02CC	02D0	 
 ss_npc_town1_n1.dat	0340	039A	When I grow up, I'll|beat that bad guy!!
 ss_npc_town1_n1.dat	0424	0428	 
-ss_npc_town1_n1.dat	0430	04AE	Someone smashed the|bottom of the soy|shop barrel, I hear!
-ss_npc_town1_n1.dat	0564	0602	Doesn't that guy in|front of us carrying|a bundle seem shady?
+ss_npc_town1_n1.dat	0430	04AE	I hear someone broke|the soy shop|barrel's bottom!
+ss_npc_town1_n1.dat	0564	0602	That guy up ahead|with the bundle|looks shady, huh?
 ss_npc_town1_n1.dat	061C	0634	So slow...
-ss_npc_town1_n1.dat	063A	06C6	I ordered dango over|an hour ago, but it|still isn't out yet!
+ss_npc_town1_n1.dat	063A	06C6	I ordered dango an|hour ago! Where is|it?!
 ss_npc_town1_n1.dat	06E0	0728	Hagure's idol,|Omicchan? As if!
 ss_npc_town1_n1.dat	072E	077E	I'm way cuter|than her, right!?
 ss_npc_town1_n1.dat	0784	07AE	Don't you think so?
@@ -1006,7 +1006,7 @@ ss_npc_town1_n1.dat	07C8	0840	Want a hint? Then|talk to the folks|inside the hou
 ss_npc_town1_n1.dat	0846	089C	Outsiders are all|no-good layabouts!
 ss_npc_town1_n1.dat	08B4	08D0	Dona dona do!
 ss_npc_town1_n1.dat	08D6	0912	Huh? Why the|song? Well...
-ss_npc_town1_n1.dat	0918	09A4	Go ask whoever put|me here. I'm sure|they're in the mood!
+ss_npc_town1_n1.dat	0918	09A4	Ask whoever put me|here! Bet they'd|love that!
 ss_npc_town1_n1.dat	09BC	0A2E	I wish to speak with|Omitsu, but what|should I say...?
 ss_npc_town1_n1.dat	0A34	0A90	This blade has a|super sharp edge!!
 ss_npc_town1_n1.dat	0A96	0AB4	Hmm.|No good.
@@ -1031,7 +1031,7 @@ ss_npc_town1_n1.dat	10A2	10E0	Dad's too lazy to|be any use.
 ss_npc_town1_n1.dat	10F8	1160	You've taken on|another weird job|again, huh?
 ss_npc_town1_n1.dat	116A	11D0	Your dad asked you|to check on his|sons' safety?
 ss_npc_town1_n1.dat	11D6	1230	Yeah, that old man's|youngest son, but...
-ss_npc_town1_n1.dat	1236	12C8	I'm right here! He|can just check on me|himself! Honestly...
+ss_npc_town1_n1.dat	1236	12C8	I'm right here! He|can check on me|himself!
 ss_npc_town1_n1.dat	12DE	131A	Found the youngest|son!!
 ss_npc_town1_n1.dat	1320	1324	 
 ss_npc_town1_n1.dat	1366	13A6	Thanks.|That's all I need.
@@ -1054,24 +1054,24 @@ ss_npc_town1_n1.dat	187C	1890	Four
 ss_npc_town1_n1.dat	189C	1904	I see. Hurry and|find the other|brothers too!
 ss_npc_town1_n1.dat	1916	1958	Are my sons|doing well, eh?
 ss_npc_town1_n1.dat	195E	19EC	Would you go in my|place to check on|my sons for me?
-ss_npc_town1_n1.dat	1A2A	1AC2	That's a big help!|They're 5 brothers|in different places.
+ss_npc_town1_n1.dat	1A2A	1AC2	Thanks! All five|brothers are in|different places.
 ss_npc_town1_n1.dat	1AC8	1B38	Please check on how|everyone's doing for|me, okay?
 ss_npc_town1_n1.dat	1B4E	1BAA	Is there no kindness|left in this|world...?
 ss_npc_town1_n2.dat	02BC	02E0	Where's my house?
 ss_npc_town1_n2.dat	02F8	0334	Travel diary? Go to|the inn.
 ss_npc_town1_n2.dat	040E	043E	Hmm,|that's a problem.
 ss_npc_town1_n2.dat	0448	045A	Huh?
-ss_npc_town1_n2.dat	04F0	056C	I hear prices climb|little by little|the further you go.
+ss_npc_town1_n2.dat	04F0	056C	I hear prices climb|little by little the|further you go.
 ss_npc_town1_n2.dat	0584	05EC	Don't walk in front|of a cow in red.
 ss_npc_town1_n2.dat	05F0	0602	Gored!!
-ss_npc_town1_n2.dat	06B8	073C	That pervert on the|bathhouse bridge is|definitely peeping.
+ss_npc_town1_n2.dat	06B8	073C	That creep on the|bathhouse bridge is|peeping!
 ss_npc_town1_n2.dat	0754	07AA	Look at me anytime:|these round eyes and
 ss_npc_town1_n2.dat	07B0	07F0	Campy blue beard|is my charm!
-ss_npc_town1_n2.dat	0808	08A8	Did you know 8 in 10|Edo kids never marry|and grow old alone.
+ss_npc_town1_n2.dat	0808	08A8	Did 8 in 10 Edo kids|really grow old|alone, unwed?
 ss_npc_town1_n2.dat	08C0	0920	This is Toshimaya,|a famous restaurant.
 ss_npc_town1_n2.dat	0926	0960	No restaurant|is cheaper!
 ss_npc_town1_n2.dat	0978	0998	Did you know?
-ss_npc_town1_n2.dat	099E	0A1E	In the Edo era,|stealing 10 ryo or|more got you killed.
+ss_npc_town1_n2.dat	099E	0A1E	In Edo times, theft|of 10 ryo or more|meant death.
 ss_npc_town1_n2.dat	0A38	0ABE	On a school trip,|a friend of mine got|caught peeping!
 ss_npc_town1_n2.dat	0AC4	0ADE	Wasn't me!!
 ss_npc_town1_n2.dat	0AF8	0B5C	Takuan is named|for monk Takuan|who made it up.
@@ -1085,9 +1085,9 @@ ss_npc_town1_n2.dat	0D60	0DD6	Edo bathhouses had|mixed bathing, but|this one's o
 ss_npc_town1_n2.dat	0DDC	0E26	Why's this bathhouse|so different?
 ss_npc_town1_n2.dat	0E2C	0EB2	Pick the wrong side|to enter and you|won't heal much.
 ss_npc_town1_n2.dat	0ECC	0F52	The bathhouse fully|restores both your|skills and health.
-ss_npc_town1_n2.dat	0F58	0FDA	Go right down this|road to the end. The|bathhouse is there.
+ss_npc_town1_n2.dat	0F58	0FDA	The bathhouse is at|the end of this|road.
 ss_npc_town1_n2.dat	0FE0	1036	Go refresh your mind|and body in a bath?
-ss_npc_town1_n2.dat	1050	10D4	At the inn, how much|health you recover|depends on the room.
+ss_npc_town1_n2.dat	1050	10D4	At the inn, your|room decides how|much you heal.
 ss_npc_town1_n2.dat	10DA	114C	So when I grow up,|I'll get rich for|sure, and...
 ss_npc_town1_n2.dat	1152	11C8	Then I'll heal tons|of health in a super|expensive room!
 ss_npc_town1_n2.dat	11EE	1222	Thanks for the info.
@@ -1097,7 +1097,7 @@ ss_npc_town1_n2.dat	12DE	131A	Got 10 ryo|as a tip!!
 ss_npc_town1_n2.dat	1340	1344	 
 ss_npc_town1_n2.dat	1352	13B4	My son is missing.|Have you seen him?
 ss_npc_town1_n2.dat	13E2	1428	It's not money,|just sincerity!
-ss_npc_town1_n2.dat	1440	14C2	What!? You found|him? I've no money,|but my warm heart's
+ss_npc_town1_n2.dat	1440	14C2	You found him?! I'm|broke, but a warm|heart's
 ss_npc_town1_n2.dat	14C8	1552	worth more! With it|I'll win her over.|Thanks! A token.
 ss_npc_town1_n2.dat	1568	15A6	Got 300 ryo|for the wedding!
 ss_npc_town1_n2.dat	15BC	15C0	 
@@ -1135,31 +1135,31 @@ ss_npc_town1_n3.dat	0E46	0E98	Oh! The magistrate|started a rebellion!
 ss_npc_town1_n3.dat	0ED6	0F10	Crisis at Edo|Castle, sir!
 ss_npc_town1_n3.dat	0F84	0F96	I see...
 ss_npc_town1_n3.dat	0FA6	1020	You're new here,|right? I'll briefly|explain the rules.
-ss_npc_town1_n3.dat	1026	10A6	First, find the|quizmasters giving|quizzes everywhere.
+ss_npc_town1_n3.dat	1026	10A6	First, seek out the|quizmasters along|the road.
 ss_npc_town1_n3.dat	10AC	111A	Answer right and|earn prize money|in each area.
 ss_npc_town1_n3.dat	1120	11A6	But you get one|chance per area,|so be careful!
-ss_npc_town1_n3.dat	11AC	123A	Now, question one|of the Tokaido 53|Stations Ultra Quiz!
-ss_npc_town1_n3.dat	1240	1302	Tokugawa Tsunayoshi|ordered kindness to|what living things?
+ss_npc_town1_n3.dat	11AC	123A	Tokaido 53 Stations|Ultra Quiz! First|question!
+ss_npc_town1_n3.dat	1240	1302	Tokugawa Tsunayoshi|decreed kindness to|what?
 ss_npc_town1_n3.dat	1312	1328	Animals
 ss_npc_town1_n3.dat	1332	1352	Food
 ss_npc_town1_n3.dat	135A	135E	 
 ss_npc_town1_n3.dat	1374	13B6	You got 50 ryo|as a reward!
 ss_npc_town1_n4.dat	02D4	0330	Huh? I'm off to|date Kiku in the|next town!
 ss_npc_town1_n4.dat	0336	0378	I'm busy, so|don't bother me!!
-ss_npc_town1_n4.dat	0390	0414	That palanquin shop|takes you anywhere|you've been before.
+ss_npc_town1_n4.dat	0390	0414	Palanquins take you|back to places|you've been.
 ss_npc_town1_n4.dat	041A	043E	It's so handy!
 ss_npc_town1_n4.dat	04BC	04F0	Rub the stalactite!
 ss_npc_town1_n4.dat	04F6	050C	That's it!
 ss_npc_town1_n4.dat	0544	05C4	I got to thinking:|Edo's a city east|of Kyoto, so...
 ss_npc_town1_n4.dat	05CA	0626	How about calling|Edo 'Tokyo'?
 ss_npc_town1_n4.dat	0640	06C6	The compassion law|says we can't even|kill dogs or cats,
-ss_npc_town1_n4.dat	06CC	076C	This peaceful era...|Even sword mastery|is just dead weight.
+ss_npc_town1_n4.dat	06CC	076C	In peacetime, even|swordplay is a|useless skill.
 ss_npc_town1_n4.dat	0792	07EC	Great Edo Squad|"Edo Rangers"|We're here!!
 ss_npc_town1_n4.dat	0804	083C	So how many new|allies?
-ss_npc_town1_n4.dat	08DE	094E	Hey, hey, no one|has joined yet!|I'm counting on you.
+ss_npc_town1_n4.dat	08DE	094E	Hey, hey, no one has|joined yet! I'm|counting on you.
 ss_npc_town1_n4.dat	0974	09C4	So you got 4 allies|nationwide?
 ss_npc_town1_n4.dat	09CA	0A10	All Edo Rangers|finally unite!?
-ss_npc_town1_n4.dat	0A16	0A98	A 10-year dream has|finally come true!|You really saved me.
+ss_npc_town1_n4.dat	0A16	0A98	A dream ten years in|the making! You|saved me!
 ss_npc_town1_n4.dat	0A9E	0AC0	Here's your pay.
 ss_npc_town1_n4.dat	0AD6	0B12	300 ryo for|part-time job!
 ss_npc_town1_n4.dat	0B2A	0B2E	.
@@ -1217,7 +1217,7 @@ ss_npc_town2_n0.dat	137A	13B2	Is Tengu a god?!
 ss_npc_town2_n0.dat	13B8	13F2	Is Tengu a Buddha?!
 ss_npc_town2_n0.dat	13F8	1406	Yay!!
 ss_npc_town2_n0.dat	147C	148E	I see...
-ss_npc_town2_n0.dat	14A2	1526	Edo era: steal 10|ryo or more and you|die. True or false?
+ss_npc_town2_n0.dat	14A2	1526	Edo: steal 10 ryo or|more and die. True|or false?
 ss_npc_town2_n0.dat	1566	15A8	Got 50 ryo in|prize money!
 ss_npc_town2_n0.dat	1608	1654	Drinking with this|mask on is rough.
 ss_npc_town2_n0.dat	168A	16E8	Hey, do you know|how Momotaro was|born?
@@ -1232,10 +1232,10 @@ ss_npc_town2_n0.dat	1A38	1AC8	All right! I'll meet|him! In this world,|money bea
 ss_npc_town2_n0.dat	1ADE	1B1E	The match is set!
 ss_npc_town2_n0.dat	1B24	1B28	 
 ss_npc_town2_n0.dat	1B62	1BBE	Ah, won't a rich,|handsome Tengu|show up?
-ss_npc_town2_n0.dat	1C18	1CE6	Hey! This is the|Tengu cult branch.|Got your Tengu jar?
+ss_npc_town2_n0.dat	1C18	1CE6	Tengu cult branch!|Got your Tengu jar?
 ss_npc_town2_n0.dat	1D0A	1D4E	A jar? Ain't|got one of those.
 ss_npc_town2_n0.dat	1D60	1DA6	A jar? I ain't|got one o' those.
-ss_npc_town2_n0.dat	1DC0	1E50	You don't have one?!|This is the Tengu|cult. Members only!
+ss_npc_town2_n0.dat	1DC0	1E50	No jar?! Tengu cult|members only!
 ss_npc_town2_n0.dat	1E56	1E82	Get lost, get lost.
 ss_npc_town2_n0.dat	1EA6	1F0C	Hmm...|This place looks|pretty suspicious,
 ss_npc_town2_n0.dat	1F12	1F72	Maybe Goemon Gang|guys are hiding in|there?
@@ -1259,8 +1259,8 @@ ss_npc_town2_n1.dat	089E	08D6	I can't find my|pass...
 ss_npc_town2_n1.dat	08DC	0908	Did someone take it?
 ss_npc_town2_n1.dat	0928	096E	I lost my pass...
 ss_npc_town2_n1.dat	0974	099E	Where did I drop it?
-ss_npc_town2_n1.dat	09D6	0A50	I hear this mansion|gives hints about|some key characters.
-ss_npc_town2_n1.dat	0A70	0AEA	I hear this mansion|gives hints about|some key characters.
+ss_npc_town2_n1.dat	09D6	0A50	They say this place|has clues about key|people.
+ss_npc_town2_n1.dat	0A70	0AEA	They say this place|has clues about key|people.
 ss_npc_town2_n1.dat	0B22	0B56	Have you got a pass?
 ss_npc_town2_n1.dat	0B5C	0B8E	No pass, no entry!
 ss_npc_town2_n1.dat	0BA6	0BF2	You've got a pass.|Go on through!
@@ -1274,9 +1274,9 @@ ss_npc_town2_n1.dat	0E8A	0EE4	Tengu cult believer.|Go on through.
 ss_npc_town2_n1.dat	0F58	0FC2	Hey, hey!|You lot aren't Tengu|cult believers!
 ss_npc_town2_n1.dat	0FC8	1022	The pottery workshop|ahead is off limits.
 ss_npc_town2_n1.dat	1052	10AE	Hey, did you know?|In a far-off world,
-ss_npc_town2_n1.dat	10B4	112A	I hear there's a|giant robot that|even smashes rocks!!
+ss_npc_town2_n1.dat	10B4	112A	I hear a giant robot|can smash boulders!
 ss_npc_town2_n1.dat	114A	11A6	Hey, did you know?|In a far-off world,
-ss_npc_town2_n1.dat	11AC	1230	They say there's a|bar where you drink|sake with the girls!
+ss_npc_town2_n1.dat	11AC	1230	There's a bar where|you can sip sake|with girls!
 ss_npc_town2_n1.dat	1266	12AC	Why's no one wearing|Tengu masks?
 ss_npc_town2_n1.dat	12B2	12F4	I'd only wear one|at festivals.
 ss_npc_town2_n1.dat	12FA	1328	You're a weirdo.
@@ -1299,7 +1299,7 @@ ss_npc_town2_n2.dat	019C	01AA	Tengu!
 ss_npc_town2_n2.dat	01B4	01C6	Tengu?!!
 ss_npc_town2_n2.dat	01D0	01E6	T-Tengu!!
 ss_npc_town2_n2.dat	01F0	0206	Ten, ten!!
-ss_npc_town2_n2.dat	040A	0482	Today's meal was|so fancy, and even|the rice was white!
+ss_npc_town2_n2.dat	040A	0482	Today's meal was so|fancy, and even the|rice was white!
 ss_npc_town2_n2.dat	0488	04B0	Huh? No side dish?
 ss_npc_town2_n2.dat	04B6	04CE	Side dish?
 ss_npc_town2_n2.dat	04EE	0518	Why're we so poor?
@@ -1310,7 +1310,7 @@ ss_npc_town2_n2.dat	06B6	072E	Since I quit giving|offerings, life got|strangely 
 ss_npc_town2_n2.dat	0734	078A	Strange things sure|happen, don't they?
 ss_npc_town2_n2.dat	07AA	085E	We're so poor we|barely eat. We tithe|to the cult daily.
 ss_npc_town2_n2.dat	0864	08AC	Now we'll be rich|by tomorrow!!
-ss_npc_town2_n2.dat	08F0	0964	Kaguya-hime was|born from a peach,|so her nose is long.
+ss_npc_town2_n2.dat	08F0	0964	Kaguya-hime was born|from a peach, so her|nose is long.
 ss_npc_town2_n2.dat	096E	09E2	Hmm, just what was|Kaguya-hime born|from, I wonder?
 ss_npc_town2_n2.dat	09F6	0A46	What? Born from a|peach? Ah, I see!
 ss_npc_town2_n2.dat	0A4C	0A84	Here's some pocket|money!
@@ -1325,8 +1325,8 @@ ss_npc_town2_n2.dat	0D18	0D1C	!
 ss_npc_town2_n3.dat	0192	01F6	They tell fortunes|here? What's inside?
 ss_npc_town2_n3.dat	0216	027A	They tell fortunes|here? What's inside?
 ss_npc_town2_n3.dat	0284	0292	Tengu!
-ss_npc_town2_n3.dat	02C2	0350	I've come here for|40 years and never|solved that riddle.
-ss_npc_town2_n3.dat	0370	03FE	I've come here for|40 years and never|solved that riddle.
+ss_npc_town2_n3.dat	02C2	0350	40 years here and I|still can't solve|that riddle!
+ss_npc_town2_n3.dat	0370	03FE	40 years here and I|still can't solve|that riddle!
 ss_npc_town2_n3.dat	0408	041E	T-Tengu!!
 ss_npc_town2_n4.dat	0118	0126	Blazma
 ss_npc_town2_n4.dat	0160	0176	Welcome!
@@ -1357,11 +1357,11 @@ ss_npc_town2_in.dat	0712	073A	Tengu cult banzai!
 ss_npc_town2_in.dat	074C	07D4	Since I got a mask|from a great Tengu,|I have no memory!
 ss_npc_town2_in.dat	07DA	0806	What was I doing?
 ss_npc_town2_in.dat	0832	083E	Hoho!
-ss_npc_town2_in.dat	0844	08BE	Make sure to wear|your mask when you|speak to cult folks!
+ss_npc_town2_in.dat	0844	08BE	Wear your mask when|you talk to the|cult!
 ss_npc_town2_in.dat	08C4	0906	Or they'll ignore|you! Hoho!
 ss_npc_town2_in.dat	0918	092C	Hoho...?
 ss_npc_town2_in.dat	0932	098E	What happened? I|don't remember a|thing!
-ss_npc_town2_in.dat	09BA	0A4A	The Tengu cult jars|are made by a potter|at the village edge.
+ss_npc_town2_in.dat	09BA	0A4A	A potter outside|town makes the Tengu|cult jars.
 ss_npc_town2_in.dat	0A50	0ADA	Got a grudge against|the Tengu cult, so|no jars for you!
 ss_npc_town2_in.dat	0AEC	0B32	Oh! I feel like I|was dreaming.
 ss_npc_town2_in.dat	0B5E	0BDE	In the Tengu cult,|there's a giant face|of Lord Tengu!
@@ -1375,7 +1375,7 @@ ss_npc_town2_in.dat	0E6C	0EAE	I feel like I|was dreaming.
 ss_npc_town2_in.dat	0EB4	0F12	Whatever became of|the old man Tengu|caught?
 ss_demo_a3_n4.dat	0250	029E	Whoa... something|smells amazing!
 ss_demo_a3_n4.dat	0338	0380	Huh?|I don't smell|a thing.
-ss_demo_a3_n4.dat	0432	0464	Hot pot!|Cooking nearby
+ss_demo_a3_n4.dat	0432	0464	I smell hot pot!
 ss_demo_a3_n4.dat	046A	0494	Smells delicious!
 ss_demo_a3_n4.dat	04AC	0506	True, Ebisumaru|is quite the|glutton.
 ss_demo_a3_n4.dat	05B8	0608	Look, this way!|Smells good here!
@@ -1396,10 +1396,10 @@ ss_demo_a3_n4.dat	0F1A	0F4E	Goemon!|Please help me!
 ss_demo_a3_n4.dat	0F8C	0FEC	Boss! It's just like|I told you, right?
 ss_demo_a3_n4.dat	0FF6	1072	Don't just toss|what grows on the|ground in the pot!
 ss_demo_a3_n4.dat	1086	10D0	You said you were|hungry too!
-ss_demo_a3_n4.dat	10E4	1164	Still, don't put|such a weird-colored|mushroom in the pot.
+ss_demo_a3_n4.dat	10E4	1164	But a mushroom that|color?! In the|stew?!
 ss_demo_a3_n4.dat	116E	11DE	If we'd eaten it,|we'd be balls|like that by now!
-ss_demo_a3_n4.dat	12AE	1330	You two!|Turn Ebisumaru back|to his normal self!
-ss_demo_a3_n4.dat	13A2	13F8	Even if you say|that, we don't know.
+ss_demo_a3_n4.dat	12AE	1330	You two! Turn|Ebisumaru back to|his normal self!
+ss_demo_a3_n4.dat	13A2	13F8	How? We don't know|how to cure him!
 ss_demo_a3_n4.dat	1402	1444	Why not show him|to a doctor?
 ss_demo_a3_n4.dat	144E	14A6	Oh, we saw a|medicine peddler|just now.
 ss_demo_a3_n4.dat	14B0	1504	Find that peddler|and he can cure him!
@@ -1414,12 +1414,12 @@ ss_demo_a3_n4.dat	1A10	1A48	Don't drop me|in a river!
 ss_demo_a3_n7.dat	0220	0266	If I could get in|the village...
 ss_demo_a3_n7.dat	02B4	02D0	Count on ya!
 ss_demo_a3_n7.dat	0374	03D2	Sigh, heavy baggage|makes my back ache.
-ss_demo_a3_n7.dat	0500	05C0	Yui's on high alert|up ahead: its chief|was kidnapped or so.
+ss_demo_a3_n7.dat	0500	05C0	Yui's on high alert.|I hear their chief|was kidnapped.
 ss_demo_a3_n7.dat	05C6	0630	I came to buy|ingredients, but no|one lets me in.
 ss_demo_a3_n7.dat	0636	065A	Man, what a pain!
 ss_demo_a3_n7.dat	08C6	08EE	Oh, it's you folks!
 ss_demo_a3_n7.dat	08F4	0968	Somehow, they let me|into the village|just now.
-ss_demo_a3_n7.dat	096E	0A02	So I bought|medicine ingredients|and cured your pal.
+ss_demo_a3_n7.dat	096E	0A02	So I bought medicine|ingredients and|cured your pal.
 ss_demo_a3_n7.dat	0A18	0A54	Goemon, look at me!
 ss_demo_a3_n7.dat	0ACE	0AF0	I'm so slim now!
 ss_demo_a3_n7.dat	0B08	0B64	Oh, um... g-good|for you, Ebisumaru.
@@ -1431,22 +1431,22 @@ ss_demo_a3_n7.dat	0D5E	0DC0	Besides, you folks|are in a hurry,|aren't you?
 ss_demo_a3_n7.dat	0DC6	0DFE	I'll rest here for|a bit.
 ss_demo_a3_n7.dat	0E14	0E60	Medicine seller,|much obliged!
 ss_demo_a3_n7.dat	0E9E	0EC0	Thanks, old man!
-ss_demo_a3_n7.dat	12BA	1316	Huh? Does that guy|only eat plain rice?
+ss_demo_a3_n7.dat	12BA	1316	Did he eat a|Roundshroom?
 ss_demo_a3_n7.dat	132C	1370	Know why Ebisumaru's|like this?
-ss_demo_a3_n7.dat	1386	13CC	Dunno. That stuff's|bad for him.
+ss_demo_a3_n7.dat	1386	13CC	Of course! You can't|eat those!
 ss_demo_a3_n7.dat	1428	146A	Are you the|medicine seller?
 ss_demo_a3_n7.dat	1470	14BE	Please help|Ebisumaru!
 ss_demo_a3_n7.dat	14FC	1556	Yes, I'm the|medicine seller from|Toyama.
-ss_demo_a3_n7.dat	155C	15C8	But I'd love to help|your friend, but...
+ss_demo_a3_n7.dat	155C	15C8	I'd love to help|your friend, but...
 ss_demo_a3_n7.dat	15CE	1672	I came to Yui|village up ahead for|medicine supplies.
 ss_demo_a3_n7.dat	1676	171A	Yui's on high alert,|it seems--its chief|was kidnapped.
 ss_demo_a3_n7.dat	171E	176A	They won't let me|into the village.
-ss_demo_a3_n7.dat	1770	180C	All I need is the|medicine ingredients|to save your friend.
+ss_demo_a3_n7.dat	1770	180C	With the right|ingredients I can|save your friend.
 ss_demo_a3_n7.dat	1812	1890	Only Yui has those|ingredients, so I'm|in a real bind.
-ss_demo_a3_n7.dat	18A6	18E2	Get into the|village, right?
+ss_demo_a3_n7.dat	18A6	18E2	So you just need to|get in?
 ss_demo_a3_n7.dat	18E8	1940	All right, we'll go|ask them for you.
 ss_demo_a3_n7.dat	197C	19BE	Hmm, I doubt|that'll work.
-ss_demo_a3_n7.dat	19C4	1A52	Well, I'll watch the|round guy here, so|I'm counting on you!
+ss_demo_a3_n7.dat	19C4	1A52	I'll mind the round|guy. I'm counting on|you!
 ss_demo_a3_n7.dat	1AAE	1AF6	Got it! We'll go|take a look.
 ss_demo_a3_n9.dat	01CA	0218	Hurry and heal|Ebisumaru, please.
 ss_demo_a3_n9.dat	054A	0564	Oh, Yae!
@@ -1455,13 +1455,13 @@ ss_demo_a3_n9.dat	0626	06BA	I'm glad you both|got away from the|guards safely.
 ss_demo_a3_n9.dat	06D2	0714	Yae, what are you|doing here?
 ss_demo_a3_n9.dat	0752	07A2	This looks like the|bandits' hideout.
 ss_demo_a3_n9.dat	07F2	0872	Bandits attacked my|village in Yui.
-ss_demo_a3_n9.dat	0878	08DE	I'm trying to sneak|in here somehow...
+ss_demo_a3_n9.dat	0878	08DE	I'm looking for a|way to sneak in...
 ss_demo_a3_n9.dat	08E4	0948	Cannon fire keeps me|away from the gate.
-ss_demo_a3_n9.dat	09A6	0A44	Is there anything|we can do to help?|Can we lend a hand?
+ss_demo_a3_n9.dat	09A6	0A44	Is there anything we|can do to help? Can|we lend a hand?
 ss_demo_a3_n9.dat	0A82	0AE0	No, thanks. I'm|still investigating.
 ss_demo_a3_n9.dat	0AE6	0B6A	Once I find a way|to sneak in, I'll|ask for your help.
 ss_demo_a3_n9.dat	0B7E	0BD0	Got it. Make sure|to call us then.
-ss_demo_a3_n9.dat	0BE8	0C1C	Don't overdo it, ok?
+ss_demo_a3_n9.dat	0BE8	0C1C	Take care, OK?
 ss_demo_a3_n9.dat	0C30	0C4A	OK, thanks.
 ss_demo_a3_n9.dat	0CB8	0D1E	Hmm... I just can't|find a way in...
 ss_demo_a3_n9.dat	0EF2	0F00	Yae!
@@ -1470,18 +1470,18 @@ ss_demo_a3_n9.dat	0F72	1006	I'm glad you both|got away from the|guards safely.
 ss_demo_a3_n9.dat	101E	1060	Yae, what are you|doing here?
 ss_demo_a3_n9.dat	109A	10EA	This looks like the|bandits' hideout.
 ss_demo_a3_n9.dat	111E	119E	Bandits attacked my|village in Yui.
-ss_demo_a3_n9.dat	11A4	1214	I'm trying to sneak|in here somehow...
+ss_demo_a3_n9.dat	11A4	1214	I'm looking for a|way to sneak in...
 ss_demo_a3_n9.dat	121A	127E	Cannon fire keeps me|away from the gate.
 ss_demo_a3_n9.dat	12DC	1326	We'd love to help|too, but...
 ss_demo_a3_n9.dat	132C	138C	Ebisumaru went and|caught some weird|illness.
-ss_demo_a3_n9.dat	1390	141E	We've gotta get the|medicine ingredients|for Yui village.
+ss_demo_a3_n9.dat	1390	141E	We need ingredients|from Yui to make his|medicine.
 ss_demo_a3_n9.dat	1460	1496	Yae, can you help|us out?
 ss_demo_a3_n9.dat	14D0	14EA	What's up?
 ss_demo_a3_n9.dat	1544	15A4	Ebisumaru went and|caught some weird|illness.
-ss_demo_a3_n9.dat	15AA	1638	We've gotta get the|medicine ingredients|for Yui village.
-ss_demo_a3_n9.dat	169E	1734	Yui village is on|high alert, so we|can't buy medicine.
+ss_demo_a3_n9.dat	15AA	1638	We need ingredients|from Yui to make his|medicine.
+ss_demo_a3_n9.dat	169E	1734	Yui's on high alert.|We can't buy|medicine.
 ss_demo_a3_n9.dat	1750	179A	We just need to|enter the village.
-ss_demo_a3_n9.dat	17A0	184C	That's easy for me!|Yui village is my|hometown, after all.
+ss_demo_a3_n9.dat	17A0	184C	Easy! Yui's my|hometown, after all.
 ss_demo_a3_n9.dat	1852	18EA	I'll raise a beacon|so the gatekeeper|will let you in.
 ss_demo_a3_n9.dat	1982	199C	Oh, thanks!
 ss_demo_a3_n9.dat	19B4	19E8	Truly, much obliged.
@@ -1492,61 +1492,61 @@ ss_demo_a3_n11.dat	02F4	0356	He'll surely teach|you a useful spell.
 ss_demo_a3_n11.dat	03A8	0420	Ebisumaru's spell|should get us into|the enemy castle.
 ss_demo_a3_n11.dat	0464	0486	Be careful.
 ss_demo_a3_n11.dat	06FE	0744	I'm so glad you're|safe, Hitoe.
-ss_demo_a3_n11.dat	0828	08C2	But as our elder,|falling into enemy|hands is a disgrace.
+ss_demo_a3_n11.dat	0828	08C2	But our chief, taken|prisoner? How|disgraceful!
 ss_demo_a3_n11.dat	0900	0942	You must train|from scratch.
-ss_demo_a3_n11.dat	09C4	09F4	I'm reflecting...
+ss_demo_a3_n11.dat	09C4	09F4	I'm sorry...
 ss_demo_a3_n11.dat	0A3C	0A9C	Well, we made it|back safe, right?
-ss_demo_a3_n11.dat	0B04	0B7C	More importantly,|besides the Goemon|Gang, others are
-ss_demo_a3_n11.dat	0B82	0BE6	collecting the three|relics. Must matter.
+ss_demo_a3_n11.dat	0B04	0B7C	More to the point,|the Goemon Gang
+ss_demo_a3_n11.dat	0B82	0BE6	isn't alone in|seeking the relics.
 ss_demo_a3_n11.dat	0C9E	0D10	For real, huh?|Things are getting|kinda suspicious.
-ss_demo_a3_n11.dat	0D52	0DC2	While I was held|captive, I heard|about the "Mirror".
+ss_demo_a3_n11.dat	0D52	0DC2	In captivity, I|heard talk of a|mirror.
 ss_demo_a3_n11.dat	0E94	0ED4	What?! What|did they say?
 ss_demo_a3_n11.dat	0EE8	0EFE	Well...
 ss_demo_a3_n11.dat	0F32	0F86	I'd fainted, so I|don't remember much.
 ss_demo_a3_n11.dat	0F90	1012	I only remember|"Kanaya Village" and|"the Mirror"...
 ss_demo_a3_n11.dat	109A	1108	Kanaya, huh? It's|the village west of|here, right?
-ss_demo_a3_n11.dat	1146	11D8	They say a long|famine has left the|villagers starving.
+ss_demo_a3_n11.dat	1146	11D8	A long famine has|left them starving,|I hear.
 ss_demo_a3_n11.dat	1230	1272	We'll just rely|on that info.
-ss_demo_a3_n11.dat	1276	12E8	Let's head to|Kanaya Village and|gather information.
+ss_demo_a3_n11.dat	1276	12E8	Let's head to Kanaya|Village and gather|information.
 ss_demo_a3_n11.dat	139C	13F8	No time to waste!|Let's go, everyone!
 ss_demo_a3_n11.dat	176C	17B4	You came, eh?|Goemon and friends!
 ss_demo_a3_n11.dat	17F2	1852	Yae has told me all|about you.
 ss_demo_a3_n11.dat	1884	18C8	Are you this|village's elder?
-ss_demo_a3_n11.dat	18D2	1946	Cheeky punks who|call themselves|Mr. Goemon's gang...
+ss_demo_a3_n11.dat	18D2	1946	Cheeky punks who|call themselves Mr.|Goemon's gang...
 ss_demo_a3_n11.dat	194C	196C	We're after 'em
-ss_demo_a3_n11.dat	1976	1A08	I hear this village|is caught up in|some kinda case too.
+ss_demo_a3_n11.dat	1976	1A08	I hear this village|is caught up in some|kinda case too.
 ss_demo_a3_n11.dat	1A12	1A8E	Maybe it's the same|culprit we've been|chasing, huh?
-ss_demo_a3_n11.dat	1ACA	1B26	Our young chief|Hitoe was kidnapped,
-ss_demo_a3_n11.dat	1B2C	1BE0	Hand over your|village's Shinobi|Blade, or she dies!
+ss_demo_a3_n11.dat	1ACA	1B26	They took our young|chief, Hitoe.
+ss_demo_a3_n11.dat	1B2C	1BE0	Give us the Shinobi|Blade or she dies!
 ss_demo_a3_n11.dat	1BE6	1C0E	That's the demand.
-ss_demo_a3_n11.dat	1C4C	1CC4	Hitoe is Yae's|older sister, and|Yae is worried sick.
+ss_demo_a3_n11.dat	1C4C	1CC4	Hitoe is Yae's older|sister, and Yae is|worried sick.
 ss_demo_a3_n11.dat	1CF6	1D50	So they demand the|village treasure...
 ss_demo_a3_n11.dat	1D56	1DA0	This sounds kinda|familiar, huh?
-ss_demo_a3_n11.dat	1DB8	1E48	Horohoro Temple's|Mirror and Yui's|Blade are treasures!
+ss_demo_a3_n11.dat	1DB8	1E48	The temple mirror|and Yui's blade...|Both treasures!
 ss_demo_a3_n11.dat	1E4E	1E92	What are they up to,|I wonder?
-ss_demo_a3_n11.dat	1EAA	1EB6	Jiji!
+ss_demo_a3_n11.dat	1EAA	1EB6	Gran!
 ss_demo_a3_n11.dat	1F4A	1FE8	As I thought, the|fort is too well|armed to approach.
-ss_demo_a3_n11.dat	1FF2	2062	We have no choice|now but to dig|through the ground.
+ss_demo_a3_n11.dat	1FF2	2062	We'll have to dig|our way in.
 ss_demo_a3_n11.dat	2110	2148	Yae, you did well.
 ss_demo_a3_n11.dat	2186	21CE	Goemon...|Yae, listen up too.
 ss_demo_a3_n11.dat	2236	2282	It's an old legend,|you see...
-ss_demo_a3_n11.dat	2288	230C	Once, this world had|three relics: the|Sacred Regalia.
-ss_demo_a3_n11.dat	232E	2374	Yasakani,|Kusanagi,|Yata Mirror,
-ss_demo_a3_n11.dat	2396	23CC	That's their name.
+ss_demo_a3_n11.dat	2288	230C	Long ago, there were|three relics, the|Sacred Treasures.
+ss_demo_a3_n11.dat	232E	2374	The Yasakani jewel,|Kusanagi...
+ss_demo_a3_n11.dat	2396	23CC	and the Yata Mirror.
 ss_demo_a3_n11.dat	240A	24B0	Holy relics said to|be carried when the|Emperor descends.
 ss_demo_a3_n11.dat	24B6	24FC	Symbols of the|imperial throne.
 ss_demo_a3_n11.dat	253A	25EE	This village's blade|is a Shinobi Blade|that kept us safe.
 ss_demo_a3_n11.dat	25F4	264E	It's not one of the|three relics, but...
 ss_demo_a3_n11.dat	2680	26CC	What? So they got|the wrong idea?
 ss_demo_a3_n11.dat	2708	2744	They probably got it|wrong.
-ss_demo_a3_n11.dat	2782	27F2	I'm worried about|Hitoe, and the|relics worry me too.
+ss_demo_a3_n11.dat	2782	27F2	I fear for Hitoe,|and for the relics|too.
 ss_demo_a3_n11.dat	2830	2890	When all three|relics are brought|together...
-ss_demo_a3_n11.dat	2896	2934	These three sacred|relics are said to|unleash great power!
+ss_demo_a3_n11.dat	2896	2934	they say the relics|unleash great power!
 ss_demo_a3_n11.dat	293A	298E	Countless people|seek that power.
-ss_demo_a3_n11.dat	29F8	2A86	Relics are precious,|but first we must|save my big sister.
+ss_demo_a3_n11.dat	29F8	2A86	The relics can wait.|My big sister comes|first!
 ss_demo_a3_n11.dat	2AC2	2B36	True. If what they|seek is the wrong|treasure...
 ss_demo_a3_n11.dat	2B3C	2B96	Hitoe is our biggest|worry.
-ss_demo_a3_n11.dat	2BD4	2C5C	Not being able to|approach their fort|is a real problem...
+ss_demo_a3_n11.dat	2BD4	2C5C	But how do we get|near their fort?
 ss_demo_a3_n11.dat	2C9A	2CCC	That's it!|Ebisumaru,
 ss_demo_a3_n11.dat	2CD2	2D0C	What a nice plump|body!
 ss_demo_a3_n11.dat	2DFA	2E16	Really?|Me?
@@ -1557,8 +1557,8 @@ ss_demo_a3_n11.dat	2F28	2F52	Good to know.
 ss_demo_a3_n11.dat	2F8E	3010	Ebisumaru, go visit|the master who lives|in this village.
 ss_demo_a3_n11.dat	30CA	312C	He'll surely teach|you a useful spell.
 ss_demo_a3_n11.dat	315A	316A	Me?
-ss_demo_a3_n11.dat	31A2	3216	Yae, accompany|these folks and be|of help to them.
-ss_demo_a3_n11.dat	3248	32A0	Understood.|Nice to meet you|all, Goemon!
+ss_demo_a3_n11.dat	31A2	3216	Yae, go with them.|Give them a hand.
+ss_demo_a3_n11.dat	3248	32A0	Of course. Count me|in, Goemon!
 ss_demo_a3_n11.dat	3326	3340	Same here!
 ss_demo_a3_n11.dat	3358	336C	Likewise.
 ss_demo_a3_n11.dat	3384	3394	Cheers!
@@ -1567,7 +1567,7 @@ ss_demo_a3_n11.dat	3420	344C	All right!|Let's go!
 ss_demo_a3_n13.dat	0412	0452	Big sis, are you OK?
 ss_demo_a3_n13.dat	049A	04C0	I'm fine, I am.
 ss_demo_a3_n13.dat	04F0	0542	Much obliged.|You're with Goemon?
-ss_demo_a3_n13.dat	054C	0578	Yae always tells me.
+ss_demo_a3_n13.dat	054C	0578	Yae talks about you!
 ss_demo_a3_n13.dat	0590	05B8	Yeah!|I'm Goemon!
 ss_demo_a3_n13.dat	05C2	0604	Glad you're|safe and sound!
 ss_demo_a3_n13.dat	0662	0688	Thank goodness!
@@ -1584,12 +1584,12 @@ ss_demo_a3_n13.dat	0C0E	0C20	Save?
 ss_demo_a3_n13.dat	0CAC	0CD6	Failed to save.
 ss_demo_a3_n13.dat	0CDC	0D06	Save complete.
 ss_demo_a3_n13.dat	1120	1166	Who on earth are|you people?
-ss_demo_a3_n13.dat	1170	11FA	Barge into someone's|house like this?|You know it's wrong?
+ss_demo_a3_n13.dat	1170	11FA	Barge into someone's|house like this? You|know it's wrong?
 ss_demo_a3_n13.dat	1234	1266	Who's this guy?
 ss_demo_a3_n13.dat	1296	1302	Not the Goemon Gang.|Another guy just|showed up.
 ss_demo_a3_n13.dat	131A	1340	Who are you?
 ss_demo_a3_n13.dat	134A	13C4	We're here to rescue|the young chief|locked in here!
-ss_demo_a3_n13.dat	13DC	1436	Ooh!|Is this your guy?|The one you seek?
+ss_demo_a3_n13.dat	13DC	1436	Oh! Is this the lady|you're looking for?
 ss_demo_a3_n13.dat	1590	15AC	Big sis!
 ss_demo_a3_n13.dat	15C4	15F4	Yae...|help me!
 ss_demo_a3_n13.dat	1632	165C	Give us back Hitoe!
@@ -1630,7 +1630,7 @@ ss_npc_town3_n1.dat	1714	1748	Sorry!|Thanks a lot!
 ss_npc_town3_n2.dat	0254	0270	I'm hungry!
 ss_npc_town3_n2.dat	032C	036E	Okay! Human|Cannonball coming!
 ss_npc_town3_n2.dat	0388	03D2	The Elder's house|is up ahead.
-ss_npc_town3_n2.dat	0464	0506	Iga ninja chief|Hattori Hanzo had|his troops walk out.
+ss_npc_town3_n2.dat	0464	0506	Iga ninja leader|Hattori Hanzo's men|deserted him.
 ss_npc_town3_n2.dat	050C	0548	I hear they struck!
 ss_npc_town3_n2.dat	0560	05CE	Whoa, a crook!?|No, I was wrong.|My apologies.
 ss_npc_town3_n2.dat	05D4	064A	Looked like that|target, so I almost|threw a shuriken!
@@ -1639,7 +1639,7 @@ ss_npc_town3_n2.dat	06DC	0750	Nowadays, sneaking|along the roadside|is all I can
 ss_npc_town3_n2.dat	0768	07BA	The red ninja I|admired, but...
 ss_npc_town3_n2.dat	07C0	0842	Chased by cows,|spotted by foes,|always failing...
 ss_npc_town3_n2.dat	0848	0878	What's wrong|with me?
-ss_npc_town3_n2.dat	0890	0922	A ninja must always|follow the three|teachings, you see.
+ss_npc_town3_n2.dat	0890	0922	A ninja must heed|the three teachings.
 ss_npc_town3_n2.dat	0926	096A	Push not, lose not,|speak not.
 ss_npc_town3_n2.dat	0970	09CA	Follow these and|evac drills are a|breeze!
 ss_npc_town3_n2.dat	09E4	0A68	The old man over|there told me ninja|have three rules.
@@ -1648,8 +1648,8 @@ ss_npc_town3_n2.dat	0ABE	0B36	Keep these and you|can even beat Nikko|Toshogu, I 
 ss_npc_town3_n2.dat	0B50	0BDC	What? I'm training|in ninpo 'Baby Hand'|right now!
 ss_npc_town3_n2.dat	0BE2	0CA4	Need someone to|twist? Just say so!|I'll lend a hand!
 ss_npc_town3_n2.dat	0CBC	0D64	Down this way are|ordinary ninjas in|ordinary homes.
-ss_npc_town3_n2.dat	0D6A	0E1A	At the back, go down|to high-class ninja|in high-class homes.
-ss_npc_town3_n2.dat	0E34	0EBE	This is the ninja|village 'Yui'. But|we're on high alert.
+ss_npc_town3_n2.dat	0D6A	0E1A	Down in back, elite|ninja live in fancy|homes.
+ss_npc_town3_n2.dat	0E34	0EBE	This is Yui, ninja|village. We're on|high alert.
 ss_npc_town3_n2.dat	0EC4	0F3A	Everyone's required|to carry shuriken,|so...
 ss_npc_town3_n2.dat	0F40	0F96	Careful, don't be|mistaken for a|target!
 ss_npc_town3_n2.dat	0FBE	1024	Ninja Squadron|Ninjai is here!|Pretty cool, huh?
@@ -1663,7 +1663,7 @@ ss_npc_town3_n2.dat	11FE	1244	Ninpo:|'Filial Piety'!|Hah!!
 ss_npc_town3_n2.dat	124A	128E	No good...|Something's missing.
 ss_npc_town3_n2.dat	12A6	12EC	Ninpo:|'Filial Piety'!|Hah!!
 ss_npc_town3_n2.dat	12F2	1336	No good...|Something's missing.
-ss_npc_town3_n2.dat	1340	13D8	Huh? Father wants|me to prove I'm|safe? I'm fine, see!
+ss_npc_town3_n2.dat	1340	13D8	Huh? Father wants me|to prove I'm safe?|I'm fine, see!
 ss_npc_town3_n2.dat	13DE	1478	Master Ninpo 'Filial|Piety', then I'll go|back to Edo. Wait!
 ss_npc_town3_n2.dat	148E	14BE	Found the second|son!!
 ss_npc_town3_n2.dat	14C4	14C8	.
@@ -1677,11 +1677,11 @@ ss_npc_town3_n3.dat	047C	0504	Quiz contestants:|pass the previous|checkpoint fir
 ss_npc_town3_n3.dat	05A8	05E6	Too bad!!|Incorrect!!
 ss_npc_town3_n3.dat	05EC	0654	At the next|checkpoint, don't|make any mistakes!
 ss_npc_town3_n3.dat	0668	0716	Only elite ninja who|mastered ninjutsu|may live here.
-ss_npc_town3_n3.dat	0730	07B4	My ninjutsu is|awesome! I name it|'False Advertising'!
+ss_npc_town3_n3.dat	0730	07B4	My best ninja art? I|call it 'False|Advertising'!
 ss_npc_town3_n3.dat	07BA	0806	Showdown with the|Consumer Center!!
 ss_npc_town3_n3.dat	080C	0860	A historic fierce|battle, that was...
 ss_npc_town3_n3.dat	08B6	08C8	I see...
-ss_npc_town3_n3.dat	08DC	0956	In the Edo era,|mixed baths were the|norm. True or false?
+ss_npc_town3_n3.dat	08DC	0956	Mixed baths were|common in Edo times.|True or false?
 ss_npc_town3_n3.dat	0996	09D8	Got 50 ryo as|prize money!
 ss_npc_town3_n4.dat	0218	0254	Buy this cow|for 100 won?
 ss_npc_town3_n4.dat	02C8	0312	I hear a ninja|village is ahead.
@@ -1694,8 +1694,8 @@ ss_npc_town3_n4.dat	0584	05E4	Hmm, I'll travel|once I'm older.
 ss_npc_town3_n4.dat	05FC	0682	Folks in the Edo era|walked nearly 40 km|a day, I hear.
 ss_npc_town3_n4.dat	069C	06E8	Flower hues|have faded|all in vain
 ss_npc_town3_n4.dat	06EE	0730	Hmm, a fine|haiku is coming on!
-ss_npc_town3_n4.dat	0748	07EA	2 weeks from Kyoto,|cross the barrier to|finally see Edo, eh?
-ss_npc_town3_n4.dat	0804	08BC	This is the famed|Hakone Barrier!|Bring a travel pass.
+ss_npc_town3_n4.dat	0748	07EA	Two weeks from|Kyoto! Past this|gate lies Edo, eh?
+ss_npc_town3_n4.dat	0804	08BC	The famed Hakone|Barrier! Bring a|travel pass.
 ss_npc_town3_n4.dat	08D4	0930	Folks in this house|are quite eccentric!
 ss_npc_town3_n4.dat	0936	09A0	All of you, best be|careful, I must say!
 ss_npc_town3_n5.dat	01BC	01C6	Wlk7
@@ -1726,26 +1726,26 @@ ss_npc_town3_in.dat	07CE	07E2	I wonder?
 ss_npc_town3_in.dat	080A	0880	Hitoe, who was|kidnapped, is Yae's|eldest sister.
 ss_npc_town3_in.dat	0886	08C4	We're all|worried about you.
 ss_npc_town3_in.dat	08CE	0944	Hitoe was rescued|safely. I'm so glad!
-ss_npc_town3_in.dat	0960	09DA	Ballerina Drill can|do more than just|dig the ground, sir!
-ss_npc_town3_in.dat	09E0	0A6A	When rocks roll down|and block the road,|go underground, sir!
+ss_npc_town3_in.dat	0960	09DA	Ballerina Drill can|do more than dig,|sir!
+ss_npc_town3_in.dat	09E0	0A6A	If rocks block the|road, dig under|them, sir!
 ss_npc_town3_in.dat	0A70	0AC4	Then you can pass|with no damage, sir!
 ss_demo_a4_n1.dat	0216	0222	Aye.
-ss_demo_a4_n1.dat	029C	0320	We've apologized to|Lord Tengu for this|and been forgiven,
-ss_demo_a4_n1.dat	0328	0376	Don't fret over us,|go on ahead now.
+ss_demo_a4_n1.dat	029C	0320	We'll beg Lord Tengu|to forgive us.
+ss_demo_a4_n1.dat	0328	0376	Don't fret over us.|Go on ahead.
 ss_demo_a4_n1.dat	0592	05FA	Kamohei, Negisaku!|How's the cargo|coming along?
-ss_demo_a4_n1.dat	061C	0638	Alas... aye.
+ss_demo_a4_n1.dat	061C	0638	Well... uh...
 ss_demo_a4_n1.dat	065A	0690	What's up?|You seem down.
 ss_demo_a4_n1.dat	06AA	070A	Kamohei, Negisaku!|How's the haul|goin'?
-ss_demo_a4_n1.dat	0728	0744	Alas... aye.
+ss_demo_a4_n1.dat	0728	0744	Well... uh...
 ss_demo_a4_n1.dat	0762	0794	Why so glum?|What's up?
 ss_demo_a4_n1.dat	07AE	080E	Kamohei, Negisaku,|is the cargo okay?
-ss_demo_a4_n1.dat	0830	084C	Alas... aye.
+ss_demo_a4_n1.dat	0830	084C	Well... uh...
 ss_demo_a4_n1.dat	086E	0898	What's up?|So down?
 ss_demo_a4_n1.dat	08B2	0916	Kamohei, Negisaku!|Is your cargo faring|well?
-ss_demo_a4_n1.dat	0938	0954	Alas... aye.
+ss_demo_a4_n1.dat	0938	0954	Well... uh...
 ss_demo_a4_n1.dat	0976	09B0	What is wrong?|So gloomy?
-ss_demo_a4_n1.dat	09CC	0A20	We've been resting|here for a while,
-ss_demo_a4_n1.dat	0A2A	0ABC	The moment I looked|away, I dropped our|precious cargo,
+ss_demo_a4_n1.dat	09CC	0A20	We stopped here to|rest a spell.
+ss_demo_a4_n1.dat	0A2A	0ABC	I looked away for a|second and dropped|our cargo.
 ss_demo_a4_n1.dat	0AD0	0B18	It was swept away|down the river.
 ss_demo_a4_n1.dat	0B2C	0B94	What should I even|tell Lord Tengu...?
 ss_demo_a4_n1.dat	0BBA	0C06	Aw, man!|You lost the cargo?
@@ -1760,8 +1760,8 @@ ss_demo_a4_n1.dat	0F0C	0F66	Is there any task|we may assist with?
 ss_demo_a4_n1.dat	0FA8	0FB4	Nay.
 ss_demo_a4_n1.dat	0FBE	1010	We'll sort out our|troubles ourselves.
 ss_demo_a4_n1.dat	101A	105E	You're in a hurry,|aren't you?
-ss_demo_a4_n1.dat	1068	10EC	We've apologized to|Lord Tengu for this|and been forgiven,
-ss_demo_a4_n1.dat	10F6	1144	Don't fret over us,|go on ahead now.
+ss_demo_a4_n1.dat	1068	10EC	We'll beg Lord Tengu|to forgive us.
+ss_demo_a4_n1.dat	10F6	1144	Don't fret over us.|Go on ahead.
 ss_demo_a4_n1.dat	119E	11AA	Aye!
 ss_demo_a4_n1.dat	11D0	1248	Are you really sure|you'll be okay?|We're heading out.
 ss_demo_a4_n1.dat	1252	12AA	Don't be too down.|Apologize properly.
@@ -1769,10 +1769,10 @@ ss_demo_a4_n1.dat	12B4	12C0	Bye!
 ss_demo_a4_n1.dat	12DA	134A	Are you really okay?|We're headin' out!
 ss_demo_a4_n1.dat	1354	13B2	Don't be too down,|now go apologize!
 ss_demo_a4_n1.dat	13CC	1440	Are you really okay?|We're heading out.
-ss_demo_a4_n1.dat	144A	14E4	Don't be too down.|Apologize sincerely,|you'll be forgiven.
+ss_demo_a4_n1.dat	144A	14E4	Chin up. Say you're|sorry and they'll|forgive you.
 ss_demo_a4_n1.dat	14FE	1580	Are you truly well?|We shall be on our|way now.
 ss_demo_a4_n1.dat	158A	15E8	Do not be too down.|Apologize properly.
-ss_demo_a4_n2.dat	01A6	021C	Forgive me, but|first please visit|the Hyottoko house.
+ss_demo_a4_n2.dat	01A6	021C	Sorry, but visit the|Hyottoko home first.
 ss_demo_a4_n2.dat	0222	026C	It'll explain the|kidnapping.
 ss_demo_a4_n2.dat	0272	0320	It's a tenement|down near the|village entrance.
 ss_demo_a4_n2.dat	0334	0384	Please save the|Hyottoko brothers.
@@ -1784,19 +1784,19 @@ ss_demo_a4_n2.dat	073A	0778	Please enjoy|your stay...
 ss_demo_a4_n2.dat	077C	07B6	Wish I could say so.
 ss_demo_a4_n2.dat	0812	0840	Hm?|What's wrong?
 ss_demo_a4_n2.dat	085A	0864	Hmm.
-ss_demo_a4_n2.dat	0868	08E4	As you can see,|the whole village is|in the festival now.
-ss_demo_a4_n2.dat	08EA	0972	The festival stars,|Hyottoko dancers,|the brothers, hmm...
-ss_demo_a4_n2.dat	0978	09C2	They got kidnapped|by someone.
+ss_demo_a4_n2.dat	0868	08E4	See? The whole|village is out|celebrating.
+ss_demo_a4_n2.dat	08EA	0972	Our star dancers,|the seven Hyottoko|brothers...
+ss_demo_a4_n2.dat	0978	09C2	Someone kidnapped|them!
 ss_demo_a4_n2.dat	09D8	0A3A	Kidnapped!?|Who would do such|an awful thing?
-ss_demo_a4_n2.dat	0A50	0AC6	Of the seven|Hyottoko brothers,|four escaped safely,
-ss_demo_a4_n2.dat	0ACC	0B52	The rest are too|scared to come out|of the house, and...
+ss_demo_a4_n2.dat	0A50	0AC6	Four of the seven|brothers escaped,
+ss_demo_a4_n2.dat	0ACC	0B52	but those four are|too scared to leave|the house!
 ss_demo_a4_n2.dat	0B58	0BC6	Our traditional|Hyottoko festival|can't be held.
 ss_demo_a4_n2.dat	0BDC	0C54	This town's got a|case too, huh? Not|Mr. Goemon's gang?
 ss_demo_a4_n2.dat	0C6A	0CD4	Travelers, I'm|sorry, but...
 ss_demo_a4_n2.dat	0CDA	0D30	Would you help us|solve this case?
 ss_demo_a4_n2.dat	0E3A	0E70	You bet!|Leave it to us!
 ss_demo_a4_n2.dat	0EFE	0F6C	Goemon, are you|sure you can promise|so easily?
-ss_demo_a4_n2.dat	0F92	0FF8	Shut up!|Like I could ignore|someone in trouble!
+ss_demo_a4_n2.dat	0F92	0FF8	Shut up! I can't|just leave someone|in trouble!
 ss_demo_a4_n2.dat	100E	106C	Thank you!|First, visit the|Hyottoko house.
 ss_demo_a4_n2.dat	1072	10E6	Please visit them.|You'll learn about|the kidnapping.
 ss_demo_a4_n2.dat	10EC	119A	It's a tenement|down near the|village entrance.
@@ -1816,11 +1816,11 @@ ss_demo_a4_n3.dat	09CA	09F0	No! Can't fool me!
 ss_demo_a4_n3.dat	09F4	0A9A	A shady trio dressed|as villagers took|our brothers away!
 ss_demo_a4_n3.dat	0A9E	0ADC	Can't trust anyone|anymore.
 ss_demo_a4_n3.dat	0AF2	0B5C	Please, Hyottoko,|believe us!
-ss_demo_a4_n3.dat	0B62	0C14	The crook we chase|and the one who took|your brothers may be
-ss_demo_a4_n3.dat	0C1A	0C4A	The same person.
+ss_demo_a4_n3.dat	0B62	0C14	The crooks we're|chasing and the|kidnappers...
+ss_demo_a4_n3.dat	0C1A	0C4A	might be the same.
 ss_demo_a4_n3.dat	0C60	0C92	I don't buy that!
-ss_demo_a4_n3.dat	0C98	0D32	If our three taken|brothers came back,|then I'd listen.
-ss_demo_a4_n3.dat	0D48	0DA6	Then we need only|rescue your brother.
+ss_demo_a4_n3.dat	0C98	0D32	Bring our three|brothers back and|we'll talk.
+ss_demo_a4_n3.dat	0D48	0DA6	So we must rescue|your brothers.
 ss_demo_a4_n3.dat	0DBE	0E1E	Enough! We'll|rescue your brothers|ourselves!
 ss_demo_a4_n3.dat	0E9C	0ED4	Ehh?!|Forget these jerks.
 ss_demo_a4_n3.dat	0F16	0F3E	Shut up!|Let's go!
@@ -1842,10 +1842,10 @@ ss_demo_a4_n6.dat	00D0	00DA	...
 ss_demo_a4_n6.dat	01CA	022E	Boss, please save|our leader no matter|what!
 ss_demo_a4_n6.dat	04BE	04F2	You!|Finally found you!
 ss_demo_a4_n6.dat	0564	057E	Oh! You lot!
-ss_demo_a4_n6.dat	0786	07EE	Meeting here is fate|after a century!|Give it up!
+ss_demo_a4_n6.dat	0786	07EE	At last we meet|again! Give it up!
 ss_demo_a4_n6.dat	0804	080E	...
 ss_demo_a4_n6.dat	08A0	090E	Is this the man who|looks just like me?
-ss_demo_a4_n6.dat	0912	0928	Not much!
+ss_demo_a4_n6.dat	0912	0928	How cruel!
 ss_demo_a4_n6.dat	0944	09A2	Huh? What gives?|We're one short!
 ss_demo_a4_n6.dat	09AC	09F0	Hey!|Where'd my fake go?!
 ss_demo_a4_n6.dat	0A62	0AAE	W-wait, boss! Please|wait a moment!
@@ -1856,56 +1856,56 @@ ss_demo_a4_n6.dat	0C60	0CEA	Tengu?|You mean that masked|weirdo?
 ss_demo_a4_n6.dat	0D28	0D8E	Y-yes, that's right.|Perry kidnapped him!
 ss_demo_a4_n6.dat	0DA6	0DF8	Hmm, suspicious...|Too convenient, eh?
 ss_demo_a4_n6.dat	0E36	0E76	Believe us, boss!
-ss_demo_a4_n6.dat	0E80	0EE4	We always did just|what Perry told us,
-ss_demo_a4_n6.dat	0EEE	0F36	But when we turned|on Perry...
+ss_demo_a4_n6.dat	0E80	0EE4	We did everything|Perry told us.
+ss_demo_a4_n6.dat	0EEE	0F36	But when we turned|on him...
 ss_demo_a4_n6.dat	0F44	0F82	Our boss was|kidnapped!
 ss_demo_a4_n6.dat	0FE0	1020	You lot!|You're in cahoots!
 ss_demo_a4_n6.dat	1062	10C4	No, boss! We were|tricked by Perry!
 ss_demo_a4_n6.dat	10CE	1162	We knew it was bad,|but Perry said he'd|save our village!
 ss_demo_a4_n6.dat	116C	11A8	We believed Perry...
-ss_demo_a4_n6.dat	11B6	1250	But our boss refused|to give the treasure|to that jerk Perry!
+ss_demo_a4_n6.dat	11B6	1250	Our boss refused to|give that crook|Perry the loot!
 ss_demo_a4_n6.dat	125A	12A8	Then he was taken|off somewhere...
 ss_demo_a4_n6.dat	12C4	12D2	Damn!
-ss_demo_a4_n6.dat	12D8	137A	If your village|needed help, just|ask other villages!
+ss_demo_a4_n6.dat	12D8	137A	Why not ask nearby|villages for help?
 ss_demo_a4_n6.dat	1380	13CA	Stealing? What a|hopeless bunch!
 ss_demo_a4_n6.dat	13E2	13F2	Sorry.
-ss_demo_a4_n6.dat	140A	1488	Do any of you know|where the Hyottoko|brothers have gone?
+ss_demo_a4_n6.dat	140A	1488	Anyone know where|the Hyottoko|brothers went?
 ss_demo_a4_n6.dat	14B8	152E	We heard they were|kidnapped from Ejiri|town.
 ss_demo_a4_n6.dat	1546	157E	The Hyottoko|brothers?
 ss_demo_a4_n6.dat	1588	160C	Oh yeah, Perry said|the Hyottoko dance|was in his way!
-ss_demo_a4_n6.dat	1616	166C	Bet Perry kidnapped|them, no doubt!
+ss_demo_a4_n6.dat	1616	166C	I'll bet Perry|snatched 'em!
 ss_demo_a4_n6.dat	1676	16D4	No idea where Perry|is. We're stuck too!
 ss_demo_a4_n6.dat	1700	1730	What now, Goemon?
 ss_demo_a4_n6.dat	1748	17DC	Hmm, the Hyottoko|brothers' location|could be the key!
-ss_demo_a4_n6.dat	17E6	18AA	Find the kidnapped|Hyottoko; then ask|his brothers in town
+ss_demo_a4_n6.dat	17E6	18AA	Let's save them and|ask the others back|in town.
 ss_demo_a4_n6.dat	18C2	1930	Boss, not sure if|we can help, but...
 ss_demo_a4_n6.dat	1960	197C	Hey Sasuke!
 ss_demo_a4_n6.dat	19BA	19CC	What?
 ss_demo_a4_n6.dat	1A0A	1A52	No, sorry.|I didn't mean you.
 ss_demo_a4_n6.dat	1A82	1AA6	Hey, Sasuke!
 ss_demo_a4_n6.dat	1AE2	1AEC	...
-ss_demo_a4_n6.dat	1B28	1B80	Hand your technique|to that young lady!
+ss_demo_a4_n6.dat	1B28	1B80	Give that young lady|your power!
 ss_demo_a4_n6.dat	1B98	1BBC	Huh? To me?
 ss_demo_a4_n6.dat	1D48	1D52	No!
 ss_demo_a4_n6.dat	1D6A	1E00	Sasuke here is a|great swimmer, so|he'll be useful!
 ss_demo_a4_n6.dat	1E0A	1E2C	Take him along!
-ss_demo_a4_n6.dat	1E44	1E7C	Yae, he looks like|you!
+ss_demo_a4_n6.dat	1E44	1E7C	Suits you, Yae!
 ss_demo_a4_n6.dat	1E94	1EA6	No way!
 ss_demo_a4_n6.dat	1EBE	1F44	Everyone, we must|find the kidnapped|Hyottoko first!
-ss_demo_a4_n6.dat	1F4A	1F86	Search the whole way|there!
+ss_demo_a4_n6.dat	1F4A	1F86	Search the whole|road!
 ss_demo_a4_n7.dat	0112	0140	Scratch my back?
 ss_demo_a4_n7.dat	0206	0222	Too hard!
 ss_demo_a4_n7.dat	06F6	0760	You saved me!|Dunno who you are,|but thanks a lot!
-ss_demo_a4_n7.dat	0A54	0AF2	Hyottoko, right?!|We're the allies of|justice, saving you!
+ss_demo_a4_n7.dat	0A54	0AF2	Hyottoko, right?|Heroes of justice to|the rescue!
 ss_demo_a4_n7.dat	0B08	0B64	When Tengu took me,|I feared the worst!
-ss_demo_a4_n7.dat	0B6A	0BFC	Allies of justice|really do exist!|I'm truly grateful!
+ss_demo_a4_n7.dat	0B6A	0BFC	Heroes of justice do|exist! Thank you!
 ss_demo_a4_n7.dat	0C12	0CA2	Hurry home to your|big brother! He's|worried sick!
 ss_demo_a4_n7.dat	0CDE	0D1E	Thanks! Well then,|excuse me!
 ss_demo_a4_n7.dat	0F26	0F92	That's all the|kidnapped Hyottoko!|We got them all!
 ss_demo_a4_n7.dat	0FAA	1012	But still... why|did they kidnap|them?
-ss_demo_a4_n7.dat	102A	10A4	Maybe you know a|weakness of Tengu|Perry?
-ss_demo_a4_n7.dat	10BC	1144	Anyway, let's head|back to town to hear|what he has to say.
-ss_demo_a4_n7.dat	114E	11D4	They said they'll|talk if we save all|the brothers, right?
+ss_demo_a4_n7.dat	102A	10A4	Maybe they know|Perry's weak spot?
+ss_demo_a4_n7.dat	10BC	1144	Let's go back to|town and hear him|out.
+ss_demo_a4_n7.dat	114E	11D4	They'll talk if we|save all the|brothers, right?
 ss_demo_a4_n7.dat	11E8	1252	Right. Back to Ejiri|town, then!
 ss_demo_a4_n8.dat	0486	04A6	Thank goodness!
 ss_demo_a4_n8.dat	04AC	0502	I don't know who|you are, but thanks!
@@ -1920,7 +1920,7 @@ ss_demo_a4_n8.dat	07F2	0850	Got it!|Well, I'm going home|now!
 ss_demo_a4_n8.dat	0912	0972	Is it okay to send|him home alone...?
 ss_demo_a4_n8.dat	09CC	0A38	All the kidnapped|Hyottoko have been|rescued now.
 ss_demo_a4_n8.dat	0AC2	0B2A	But even so...|Why kidnap them,|I wonder?
-ss_demo_a4_n8.dat	0B42	0BBC	Don't they know some|weakness of that|Tengu Perry fellow?
+ss_demo_a4_n8.dat	0B42	0BBC	Wouldn't they know|Tengu Perry's|weak spot?
 ss_demo_a4_n8.dat	0BD4	0C5C	Anyway, let's head|to town and hear the|Hyottoko out.
 ss_demo_a4_n8.dat	0C66	0CEC	He said he'd talk if|we rescued all his|brothers, right?
 ss_demo_a4_n8.dat	0D00	0D6A	That's right.|Let's go back to|Ejiri town now.
@@ -1933,24 +1933,24 @@ ss_demo_a4_n9.dat	071A	07C0	Hurry back to your|brothers. They are|worried about 
 ss_demo_a4_n9.dat	07FC	083A	Thanks!|Well, I'm off now!
 ss_demo_a4_n9.dat	0924	0990	All the kidnapped|Hyottoko have been|rescued now.
 ss_demo_a4_n9.dat	0A1A	0A82	But even so...|Why kidnap them,|I wonder?
-ss_demo_a4_n9.dat	0A9A	0B14	Don't they know some|weakness of that|Tengu Perry fellow?
+ss_demo_a4_n9.dat	0A9A	0B14	Wouldn't they know|Tengu Perry's|weak spot?
 ss_demo_a4_n9.dat	0B2C	0BB4	Anyway, let's head|to town and hear the|Hyottoko out.
 ss_demo_a4_n9.dat	0BBE	0C44	He said he'd talk if|we rescued all his|brothers, right?
 ss_demo_a4_n9.dat	0C58	0CC2	That's right.|Let's go back to|Ejiri town now.
-ss_demo_a4_n11.dat	0194	0240	They're practicing|in Fuchu Plaza; come|and they'll open up!
+ss_demo_a4_n11.dat	0194	0240	Meet my brothers at|Fuchu Plaza. We'll|open it for you!
 ss_demo_a4_n11.dat	052A	0590	You're the ones|who rescued my|brothers, right?
 ss_demo_a4_n11.dat	0596	05A6	Thanks!
-ss_demo_a4_n11.dat	061E	068C	Why'd your brother|end up getting|kidnapped, huh?
-ss_demo_a4_n11.dat	06C8	0796	We're a proud|Hyottoko family|that has danced
-ss_demo_a4_n11.dat	079C	0820	the main Hyottoko|dance at village|festivals 100+ yrs!
+ss_demo_a4_n11.dat	061E	068C	Why'd they kidnap|your brothers?
+ss_demo_a4_n11.dat	06C8	0796	Our family has led|the Hyottoko dance
+ss_demo_a4_n11.dat	079C	0820	at the village|festival for over a|century!
 ss_demo_a4_n11.dat	0826	08B2	The Fuchu tower|is precious, handed|down by our clan!
 ss_demo_a4_n11.dat	08B8	091E	It's our most|precious thing|after our lives!
 ss_demo_a4_n11.dat	092E	099C	Maybe they're after|our treasure tower?
 ss_demo_a4_n11.dat	09BC	0A1A	Tower's about as|big as a house,|I'd say.
-ss_demo_a4_n11.dat	0A20	0A7E	Ain't nobody gonna|steal a big thing!
+ss_demo_a4_n11.dat	0A20	0A7E	Who'd swipe|somethin' that big?
 ss_demo_a4_n11.dat	0ABC	0B16	Is there any other|secret to the tower?
 ss_demo_a4_n11.dat	0B52	0B8C	A secret?|Hmm...
-ss_demo_a4_n11.dat	0B96	0C1C	It's empty inside.|We used to keep|festival gear there.
+ss_demo_a4_n11.dat	0B96	0C1C	It's empty. We kept|festival gear in|there.
 ss_demo_a4_n11.dat	0C7A	0CEE	Oh, right!|Mr. Goemon from|Kanaya Village...
 ss_demo_a4_n11.dat	0CF4	0D82	He walked right into|the tower while we|were dancing!
 ss_demo_a4_n11.dat	0D98	0DFC	What'd you say?|Mr. Goemon went|inside?
@@ -1962,10 +1962,10 @@ ss_demo_a4_n11.dat	102C	1076	What?!|Why didn't ya|say so?!
 ss_demo_a4_n11.dat	108E	10EA	We must hurry to|the tower and save|him!
 ss_demo_a4_n11.dat	1100	117E	You can't enter the|tower. The entrance|is locked tight.
 ss_demo_a4_n11.dat	1194	11F8	What was that?!|What are we to do|now?!
-ss_demo_a4_n11.dat	120E	128E	The tower won't open|unless all of us do|the Hyottoko dance.
+ss_demo_a4_n11.dat	120E	128E	We must all dance|the Hyottoko to open|the tower.
 ss_demo_a4_n11.dat	12F4	133A	Hurry up and open|it, you jerk!
 ss_demo_a4_n11.dat	13E2	142E	Eek!|Don't get so mad|at me!
-ss_demo_a4_n11.dat	143E	14EA	They're practicing|in Fuchu Plaza; come|and they'll open up!
+ss_demo_a4_n11.dat	143E	14EA	Meet my brothers at|Fuchu Plaza. We'll|open it for you!
 ss_demo_a4_n11.dat	1526	1588	Everyone!|Let's go rescue|Mr. Goemon!
 ss_demo_a4_n12.dat	0114	016E	The door's open, so|please come on in.
 ss_demo_a4_n12.dat	058C	0600	Everyone says they|want to see our|dance!
@@ -1975,8 +1975,8 @@ ss_demo_a4_n13.dat	02D4	02F6	Thank ya kindly!
 ss_demo_a4_n13.dat	030E	036E	We chased you all|the way here, and|now...
 ss_demo_a4_n13.dat	0372	03CE	I never thought I'd|end up saving you.
 ss_demo_a4_n13.dat	040C	041C	Sorry!
-ss_demo_a4_n13.dat	0426	0490	Ya said you'd save|the village, so I|trusted ya...
-ss_demo_a4_n13.dat	049A	0520	Once I saw I'd|been tricked midway,|I fought to the end!
+ss_demo_a4_n13.dat	0426	0490	He said he'd save|our village. I|trusted him...
+ss_demo_a4_n13.dat	049A	0520	When I saw I'd been|tricked, I fought|tooth and nail!
 ss_demo_a4_n13.dat	0538	05AA	One of the three|sacred treasures:|the Yata Mirror...
 ss_demo_a4_n13.dat	05AE	05E4	He took it and|fled...
 ss_demo_a4_n13.dat	0646	0694	Meant to return it|right away, I did!
@@ -1986,18 +1986,18 @@ ss_demo_a4_n13.dat	07FA	0822	What now, Goemon?
 ss_demo_a4_n13.dat	0852	08BC	If we take this guy|to the magistrate,|then...
 ss_demo_a4_n13.dat	08C0	092A	Couldn't that prove|we're innocent?
 ss_demo_a4_n13.dat	0968	09DE	Hmm...|I don't like that|Tengu bastard.
-ss_demo_a4_n13.dat	09E8	0A72	Using the weak|like that? Even if|Heaven forgives you,
+ss_demo_a4_n13.dat	09E8	0A72	Using the weak like|that! Heaven may|forgive you,
 ss_demo_a4_n13.dat	0A76	0AB8	Goemon won't|let that slide!
 ss_demo_a4_n13.dat	0AF2	0B48	So that means|we're after|Tengu Perry!
-ss_demo_a4_n13.dat	0B60	0BC0	I heard it while|I was knocked out,
-ss_demo_a4_n13.dat	0BC6	0C3E	He said he was going|to get a sword next.
+ss_demo_a4_n13.dat	0B60	0BC0	As I was passing|out, I heard him say
+ss_demo_a4_n13.dat	0BC6	0C3E	he was going after a|sword next.
 ss_demo_a4_n13.dat	0C9E	0CF4	One of the three|treasures:|Kusanagi...
 ss_demo_a4_n13.dat	0D0C	0D5A	He said Masakado's|got it, or so...
 ss_demo_a4_n13.dat	0D64	0DC4	Masakado? Maisaka|has a battle site!
 ss_demo_a4_n13.dat	0DCE	0E40	Masakado fell there,|so there's nothing|left to see.
 ss_demo_a4_n13.dat	0EC6	0F40	Maisaka, is it?|That's quite a ways|west of here.
 ss_demo_a4_n13.dat	0F58	0FBC	Further west...?|What a long journey!
-ss_demo_a4_n13.dat	100C	1052	Time to go beat|villain Perry!
+ss_demo_a4_n13.dat	100C	1052	Let's go get|that rat Perry!
 ss_demo_a4_n13.dat	1312	132A	Oink! Oink!
 ss_demo_a4_n13.dat	13D8	1406	Hey! You all right?
 ss_demo_a4_n13.dat	14F6	155E	You lot snuck in|again without|permission, huh!
@@ -2007,7 +2007,7 @@ ss_demo_a4_n13.dat	1780	17A4	That's Perry!
 ss_demo_a4_n13.dat	19E8	1A34	Oh!|We meet again!|Hello!
 ss_demo_a4_n13.dat	1AC2	1B3C	It's you! Where's|Mr. Goemon and the|temple treasure?!
 ss_demo_a4_n13.dat	1B88	1C04	I got the treasure,|so I have no more|use for this man.
-ss_demo_a4_n13.dat	1C0E	1C74	What a troublesome|Japanese this|Mr. Goemon is!
+ss_demo_a4_n13.dat	1C0E	1C74	That Mr. Goemon was|nothing but trouble!
 ss_demo_a4_n13.dat	1C7E	1CBE	Hand it over,|nice and easy!
 ss_demo_a4_n13.dat	1CC8	1D50	At last, we have|the first treasure!
 ss_demo_a4_n13.dat	1D9C	1DE0	He really gets|on my nerves!
@@ -2017,18 +2017,18 @@ ss_demo_a4_n13.dat	1EE4	1F4C	I ain't handing over|the treasure I just|got!
 ss_demo_a4_n13.dat	1F56	1FBA	Hurry, we must take|the treasure and go!
 ss_demo_a4_n13.dat	1FC4	2028	I'll leave the rest|to someone else,|I think.
 ss_demo_a4_n13.dat	23DA	243A	Gaaah!|Lord Lantern Genie!|Long time no see!
-ss_demo_a4_n13.dat	2444	24A2	Taste the grudge|from ten years ago!
+ss_demo_a4_n13.dat	2444	24A2	I've waited ten|years for payback!
 ss_demo_a5_n1.dat	02A2	02CA	I'll take my time.
 ss_demo_a5_n1.dat	02D0	02F2	I'm so full now!
 ss_demo_a5_n1.dat	0368	037A	Hee hee!
-ss_demo_a5_n1.dat	0380	03C6	Eat up, dearie,|get good and fat!
+ss_demo_a5_n1.dat	0380	03C6	Eat up, dearie! Get|nice and fat!
 ss_demo_a5_n1.dat	06FA	0728	My tummy's so full!
 ss_demo_a5_n1.dat	072C	076A	I can't eat|another bite!
 ss_demo_a5_n1.dat	07AC	07FC	Hee hee! Come on,|eat lots, dearie!
-ss_demo_a5_n1.dat	0800	0846	Eat up, dearie,|get good and fat!
+ss_demo_a5_n1.dat	0800	0846	Eat up, dearie! Get|nice and fat!
 ss_demo_a5_n1.dat	08A4	08DA	So nice!|He looks happy!
 ss_demo_a5_n1.dat	08F2	0946	Hey, Tokutaro!|What about the trip?
-ss_demo_a5_n1.dat	095E	09CA	Something's off.|Why feed Tokutaro|up like this...?
+ss_demo_a5_n1.dat	095E	09CA	Something's fishy.|Why fatten up|Tokutaro?
 ss_demo_a5_n1.dat	09CE	09EE	Making him eat!
 ss_demo_a5_n1.dat	0A06	0A68	But I can't tell|what's suspicious.
 ss_demo_a5_n1.dat	0A7E	0A90	Hee hee!
@@ -2051,7 +2051,7 @@ ss_demo_a5_n1.dat	18C2	1904	Hee hee......|...Hee?
 ss_demo_a5_n1.dat	190C	1924	Th-that's!!
 ss_demo_a5_n1.dat	1984	19C6	Gwaaaaaaah!!|A t-talisman!!
 ss_demo_a5_n1.dat	1A6A	1ABE	Y-you brats!!|I haven't eaten him|yet!!
-ss_demo_a5_n1.dat	1AC4	1B14	R-remember this!|Gwaaaaaaah......
+ss_demo_a5_n1.dat	1AC4	1B14	You'll pay for this!|Gwaaaah!
 ss_demo_a5_n1.dat	1B56	1B74	Yamanba, huh?!
 ss_demo_a5_n1.dat	1BDC	1C0A	Huh?!|What happened?
 ss_demo_a5_n1.dat	1C0E	1C4A	How did I get here?
@@ -2061,28 +2061,28 @@ ss_demo_a5_n1.dat	1CC8	1D48	But, Tokutaro,|you ate a whole lot|of tasty food!
 ss_demo_a5_n1.dat	1D4C	1D6E	A bit jealous!
 ss_demo_a5_n1.dat	1DB0	1DF4	Huh? That granny|was a Yamanba?!
 ss_demo_a5_n1.dat	1E0C	1E54	Yes! You almost|got eaten!
-ss_demo_a5_n1.dat	1E96	1EE8	That old lady was|so nice to me that
-ss_demo_a5_n1.dat	1EEC	1F1E	She totally|fooled me!
+ss_demo_a5_n1.dat	1E96	1EE8	She seemed so|kind...
+ss_demo_a5_n1.dat	1EEC	1F1E	She sure fooled me!
 ss_demo_a5_n1.dat	1F36	1F6E	Be careful from|now on.
 ss_demo_a5_n1.dat	1F72	1FD4	Sweet offers always|have a catch, see?
-ss_demo_a5_n1.dat	2016	208C	Goemon and pals,|I know this isn't|much of a thank-you.
+ss_demo_a5_n1.dat	2016	208C	Goemon, everyone...|It's a small token|of thanks.
 ss_demo_a5_n1.dat	2090	20A0	A gift!
 ss_demo_a5_n1.dat	2106	2172	Goemon and pals got|a blue purse.
-ss_demo_a5_n1.dat	21D6	222A	A purse that boosts|your money.
+ss_demo_a5_n1.dat	21D6	222A	It holds more money.
 ss_demo_a5_n1.dat	222E	228C	You can carry up to|700 ryo now.
 ss_demo_a5_n1.dat	22B2	22E4	Sorry, and thanks!
 ss_demo_a5_n1.dat	22FC	2364	I'll rest a bit|more, then continue|my journey.
 ss_demo_a5_n2.dat	01D2	024E	The Arai checkpoint|is closed, so nobody|can get through.
-ss_demo_a5_n2.dat	0254	02D6	A tunnel runs under|the checkpoint, but|rocks block the way.
+ss_demo_a5_n2.dat	0254	02D6	Rocks block the|tunnel under the|checkpoint.
 ss_demo_a5_n2.dat	02DC	0344	Press 2 switches|by the gate at the|same time...
 ss_demo_a5_n2.dat	034A	03D0	the rocks break and|the path opens up,|or so they say...
-ss_demo_a5_n2.dat	03D4	0470	Use your smarts to|figure out how to|press both at once.
+ss_demo_a5_n2.dat	03D4	0470	Think! How can you|press both at once?
 ss_demo_a5_n2.dat	05B8	05F6	Oh! You folks!|I was waiting!
 ss_demo_a5_n2.dat	0634	06B6	The Arai checkpoint|is closed, so nobody|can get through.
-ss_demo_a5_n2.dat	06BC	073E	A tunnel runs under|the checkpoint, but|rocks block the way.
+ss_demo_a5_n2.dat	06BC	073E	Rocks block the|tunnel under the|checkpoint.
 ss_demo_a5_n2.dat	0744	07AC	Press 2 switches|by the gate at the|same time...
 ss_demo_a5_n2.dat	07B2	0838	the rocks break and|the path opens up,|or so they say...
-ss_demo_a5_n2.dat	083C	08D8	Use your smarts to|figure out how to|press both at once.
+ss_demo_a5_n2.dat	083C	08D8	Think! How can you|press both at once?
 ss_demo_a5_n3.dat	0122	0132	Helmet!
 ss_demo_a5_n3.dat	05DE	05F6	Who're you?
 ss_demo_a5_n3.dat	060E	0630	I am Masakado...
@@ -2090,22 +2090,22 @@ ss_demo_a5_n3.dat	068E	06BC	Masakado? That guy?
 ss_demo_a5_n3.dat	071A	0782	Masakado, villains|are targeting your|sword.
 ss_demo_a5_n3.dat	079A	07AA	Sword?
 ss_demo_a5_n3.dat	07C2	0824	Zururi, a villain,|is after your sword,|sir.
-ss_demo_a5_n3.dat	083C	0864	Sword is with me.
+ss_demo_a5_n3.dat	083C	0864	I have my sword.
 ss_demo_a5_n3.dat	086A	0896	My helmet's gone...
 ss_demo_a5_n3.dat	08AE	08DA	Lost your helmet?
 ss_demo_a5_n3.dat	08F2	0928	My helmet is|an heirloom.
 ss_demo_a5_n3.dat	092E	095C	My finest|treasure...
 ss_demo_a5_n3.dat	0962	0992	When's it coming|back?
 ss_demo_a5_n3.dat	09D4	0A34	Can't rest without|it... poor thing.
-ss_demo_a5_n3.dat	0A4C	0A76	Return my helmet,
-ss_demo_a5_n3.dat	0A7C	0AAA	My sword is yours.
+ss_demo_a5_n3.dat	0A4C	0A76	Bring it back...
+ss_demo_a5_n3.dat	0A7C	0AAA	and take my sword.
 ss_demo_a5_n3.dat	0B08	0B6A	Goemon, this guy|says you can have|his sword.
 ss_demo_a5_n3.dat	0BC2	0BCA	 
-ss_demo_a5_n3.dat	0BD4	0C48	Even if we get it|back, we don't know|where it is!
+ss_demo_a5_n3.dat	0BD4	0C48	How can we get it|back if we don't|know where it is?
 ss_demo_a5_n3.dat	0CB4	0CEC	It's in Futagawa.
 ss_demo_a5_n3.dat	0CF2	0D26	I can't reach|my helmet.
 ss_demo_a5_n3.dat	0D2C	0D58	Amaterasu's power...
-ss_demo_a5_n3.dat	0D70	0DE6	Futagawa Village?|It's not that far|from here, I think.
+ss_demo_a5_n3.dat	0D70	0DE6	Futagawa Village?|That's nearby, I|think.
 ss_demo_a5_n3.dat	0DFE	0E38	Amaterasu's got|the helmet?
 ss_demo_a5_n3.dat	0E3E	0E8C	All right!|Leave this to us!
 ss_demo_a5_n3.dat	0EA4	0EB6	Thanks!
@@ -2113,8 +2113,8 @@ ss_demo_a5_n3.dat	0EBC	0EE0	I grant you this.
 ss_demo_a5_n3.dat	0F26	0F66	Yae got the Homing|Bazooka.
 ss_demo_a5_n3.dat	0F72	100C	Hold L; left/right|on the D-pad|switches weapons.
 ss_demo_a5_n3.dat	1010	1096	To use, hold Y to|charge power, then|fire.
-ss_demo_a5_n3.dat	10D4	110E	Beat several foes|at once,
-ss_demo_a5_n3.dat	1114	113A	Taira clan secret.
+ss_demo_a5_n3.dat	10D4	110E	Hit several foes at|once!
+ss_demo_a5_n3.dat	1114	113A	A Taira clan art.
 ss_demo_a5_n3.dat	1152	1160	Thanks
 ss_demo_a5_n3.dat	1166	11B2	I'll get your|helmet back, I|swear!
 ss_demo_a5_n4.dat	021A	0246	Make me your pupil!
@@ -2122,23 +2122,23 @@ ss_demo_a5_n4.dat	024C	026C	Ha ha! Heh heh!
 ss_demo_a5_n4.dat	035E	0398	Amazing! Truly|impressed!
 ss_demo_a5_n4.dat	03A2	03D2	Sigh... Not for us.
 ss_demo_a5_n4.dat	048E	04DC	Hm? What are we|doing, you ask?
-ss_demo_a5_n4.dat	04E2	052E	To calm the|wrath of Amaterasu,
-ss_demo_a5_n4.dat	0534	0576	We're dancing|the Gokigen Ondo.
+ss_demo_a5_n4.dat	04E2	052E	To calm Amaterasu,
+ss_demo_a5_n4.dat	0534	0576	we're dancing the|Gokigen Ondo.
 ss_demo_a5_n4.dat	057C	05D2	Amaterasu is in a|terrible rage.
 ss_demo_a5_n4.dat	05D8	0634	She's still hiding|in this rock cave.
 ss_demo_a5_n4.dat	063A	066A	She won't come out.
 ss_demo_a5_n4.dat	0670	06A2	This is a real mess.
-ss_demo_a5_n4.dat	0704	0762	Come on, come on!|Dance more merrily,|oddly!
-ss_demo_a5_n5.dat	01D2	025C	My big sis is a|comedy maniac; she|can't resist fun.
-ss_demo_a5_n5.dat	0262	02AC	If you do funny|acts or dances,
-ss_demo_a5_n5.dat	02B2	031E	She'll get curious|and come out, I bet.|Sniff...
+ss_demo_a5_n4.dat	0704	0762	Come on! Dance! The|sillier, the better!
+ss_demo_a5_n5.dat	01D2	025C	Sis loves comedy.|She can't resist a|good laugh!
+ss_demo_a5_n5.dat	0262	02AC	Put on a funny act|or dance...
+ss_demo_a5_n5.dat	02B2	031E	and she'll come out|for a peek. Sniff...
 ss_demo_a5_n5.dat	05B8	05CE	Sniff...
 ss_demo_a5_n5.dat	0648	0678	Why are you crying?
-ss_demo_a5_n5.dat	068C	0716	I dropped my big|sis's precious|thing in the pond.
+ss_demo_a5_n5.dat	068C	0716	I dropped Sis's|treasure in the|pond.
 ss_demo_a5_n5.dat	071C	0738	Sniff...
 ss_demo_a5_n5.dat	073C	079A	Then big sis got mad|and walked out.
 ss_demo_a5_n5.dat	07A0	07BC	Sniff...
-ss_demo_a5_n5.dat	07D2	081C	Somebody messed|with her treasure,
+ss_demo_a5_n5.dat	07D2	081C	You lost her|treasure?
 ss_demo_a5_n5.dat	0822	0844	Can't blame her.
 ss_demo_a5_n5.dat	08A2	08C2	You're Susanoo?
 ss_demo_a5_n5.dat	08C8	0952	Wait, the person who|got mad and left...|is that Amaterasu?
@@ -2147,21 +2147,21 @@ ss_demo_a5_n5.dat	0986	09DC	Yeah. Amaterasu|is my big sister.
 ss_demo_a5_n5.dat	09E2	09F8	Sniff...
 ss_demo_a5_n5.dat	0A10	0A24	I see...
 ss_demo_a5_n5.dat	0A2A	0A7C	We have business|with Amaterasu.
-ss_demo_a5_n5.dat	0A94	0B26	Big sis is now|inside the Amano|Iwato at Shirasuka.
+ss_demo_a5_n5.dat	0A94	0B26	Sis is in Amano|Iwato at Shirasuka.
 ss_demo_a5_n5.dat	0B2C	0B9E	Once big sis gets|angry, she won't|come out at all.
 ss_demo_a5_n5.dat	0BB6	0C1C	That's troubling.|We can't even talk|to her?
-ss_demo_a5_n5.dat	0C34	0CBE	My big sis is a|comedy maniac; she|can't resist fun.
-ss_demo_a5_n5.dat	0CC4	0D62	The villagers are|doing all sorts of|acts at Amano Iwato
+ss_demo_a5_n5.dat	0C34	0CBE	Sis loves comedy.|She can't resist a|good laugh!
+ss_demo_a5_n5.dat	0CC4	0D62	Everyone's putting|on acts at Amano|Iwato.
 ss_demo_a5_n5.dat	0D68	0DDE	Do something funny|and big sis will|come out, I think.
 ss_demo_a5_n5.dat	0E20	0E70	Funny acts? A|dandy can't do that.
-ss_demo_a5_n5.dat	0E88	0F06	To meet Amaterasu,|we have to find|someone funny,
-ss_demo_a5_n5.dat	0F0C	0F68	For now, let's ask|everyone around.
+ss_demo_a5_n5.dat	0E88	0F06	To meet Amaterasu,|we need a comedian.
+ss_demo_a5_n5.dat	0F0C	0F68	Let's ask around.
 ss_demo_a5_n6.dat	0126	0148	Do take care.
 ss_demo_a5_n6.dat	0788	07B6	Oh-ho-ho!|Oh-ho-ho!
-ss_demo_a5_n6.dat	07BC	0818	I've never seen|such a weird|dance before,
-ss_demo_a5_n6.dat	081E	0860	You're a very|interesting guy.
+ss_demo_a5_n6.dat	07BC	0818	Never have I seen|such a curious jig!
+ss_demo_a5_n6.dat	081E	0860	You amuse me so!
 ss_demo_a5_n6.dat	08BE	08E0	Amaterasu, huh?
-ss_demo_a5_n6.dat	0922	0982	Oh-ho-ho!|Oh-ho-ho!|Ah, my belly hurts!
+ss_demo_a5_n6.dat	0922	0982	Oh-ho-ho! Oh-ho-ho!|My sides hurt!
 ss_demo_a5_n6.dat	0988	09CE	So you danced|that weird dance.
 ss_demo_a5_n6.dat	09D4	0A1A	I've not laughed|so hard in ages.
 ss_demo_a5_n6.dat	0A40	0AAC	I am Amaterasu,|the sun goddess.|I rule this land.
@@ -2170,26 +2170,26 @@ ss_demo_a5_n6.dat	0B3E	0BA4	Susanoo, my|brother, drove me|into this cave.
 ss_demo_a5_n6.dat	0BAA	0BCC	Here I hid away.
 ss_demo_a5_n6.dat	0BE4	0C3C	Sorry, but I've|got something|to ask you.
 ss_demo_a5_n6.dat	0C42	0C72	Masakado's helmet?
-ss_demo_a5_n6.dat	0C78	0D04	I heard it's kept in|Futagawa Village,|and guarded by you.
+ss_demo_a5_n6.dat	0C78	0D04	I hear you guard it|in Futagawa Village.
 ss_demo_a5_n6.dat	0D1C	0D80	The helmet is in|the village shrine,|but...
 ss_demo_a5_n6.dat	0D84	0DAE	Is it? I can't say.
-ss_demo_a5_n6.dat	0DB4	0E44	Legend says our|treasure is a helmet|of the Sengoku era,
+ss_demo_a5_n6.dat	0DB4	0E44	They say it's a|helmet from the|Sengoku era,
 ss_demo_a5_n6.dat	0E4A	0ED2	taken when an enemy|general's head was|cut off, I hear.
 ss_demo_a5_n6.dat	0ED8	0F56	As a ward against|evil, it's kept on|the village altar.
-ss_demo_a5_n6.dat	0F6E	0FB6	Masakado must've|lost his helmet,
-ss_demo_a5_n6.dat	0FBC	101C	300 years in|Maisaka, he can't|find peace.
+ss_demo_a5_n6.dat	0F6E	0FB6	Masakado's spent
+ss_demo_a5_n6.dat	0FBC	101C	300 years in Maisaka|pining for it.
 ss_demo_a5_n6.dat	1034	1096	So that ghost was|the helmet's owner.
 ss_demo_a5_n6.dat	109C	10EE	He can't pass on...|How pitiful...
 ss_demo_a5_n6.dat	1106	1142	Maybe it's precious,|but...
-ss_demo_a5_n6.dat	1148	1198	Please return the|helmet to Masakado?
+ss_demo_a5_n6.dat	1148	1198	Could you give it|back to Masakado?
 ss_demo_a5_n6.dat	11B0	11EA	I'd love to, but...
 ss_demo_a5_n6.dat	11EE	1240	Susanoo took it out|to play with it.
-ss_demo_a5_n6.dat	1282	12AA	What Susanoo lost?!
-ss_demo_a5_n6.dat	12B0	12D4	Is it his helmet?
+ss_demo_a5_n6.dat	1282	12AA	Wait! Is that...
+ss_demo_a5_n6.dat	12B0	12D4	what he lost?
 ss_demo_a5_n6.dat	1316	1376	Oh no, he said|he dropped it in|the pond, eh?
-ss_demo_a5_n6.dat	13B8	1454	That's right. On the|other side of Amano|Iwato is a big pond,
+ss_demo_a5_n6.dat	13B8	1454	There's a big pond|beyond Amano Iwato.
 ss_demo_a5_n6.dat	145A	1496	He dropped it in|that pond.
-ss_demo_a5_n6.dat	149C	152C	Apparently, a giant|dragon in this pond|swallowed it whole,
+ss_demo_a5_n6.dat	149C	152C	A huge dragon in the|pond swallowed it!
 ss_demo_a5_n6.dat	1532	1578	Even I can't do|a thing about it.
 ss_demo_a5_n6.dat	15BA	161A	We gotta beat that|dragon to get it|back!
 ss_demo_a5_n6.dat	1620	1642	Let's go, guys!
@@ -2214,119 +2214,119 @@ ss_demo_a5_n8.dat	095E	09A2	That voice sounds|familiar!
 ss_demo_a5_n8.dat	09EE	0A5C	The Three Sacred|Treasures should be|around here...
 ss_demo_a5_n8.dat	0A9E	0AC4	Hey, you're Perry!
 ss_demo_a5_n8.dat	0BA2	0BDE	Oh!|It was here!
-ss_demo_a5_n8.dat	0BE4	0C0E	Yes, Kusanagi sword!
+ss_demo_a5_n8.dat	0BE4	0C0E	Ah, Kusanagi!
 ss_demo_a5_n8.dat	0C14	0C60	Phew, I'm glad!|Worth the search!
 ss_demo_a5_n8.dat	0E6C	0EF4	Hold it! We worked|hard to get that!
 ss_demo_a5_n8.dat	0F40	0F74	Ooh!|You were all here!
 ss_demo_a5_n8.dat	0F7A	0FBA	What are you all|doing here?
 ss_demo_a5_n8.dat	0FC0	100A	If it's a party,|let me join too!
 ss_demo_a5_n8.dat	1076	10B4	Stop it!|Give back the sword!
-ss_demo_a5_n8.dat	1100	1174	Oh, I'm scared.|Getting mad raises|your blood pressure,
-ss_demo_a5_n8.dat	117A	11BE	Bad for your health,|you know!
-ss_demo_a5_n8.dat	11C4	125E	We've got our|treasure too, so|I'll take my leave.
+ss_demo_a5_n8.dat	1100	1174	Ooh, scary! Anger's|bad for your blood|pressure!
+ss_demo_a5_n8.dat	117A	11BE	Think of your|health!
+ss_demo_a5_n8.dat	11C4	125E	Perry has his prize!|Time to say goodbye!
 ss_demo_a5_n8.dat	12C8	12E2	Wait up!
-ss_demo_a5_n8.dat	133A	13AE	We finally got the|sword, but it was|taken from us.
+ss_demo_a5_n8.dat	133A	13AE	All that work, and|he swiped it!
 ss_demo_a5_n8.dat	140C	1470	Hurry! We can still|catch him!
 ss_demo_a5_n8.dat	1638	1660	Through there I go!
 ss_demo_a6_n1.dat	0460	048C	Phew.|We beat 'em!
-ss_demo_a6_n1.dat	049E	04F6	Donri said he was|heading to Kyoto!
-ss_demo_a6_n1.dat	050E	05A4	So Kyoto has the|last relic. Let's|hurry back to Kyoto!
+ss_demo_a6_n1.dat	049E	04F6	Perry said he was|heading to Kyoto!
+ss_demo_a6_n1.dat	050E	05A4	The last relic's in|Kyoto! Let's hurry|back!
 ss_demo_a6_n1.dat	05E6	0632	Goemon, I'm|starvin'!
 ss_demo_a6_n1.dat	0638	0668	Haven't eaten|all day!
 ss_demo_a6_n1.dat	0702	0760	Shut up!|This is a national|emergency now!
-ss_demo_a6_n1.dat	0764	07AA	Hold it in until|we reach Kyoto!
+ss_demo_a6_n1.dat	0764	07AA	Hang on till Kyoto!
 ss_demo_a6_n1.dat	0844	08CC	So cruel! Once we|get to Kyoto, feed|me something!
 ss_demo_a6_n1.dat	0C44	0C8C	Oh!|You chased me|all this way!
 ss_demo_a6_n1.dat	0CD2	0CE8	Bridge!
 ss_demo_a6_n1.dat	0D04	0D22	That's good!
 ss_demo_a6_n1.dat	0E4E	0E82	Wait!|You bastard!
-ss_demo_a6_n1.dat	0EC8	0F1E	If this happens,|we can't cross!
+ss_demo_a6_n1.dat	0EC8	0F1E	Now we can't cross!
 ss_demo_a6_n1.dat	0F64	0FBC	Even my skills can't|jump across that!
-ss_demo_a6_n1.dat	104E	10A0	We should plan|something in town...
-ss_demo_a6_n1.dat	10A4	114A	Fujikawa town is|nearby. Let's find a|way over the bridge.
+ss_demo_a6_n1.dat	104E	10A0	Let's ask around in|town.
+ss_demo_a6_n1.dat	10A4	114A	Let's ask around in|Fujikawa for a way|across.
 ss_demo_a6_n1.dat	11DC	122C	Good point.|Let's go to town|for now.
-ss_demo_a6_n1.dat	169E	170C	Hey!|At last we caught|you, Tengu Donri!
-ss_demo_a6_n1.dat	184C	18B0	Hey, you!|Give us back the|treasure you stole!
-ss_demo_a6_n1.dat	1926	19A4	Using weak people to|collect them is just|cowardly!
-ss_demo_a6_n1.dat	19F4	1A26	No understand|Japanese!
+ss_demo_a6_n1.dat	169E	170C	Got you at last, you|lousy Tengu!
+ss_demo_a6_n1.dat	184C	18B0	Hey! Give back the|treasure you stole!
+ss_demo_a6_n1.dat	1926	19A4	Making the weak do|your dirty work?|Coward!
+ss_demo_a6_n1.dat	19F4	1A26	Me? No Japanese!
 ss_demo_a6_n1.dat	1A6C	1AAC	You were just|talking to us!
 ss_demo_a6_n1.dat	1B18	1B90	What do you plan to|do with the three|relics?!
-ss_demo_a6_n1.dat	1BB6	1C5E	If I get three|relics, I can take|over Japan, I hear!
-ss_demo_a6_n1.dat	1C62	1CA8	All of this is|Donri's!
+ss_demo_a6_n1.dat	1BB6	1C5E	I hear three relics|are all I need to|rule Japan!
+ss_demo_a6_n1.dat	1C62	1CA8	All of this is|Perry's!
 ss_demo_a6_n1.dat	1CEA	1D30	No way!|You won't get|your way!
-ss_demo_a6_n1.dat	1D4C	1DAE	Japanese peoples|are very, very|stubborn, yes!
-ss_demo_a6_n1.dat	1DB2	1E32	You guys, I no|want see you again!|Stop chasing me!
+ss_demo_a6_n1.dat	1D4C	1DAE	You Japanese just|won't give up, will|you?
+ss_demo_a6_n1.dat	1DB2	1E32	I'm sick of you!|Quit following me!
 ss_demo_a6_n2.dat	015A	0170	Koff|Koff
 ss_demo_a6_n2.dat	04AC	04C6	Koff!|Koff
 ss_demo_a6_n2.dat	0516	055C	Welcome, Goemon|and friends.
 ss_demo_a6_n2.dat	0574	05C0	You know about us?
-ss_demo_a6_n2.dat	061E	06AA	This is Ooka|Echizen-no-kami,|Edo town magistrate!
+ss_demo_a6_n2.dat	061E	06AA	Meet Edo magistrate|Ooka Echizen-no-|kami!
 ss_demo_a6_n2.dat	06E2	0720	That's a story from|long ago.
 ss_demo_a6_n2.dat	0724	07A8	Since I fell ill,|I've been resting|in this compound.
 ss_demo_a6_n2.dat	07C0	083A	So that weird|Kin'emon guy is the|Edo magistrate?
-ss_demo_a6_n2.dat	0852	08A8	Huh?|Kin'emon?|Never heard of him.
+ss_demo_a6_n2.dat	0852	08A8	Kin'emon? Who's he?
 ss_demo_a6_n2.dat	08B2	093E	Edo's judge should|be Negishi Moriyasu|Hizen-no-kami...
 ss_demo_a6_n2.dat	0942	095C	Koff!|Koff
-ss_demo_a6_n2.dat	09E8	0A3A	Are you all right?|Echizen-no-kami?
+ss_demo_a6_n2.dat	09E8	0A3A	Are you all right,|Echizen-no-kami?
 ss_demo_a6_n2.dat	0A80	0AC2	Yes, I'm much|better now...
 ss_demo_a6_n2.dat	0ACA	0B40	What brings you|to this town?
-ss_demo_a6_n2.dat	0B58	0BD6	We're after the big|villain Tengu Donri!
+ss_demo_a6_n2.dat	0B58	0BD6	We're after that|crook Tengu Perry!
 ss_demo_a6_n2.dat	0BDA	0C56	But he broke the|Goyu bridge, so he|got away!
-ss_demo_a6_n2.dat	0C6E	0CF0	Hmm...|Across the bridge|was Akasaka Castle.
+ss_demo_a6_n2.dat	0C6E	0CF0	Hmm... Akasaka|Castle was across|the bridge.
 ss_demo_a6_n2.dat	0CF4	0D3A	With the bridge out,|we're stuck.
 ss_demo_a6_n2.dat	0D7C	0DA0	Figures.|No use?
 ss_demo_a6_n2.dat	0DBC	0E78	This town's old|mansion houses the|Seven Lucky Gods.
-ss_demo_a6_n2.dat	0E7C	0F3A	Legend says if a|polite person asks,|they get their wish.
-ss_demo_a6_n2.dat	0F52	0FF4	If granted, they'll|take us across|the bridge!
-ss_demo_a6_n2.dat	1032	1098	So how do we|act polite, then?|What do we do?
+ss_demo_a6_n2.dat	0E7C	0F3A	They grant wishes if|you ask nicely.
+ss_demo_a6_n2.dat	0F52	0FF4	We could ask them to|get us across!
+ss_demo_a6_n2.dat	1032	1098	How polite are we|talking?
 ss_demo_a6_n2.dat	109E	10C6	Just bow and greet?
-ss_demo_a6_n2.dat	10E0	1156	Polite, huh.|Guess we'll have to|try lots of things.
+ss_demo_a6_n2.dat	10E0	1156	Polite, huh? Let's|try a few things.
 ss_demo_a6_n2.dat	115C	1196	Thanks,|Echizen-no-kami!
-ss_demo_a6_n2.dat	11AE	1224	Right. Catch Donri|and save Japan!
+ss_demo_a6_n2.dat	11AE	1224	Right. Catch Perry|and save Japan!
 ss_demo_a6_n3.dat	0196	021C	That Oda guy next|door! He's the one|who's rude!
 ss_demo_a6_n3.dat	0220	028E	I knocked on the|door properly and|he complained!
 ss_demo_a6_n3.dat	02AE	033E	That Imagawa guy|next door has no|manners at all!
 ss_demo_a6_n3.dat	0344	03BA	Don't you know that|knocking twice is a|toilet knock?!
-ss_demo_a6_n3.dat	03C0	0444	Tell him too that|a proper knock is|four times!
-ss_demo_a6_n4.dat	0206	0282	Got the Seven Lucky|Orbs yet? Hurry up|and bring them here
+ss_demo_a6_n3.dat	03C0	0444	Tell him four knocks|is polite!
+ss_demo_a6_n4.dat	0206	0282	Got the Seven Lucky|Orbs? Bring them|here, quick!
 ss_demo_a6_n4.dat	0346	0364	I'm coming in!
 ss_demo_a6_n4.dat	0626	0662	What's this?|Who are you?
 ss_demo_a6_n4.dat	06A4	06EE	Something came out!|Who are you?
 ss_demo_a6_n4.dat	070A	07A4	Rude little fellow.|I'm Ebisu of the|Seven Lucky Gods.
 ss_demo_a6_n4.dat	07BC	0854	So you're a god who|grants people's|wishes, right?
-ss_demo_a6_n4.dat	086C	090C	Long ago, we would|grant every wish.|Those were the days.
+ss_demo_a6_n4.dat	086C	090C	Ah, the old days! We|granted every wish.
 ss_demo_a6_n4.dat	0910	0964	Now I'm just an|ordinary old man.
-ss_demo_a6_n4.dat	097C	09EE	We're chasing down|the great villain|Dorori right now.
-ss_demo_a6_n4.dat	09F4	0A52	But Dorori wrecked|the Goyu Bridge|on us,
+ss_demo_a6_n4.dat	097C	09EE	We're on the trail|of that scoundrel|Perry.
+ss_demo_a6_n4.dat	09F4	0A52	But Perry wrecked|Goyu Bridge.
 ss_demo_a6_n4.dat	0A58	0AE4	We came to ask Lord|Ebisu to fix the|bridge for us.
 ss_demo_a6_n4.dat	0AFC	0B5E	For a cutie like|you, I'd love to|help, but...
 ss_demo_a6_n4.dat	0B64	0BC4	My power has faded.|I can't do anything|now.
 ss_demo_a6_n4.dat	0BC8	0C56	With a Seven Lucky|Orb, I might get|my old power back.
-ss_demo_a6_n4.dat	0C6E	0CAC	What is it?|Seven Lucky Orb?
+ss_demo_a6_n4.dat	0C6E	0CAC	A Seven Lucky Orb?
 ss_demo_a6_n4.dat	0CC4	0D7E	The Seven Lucky Gods|poured their power|into these orbs.
-ss_demo_a6_n4.dat	0D84	0E2C	With all Seven Lucky|Gods' orbs gathered,|power returns to me.
+ss_demo_a6_n4.dat	0D84	0E2C	Gather all seven and|my power will|return.
 ss_demo_a6_n4.dat	0E32	0E74	I could grant|wishes again...
 ss_demo_a6_n4.dat	0EB6	0EDE	Man, what a pain.
-ss_demo_a6_n4.dat	0EF6	0F84	They hide quietly|somewhere on the|road out of town.
-ss_demo_a6_n4.dat	0F8A	1010	They're forgotten,|just like me. Please|go find them for me.
+ss_demo_a6_n4.dat	0EF6	0F84	The others live in|hiding outside town.
+ss_demo_a6_n4.dat	0F8A	1010	Like me, they've|been forgotten. Go|find them!
 ss_demo_a6_n4.dat	1016	1042	Here, take this.
 ss_demo_a6_n4.dat	10CA	1126	Ebisumaru got the|Aura spell!
 ss_demo_a6_n4.dat	1134	11D4	Hold L and press the|D-pad left or right|to switch weapons.
 ss_demo_a6_n4.dat	11DA	1256	Set it on your|shuriken, then hold|Y to charge power.
 ss_demo_a6_n4.dat	125C	12B4	Release it to cast|the Aura spell.
-ss_demo_a6_n4.dat	12F8	136C	If you use that,|you can leave from|this town's exit.
+ss_demo_a6_n4.dat	12F8	136C	That'll get you out|of town.
 ss_demo_a6_n4.dat	1372	1414	Find the six gods,|then bring back the|Seven Lucky Orbs.
 ss_demo_a6_n4.dat	142C	144A	Bingo, Goemon!
 ss_demo_a6_n4.dat	1462	14C0	Just find the other|six gods, right?
 ss_demo_a6_n4.dat	14C6	14E8	OK, let's go!
-ss_demo_a6_n4.dat	1500	157C	Got the Seven Lucky|Orbs yet? Hurry up|and bring them here
+ss_demo_a6_n4.dat	1500	157C	Got the Seven Lucky|Orbs? Bring them|here, quick!
 ss_demo_a6_n5.dat	0156	0198	Use the Reflect|Shuriken.
 ss_demo_a6_n5.dat	04A2	050C	Here, I'll use the|Aura spell I got|from the gods.
 ss_demo_a6_n5.dat	0516	057A	Set to shuriken,|hold Y to charge|up. Got it?
 ss_demo_a6_n6.dat	04F8	0514	Ohh, hoh hoh!
 ss_demo_a6_n6.dat	052C	0568	Oh, an old lady|came out!
 ss_demo_a6_n6.dat	0616	0674	How rude! Know that|I am Benzaiten!
-ss_demo_a6_n6.dat	06BA	0702	Benzaiten of|Seven Lucky Gods?
+ss_demo_a6_n6.dat	06BA	0702	Benzaiten of the|Seven Lucky Gods?
 ss_demo_a6_n6.dat	0708	0776	Sorry, but could you|hand over your Seven|Lucky Orb?
 ss_demo_a6_n6.dat	078E	07FA	No way! I have|nothing for a rude|brat like you!
 ss_demo_a6_n6.dat	0812	0896	Pretty lady! Won't|you give me your|Seven Lucky Orb?
@@ -2341,7 +2341,7 @@ ss_demo_a6_n7.dat	01DC	01EC	......
 ss_demo_a6_n7.dat	079C	07AC	Heyyyy!
 ss_demo_a6_n7.dat	07E4	0802	Can you hear?
 ss_demo_a6_n7.dat	0818	0828	......
-ss_demo_a6_n7.dat	083E	086C	Can't hear a thing!
+ss_demo_a6_n7.dat	083E	086C	He can't hear us!
 ss_demo_a6_n7.dat	0884	0906	Is there any way|you could stop your|meditation for us?
 ss_demo_a6_n7.dat	091E	0966	Hmm... Let's look|around the area.
 ss_demo_a6_n7.dat	09FC	0A4E	Here's my orb.|Take it with you.
@@ -2351,45 +2351,45 @@ ss_demo_a6_n7.dat	0C0E	0C8A	Let's head back to|Ebisu's place in|Fujikawa Town.
 ss_demo_a6_n7.dat	0D86	0DCE	So you disturbed|my meditation!
 ss_demo_a6_n7.dat	0E48	0EB6	Sorry about that.|There's something|I wanted to ask.
 ss_demo_a6_n7.dat	0EFC	0F3A	Know the Seven|Lucky Gods?
-ss_demo_a6_n7.dat	0F3E	0FCC	I'm looking for the|Seven Lucky Gods to|ask for their orbs.
+ss_demo_a6_n7.dat	0F3E	0FCC	I need to ask the|Seven Lucky Gods for|their orbs.
 ss_demo_a6_n7.dat	1034	109A	I'm Jurojin, one|of the Seven Lucky|Gods!
 ss_demo_a6_n7.dat	10EA	1136	He's huge, huh?|Just some old|guy!
 ss_demo_a6_n7.dat	114E	11D4	Please give us the|Seven Lucky Orb you|hold, Jurojin.
-ss_demo_a6_n7.dat	11DA	127C	It's needed to|restore the power of|weakened Lord Ebisu.
-ss_demo_a6_n7.dat	12BE	1336	That great villain|Dorori wrecked the|Goyu Bridge on us.
-ss_demo_a6_n7.dat	133C	13B0	We're asking Lord|Ebisu for help to|chase Dorori.
+ss_demo_a6_n7.dat	11DA	127C	It'll restore Lord|Ebisu's power.
+ss_demo_a6_n7.dat	12BE	1336	That rascal Perry|wrecked Goyu Bridge!
+ss_demo_a6_n7.dat	133C	13B0	We need Lord Ebisu's|help to catch Perry.
 ss_demo_a6_n7.dat	13C8	1410	If that's how it is,|I understand.
-ss_demo_a6_n7.dat	1416	14B2	First, restore the|waterfall. The Seven|Lucky Orbs can wait.
+ss_demo_a6_n7.dat	1416	14B2	Fix the waterfall|first. The orbs can|wait.
 ss_demo_a6_n8.dat	067E	06E6	Ugh! How many years|has it been since I|came out?
 ss_demo_a6_n8.dat	06EC	072C	Was it you who|summoned me?
 ss_demo_a6_n8.dat	0748	079C	Aren't you one of|the Seven Lucky|Gods?
-ss_demo_a6_n8.dat	07E6	0870	Indeed. I am|Bishamonten, one of|the Seven Lucky Gods
+ss_demo_a6_n8.dat	07E6	0870	I am Bishamonten of|the Seven Lucky|Gods.
 ss_demo_a6_n8.dat	088C	0914	Bishamonten, could|you let us have the|Seven Lucky Orb?
-ss_demo_a6_n8.dat	091A	09C2	We need the Seven|Lucky Orb to boost|Ebisushin's power.
-ss_demo_a6_n8.dat	09D6	0A54	We're chasing the|big villain Dorori!
-ss_demo_a6_n8.dat	0A5A	0B10	Bridge is out. To|catch Dorori we need|Ebisushin's help.
+ss_demo_a6_n8.dat	091A	09C2	We need your orb to|restore Ebisu's|power.
+ss_demo_a6_n8.dat	09D6	0A54	We're chasing the|big villain Perry!
+ss_demo_a6_n8.dat	0A5A	0B10	The bridge is out!|We need Ebisu to|catch Perry.
 ss_demo_a6_n8.dat	0B50	0BA4	I see how it is.|Can't be helped.
 ss_demo_a6_n8.dat	0BA8	0BD6	Take this with you.
 ss_demo_a6_n8.dat	0C3C	0C9E	Goemon and pals got|the Seven Lucky Orb.
 ss_demo_a6_n8.dat	0D30	0DAA	That saved us! We|owe you one,|Bishamonten!
 ss_demo_a6_n8.dat	0DC6	0E42	It was nothing. Be|careful on your way.
 ss_demo_a6_n8.dat	0EE0	0F1A	Great! That's all of|them!
-ss_demo_a6_n8.dat	0F20	0F9C	Time to head back to|Ebisushin in|Fujikawa Town.
+ss_demo_a6_n8.dat	0F20	0F9C	Time to head back to|Ebisu in Fujikawa|Town.
 ss_demo_a6_n9.dat	04DA	051E	Who's there? Who's|callin' me?
 ss_demo_a6_n9.dat	0536	0582	You're a Seven Lucky|God, ain't ya?
 ss_demo_a6_n9.dat	059A	060E	Yes, I am Hoteison,|one of the Seven|Lucky Gods.
 ss_demo_a6_n9.dat	0614	063A	What do you want?
-ss_demo_a6_n9.dat	0652	0694	What a strange|person you are.
-ss_demo_a6_n9.dat	069A	0714	We want you to hand|over the Seven Lucky|Orb you have.
-ss_demo_a6_n9.dat	072C	07AA	We're chasing the|villain Dorori, you|see.
-ss_demo_a6_n9.dat	07B0	081C	To do that, we need|Ebisushin's power,|you see.
-ss_demo_a6_n9.dat	0834	08DC	We figured the orb|would help power up|Ebisushin.
-ss_demo_a6_n9.dat	08F4	0958	If it's for|Ebisushin, please|take it along.
+ss_demo_a6_n9.dat	0652	0694	What an odd fellow.
+ss_demo_a6_n9.dat	069A	0714	Could we have your|Seven Lucky Orb?
+ss_demo_a6_n9.dat	072C	07AA	We're hot on the|trail of that|scoundrel Perry.
+ss_demo_a6_n9.dat	07B0	081C	We need Ebisu's help|to catch him.
+ss_demo_a6_n9.dat	0834	08DC	Your orb could|restore his power.
+ss_demo_a6_n9.dat	08F4	0958	For Ebisu? Then by|all means, take it.
 ss_demo_a6_n9.dat	09BA	0A18	Goemon and pals got|the Seven Lucky Orb.
 ss_demo_a6_n9.dat	0AAA	0AF4	That saved us! We|owe you one!
 ss_demo_a6_n9.dat	0B3A	0B5C	Do your best!
 ss_demo_a6_n9.dat	0C02	0C3C	Great! That's all of|them!
-ss_demo_a6_n9.dat	0C42	0CBE	Time to head back to|Ebisushin in|Fujikawa Town.
+ss_demo_a6_n9.dat	0C42	0CBE	Time to head back to|Ebisu in Fujikawa|Town.
 ss_demo_a6_n10.dat	02E6	032C	Good workout!|:D Yeah! Yeah!
 ss_demo_a6_n10.dat	034A	0368	Take this ryo!
 ss_demo_a6_n10.dat	036E	03B2	Not one hit? You're|the worst...
@@ -2410,14 +2410,14 @@ ss_demo_a6_n10.dat	0C40	0C7A	Who exactly are you?
 ss_demo_a6_n10.dat	0CC0	0CFC	You don't know|me? :D??
 ss_demo_a6_n10.dat	0D06	0D6C	I'm Fukurokuju!|Tsk, tsk! :D
 ss_demo_a6_n10.dat	0D88	0DFC	This person uses|kaomoji... It kinda|ticks me off.
-ss_demo_a6_n10.dat	0E14	0EA8	Fukurokuju, we came|to ask for the Seven|Lucky Orb you hold.
-ss_demo_a6_n10.dat	0EAC	0F40	We absolutely need|it to make Ebisushin|stronger.
-ss_demo_a6_n10.dat	0F58	0FB2	We're chasing the|big villain Dorori!
-ss_demo_a6_n10.dat	0FB6	102C	For that, we need to|make Ebisushin|stronger!
-ss_demo_a6_n10.dat	106E	10DA	Aw, is that all?|Ebisushin's power?|Boo! :P
+ss_demo_a6_n10.dat	0E14	0EA8	Fukurokuju, may we|have your Seven|Lucky Orb?
+ss_demo_a6_n10.dat	0EAC	0F40	It'll help restore|Ebisu's power.
+ss_demo_a6_n10.dat	0F58	0FB2	We're chasing the|big villain Perry!
+ss_demo_a6_n10.dat	0FB6	102C	We need Ebisu back|at full strength!
+ss_demo_a6_n10.dat	106E	10DA	That's all? Just to|help Ebisu? Boo! :P
 ss_demo_a6_n10.dat	1120	1172	Got a problem with|that?! Hmph! :/
 ss_demo_a6_n10.dat	11B8	1236	:D Whoa, you|can use kaomoji too!|Nice! :)
-ss_demo_a6_n10.dat	123E	12A2	Ebisushin? I don't|like him at all. :/
+ss_demo_a6_n10.dat	123E	12A2	Ebisu? I don't like|him at all. :/
 ss_demo_a6_n10.dat	12AC	12F4	He's so serious|and proper. :P
 ss_demo_a6_n10.dat	133A	13A0	Can't you make an|exception for us? :)
 ss_demo_a6_n10.dat	13BC	13F0	Hey, you're cool!|:D
@@ -2434,17 +2434,17 @@ ss_demo_a6_n10.dat	18E0	191E	Thanks! We owe|you one! :')
 ss_demo_a6_n10.dat	1964	19C2	Something's wrong,|Mr. Goemon...
 ss_demo_a6_n10.dat	19DE	1A36	Bye-bye! :D|Do your best!
 ss_demo_a6_n10.dat	1AFC	1B36	Great! That's all of|them!
-ss_demo_a6_n10.dat	1B3C	1BB8	Time to head back to|Ebisushin in|Fujikawa Town.
+ss_demo_a6_n10.dat	1B3C	1BB8	Time to head back to|Ebisu in Fujikawa|Town.
 ss_demo_a6_n11.dat	047A	04BC	Oh, thank goodness!|I'm saved!
 ss_demo_a6_n11.dat	04C2	0528	You were trapped|there for a really|long time.
 ss_demo_a6_n11.dat	052E	0540	Thanks!
 ss_demo_a6_n11.dat	0558	05AC	Ain't you one of the|Seven Lucky Gods?
 ss_demo_a6_n11.dat	05C4	0658	I'm one of the Seven|Lucky Gods. Yes, I'm|Daikokuten.
-ss_demo_a6_n11.dat	0670	06FE	Daikokuten, could|we have the Seven|Lucky Orb you hold?
+ss_demo_a6_n11.dat	0670	06FE	Daikokuten, may we|have your Seven|Lucky Orb?
 ss_demo_a6_n11.dat	0704	07AC	We need the Seven|Lucky Orb to boost|Ebisu's power.
-ss_demo_a6_n11.dat	07C0	083E	We're chasing a big|villain named Berri.
-ss_demo_a6_n11.dat	0844	08F2	The bridge is out.|To catch Berri, we|need Ebisu's power.
-ss_demo_a6_n11.dat	0908	097E	If that's the case,|I can't say no.|Take this with you.
+ss_demo_a6_n11.dat	07C0	083E	We're chasing a|crook named Perry.
+ss_demo_a6_n11.dat	0844	08F2	The bridge is out!|We need Ebisu to|catch Perry.
+ss_demo_a6_n11.dat	0908	097E	How could I refuse?|Here, take this.
 ss_demo_a6_n11.dat	09E0	0A3E	Goemon and friends|got the Seven Lucky|Orb.
 ss_demo_a6_n11.dat	0AD0	0B1A	You saved us!|I owe you one.
 ss_demo_a6_n11.dat	0B36	0BBC	Think nothing of it.|Please take care on|your journey.
@@ -2476,7 +2476,7 @@ ss_demo_a6_n15.dat	05A4	05EA	You'd better give|up now!
 ss_demo_a6_n15.dat	0630	0674	Good grief, you're|so stubborn!
 ss_demo_a6_n15.dat	0678	06C8	So that's how it is.|I'll take you on!
 ss_demo_a6_n15.dat	0990	09D4	Somehow, it blew up!
-ss_demo_a6_n15.dat	09EC	0A1C	So Berri's a robot?
+ss_demo_a6_n15.dat	09EC	0A1C	Perry's a robot?
 ss_demo_a6_n15.dat	0A82	0ABA	Knew it. Not|enough power!
 ss_demo_a6_n15.dat	0ABE	0B48	Even with this much|power, I can barely|move my puppet.
 ss_demo_a6_n15.dat	0B98	0BC0	That was a fake?!
@@ -2484,21 +2484,21 @@ ss_demo_a6_n15.dat	0C10	0C30	No fair, jerk!
 ss_demo_a6_n15.dat	0C4C	0CF8	We must get the|sacred treasure and|revive Daitengu.
 ss_demo_a6_n15.dat	0D10	0D52	What?! Who is this|Daitengu?
 ss_demo_a6_n15.dat	0D94	0E00	It's a huge weapon|to conquer Japan!
-ss_demo_a6_n15.dat	0E06	0E68	You too will bow|before Berri!
+ss_demo_a6_n15.dat	0E06	0E68	You too will bow|before Perry!
 ss_demo_a6_n15.dat	0EAE	0F22	We won't let you|do that! We'll stop|you for sure!
 ss_demo_a6_n15.dat	0F3E	0FCA	Oh? What are you|saying? One sacred|treasure remains.
 ss_demo_a6_n15.dat	0FD0	1038	It's a matter of|time until all|are gathered.
 ss_demo_a6_n15.dat	103C	10F0	If I get the|magatama in Kyoto,|all will be mine.
 ss_demo_a6_n15.dat	113C	1182	Shut up! Get down|here, you jerk!
 ss_demo_a6_n15.dat	11C8	124A	Oh! I'm so scared!|The Japanese are|so violent!
-ss_demo_a6_n15.dat	1250	12E6	I can't be idling|around in a place|like this.
+ss_demo_a6_n15.dat	1250	12E6	No time to stand|around here!
 ss_demo_a6_n15.dat	12EC	1348	I'll bury you with|the giant robot!
 ss_demo_a6_n15.dat	138E	13EE	Big mech, huh? We'll|use Goemon Impact!
 ss_demo_a6_n15.dat	1422	1434	Save?
 ss_demo_a6_n15.dat	14C0	14EA	Failed to save.
 ss_demo_a6_n15.dat	14F0	151A	Save complete.
 ss_demo_a6_n16.dat	012C	0138	Okay.
-ss_demo_a6_n16.dat	0244	02C8	This'll be fine,|Negisaku. These|folks say it's good.
+ss_demo_a6_n16.dat	0244	02C8	See, Negisaku? These|folks like it too.
 ss_demo_a6_n16.dat	06D6	0726	Oh, you folks!|Are you doing well?
 ss_demo_a6_n16.dat	073E	0780	It's Kamohei and|Negisaku!
 ss_demo_a6_n16.dat	0786	07EE	What happened to the|lost cargo? Did you|find it?
@@ -2509,7 +2509,7 @@ ss_demo_a6_n16.dat	0A32	0A98	Look at this.|We've made a|replacement, so...
 ss_demo_a6_n16.dat	0A9C	0AF2	We're taking this to|Lord Tengu.
 ss_demo_a6_n16.dat	0B38	0B76	What?! You're taking|that?
 ss_demo_a6_n16.dat	0B92	0BF2	No choice then.|We couldn't find|it anywhere.
-ss_demo_a6_n16.dat	0BF6	0C88	We hope Lord Tengu|will accept this|instead of his head.
+ss_demo_a6_n16.dat	0BF6	0C88	Hope Lord Tengu|takes this as a|spare head.
 ss_demo_a6_n16.dat	0CA0	0CAC	Okay.
 ss_demo_a6_n16.dat	0CC4	0CF6	Isn't that too much?
 ss_demo_a6_n16.dat	0D0E	0D78	We stayed up late|and worked hard|on it, you know.
@@ -2522,13 +2522,13 @@ ss_demo_a6_n16.dat	0FA0	0FE8	These folks say this|is good too.
 ss_demo_a6_n16.dat	0FEE	1050	Let's take this to|Lord Tengu.
 ss_demo_a6_n16.dat	1068	1074	Okay.
 ss_demo_a6_n16.dat	108C	10EE	We should probably|go apologize...
-ss_demo_a7_n0.dat	02CA	0336	No entry here.|From here is the|Ise Betsu Highway.
+ss_demo_a7_n0.dat	02CA	0336	No entry! This is|the Ise road.
 ss_demo_a7_n0.dat	0356	03EC	I hear rich Daifuku|kept his daughter's|face locked away.
-ss_demo_a7_n0.dat	040A	04B8	Kidnapping up ahead|in Otafuku Village!|What a scary world.
+ss_demo_a7_n0.dat	040A	04B8	A kidnapping in|Otafuku Village!|Scary times.
 ss_demo_a7_n0.dat	04D6	0528	Y'all travelin' the|Tokaido, aren't ya?
-ss_demo_a7_n0.dat	052C	058E	Ise Betsu Highway|here, different from|yours.
+ss_demo_a7_n0.dat	052C	058E	This road leads to|Ise instead.
 ss_demo_a7_n0.dat	05AE	05F8	Missing from the|Otafuku estate...
-ss_demo_a7_n0.dat	05FE	0668	Famous here as the|beautiful three|sisters.
+ss_demo_a7_n0.dat	05FE	0668	The famous trio of|beauties!
 ss_demo_a7_n0.dat	0686	06E6	Otafuku sisters are|rumored beauties,|but...
 ss_demo_a7_n0.dat	06EC	0756	Always masked, so|who knows if|they're beauties?
 ss_demo_a7_n0.dat	0776	0804	Otafuku? That's|Minakuchi's rich|merchant Daifuku.
@@ -2537,22 +2537,22 @@ ss_demo_a7_n0.dat	0876	08E2	Otafuku's daughter|is missing, I hear.
 ss_demo_a7_n0.dat	08E8	0974	The mansion's empty,|and the village's in|an uproar.
 ss_demo_a7_n1.dat	01CA	01EC	......Mask...
 ss_demo_a7_n1.dat	04E2	0504	......Mask...
-ss_demo_a7_n3.dat	0428	0496	Daifuku's eldest|daughter got|kidnapped, they say.
-ss_demo_a7_n3.dat	049A	054C	Word is the eldest|daughter has some|priceless treasure.
+ss_demo_a7_n3.dat	0428	0496	I hear they took|Daifuku's eldest|daughter!
+ss_demo_a7_n3.dat	049A	054C	I hear the eldest|has a priceless|treasure.
 ss_demo_a7_n3.dat	0552	05B2	This is the estate|of rich merchant|Daifuku.
 ss_demo_a7_n3.dat	05B6	0632	The master's gone,|so this mansion's|empty now.
 ss_demo_a7_n4.dat	0216	0238	......Mask...
-ss_demo_a7_n4.dat	025A	02C2	Huh? Could these be|missing sisters...?
+ss_demo_a7_n4.dat	025A	02C2	Huh? The missing|sisters...?
 ss_demo_a7_n4.dat	02D6	033A	Ain't this Daifuku's|daughter, I wonder?
 ss_demo_a7_n4.dat	034E	03BC	Could she be one of|the missing Otafuku|sisters...?
 ss_demo_a7_n4.dat	03D0	0446	Is this not one of|the missing Otafuku|sisters, I ask?
 ss_demo_a7_n4.dat	052A	054C	......Mask...
-ss_demo_a7_n4.dat	056E	05D6	Huh? Could these be|missing sisters...?
+ss_demo_a7_n4.dat	056E	05D6	Huh? The missing|sisters...?
 ss_demo_a7_n4.dat	05EA	064E	Ain't this Daifuku's|daughter, I wonder?
 ss_demo_a7_n4.dat	0662	06D0	Could she be one of|the missing Otafuku|sisters...?
 ss_demo_a7_n4.dat	06E4	075A	Is this not one of|the missing Otafuku|sisters, I ask?
 ss_demo_a7_n6.dat	01E4	0276	I'll rest here a bit|more, then go see|the great teacher.
-ss_demo_a7_n6.dat	052E	05A8	Goemon and everyone!|I finally made it to|Kyoto at last!
+ss_demo_a7_n6.dat	052E	05A8	Goemon! Everyone! I|made it to Kyoto!
 ss_demo_a7_n6.dat	05AE	0606	I made it this far|thanks to you guys.
 ss_demo_a7_n6.dat	061E	068C	Whatcha sayin'?|You came all this|way by yourself!
 ss_demo_a7_n6.dat	06A4	0714	When I was your age,|I never went on|such long trips.
@@ -2561,19 +2561,19 @@ ss_demo_a7_n6.dat	077C	07DC	When Yamanba got me,|I thought I'd die!
 ss_demo_a7_n6.dat	07F4	0848	That was a close|call, I tell you!
 ss_demo_a7_n6.dat	088A	08F8	Goemon and all, it's|not much, but please|take this!
 ss_demo_a7_n6.dat	09A4	0A10	Goemon and friends|got the red pouch.
-ss_demo_a7_n6.dat	0A82	0ADA	It's a pouch that|adds to your money.
+ss_demo_a7_n6.dat	0A82	0ADA	It holds more money.
 ss_demo_a7_n6.dat	0AE2	0B42	It lets you hold up|to 999 ryo.
 ss_demo_a7_n6.dat	0B5A	0B8E	Sorry, thanks a lot!
 ss_demo_a7_n6.dat	0BA6	0C38	I'll rest here a bit|more, then go see|the great teacher.
 ss_demo_a7_n7.dat	0382	0400	Magistrate of|Shitamachi! Lord|Kin'emon Toyama!
 ss_demo_a7_n7.dat	045E	0494	Why're ya here,|mister?
-ss_demo_a7_n7.dat	04AC	052E	Ain't that the Edo|magistrate? Why's he|doin' in Kyoto?
-ss_demo_a7_n7.dat	0546	05BA	Hmm. I, Kin'emon,|thought I should|chase the case too.
+ss_demo_a7_n7.dat	04AC	052E	Ain't that the Edo|magistrate? What's|he doing here?
+ss_demo_a7_n7.dat	0546	05BA	I thought I'd look|into the case|myself.
 ss_demo_a7_n7.dat	05BE	0618	So, what's your|situation, then?
-ss_demo_a7_n7.dat	0630	06DC	Perry is using the|three Sacred Regalia|to conquer Japan.
+ss_demo_a7_n7.dat	0630	06DC	Perry plans to take|Japan with the Three|Sacred Treasures.
 ss_demo_a7_n7.dat	06E2	074A	We've finally got|Perry cornered here|in Kyoto!
 ss_demo_a7_n7.dat	0762	07AA	So that's it!|Vile Tengu Perry!
-ss_demo_a7_n7.dat	07B0	0826	Once found, this|Kin'emon will deal|with him personally.
+ss_demo_a7_n7.dat	07B0	0826	Once he's found,|I'll deal with him|myself.
 ss_demo_a7_n7.dat	082C	08A6	Once you catch him,|bring him straight|here to me.
 ss_demo_a7_n7.dat	0912	0960	So he wants us to|catch the guy, huh?
 ss_demo_a7_n8.dat	0124	0132	Right.
@@ -2583,30 +2583,30 @@ ss_demo_a7_n8.dat	0648	0698	Did you deliver|the cargo safely?
 ss_demo_a7_n8.dat	06BE	0738	Oh, you folks.|We're top-notch|couriers, y'know,
 ss_demo_a7_n8.dat	073C	076A	This is no big deal.
 ss_demo_a7_n8.dat	0770	07EC	We couldn't find|the cargo we had|to deliver.
-ss_demo_a7_n8.dat	07F0	087A	We told Lord Tengu|it was delivered,|nothing left behind.
+ss_demo_a7_n8.dat	07F0	087A	We said we delivered|it, but left|nothing!
 ss_demo_a7_n8.dat	0896	08A4	Right.
 ss_demo_a7_n8.dat	08CA	08E6	That's good!
 ss_demo_a7_n8.dat	08EC	0910	Th-that won't do!
-ss_demo_a7_n8.dat	093A	09BE	Delivered safely,|Lord Tengu must be|so very happy.
+ss_demo_a7_n8.dat	093A	09BE	It got there safe|and sound! Lord|Tengu'll be glad.
 ss_demo_a7_n8.dat	09C4	0A38	What do I do...?|Getting scolded by|Ma scares me most.
 ss_demo_a7_n8.dat	0A54	0A62	Right.
 ss_demo_a7_n8.dat	0A7A	0ACA	Goemon, I've been|thinking a while...
-ss_demo_a7_n8.dat	0AD0	0B5E	The Lord Tengu that|Kamohei mentions...|could it be Bellri?
-ss_demo_a7_n8.dat	0BA0	0BFE	Oh, yeah! Lord|Tengu is a guy named|Bellri.
+ss_demo_a7_n8.dat	0AD0	0B5E	This Lord Tengu|Kamohei mentioned...|Could it be Perry?
+ss_demo_a7_n8.dat	0BA0	0BFE	Yep! Lord Tengu|goes by Perry.
 ss_demo_a7_n8.dat	0C04	0C34	He's a foreigner,|huh?
 ss_demo_a7_n8.dat	0C96	0CA6	What?!
 ss_demo_a7_n8.dat	0CEC	0D6E	Now that you mention|it, he did say he'd|finish the weapon.
-ss_demo_a7_n8.dat	0DB4	0E20	The cargo we|were carrying is|that weapon's head!
+ss_demo_a7_n8.dat	0DB4	0E20	We were carrying the|head of that weapon!
 ss_demo_a7_n8.dat	0E66	0EA4	It's in here.|Let's hurry!
 ss_demo_a7_n9.dat	047C	04F4	Ohh! You guys!|You came at just|the right time.
 ss_demo_a7_n9.dat	04FA	0538	Got something|to show you.
 ss_demo_a7_n9.dat	0550	05BA	You keep running|away! Enough!|Give it up now!
-ss_demo_a7_n9.dat	05D2	0654	The head of this|giant weapon has|just arrived, right?
+ss_demo_a7_n9.dat	05D2	0654	The giant weapon's|head just arrived!
 ss_demo_a7_n9.dat	0658	06A4	Please watch as it|is completed.
-ss_demo_a7_n9.dat	0730	075C	Oh, yeah!|Beauty-ho!
-ss_demo_a7_n9.dat	0762	07EE	Such a fine nose,|such a shine! It's|eccentric, isn't it?
+ss_demo_a7_n9.dat	0730	075C	Oh, yeah! Beautiful!
+ss_demo_a7_n9.dat	0762	07EE	What a nose! Such a|shine! Eccentric,|no?
 ss_demo_a7_n9.dat	0806	0852	Is this the giant|weapon you meant?
-ss_demo_a7_n9.dat	086A	08CA	Now I can confess:|yes, it really is.
+ss_demo_a7_n9.dat	086A	08CA	Now I can tell you.|Yes, it is!
 ss_demo_a7_n9.dat	08CE	095E	With this giant|weapon's power, one|country or two...
 ss_demo_a7_n9.dat	0962	09B0	can easily be|wiped out.
 ss_demo_a7_n9.dat	09C8	0A52	Without all three|sacred treasures,|it has no power!
@@ -2617,11 +2617,11 @@ ss_demo_a7_n9.dat	0B5C	0BC8	What?!|You got all of the|sacred treasures?!
 ss_demo_a7_n9.dat	0BE0	0C4C	From the Otafuku|sisters in the|next room.
 ss_demo_a7_n9.dat	0C52	0CA0	They're sleeping|peacefully now.
 ss_demo_a7_n9.dat	0CB8	0CFA	You can't get them|that easily!
-ss_demo_a7_n9.dat	0D12	0D4E	Well, Bellri,|excuse me.
+ss_demo_a7_n9.dat	0D12	0D4E	Now Perry must go!
 ss_demo_a7_n9.dat	0D6E	0DCA	Oh! Your nose is|short! Did it break?
 ss_demo_a7_n9.dat	0DCE	0E20	What a shame for|such a lovely face!
 ss_demo_a7_n9.dat	0E38	0E84	Is this the giant|weapon you meant?
-ss_demo_a7_n9.dat	0E9C	0EFC	Now I can confess:|yes, it really is.
+ss_demo_a7_n9.dat	0E9C	0EFC	Now I can tell you.|Yes, it is!
 ss_demo_a7_n9.dat	0F00	0F96	With this giant|weapon's power, one|country or two...
 ss_demo_a7_n9.dat	0F9A	0FE8	can easily be|wiped out.
 ss_demo_a7_n9.dat	1000	108A	Without all three|sacred treasures,|it has no power!
@@ -2632,13 +2632,13 @@ ss_demo_a7_n9.dat	1194	11FC	What?!|You got all of the|sacred treasures?!
 ss_demo_a7_n9.dat	1214	1280	From the Otafuku|sisters in the|next room.
 ss_demo_a7_n9.dat	1286	12D4	They're sleeping|peacefully now.
 ss_demo_a7_n9.dat	12EC	132E	You can't get them|that easily!
-ss_demo_a7_n9.dat	1346	1382	Well, Bellri,|excuse me.
+ss_demo_a7_n9.dat	1346	1382	Now Perry must go!
 ss_demo_a7_n9.dat	13A2	13E0	Huh?|Where did the head|go?
 ss_demo_a7_n9.dat	13E4	146E	It has a lovely,|magnificent nose...|where's the head?
 ss_demo_a7_n9.dat	1486	14D2	Is this the giant|weapon you meant?
-ss_demo_a7_n9.dat	14EA	154A	Now I can confess:|yes, it really is.
+ss_demo_a7_n9.dat	14EA	154A	Now I can tell you.|Yes, it is!
 ss_demo_a7_n9.dat	154E	15E4	With this giant|weapon's power, one|country or two...
-ss_demo_a7_n9.dat	15E8	164C	It should easily be|wiped out, but...
+ss_demo_a7_n9.dat	15E8	164C	should be a cinch to|wipe out, but...
 ss_demo_a7_n9.dat	1664	16EE	Without all three|sacred treasures,|it has no power!
 ss_demo_a7_n9.dat	1706	1736	Thanks for worrying.
 ss_demo_a7_n9.dat	173A	178A	We have all the|sacred treasures.
@@ -2648,47 +2648,47 @@ ss_demo_a7_n9.dat	1870	18D6	From the Otafuku|sisters in the|next room.
 ss_demo_a7_n9.dat	18DC	192A	They're sleeping|peacefully now.
 ss_demo_a7_n9.dat	1942	1984	You can't get them|that easily!
 ss_demo_a7_n9.dat	199C	1A32	Even without a head,|this giant weapon's|power is mighty.
-ss_demo_a7_n9.dat	1A38	1A88	No choice, so|we'll sortie|as is.
+ss_demo_a7_n9.dat	1A38	1A88	We'll go as we are!
 ss_demo_a7_n9.dat	1AA8	1B0C	Oh! No!|What's the matter?!|What's going on?!
-ss_demo_a7_n9.dat	1B12	1B70	Where's the head|that Bellri ordered?
+ss_demo_a7_n9.dat	1B12	1B70	Where's the head|Perry ordered?
 ss_demo_a7_n9.dat	1B88	1BD4	Is this the giant|weapon you meant?
-ss_demo_a7_n9.dat	1BEC	1C40	How rude!|Bellri, I didn't|order this!
+ss_demo_a7_n9.dat	1BEC	1C40	How rude! Perry|never ordered this!
 ss_demo_a7_n9.dat	1C44	1C94	This won't unleash|invincible power!
-ss_demo_a7_n9.dat	1CAC	1D2C	If we get all three|sacred treasures|like this,
-ss_demo_a7_n9.dat	1D30	1D82	That giant weapon's|just scrap metal.
-ss_demo_a7_n9.dat	1D9A	1DE4	No...|Bellri is so sad...
+ss_demo_a7_n9.dat	1CAC	1D2C	Once we get the|three treasures,
+ss_demo_a7_n9.dat	1D30	1D82	that thing's just|scrap metal!
+ss_demo_a7_n9.dat	1D9A	1DE4	No...|Poor, poor Perry...
 ss_demo_a7_n9.dat	1DEE	1E4A	But we've got all|the sacred|treasures.
 ss_demo_a7_n9.dat	1E62	1ECE	What?!|You got all of the|sacred treasures?!
 ss_demo_a7_n9.dat	1EE6	1F4C	From the Otafuku|sisters in the|next room.
 ss_demo_a7_n9.dat	1F52	1FA0	They're sleeping|peacefully now.
 ss_demo_a7_n9.dat	1FB8	1FFE	You can't get them|that easily!
-ss_demo_a7_n9.dat	2016	209C	No...|Bellri is so sad,|tears are trickling!
+ss_demo_a7_n9.dat	2016	209C	No... Poor Perry!|The tears just|won't stop!
 ss_demo_a7_n9.dat	20A2	20E8	Too sad to watch.|Going home!
 ss_demo_a7_n9.dat	2100	211A	Hold it!
 ss_demo_a7_n9.dat	21E2	2218	Damn! He got|away again!
 ss_demo_a7_n9.dat	2230	22D2	Let's go ask|the Otafuku sisters|in the next room.
-ss_demo_a7_n10.dat	010E	0130	Nice to meet you
+ss_demo_a7_n10.dat	010E	0130	How do you do?
 ss_demo_a7_n10.dat	05A6	05E2	Huh?!|Where is this|place?
 ss_demo_a7_n10.dat	05FE	0652	This is inside|Tengu Perry's|factory.
 ss_demo_a7_n10.dat	0658	06D6	Perry said he got|the three relics|from you, but...
 ss_demo_a7_n10.dat	06DC	06FA	Is that true?
 ss_demo_a7_n10.dat	073C	0792	Ah!!|Where's my mask?|Where's my mask?
-ss_demo_a7_n10.dat	0798	0806	Inside the mask is|our family's|treasured magatama.
+ss_demo_a7_n10.dat	0798	0806	Our family treasure,|the magatama, is in|my mask.
 ss_demo_a7_n10.dat	084C	089A	So he stole it!|Damn you, Perry!
 ss_demo_a7_n10.dat	08B6	094E	My clan has worn|masks since the day|we were born,
 ss_demo_a7_n10.dat	0954	09BC	and we must never|take them off,|but...
 ss_demo_a7_n10.dat	09FE	0A4A	What a weird|family custom.
 ss_demo_a7_n10.dat	0A66	0B0A	My mask has our|precious family|magatama inside.
-ss_demo_a7_n10.dat	0B22	0BA0	Funny, there was a|weird guy who just|said 'Mask...'
-ss_demo_a7_n10.dat	0BA6	0BE6	Hey, don't you know|this guy?
+ss_demo_a7_n10.dat	0B22	0BA0	We met some folks|muttering 'Mask...'
+ss_demo_a7_n10.dat	0BA6	0BE6	Do you know them?
 ss_demo_a7_n10.dat	0BFE	0C54	Oh! They must be my|poor little sisters.
 ss_demo_a7_n10.dat	0C6C	0CC2	How awful!!|Perry will pay|for this!
 ss_demo_a7_n10.dat	0CDE	0D3E	But I don't know|where Perry ran off|to.
 ss_demo_a7_n10.dat	0D56	0DA6	It must be Otsu's|mysterious castle.
-ss_demo_a7_n10.dat	0DAA	0E56	From Minakuchi's|house, the northeast|door leads to Otsu.
+ss_demo_a7_n10.dat	0DAA	0E56	Take the northeast|door in our|Minakuchi home.
 ss_demo_a7_n10.dat	0E98	0EE6	Otsu castle, huh?|Let's go, everyone!
 ss_demo_a7_n10.dat	0F02	0F28	Wait a moment.
-ss_demo_a7_n10.dat	0F2C	0FC2	To get to Otsu,|make the room's|fukuwarai like mine.
+ss_demo_a7_n10.dat	0F2C	0FC2	Match the puzzle|face to mine to|reach Otsu.
 ss_demo_a7_n10.dat	0FDA	100C	I knew that already!
 ss_demo_a7_n10.dat	1024	1088	O-oh, I see...|Then I'm counting|on you.
 ss_demo_a7_n11.dat	04A0	050C	Perry's really mad!|You're in the way|of our plan!
@@ -2696,85 +2696,85 @@ ss_demo_a7_n11.dat	0558	058A	Obviously,|ya dummy!
 ss_demo_a7_n11.dat	05D0	0616	I won't let you|have your way!
 ss_demo_a7_n11.dat	0632	06D0	Once this magatama|is set, the whole|plan will go fine.
 ss_demo_a7_n11.dat	0712	0772	The last relic:|Yasakani Magatama,|I tell ya!
-ss_demo_a7_n11.dat	07B8	0826	Not so fast!|We'll stop you|with our own hands!
+ss_demo_a7_n11.dat	07B8	0826	Not so fast! We'll|stop you ourselves!
 ss_demo_a7_n11.dat	0842	085C	Mmm...
 ss_demo_a7_n11.dat	0860	08C8	If that's how it is,|I'll take you on|myself!
-ss_demo_a7_n12.dat	05AA	0606	The relic magatama,|Yasakani Magatama,|huh?
+ss_demo_a7_n12.dat	05AA	0606	The Yasakani|Magatama, huh?
 ss_demo_a7_n12.dat	061E	065A	Perry's evil plot|ends here.
 ss_demo_a7_n12.dat	0672	06B4	Where has Perry|gone, I wonder?
-ss_demo_a7_n12.dat	06F6	0776	Downstairs he's|rolling his eyes.|He's out cold, huh?
+ss_demo_a7_n12.dat	06F6	0776	Downstairs, out|cold.
 ss_demo_a7_n12.dat	0792	07FA	Before he goes wild,|let's tie him up|quickly.
 ss_demo_a7_n12.dat	0812	0870	Yes. We'll hand|Perry over to|Kin'emon...
-ss_demo_a7_n12.dat	0874	08F0	Let's clear all the|false charges cast|on Goemon and co.
+ss_demo_a7_n12.dat	0874	08F0	and clear Goemon and|his friends!
 ss_demo_a7_n14.dat	0394	0428	Shitamachi's|Magistrate arrives!|Kin'emon Toyama!
 ss_demo_a7_n14.dat	04A4	04F8	Good work catching|the culprit, Goemon.
 ss_demo_a7_n14.dat	0510	0570	Now our names are|cleared too, huh?
-ss_demo_a7_n14.dat	0588	05FC	Man, that was rough.|Hurry up and judge|this man now.
+ss_demo_a7_n14.dat	0588	05FC	What a trip! Now put|this guy on trial!
 ss_demo_a7_n14.dat	066E	06C8	No!|I didn't do|anything wrong!
 ss_demo_a7_n14.dat	06CE	0762	Someone named Sakura|told me to open|this country up,
 ss_demo_a7_n14.dat	0768	07AA	I was only helping|him.
 ss_demo_a7_n14.dat	07D0	0874	You sore loser! You|plunged this country|into chaos...
 ss_demo_a7_n14.dat	0878	08D4	Our investigation|so far makes it|clear.
-ss_demo_a7_n14.dat	08EC	0956	Hey! You lot run|away whenever|foreigners show up!
+ss_demo_a7_n14.dat	08EC	0956	You all run the|moment you see a|foreigner!
 ss_demo_a7_n14.dat	095A	09EE	You're awful to|foreigners who came|to do business!
 ss_demo_a7_n14.dat	0A06	0A7C	Ngh! Are you trying|to make a fool|of Kin'emon?!
 ss_demo_a7_n14.dat	0ABE	0AFA	Give it up now,|Perry!
 ss_demo_a7_n14.dat	0B5C	0BFA	The only Japanese|who heard Perry's|story was Sakura.
-ss_demo_a7_n14.dat	0C00	0C6E	She promised to|open up Edo|for me...
+ss_demo_a7_n14.dat	0C00	0C6E	He promised to open|Edo to trade...
 ss_demo_a7_n14.dat	0CB4	0D00	Something's going on|here, Goemon.
 ss_demo_a7_n14.dat	0D46	0DAA	But Perry here was|the one using|Mr. Goemon.
 ss_demo_a7_n14.dat	0E0C	0E74	That's right!|We've been through|a lot, we have!
 ss_demo_a7_n14.dat	0F62	1012	Enough. With all|the witnesses here,|no more excuses.
 ss_demo_a7_n14.dat	1058	10BA	Noooo...|There's no God|or Buddha here...
 ss_demo_a7_n14.dat	10D6	1172	Perry's crimes will|be strictly judged.|He'll be executed!
-ss_demo_a7_n14.dat	118A	120C	Magistrate! This is|the last relic that|Perry was gathering.
+ss_demo_a7_n14.dat	118A	120C	Magistrate! The last|relic Perry was|after!
 ss_demo_a7_n14.dat	12E0	1334	Ooh! The relic,|Yasakani Magatama,|huh?
 ss_demo_a7_n14.dat	134C	13A8	We have no more|use for it, so...
 ss_demo_a7_n14.dat	13AC	142E	Please return it|to its owner, the|Otafuku Sisters.
 ss_demo_a7_n14.dat	1446	14C6	Understood. I'm|Kin'emon. I'll take|it to the sisters.
 ss_demo_a7_n14.dat	14DC	154E	What a long trip!|Now we can finally|get back to Edo.
-ss_demo_a7_n14.dat	156C	1606	The real culprit was|caught, and the case|was safely solved.
-ss_demo_a7_n14.dat	160C	167A	Now we're free to|return to Edo,|Goemon and friends!
+ss_demo_a7_n14.dat	156C	1606	We caught the real|culprit. Case|closed!
+ss_demo_a7_n14.dat	160C	167A	We can all go back|to Edo now, Goemon!
 ss_demo_a7_n14.dat	16BC	175A	Ain't no big deal.|If peace comes back,|that's fine by me.
 ss_demo_a7_n14.dat	17E2	1824	That's it!!|Case closed!!
 ss_demo_a7_n14.dat	18EC	1914	Hey! Sakura!!
 ss_demo_a7_n14.dat	1982	19D2	That's Sakura's|Cherry Blossom|Storm!
 ss_demo_a7_n14.dat	1A5E	1AB4	W-wait, it must be|some mistake...
-ss_demo_a7_n14.dat	1ACC	1B64	There's no mistake!|I could never forget|that blossom storm.
+ss_demo_a7_n14.dat	1ACC	1B64	No mistake! I'd know|that blossom storm|anywhere!
 ss_demo_a7_n14.dat	1B96	1BDC	Hey!!|Help me, Sakura!!
 ss_demo_a7_n14.dat	1CA0	1CD0	What's going on?!
-ss_demo_a7_n14.dat	1CE8	1D5E	This is the one!|The one who made me|collect the relics!
+ss_demo_a7_n14.dat	1CE8	1D5E	That's who made me|gather the relics!
 ss_demo_a7_n14.dat	1D9C	1DF0	What is the meaning|of this, Kin'emon?
 ss_demo_a7_n14.dat	1E08	1E1A	......
 ss_demo_a7_n14.dat	1EE4	1EF6	Heh heh.
 ss_demo_a7_n14.dat	1F12	1F2A	Huh?|What?
 ss_demo_a7_n14.dat	1F42	1FD0	Now that the last|relic, Yasakani|Magatama, is mine,
-ss_demo_a7_n14.dat	1FD6	2040	And I thought Perry|was no longer|useful to me!
+ss_demo_a7_n14.dat	1FD6	2040	I thought I was|finally rid of|Perry!
 ss_demo_a7_n14.dat	2082	20C0	So you're the|real culprit?!
 ss_demo_a7_n14.dat	20DC	2140	How cruel!|Perry worked hard|to collect them!
 ss_demo_a7_n14.dat	2182	21E0	Dammit!|You've been fooling|us all along!
 ss_demo_a7_n14.dat	2226	2238	Heh heh.
-ss_demo_a7_n14.dat	226C	22FA	Now that the last|relic is here, this|country is all mine!
-ss_demo_a7_n14.dat	22FE	23B8	Put this relic in a|weapon, and it'll|unleash great power!
+ss_demo_a7_n14.dat	226C	22FA	The last relic! Now|Japan is mine!
+ss_demo_a7_n14.dat	22FE	23B8	This relic gives a|weapon immense|power!
 ss_demo_a7_n14.dat	23D0	2454	By the way, where's|that giant mech from|the factory?
-ss_demo_a7_n14.dat	246C	24D2	Sakura took it|away with her.
+ss_demo_a7_n14.dat	246C	24D2	Sakura took it away.
 ss_demo_a7_n14.dat	2514	2572	Mwahahaha!!|I have no more use|for you lot!
-ss_demo_a7_n14.dat	2576	2616	I'll control this|giant weapon and|seize this country!
+ss_demo_a7_n14.dat	2576	2616	With this giant|weapon, I'll take|over Japan!
 ss_demo_a7_n14.dat	269E	26D6	Dammit!|He got away!
 ss_demo_a7_n14.dat	2746	27B0	Perry, where is|Kin'emon headed?
-ss_demo_a7_n14.dat	27CC	285C	Sakura said she'd|take Edo Castle|for herself.
+ss_demo_a7_n14.dat	27CC	285C	Sakura said he'd|seize Edo Castle.
 ss_demo_a7_n14.dat	2874	28F6	I won't let Kin'emon|have his way! Let's|hurry back to Edo!
 ss_demo_a8_n1.dat	0362	0376	Goemon!
 ss_demo_a8_n1.dat	037C	03F8	My castle's been|taken over by some|stranger!
 ss_demo_a8_n1.dat	0494	0506	That jerk Kin'emon!|He's already got to|Edo Castle!
 ss_demo_a8_n1.dat	0572	05DC	My lord, you could|have resisted a bit!
-ss_demo_a8_n1.dat	05F8	0688	Yukihime is safe for|now, sheltered at|Tokutaro's house,
+ss_demo_a8_n1.dat	05F8	0688	Yukihime's safe at|Tokutaro's house.
 ss_demo_a8_n1.dat	068E	06F4	The castle's already|been taken by the|enemy.
 ss_demo_a8_n1.dat	06FE	0758	Please take back my|castle, Goemon!
 ss_demo_a8_n1.dat	0770	0780	Got it!
 ss_demo_a8_n1.dat	07D0	081A	Everyone, let's go|to Edo Castle!
 ss_demo_a8_n1.dat	0926	0966	Goemon and pals,|I trust you!
-ss_demo_a8_n4.dat	03A4	03E2	Nununu! Not bad,|Goemon!
+ss_demo_a8_n4.dat	03A4	03E2	Grrr! Not bad,|Goemon!
 ss_demo_a8_n4.dat	03EC	0454	But I still have a|giant weapon left!
 ss_demo_a8_n4.dat	045E	04C0	Behold the power of|the legendary relic!
 ss_demo_a8_n4.dat	0768	07A4	It's the big finale,|Goemon!
@@ -2788,19 +2788,19 @@ ss_demo_a8_n4.dat	0EC0	0F32	Say sorry and I'll|forgive ya, so just|give up now!
 ss_demo_a8_n4.dat	0F58	0FBE	Give up? Why should|I, of all people,|give up?
 ss_demo_a8_n4.dat	101C	109E	You must atone for|plunging all of Edo|into chaos!
 ss_demo_a8_n4.dat	10F2	114E	Don't get cocky|just 'cause I|listened!
-ss_demo_a8_n4.dat	1158	11BA	I'm about to make|this country mine,
-ss_demo_a8_n4.dat	11C0	11F2	Like I'd give up!
+ss_demo_a8_n4.dat	1158	11BA	I'm about to rule|Japan!
+ss_demo_a8_n4.dat	11C0	11F2	Why quit now?!
 ss_demo_a8_n4.dat	1264	12B4	This country belongs|to all of us!
-ss_demo_a8_n4.dat	12BE	12FA	No way you'll get|your way!
+ss_demo_a8_n4.dat	12BE	12FA	We won't let you!
 ss_demo_a8_n4.dat	1320	132E	Ha ha!
-ss_demo_a8_n4.dat	1338	13D0	Now that I have the|three sacred relics,|I'm invincible!
+ss_demo_a8_n4.dat	1338	13D0	With all three|sacred treasures,|I'm invincible!
 ss_demo_a8_n4.dat	13DA	1458	I'll squash you all|without even using|the relic's power!
 ss_demo_ending.dat	03BE	0422	Court is now in|session! Lift your|heads!
 ss_demo_ending.dat	048E	04E2	Mmm... To think|it'd come to this.
 ss_demo_ending.dat	054E	05B6	Oh, Sakura! Why am|I in this mess?
 ss_demo_ending.dat	0622	0698	Something hidden|here... the three|sacred...
 ss_demo_ending.dat	06CE	071A	Um... what was it|again, Goemon?
-ss_demo_ending.dat	079E	0808	Three sacred relics|are legendary|treasure, huh?
+ss_demo_ending.dat	079E	0808	The Three Sacred|Treasures? From|the legends?
 ss_demo_ending.dat	0866	0886	Yes, that's it!
 ss_demo_ending.dat	08C4	0944	Kin'emon, you had|Perry gather those|treasures, right?
 ss_demo_ending.dat	0986	09B2	Indeed. Exactly.
@@ -2808,17 +2808,17 @@ ss_demo_ending.dat	0A14	0A3A	Acting smug, huh?
 ss_demo_ending.dat	0A56	0AC8	You lowborn folk|wouldn't understand.
 ss_demo_ending.dat	0B26	0B38	What?!
 ss_demo_ending.dat	0CAE	0D10	I come from a poor|samurai family.
-ss_demo_ending.dat	0D1A	0D8E	I worked hard to|reach a magistrate's|post, but...
-ss_demo_ending.dat	0D94	0E54	A low-town official|was all a poor-born|boy could hope for.
-ss_demo_ending.dat	0E5E	0EF4	This samurai society|where birth and|lineage rule all...
-ss_demo_ending.dat	0EFA	0F2A	I wanted to smash|it!
-ss_demo_ending.dat	0F88	1022	You caused this huge|incident just for|your own benefit.
+ss_demo_ending.dat	0D1A	0D8E	I clawed my way up|to magistrate, but
+ss_demo_ending.dat	0D94	0E54	for a man of my|birth, a town post|was the limit.
+ss_demo_ending.dat	0E5E	0EF4	A samurai's blood|decides his fate in|this world...
+ss_demo_ending.dat	0EFA	0F2A	I meant to ruin it!
+ss_demo_ending.dat	0F88	1022	You caused all this|trouble just to get|your own way?
 ss_demo_ending.dat	1094	10D6	Hmph! None of your|business!
-ss_demo_ending.dat	10E0	1172	I was gonna become|shogun and rule this|whole country!
+ss_demo_ending.dat	10E0	1172	I was to be shogun!|The whole country|would be mine!
 ss_demo_ending.dat	11DA	1210	What a terrible|villain!
 ss_demo_ending.dat	121A	126A	No need to show him|any mercy!
-ss_demo_ending.dat	12CC	134E	Officials, put this|man in jail, please.
-ss_demo_ending.dat	1358	13B6	Later, the bigwigs|will judge him.
+ss_demo_ending.dat	12CC	134E	Officers, would you|kindly lock him up?
+ss_demo_ending.dat	1358	13B6	Let the bigwigs|judge him later.
 ss_demo_ending.dat	154A	159A	P-please, anything|but that!
 ss_demo_ending.dat	1602	1632	What's the matter?
 ss_demo_ending.dat	164E	16FA	I, Kin'emon, feel|remorse deeper than|the sea. Spare me?
@@ -2826,7 +2826,7 @@ ss_demo_ending.dat	1758	17C4	Even so, you still|gotta pay for your|crimes.
 ss_demo_ending.dat	17E0	1806	No good at all?
 ss_demo_ending.dat	181E	184E	Nothing we can do.
 ss_demo_ending.dat	1866	187C	.........
-ss_demo_ending.dat	18C8	1952	Can't be helped!|Once my sentence is|done, I'll be back!
+ss_demo_ending.dat	18C8	1952	Fine! I'll serve my|time, then I'll be|back!
 ss_demo_ending.dat	195C	19A6	Next time, this|country is mine!
 ss_demo_ending.dat	1AB2	1B1C	What's with that|jerk?! Changing his|tune so fast!
 ss_demo_ending.dat	1B7E	1BBC	Really, what a|strange man!
@@ -2836,35 +2836,35 @@ ss_demo_ending.dat	1D72	1DE4	Perry... you used|our name, then...
 ss_demo_ending.dat	1DFC	1E86	I came from across|the sea. I am a|diplomat.
 ss_demo_ending.dat	1E90	1F44	I came to deepen|ties with this land|and trade goods.
 ss_demo_ending.dat	1F5C	1FD2	Why was that|diplomat taking|Kin'emon's orders?
-ss_demo_ending.dat	1FEA	2086	This country stays|shut off and totally|ignores foreigners.
-ss_demo_ending.dat	2090	2126	I went to Uraga.|I heard a black ship|came. Everyone fled!
-ss_demo_ending.dat	2130	21CC	When I was lost,|Sakura helped me|with my work, and
-ss_demo_ending.dat	21D0	222A	promised to work|with me.
+ss_demo_ending.dat	1FEA	2086	Japan's closed! No|one talks to|foreigners!
+ss_demo_ending.dat	2090	2126	At Uraga they saw|my black ship and|ran for the hills!
+ss_demo_ending.dat	2130	21CC	Perry was at his|wits' end! Sakura|promised to help
+ss_demo_ending.dat	21D0	222A	if I did some work|for him.
 ss_demo_ending.dat	2288	22F4	So Kin'emon tricked|you after all?
 ss_demo_ending.dat	2310	2364	That's right! I'm a|victim too!
 ss_demo_ending.dat	23C2	23D0	As if!
 ss_demo_ending.dat	23D6	246C	You used the Goemon|Gang to frame us|as criminals...
 ss_demo_ending.dat	2470	2498	Explain yourself!
 ss_demo_ending.dat	24DA	252C	Oh! The truth is,|I can't explain!
-ss_demo_ending.dat	2548	2586	You'll face judgment|too.
-ss_demo_ending.dat	2590	25E6	When we're back in|Edo, free and clear,
-ss_demo_ending.dat	25EA	2662	I'll ask the lord to|open the country|for you!
+ss_demo_ending.dat	2548	2586	Face the music.
+ss_demo_ending.dat	2590	25E6	When you're free|and back in Edo,
+ss_demo_ending.dat	25EA	2662	I'll ask the lord|to open our ports|for you!
 ss_demo_ending.dat	26A4	26D4	Oh! Thanks a lot!
-ss_demo_ending.dat	26DE	2734	I promise to open|the country!
+ss_demo_ending.dat	26DE	2734	You promise to open|the ports, yes?
 ss_demo_ending.dat	2B3E	2B8E	Guess we gotta be|judged too, huh?
 ss_demo_ending.dat	2BA6	2C02	We broke into|Horohoro Temple,|y'see!
 ss_demo_ending.dat	2C44	2C54	......
 ss_demo_ending.dat	2C70	2CD2	True enough, you|did commit theft.
-ss_demo_ending.dat	2CDC	2DB4	Kin'emon and Perry|tricked you too, so|maybe I'll forgive.
+ss_demo_ending.dat	2CDC	2DB4	Kin'emon and Perry|fooled you too, so|I'll let it slide.
 ss_demo_ending.dat	2DCC	2E20	Really?! You'll|forgive us?
-ss_demo_ending.dat	2E38	2EB0	We'll forgive you.|But think of that|poor Kanaya village.
-ss_demo_ending.dat	2EB6	2EF6	Work an honest job!
+ss_demo_ending.dat	2E38	2EB0	You're forgiven. But|remember poor Kanaya|Village.
+ss_demo_ending.dat	2EB6	2EF6	Earn an honest|living!
 ss_demo_ending.dat	2F34	2F9C	Ebisumaru, you say|such nice things!
 ss_demo_ending.dat	3046	3072	We're in your debt!
 ss_demo_ending.dat	307C	3104	We'll work hard and|do our best to help|the village!
 ss_demo_ending.dat	31A2	3206	That wraps up this|whole case, then.
 ss_demo_ending.dat	3222	3260	Man, that was a|long trip.
-ss_demo_ending.dat	32B0	32D8	Enough already!
+ss_demo_ending.dat	32B0	32D8	Never again!
 ss_demo_ending.dat	333A	33B2	Well, peace is back,|so I'll let it go.
 ss_demo_ending.dat	33CE	3428	Yeah. Another case|wrapped up, then...
 ss_demo_ending.dat	3526	356A	Goemon! Let me say|that line!
@@ -2879,10 +2879,10 @@ ss_demo_goe12.dat	044A	0452	2nd
 ss_demo_goe12.dat	047A	0482	2nd
 ss_demo_goe12.dat	0602	0614	I'm in!
 ss_demo_goe12.dat	094C	0976	Hi, I'm|Marble Red!
-ss_demo_goe12.dat	098E	09E8	Oh!|Long time no see.|You been doin' okay?
-ss_demo_goe12.dat	0A00	0A90	Lord Magginesu is|broke and can't go|home. He's in Japan.
+ss_demo_goe12.dat	098E	09E8	Long time no see!|How ya been?
+ss_demo_goe12.dat	0A00	0A90	Lord Magginesu's too|broke to leave|Japan.
 ss_demo_goe12.dat	0A96	0AD2	I'm used to it|by now.
-ss_demo_goe12.dat	0AD8	0B74	I'm saving up cash|to build a giant|robot number two!
+ss_demo_goe12.dat	0AD8	0B74	I'm saving up for my|second giant robot!
 ss_demo_goe12.dat	0B8C	0BB2	Buildin' a robot!
 ss_demo_goe12.dat	0BCA	0C24	Once it's done|I'll take on|Goemon Impact!
 ss_demo_goe12.dat	0C3C	0C84	Bring it anytime!|I'm ready!
@@ -2892,45 +2892,45 @@ ss_demo_goe12.dat	11FE	124E	Magginesu loves|rabbits, you know!
 ss_demo_goe12.dat	1254	12C4	He gets a kick out|of making us wear|rabbit costumes!
 ss_demo_goe12.dat	12DC	1342	A rabbit fan who|never wears a|rabbit suit!
 ss_demo_goe12.dat	135A	13AA	You just made that|up, didn't you?
-ss_demo_goe12.dat	13C2	1446	If I dig any deeper,|the one who made it|up might get upset.
+ss_demo_goe12.dat	13C2	1446	I'd better stop or|I'll upset whoever|wrote it.
 ss_demo_goe12.dat	145E	14B6	Y-yeah. Let's drop|this weird topic.
 ss_demo_goe12.dat	14BC	14DE	See you around.
 ss_demo_goe12.dat	14F6	154C	That's all my lines?|I'm so lonely!
-ss_demo_goe12.dat	1A14	1A40	Hello,|Marble Green!
-ss_demo_goe12.dat	1A58	1A7C	Anyone like this?
+ss_demo_goe12.dat	1A14	1A40	I'm Marble Green!
+ss_demo_goe12.dat	1A58	1A7C	Who's this guy?
 ss_demo_goe12.dat	1A94	1AE0	Please don't say|such sad things!
 ss_demo_goe12.dat	1AE6	1B50	In Goemon 2, I|had no lines, so|nobody knows me.
 ss_demo_goe12.dat	1B68	1BC4	True, I don't recall|you at all.
 ss_demo_goe12.dat	1BDC	1C3E	I, Marble Green,|built the Masked|Ninja Boss!
-ss_demo_goe12.dat	1C56	1C96	Wasn't that added|on later?
+ss_demo_goe12.dat	1C56	1C96	Did you just make|that up?
 ss_demo_goe12.dat	1CAE	1CFC	Please don't rub|it in like that.
 ss_demo_goe12.dat	1D14	1D68	We're busy too,|so see you later.
 ss_demo_goe12.dat	1D80	1DD6	Over already?|I finally had lines!
 ss_demo_goe12.dat	1DDC	1E1C	I wanted to talk|some more.
-ss_demo_goe12.dat	22E4	2310	Hello,|Marble Black!
+ss_demo_goe12.dat	22E4	2310	I'm Marble Black!
 ss_demo_goe12.dat	2328	2384	Oh! Wait...|You're not just|one guy, right?
 ss_demo_goe12.dat	239C	23F6	Five of us!|I'm Marble Black,|the leader!
-ss_demo_goe12.dat	240E	245A	Really? So there|are real ranks!
+ss_demo_goe12.dat	240E	245A	Really? You have|ranks?
 ss_demo_goe12.dat	2472	24C2	Nobody knows about|that, right?
 ss_demo_goe12.dat	24C8	2534	The rest won't even|acknowledge me as|their leader.
 ss_demo_goe12.dat	253A	254A	Boo-hoo
 ss_demo_goe12.dat	2562	258C	Cheer up, will ya?
 ss_demo_goe12.dat	25A4	2610	Cheer up, okay?|Something good's|coming, I bet.
-ss_demo_goe12.dat	2628	2680	Thanks! I'll perk up|and keep on living!
+ss_demo_goe12.dat	2628	2680	Thanks! I'll keep my|chin up!
 ss_demo_goe12.dat	2698	26F4	You sure bounce back|fast!
 ss_demo_goe12.dat	2C6C	2C7C	Goemon!
 ss_demo_goe12.dat	2C94	2CD8	Oh! Kurobee!|Long time no see!
 ss_demo_goe12.dat	2CF0	2D60	I've had no screen|time lately, so I|was lonely, nya.
 ss_demo_goe12.dat	2D78	2DB0	Still playing ghost?
-ss_demo_goe12.dat	2DC8	2E5E	I'm training to|transform, nya! This|spot suits me, nya.
+ss_demo_goe12.dat	2DC8	2E5E	I practice changing|shape here, nya!|Perfect spot!
 ss_demo_goe12.dat	2E64	2EE8	But I'm still new,|nya. Boss Koban|always scolds me!
 ss_demo_goe12.dat	2F00	2F6A	I see. Keep at it|and become a fine|ninja cat!
 ss_demo_goe12.dat	2F82	2FDE	Thanks, nya. I'll|train really hard,|nya!
-ss_demo_goe12.dat	34F8	3524	Hi,|Marble Yellow!
+ss_demo_goe12.dat	34F8	3524	I'm Marble Yellow!
 ss_demo_goe12.dat	353C	356E	How many are there?
 ss_demo_goe12.dat	3586	3606	Five of us in all!|That's why we go by|the Marble Five!
 ss_demo_goe12.dat	361E	365C	You've all got the|same face!
-ss_demo_goe12.dat	3674	3702	Subtly different!|Check our eyes and|moles up close!
+ss_demo_goe12.dat	3674	3702	Look closer! Our|eyes and moles|differ!
 ss_demo_goe12.dat	371A	3746	Can't tell at all.
 ss_demo_goe12.dat	375E	37AE	Which castle did|you guard, Yellow?
 ss_demo_goe12.dat	37C6	3840	Washoku Castle!|I made a castle|that looks tasty!
@@ -2942,14 +2942,772 @@ ss_demo_goe12.dat	3A10	3A5E	Sure, come at me|anytime! I'll wait!
 ss_demo_goe12.dat	3F24	3F8A	Oh, you all!|Welcome, welcome!|Are you all well?
 ss_demo_goe12.dat	3FA2	3FCC	You're Magginesu!
 ss_demo_goe12.dat	3FD2	402E	What scheme are you|plotting this time?!
-ss_demo_goe12.dat	4046	40DE	A misunderstanding!|I, Magginesu, purely|love Japanese ways!
+ss_demo_goe12.dat	4046	40DE	You misunderstand! I|simply adore|Japanese culture!
 ss_demo_goe12.dat	40E4	4164	I loved Japan so|much that I moved|to this town, yes!
 ss_demo_goe12.dat	417A	41B0	You settled down|here?!
-ss_demo_goe12.dat	41C8	4248	Ten years here now.|Feels both short and|long, doesn't it?
+ss_demo_goe12.dat	41C8	4248	Ten years already!|Where did they go?
 ss_demo_goe12.dat	424E	42F0	The days I practiced|bowing on the floor|are fond memories!
 ss_demo_goe12.dat	4308	434E	So, what do you do|now?
 ss_demo_goe12.dat	4366	43BE	Me? I'm a lacquer|craftsman, yes!
 ss_demo_goe12.dat	43C2	4436	Lacquer bowls are so|beautiful, I just|adore them, yes!
 ss_demo_goe12.dat	444E	448E	Wow, you're a|real craftsman!
-ss_demo_goe12.dat	44A6	4502	I'll give you one|when done, so wait!
-ss_demo_goe12.dat	451A	455C	Sure! I can hardly|wait!
+ss_demo_goe12.dat	44A6	4502	I'll make you one.|Just you wait!
+ss_demo_goe12.dat	451A	455C	I won't hold|my breath!
+ss_npc_town4_in.dat	0130	0142	Man
+ss_npc_town4_in.dat	015C	016E	Child
+ss_npc_town4_in.dat	025C	02CE	I came all this way|for the Hyottoko|dance.
+ss_npc_town4_in.dat	02D4	0300	When will it start?
+ss_npc_town4_in.dat	0318	0386	Got carried away and|drank too much!
+ss_npc_town4_in.dat	038C	03C2	Tea rice should|help.
+ss_npc_town4_in.dat	03DC	03F8	Hic... Hic!
+ss_npc_town4_in.dat	03FE	045C	Goemon's no crook, I|tell ya!
+ss_npc_town4_in.dat	0462	046C	Hic!
+ss_npc_town4_in.dat	0472	04F4	He's a good man!|Works his tail off|for us!
+ss_npc_town4_in.dat	04FA	0504	Hic!
+ss_npc_town4_in.dat	052A	05C6	The Hyottoko boys|are hidden along a|nearby road.
+ss_npc_town4_in.dat	05CC	0622	Please hurry and|save them!
+ss_npc_town4_in.dat	062C	0688	So you saved the|brothers!
+ss_npc_town4_in.dat	068E	06E8	Our town will be|lively again!
+ss_npc_town4_n1.dat	01F4	01F8	.
+ss_npc_town4_n1.dat	035C	0390	Good luck in Kyoto!
+ss_npc_town4_n1.dat	0398	03D6	Let's get to the|quiz!
+ss_npc_town4_n1.dat	03EC	0426	But he's real busy!
+ss_npc_town4_n1.dat	0490	04C0	Here for the quiz?
+ss_npc_town4_n1.dat	04F8	0518	Blast! Blast!
+ss_npc_town4_n1.dat	051E	0544	Where's the can?!
+ss_npc_town4_n1.dat	05B4	05D0	Correct!
+ss_npc_town4_n1.dat	05D6	061A	Keep it up next|time!
+ss_npc_town4_n1.dat	06A8	070C	Welcome to Ejiri,|the festival town!
+ss_npc_town4_n1.dat	0724	0754	Listen, with|drums...
+ss_npc_town4_n1.dat	075A	0794	Keep a steady beat!
+ss_npc_town4_n1.dat	07AC	0822	Hard to enjoy a|festival with a baby|in tow!
+ss_npc_town4_n1.dat	0830	08B8	Quiz players must|clear the last|checkpoint first!
+ss_npc_town4_n1.dat	08CC	08EC	Blast! Blast!
+ss_npc_town4_n1.dat	08F2	0948	I'm busy getting|ready here!
+ss_npc_town4_n1.dat	09FC	0A88	Basho Matsuo is the|star of Genroku|culture!
+ss_npc_town4_n1.dat	0ABC	0B20	Did you boys listen|to the boss?
+ss_npc_town4_n1.dat	0B48	0B86	Sorry! Wrong!
+ss_npc_town4_n1.dat	0B8C	0BF4	Better luck at the|next checkpoint!
+ss_npc_town4_n1.dat	0C08	0CAE	Festivals cheer|everyone up, young|and old!
+ss_npc_town4_n1.dat	0CC8	0D3A	A friend in Portugal|sent me this local|fan.
+ss_npc_town4_n1.dat	0D40	0DA6	You can't get them|now. Jealous?
+ss_npc_town4_n1.dat	0DC0	0E0C	I love candy apples!
+ss_npc_town4_n1.dat	0E12	0E98	I once chipped a|tooth on a little|apple!
+ss_npc_town4_n1.dat	0E9E	0EBE	True story!
+ss_npc_town4_n1.dat	0EF4	0F58	Games have a set|order, you know.
+ss_npc_town4_n1.dat	0F96	0FE0	Come back when|you're ready.
+ss_npc_town4_n1.dat	1052	1064	Oh...
+ss_npc_town4_n1.dat	1078	1104	In 1639, Edo banned|Portuguese ships,|not Dutch ships.
+ss_npc_town4_n1.dat	1152	1194	You won 50 ryo!
+ss_npc_town4_n2.dat	011C	014C	I want fireworks...
+ss_npc_town4_n2.dat	0164	019A	Show me your stuff!
+ss_npc_town4_n2.dat	0210	0254	Make it a big one!
+ss_npc_town4_n2.dat	026C	02BE	Tap 3 of one color|for a prize!
+ss_npc_town4_n2.dat	0350	03C6	Tap the fireworks as|they rise to see|them bloom!
+ss_npc_town4_n3.dat	0288	0298	Hiya!!
+ss_npc_town4_n3.dat	03D4	0416	You got 10 ryo!
+ss_npc_town4_n3.dat	042E	0432	.
+ss_npc_town4_n3.dat	0440	04B8	Liar! You said that|to the last girl!
+ss_npc_town4_n3.dat	04C0	053A	Hmph! At least|pretend I'm pretty!
+ss_npc_town4_n3.dat	0550	05BE	Shaved ice or no|shaved ice? Hmm...
+ss_npc_town4_n3.dat	05D8	0606	Octopus! Octopus!
+ss_npc_town4_n3.dat	060C	064C	Want octopus balls,|kid?
+ss_npc_town4_n3.dat	0658	06E6	Don't I look best in|a yukata here?
+ss_npc_town4_n3.dat	070E	075A	You paid 10 ryo in|damages!
+ss_npc_town4_n3.dat	0772	0776	.
+ss_npc_town4_n3.dat	0830	08BC	Remember that one|kid in every class|who'd slip...
+ss_npc_town4_n3.dat	08C2	092C	and fall in the|goldfish tub?
+ss_npc_town4_n3.dat	099C	09C0	How honest!
+ss_npc_town4_n3.dat	09E8	0A22	I knew I was best!
+ss_npc_town4_n3.dat	0AA0	0AA8	Ha!
+ss_npc_town4_n3.dat	0B20	0B44	How honest!
+ss_npc_town4_n3.dat	0B6C	0BA6	I knew I was best!
+ss_npc_town4_n3.dat	0C24	0C2C	Ha!
+ss_npc_town4_n3.dat	0C4C	0CBE	Nanba walking keeps|your kimono neat.
+ss_npc_town4_n3.dat	0CC4	0D2C	It's perfect for us|Japanese.
+ss_npc_town4_n3.dat	0D32	0DF0	You swing each arm|with the leg on that|side!
+ss_npc_town4_n3.dat	0E16	0E2C	Move it!
+ss_npc_town4_n3.dat	0E52	0E64	Move!
+ss_npc_town4_n3.dat	0E8A	0E98	Move!
+ss_npc_town4_n3.dat	0EBE	0ED2	Beat it!
+ss_npc_town4_n3.dat	0EEA	0F1A	Festival time!
+ss_npc_town4_n3.dat	0F24	0FAE	What now? What? My|family? Oh...
+ss_npc_town4_n3.dat	0FB4	104C	Tell them I'll come|home when I'm|Japan's best!
+ss_npc_town4_n3.dat	1062	1094	Found brother four!
+ss_npc_town4_n3.dat	109A	109E	.
+ss_npc_town4_n4.dat	01B8	01C6	Zowie!
+ss_npc_town4_n4.dat	01DC	01E8	Seer2
+ss_npc_town4_n4.dat	0200	020C	Seer3
+ss_npc_town4_n4.dat	0224	0230	Seer4
+ss_npc_town4_n4.dat	0280	02B4	Mmm! Great snacks!
+ss_npc_town4_n4.dat	03A0	040A	What use is a|fortune like that?
+ss_npc_town4_n4.dat	0424	043C	Welcome!
+ss_npc_town4_n4.dat	0442	048E	Sorry, we're out of|sweets.
+ss_npc_town4_n4.dat	0494	04C2	Come again!
+ss_npc_town4_n4.dat	04DC	0548	I asked about my|child's future...
+ss_npc_town4_n4.dat	054E	05BC	and got nothing but|nonsense!
+ss_npc_town4_n4.dat	05D4	066E	Tap the fireworks to|make them bloom!
+ss_npc_town4_n4.dat	0674	06BE	Match three of the|same color!
+ss_npc_town4_n4.dat	06D8	073E	Those sea slaters|make my skin crawl!
+ss_npc_town4_n4.dat	0744	079A	I can't bear to look|at them...
+ss_npc_town4_n4.dat	07A0	07D8	How can I get past?
+ss_npc_town4_n4.dat	07F0	083E	Oh, it's you! Long|trip, eh?
+ss_npc_town4_n4.dat	0844	0890	Me? I work here part|time.
+ss_npc_town4_n4.dat	0896	08F4	Times are tough on|one income.
+ss_npc_town4_n5.dat	008C	009A	Local0
+ss_npc_town5_in.dat	0288	0294	Stall
+ss_npc_town5_in.dat	02AC	02BE	Child
+ss_npc_town5_in.dat	02D8	02EE	Drunk
+ss_npc_town5_in.dat	0308	032C	Best mochi ever!
+ss_npc_town5_in.dat	0398	03D6	Hey! You found us!
+ss_npc_town5_in.dat	044C	04A4	Susanoo's pranks are|a real pain.
+ss_npc_town5_in.dat	0534	0594	What a delicate|flavor! Delicious!
+ss_npc_town5_in.dat	059A	05B4	The best!
+ss_npc_town5_in.dat	05CC	05E0	I quit!
+ss_npc_town5_in.dat	05E6	0630	I can't cut another|tree!
+ss_npc_town5_in.dat	0636	066A	Boss is too tough!
+ss_npc_town5_in.dat	0684	06CE	Hey! Put your back|into it!
+ss_npc_town5_in.dat	06D4	0730	Kids today are all|useless!
+ss_npc_town5_in.dat	0748	0798	Amaterasu had a|prized treasure.
+ss_npc_town5_in.dat	079E	07FE	Susanoo took it and|lost it!
+ss_npc_town5_in.dat	0818	0850	Saury needs radish!
+ss_npc_town5_in.dat	0856	08B6	Soy sauce and hot|rice to go with it!
+ss_npc_town5_in.dat	08BC	08D6	The best!
+ss_npc_town5_in.dat	08F0	092C	Looking for a monk?
+ss_npc_town5_in.dat	0932	09AE	Try the Horohoro|Monk in Hagure Town.
+ss_npc_town5_in.dat	09C8	0A3E	Amaterasu's treasure|is an ancient|helmet.
+ss_npc_town5_in.dat	0A44	0AAA	It belonged to a|defeated foe.
+ss_npc_town5_in.dat	0AC4	0B2E	Those rolling drums|in Kakegawa are a|pain.
+ss_npc_town5_in.dat	0B34	0BB0	Maybe you could dig|under them.
+ss_npc_town5_in.dat	0BC8	0C40	Arai Gate's been|shut for ages.
+ss_npc_town5_in.dat	0C46	0C78	How to get through?
+ss_npc_town5_in.dat	0C7E	0CDE	There was a hidden|path. Look around!
+ss_npc_town5_in.dat	0CF8	0D72	Heard of the hag in|Fukuroi?
+ss_npc_town5_in.dat	0D78	0DF2	She fattens up|travelers and eats|them!
+ss_npc_town5_in.dat	0DF8	0E1A	Scary, huh?
+ss_npc_town5_in.dat	0E34	0EAA	Know any good|comedians?
+ss_npc_town5_in.dat	0EB0	0EF8	Amaterasu has to|laugh!
+ss_npc_town5_in.dat	0EFE	0F6E	Anyone funny and|full of beans?
+ss_npc_town5_in.dat	0F88	0FE8	I know how to beat|the hag!
+ss_npc_town5_in.dat	0FEE	1040	She's weak to a|monk's charm!
+ss_npc_town5_in.dat	1046	10AA	A great monk could|write a charm...
+ss_npc_town5_in.dat	10B0	10EE	but where is one?
+ss_npc_town5_n1.dat	01C4	01FE	Welcome to Mitsuke!
+ss_npc_town5_n1.dat	0218	0256	Octopus isn't fish!
+ss_npc_town5_n1.dat	0270	02AE	Octopus isn't fish!
+ss_npc_town5_n1.dat	039C	0432	I'll be a pirate and|rule all seven seas!
+ss_npc_town5_n1.dat	0468	04EC	Two folks argued.|Water buffalo or|dairy cow?
+ss_npc_town5_n1.dat	04F2	052A	It's a plow ox.
+ss_npc_town5_n1.dat	0542	054A	...
+ss_npc_town5_n1.dat	0558	0560	...
+ss_npc_town5_n1.dat	057C	05DE	People used to toss|out fatty tuna.
+ss_npc_town5_n1.dat	05E4	0646	Then a student|begged for a|taste...
+ss_npc_town5_n1.dat	064C	06D6	and suddenly it was|a delicacy!
+ss_npc_town5_n1.dat	06F0	075C	I was once the best|around!
+ss_npc_town5_n1.dat	0762	07CC	Then I learned a|vital truth.
+ss_npc_town5_n1.dat	07D2	081C	Octopus isn't fish.
+ss_npc_town5_n1.dat	0822	0874	Too deep for you,|eh?
+ss_npc_town5_n1.dat	089A	08DE	That clears it up!|Thanks!
+ss_npc_town5_n1.dat	0912	093C	Thanks for the tip!
+ss_npc_town5_n1.dat	0954	097E	I'll apologize.
+ss_npc_town5_n1.dat	098C	09BE	A plow ox?!
+ss_npc_town5_n1.dat	09C4	0A0A	I was mean to Dairo.
+ss_npc_town5_n1.dat	0A10	0A5A	I'll go say sorry.
+ss_npc_town5_n1.dat	0A84	0AE0	What? Leave me|alone!
+ss_npc_town5_n1.dat	0AE6	0B1A	I just had a fight!
+ss_npc_town5_n1.dat	0B32	0B64	That dumb cluck...
+ss_npc_town5_n2.dat	01C0	01F6	No one gets through!
+ss_npc_town5_n2.dat	026C	02CC	Crossing illegally|is a crime.
+ss_npc_town5_n2.dat	035C	03D2	The guards won't let|me through!
+ss_npc_town5_n2.dat	03EC	0466	I'm late with a|delivery and I'm|stuck here!
+ss_npc_town5_n2.dat	0480	051E	Join the famous|Mitsuke Tenjin Naked|Festival!
+ss_npc_town5_n2.dat	0538	056E	What's it say?
+ss_npc_town5_n2.dat	0574	05E8	Closed until I feel|like it. The Lord
+ss_npc_town5_n2.dat	05EE	0602	Really?!
+ss_npc_town5_n2.dat	061C	06DE	I train daily for my|duel on Ganryu|Island.
+ss_npc_town5_n2.dat	06E4	06F8	Go away.
+ss_npc_town5_n2.dat	0710	0798	Whose mansion am I|guarding?|Obviously...
+ss_npc_town5_n2.dat	079E	07A2	.
+ss_npc_town5_n2.dat	07A8	07AE	..
+ss_npc_town5_n2.dat	07B4	07BC	...
+ss_npc_town5_n2.dat	07C2	083A	Wait. Whose mansion|AM I guarding?
+ss_npc_town5_n2.dat	0862	08A2	That clears it up!|Thanks!
+ss_npc_town5_n2.dat	08D6	090C	Thanks for the tip!
+ss_npc_town5_n2.dat	0924	0956	I'll apologize.
+ss_npc_town5_n2.dat	0964	0998	A plow ox?!
+ss_npc_town5_n2.dat	099E	09D0	Poor Tome!
+ss_npc_town5_n2.dat	09D6	0A26	I'd better go say|sorry.
+ss_npc_town5_n2.dat	0A50	0A98	What? I just had a|fight!
+ss_npc_town5_n2.dat	0AB0	0AE2	That dumb cluck...
+ss_npc_town5_n3.dat	01C4	01C8	.
+ss_npc_town5_n3.dat	02F4	0328	Good luck in Kyoto!
+ss_npc_town5_n3.dat	0330	036E	Let's get to the|quiz!
+ss_npc_town5_n3.dat	0428	0458	Here for the quiz?
+ss_npc_town5_n3.dat	0490	04DA	Why am I swaying on|dry land?
+ss_npc_town5_n3.dat	04E8	0504	Correct!
+ss_npc_town5_n3.dat	050A	054E	Keep it up next|time!
+ss_npc_town5_n3.dat	05DC	0652	I'm a captain.|Captains are cool!
+ss_npc_town5_n3.dat	0660	06E8	Quiz players must|clear the last|checkpoint first!
+ss_npc_town5_n3.dat	078C	07CA	Sorry! Wrong!
+ss_npc_town5_n3.dat	07D0	0838	Better luck at the|next checkpoint!
+ss_npc_town5_n3.dat	084C	0876	So many ships!
+ss_npc_town5_n3.dat	087C	08F0	Do they go to Spain|or Portugal to find|land?
+ss_npc_town5_n3.dat	0908	095E	Quit drinking, you|sailors!
+ss_npc_town5_n3.dat	0964	09AE	Help unload the|cargo!
+ss_npc_town5_n3.dat	09C8	0A3C	Saw a weirdo on the|nearest ship.
+ss_npc_town5_n3.dat	0A42	0A7A	Is it a ghost ship?
+ss_npc_town5_n3.dat	0A94	0AEE	Why so many drunks|here?
+ss_npc_town5_n3.dat	0AF4	0B4A	Ask whoever put us|here!
+ss_npc_town5_n3.dat	0B50	0BA6	Can't work sober,|can we?
+ss_npc_town5_n3.dat	0BCE	0C0E	Heroes are so cool!
+ss_npc_town5_n3.dat	0C26	0C62	I'm an Edo Ranger!
+ss_npc_town5_n3.dat	0C6C	0CBC	How about the Sea|Rangers?
+ss_npc_town5_n3.dat	0CC2	0D06	Edo has Edo Rangers?
+ss_npc_town5_n3.dat	0D0C	0D30	Sounds so cool!
+ss_npc_town5_n3.dat	0D46	0D88	A new Edo Ranger|joined!
+ss_npc_town5_n3.dat	0D8E	0D92	.
+ss_npc_town5_n3.dat	0E02	0E14	Oh...
+ss_npc_town5_n3.dat	0E28	0EF2	Right arm and leg in|sync. Is that Nanba|walking?
+ss_npc_town5_n3.dat	0F38	0F7C	You won 100 ryo!
+ss_npc_town5_n4.dat	01BC	01C6	Guy7
+ss_npc_town5_n4.dat	01E0	01EA	Guy8
+ss_npc_town5_n4.dat	0204	020E	Guy9
+ss_npc_town5_n4.dat	0228	0232	Guy5
+ss_npc_town5_n4.dat	024C	0256	Guy6
+ss_npc_town5_n4.dat	0270	027C	Guy10
+ss_npc_town5_n4.dat	02CC	02FC	Amaterasu lives|here.
+ss_npc_town5_n4.dat	0370	03C0	This is Yamatai.
+ss_npc_town5_n4.dat	0450	04C0	My hair's cooler|than his!
+ss_npc_town5_n4.dat	04D8	0560	Look! It's the|latest hairstyle!
+ss_npc_town5_n4.dat	0578	05A0	A joke, huh?
+ss_npc_town5_n4.dat	05A6	062C	Japan's top pun? The|phone's off the|hook!
+ss_npc_town5_n4.dat	0632	064C	No good...
+ss_npc_town6_in.dat	0110	0120	Man
+ss_npc_town6_in.dat	0138	0148	Woman
+ss_npc_town6_in.dat	0160	0172	Man
+ss_npc_town6_in.dat	0260	02DC	This town gave us|the Seven Lucky|Gods.
+ss_npc_town6_in.dat	02E2	0336	What? You don't know|them?
+ss_npc_town6_in.dat	033C	0376	Neither do I!
+ss_npc_town6_in.dat	0390	03E8	Ebisu, Benzaiten,|Jurojin...
+ss_npc_town6_in.dat	03EE	0448	Bishamonten, Hotei,|Fukurokuju...
+ss_npc_town6_in.dat	044E	0498	Daikokuten! Got|them!
+ss_npc_town6_in.dat	049E	0516	Their names are on|the test tomorrow.
+ss_npc_town6_n1.dat	0354	03C6	I feel a bit|sentimental.
+ss_npc_town6_n1.dat	03E0	0452	I feel a bit|sentimental.
+ss_npc_town6_n1.dat	046C	04A2	Believe in fortunes?
+ss_npc_town6_n1.dat	04A8	04EE	I sure don't!
+ss_npc_town6_n1.dat	04F4	0540	My fortune said so.|I trust it!
+ss_npc_town6_n1.dat	0558	05C4	Fujikawa's famous|for its bobana!
+ss_npc_town6_n1.dat	05EA	0620	What's a bobana?
+ss_npc_town6_n1.dat	0626	06BA	A post marking the|ends of a post town!
+ss_npc_town6_n1.dat	06E4	0764	What's that? Long|story. Want to hear|it?
+ss_npc_town6_n1.dat	07A2	083A	An old man went to|gather firewood...
+ss_npc_town6_n1.dat	0840	08B8	His wife went to|wash clothes. A|big...
+ss_npc_town6_n1.dat	08BE	08E6	Had enough?
+ss_npc_town6_n1.dat	08F0	0902	Oh, boo.
+ss_npc_town6_n2.dat	0324	0328	.
+ss_npc_town6_n2.dat	039C	03D0	Good luck in Kyoto!
+ss_npc_town6_n2.dat	03D8	0416	Let's get to the|quiz!
+ss_npc_town6_n2.dat	047C	04AC	Here for the quiz?
+ss_npc_town6_n2.dat	04E4	052C	How general is a|general store?
+ss_npc_town6_n2.dat	05A4	05C0	Correct!
+ss_npc_town6_n2.dat	05C6	060A	Keep it up next|time!
+ss_npc_town6_n2.dat	0698	06FE	Masamune sake is the|best! Hic!
+ss_npc_town6_n2.dat	0718	077E	I'm dripping with|charm!
+ss_npc_town6_n2.dat	0798	0802	One ryo is worth|100,000 yen today!
+ss_npc_town6_n2.dat	081C	0860	I close my eyes and|see...
+ss_npc_town6_n2.dat	0866	088A	my eyelids.
+ss_npc_town6_n2.dat	0898	0920	Quiz players must|clear the last|checkpoint first!
+ss_npc_town6_n2.dat	09D0	0A68	Ieyasu was born|nearby at Okazaki|Castle.
+ss_npc_town6_n2.dat	0A80	0B18	Bombs can break|rocks and stone|statues!
+ss_npc_town6_n2.dat	0B30	0BB8	He's my son! Why all|the scolding?
+ss_npc_town6_n2.dat	0BBE	0BC8	Eek!
+ss_npc_town6_n2.dat	0BD4	0C12	Sorry! Wrong!
+ss_npc_town6_n2.dat	0C18	0C80	Better luck at the|next checkpoint!
+ss_npc_town6_n2.dat	0C94	0D4A	Talk to folks a few|times. They change|their tune!
+ss_npc_town6_n2.dat	0D50	0D74	So fickle!
+ss_npc_town6_n2.dat	0D8C	0E10	I once served Lord|Ooka of Echizen.
+ss_npc_town6_n2.dat	0E16	0E7C	His judgments were|brilliant.
+ss_npc_town6_n2.dat	0E94	0F4A	Walking an ox in|autumn makes me want|to sing.
+ss_npc_town6_n2.dat	0F50	0FB0	What? Copyright|trouble?
+ss_npc_town6_n2.dat	0FB6	0FC8	Aw...
+ss_npc_town6_n2.dat	101E	1030	Oh...
+ss_npc_town6_n2.dat	1044	10D8	How much is an early|Edo ryo in yen|today?
+ss_npc_town6_n2.dat	10E8	1100	 10,000 yen
+ss_npc_town6_n2.dat	110A	1124	100,000 yen 
+ss_npc_town6_n2.dat	114A	118E	You won 100 ryo!
+ss_npc_town6_n2.dat	11D0	1268	Two ladies tugged on|me. Both said I was|theirs!
+ss_npc_town6_n2.dat	126E	12FC	I cried out in pain.|One let go...
+ss_npc_town6_n2.dat	1302	1390	The lord said she|was my real mom!
+ss_npc_town6_n2.dat	1396	1424	He told them to|pull! Grownups are|so weird.
+ss_npc_town6_n2.dat	1458	1496	Hope it works this|time.
+ss_npc_town6_n2.dat	14AE	14DC	You found someone?
+ss_npc_town6_n2.dat	14E2	1536	Tell my little|brother right away!
+ss_npc_town6_n2.dat	1540	155E	I trust you!
+ss_npc_town6_n2.dat	1570	15B0	You came from Edo?
+ss_npc_town6_n2.dat	15B6	1614	Could you do me a|favor there?
+ss_npc_town6_n2.dat	1652	16F4	Find a match for my|little brother in|Edo.
+ss_npc_town6_n2.dat	16FA	177C	He's always yelling|about being single!
+ss_npc_town6_n2.dat	1794	17A2	I see.
+ss_npc_town6_n2.dat	17D2	18A2	Nine years since I|left Edo. How's|Father?
+ss_npc_town6_n2.dat	18BA	1922	Another odd job, eh?
+ss_npc_town6_n2.dat	192C	19FA	Nine years since I|left Edo. How's|Father?
+ss_npc_town6_n2.dat	1A00	1A64	Father sent you to|check on me?
+ss_npc_town6_n2.dat	1A6A	1AF6	I'm a master|swordsman now.|Musashi Miyamoto!
+ss_npc_town6_n2.dat	1AFC	1BA0	Invite him to my|Ganryu Island duel|next week!
+ss_npc_town6_n2.dat	1BB6	1BE8	Found brother three!
+ss_npc_town6_n2.dat	1BEE	1BF2	.
+ss_npc_town6_n3.dat	027C	0286	Guy0
+ss_npc_town6_n3.dat	02A0	02AA	Guy2
+ss_npc_town6_n3.dat	02C4	02CE	Guy3
+ss_npc_town6_n3.dat	02E8	02F2	Guy4
+ss_npc_town6_n3.dat	030C	0316	Guy5
+ss_npc_town6_n3.dat	0330	033A	Guy6
+ss_npc_town6_n3.dat	0354	035E	Guy7
+ss_npc_town6_n3.dat	0378	0382	Guy8
+ss_npc_town6_n3.dat	039C	03A6	Guy9
+ss_npc_town6_n3.dat	03C0	03CA	Guy1
+ss_npc_town6_n3.dat	03E4	03F0	Guy10
+ss_npc_town6_n3.dat	0408	0414	Guy11
+ss_npc_town6_n3.dat	042C	0438	Guy12
+ss_npc_town6_n3.dat	0450	045C	Guy13
+ss_npc_town6_n3.dat	0474	0480	Guy14
+ss_npc_town6_n3.dat	0498	04A4	Guy15
+ss_npc_town6_n3.dat	04BC	04C8	Guy16
+ss_npc_town7_in.dat	021C	0230	Man
+ss_npc_town7_in.dat	0248	0268	Welcome!
+ss_npc_town7_in.dat	0280	02A4	Great sweets!
+ss_npc_town7_in.dat	0304	033E	Dad... Cold...|Hungry...
+ss_npc_town7_in.dat	042C	0466	Tessa is raw|pufferfish.
+ss_npc_town7_in.dat	046C	04A6	I love that texture!
+ss_npc_town7_in.dat	04C0	0514	Nice clothes you've|got!
+ss_npc_town7_in.dat	051A	0546	Shop here!
+ss_npc_town7_in.dat	0560	05F8	If they offer tea|rice, it's time to|leave.
+ss_npc_town7_in.dat	0610	0688	All the way from|Edo? How far!
+ss_npc_town7_in.dat	068E	06CE	Have some tea rice.
+ss_npc_town7_in.dat	06E8	0790	The magistrate and|Tengu workers moved|here.
+ss_npc_town7_in.dat	0796	07CC	It's lively now!
+ss_npc_town7_in.dat	07E4	0860	Empty houses can|hide secrets.
+ss_npc_town7_in.dat	0866	08E6	Try inserting the|Goemon GBA|collection!
+ss_npc_town7_in.dat	0900	0978	A famous artist|lives here.
+ss_npc_town7_in.dat	097E	0A0C	Near the Tengu|workers' building.
+ss_npc_town7_in.dat	0A24	0A9E	Tap certain spots on|the road...
+ss_npc_town7_in.dat	0AA4	0B10	and out pops an|elephant in an ice|cream hat!
+ss_npc_town7_in.dat	0B16	0B6A	Find it for a|surprise!
+ss_npc_town7_in.dat	0B84	0C10	Someone built an|eyesore in Kyoto!
+ss_npc_town7_in.dat	0C16	0C7C	Workers in Tengu|masks did it.
+ss_npc_town7_in.dat	0C82	0CE8	They need a lesson|in Kyoto style!
+ss_npc_town7_in.dat	0D00	0DB6	I'm Toyohiro of the|Utagawa print|school.
+ss_npc_town7_in.dat	0DBC	0E36	Where's that|would-be apprentice?
+ss_npc_town7_in.dat	0E3C	0ECE	I even picked a name|for him. Hiroshige!
+ss_npc_town7_in.dat	0EE8	0F3A	The west end of the|Tokaido!
+ss_npc_town7_in.dat	0F40	0FCC	From Edo it's 126|ri. Two weeks on|foot.
+ss_npc_town7_in.dat	0FD2	105C	Couriers run relays|from Edo in four|days!
+ss_npc_town7_in.dat	1062	10C4	Amazing! The first|marathon!
+ss_npc_town7_n1.dat	0188	01C0	This is Sakanoshita.
+ss_npc_town7_n1.dat	0234	027C	I hate getting|sunburned!
+ss_npc_town7_n1.dat	0294	02E0	Don't tell anyone!|Heh heh...
+ss_npc_town7_n1.dat	0370	03EE	Walking barefoot on|snow is freezing!
+ss_npc_town7_n1.dat	0408	045A	Snow falls, hail|falls...
+ss_npc_town7_n1.dat	045E	04C0	Wait, that's not how|the song goes!
+ss_npc_town7_n1.dat	04D8	0594	My wife's so lovely!|Last year I got lost|in snow.
+ss_npc_town7_n1.dat	059A	061E	I'm scared I'll tell|her what I saw|there.
+ss_npc_town7_n1.dat	0638	06BA	I only made a snow|hut once.
+ss_npc_town7_n1.dat	06C0	0758	Snow huts were|shrines to the water|god!
+ss_npc_town7_n1.dat	075E	07A0	So it's no game!
+ss_npc_town7_n1.dat	07B8	083C	Just 500 people and|150 houses...
+ss_npc_town7_n1.dat	0842	08B8	but nearly 50 inns!|A great place...
+ss_npc_town7_n1.dat	08BE	0988	to swap horses|before Suzuka Pass.
+ss_npc_town7_n2.dat	01BC	01C6	Guy8
+ss_npc_town7_n2.dat	01E0	01EC	Guy10
+ss_npc_town7_n2.dat	0204	0214	Guy9
+ss_npc_town7_n2.dat	0264	02A0	My whole life is a|walk.
+ss_npc_town7_n2.dat	0314	035A	Why is snow so|white?
+ss_npc_town7_n2.dat	0374	03BC	Stay left of this|cane!
+ss_npc_town7_n2.dat	03D4	041E	Grandpa's rambling|again.
+ss_npc_town7_n2.dat	04B0	0540	Just an apron in|this snow? I'll|freeze!
+ss_npc_town7_n2.dat	0566	05AE	Why is snow so|white?
+ss_npc_town7_n2.dat	05B4	05CE	No idea...
+ss_npc_town7_n2.dat	05D8	05E8	Mm...
+ss_npc_town7_n2.dat	0604	066A	I made that snowman!|Cool, huh?
+ss_npc_town7_n2.dat	0670	0722	Snowmen in Japan|have two parts.
+ss_npc_town7_n2.dat	0728	07B4	Western ones have|three. Mine's|worldly!
+ss_npc_town7_n2.dat	07DA	07FA	Listen!
+ss_npc_town7_n2.dat	0800	0826	You listening?
+ss_npc_town7_n2.dat	084C	085C	Hey!
+ss_npc_town7_n2.dat	0882	08A8	You listening?
+ss_npc_town7_n2.dat	08C0	0910	What are the Edo|Rangers?
+ss_npc_town7_n2.dat	091A	0966	Want me to join|them?
+ss_npc_town7_n2.dat	096C	09BA	No idea why, but|sure!
+ss_npc_town7_n2.dat	09D0	0A00	She sort of joined!
+ss_npc_town7_n2.dat	0A06	0A0A	.
+ss_npc_town7_n3.dat	01DC	01E6	Guy9
+ss_npc_town7_n3.dat	0200	020C	Guy10
+ss_npc_town7_n3.dat	0224	0230	Guy11
+ss_npc_town7_n3.dat	0248	025A	Tootle!
+ss_npc_town7_n3.dat	02B0	02BE	You...
+ss_npc_town7_n3.dat	02C4	02D8	Stink!
+ss_npc_town7_n3.dat	03C4	0424	Off to deliver a|parcel to Edo!
+ss_npc_town7_n3.dat	043C	04A4	My Nanba run cuts|through the wind!
+ss_npc_town7_n3.dat	04BC	0508	Kyoto today? Kyo|bet!
+ss_npc_town7_n3.dat	050E	0512	.
+ss_npc_town7_n3.dat	0518	051E	..
+ss_npc_town7_n3.dat	0524	052C	...
+ss_npc_town7_n3.dat	0532	054A	No laughs?
+ss_npc_town7_n3.dat	0564	0602	Sanjo Bridge, the|end of the Tokaido!
+ss_npc_town7_n3.dat	061C	0646	At last! Kyoto!
+ss_npc_town7_n3.dat	064C	06C0	Time to find a maiko|to study under!
+ss_npc_town7_n3.dat	06D8	0788	I'll make history|playing flute all|the way to Edo!
+ss_npc_town7_n3.dat	078E	07B0	Quiet!
+ss_npc_town7_n3.dat	07B6	07C8	Tootle!
+ss_npc_town7_n3.dat	07E0	0870	Look down at the|Kamo from Sanjo|Bridge.
+ss_npc_town7_n3.dat	0876	090E	The couples sit at|perfect intervals!
+ss_npc_town7_n4.dat	027C	0288	Guy15
+ss_npc_town7_n4.dat	02A0	02AC	Guy16
+ss_npc_town7_n4.dat	02C4	02DE	Bean soup?
+ss_npc_town7_n4.dat	02F8	0322	Kintaro and his ax!
+ss_npc_town7_n4.dat	033C	0368	New Year's cash!
+ss_npc_town7_n4.dat	0380	03B4	Dawn for Japan!
+ss_npc_town7_n4.dat	0478	04BC	Move! We're skipping|town!
+ss_npc_town7_n4.dat	04D4	0526	Kyoto's own wind|blows...
+ss_npc_town7_n4.dat	0540	059A	My fist fits in my|mouth! Neat?
+ss_npc_town7_n4.dat	062C	069C	At my age a year|flies by!
+ss_npc_town7_n4.dat	06B4	0716	Our silks are|famously expensive!
+ss_npc_town7_n4.dat	071C	0746	Please buy some!
+ss_npc_town7_n4.dat	0760	07F8	Kyoto folk hate to|leave Kyoto!
+ss_npc_town7_n4.dat	0810	0848	You idiot! What now?
+ss_npc_town7_n4.dat	084E	08C0	My teacher used to|say that a lot.
+ss_npc_town7_n4.dat	08D8	0958	When I got home, my|stuff was all gone.
+ss_npc_town7_n4.dat	095E	09A2	Mom too. Where did|they go?
+ss_npc_town7_n4.dat	09BC	0A2A	Nice kimono? I got|it at that shop.
+ss_npc_town7_n4.dat	0A30	0A8C	It cost a lot. It|must be good!
+ss_npc_town7_n4.dat	0AA4	0B1E	My life is a dark,|screaming void...
+ss_npc_town7_n4.dat	0B24	0B7A	and a fleeting|grilled beef meal.
+ss_npc_town7_n4.dat	0B94	0C30	I'm a maiko. I'll|sing for you.
+ss_npc_town7_n4.dat	0C36	0C66	Ho! Woo! Yow!
+ss_npc_town7_n4.dat	0C6C	0CB8	Great, huh? Don't be|speechless!
+ss_npc_town7_n5.dat	02C4	02C8	.
+ss_npc_town7_n5.dat	03E8	03F4	Guy12
+ss_npc_town7_n5.dat	040C	0418	Guy14
+ss_npc_town7_n5.dat	0430	043C	Guy15
+ss_npc_town7_n5.dat	0454	0460	Guy16
+ss_npc_town7_n5.dat	0478	0484	Guy11
+ss_npc_town7_n5.dat	049C	04AA	Guy130
+ss_npc_town7_n5.dat	04B8	04EC	Good luck in Kyoto!
+ss_npc_town7_n5.dat	04F4	0532	Let's get to the|quiz!
+ss_npc_town7_n5.dat	0548	0576	Fly a kite?
+ss_npc_town7_n5.dat	05E0	0610	Here for the quiz?
+ss_npc_town7_n5.dat	063C	0658	Correct!
+ss_npc_town7_n5.dat	065E	06A2	Keep it up next|time!
+ss_npc_town7_n5.dat	07A4	0814	Hey! Don't rush past|me!
+ss_npc_town7_n5.dat	082C	08A2	All the way from|Edo? What a trip!
+ss_npc_town7_n5.dat	08B0	0938	Quiz players must|clear the last|checkpoint first!
+ss_npc_town7_n5.dat	094C	09CC	Aliens order beer|with their antennae!
+ss_npc_town7_n5.dat	0A80	0B0A	New Year's soup|varies by region.
+ss_npc_town7_n5.dat	0B18	0B56	Sorry! Wrong!
+ss_npc_town7_n5.dat	0B5C	0BC4	Better luck at the|next checkpoint!
+ss_npc_town7_n5.dat	0BD8	0C24	Hmm? What's it say?
+ss_npc_town7_n5.dat	0C2A	0C6E	Do not read this|sign.
+ss_npc_town7_n5.dat	0C74	0C7C	...
+ss_npc_town7_n5.dat	0C82	0C90	Oops!
+ss_npc_town7_n5.dat	0CB6	0CFC	Dentures are great!
+ss_npc_town7_n5.dat	0D14	0D30	My teef?
+ss_npc_town7_n5.dat	0D48	0D64	My teef!
+ss_npc_town7_n5.dat	0D6A	0DAC	I can talk now!|Thanks!
+ss_npc_town7_n5.dat	0DDC	0E40	I put shampoo under|my nose...
+ss_npc_town7_n5.dat	0E46	0EC8	for a mustache and|sniffed it up!
+ss_npc_town7_n5.dat	0ECE	0F22	Just me in the bath,|in agony!
+ss_npc_town7_n5.dat	0F4A	0F5C	Eh?
+ss_npc_town7_n5.dat	0F7E	0FA6	Can't hear you!
+ss_npc_town7_n5.dat	0FC8	0FE0	What?
+ss_npc_town7_n5.dat	1002	102C	Speak up!
+ss_npc_town7_n5.dat	105C	108E	New Year's cash? OK!
+ss_npc_town7_n5.dat	10A4	10D4	You got 200 ryo!
+ss_npc_town7_n5.dat	10EC	10F0	.
+ss_npc_town7_n5.dat	1112	1124	No more!
+ss_npc_town7_n5.dat	1162	11C0	New Year's is so|expensive!
+ss_npc_town7_n5.dat	11D8	1218	Whose dentures are|these?
+ss_npc_town7_n5.dat	122E	125A	Found dentures!
+ss_npc_town7_n5.dat	1260	1264	.
+ss_npc_town7_n5.dat	129C	12CA	I love New Year's!
+ss_npc_town7_n5.dat	12E2	132C	Come see lovely|Kyoto!
+ss_npc_town7_n5.dat	1336	1388	Dad sent you?|Thanks!
+ss_npc_town7_n5.dat	138E	1414	Tell Dad Kyoto's|great! He should|come!
+ss_npc_town7_n5.dat	142A	145E	Found brother one!
+ss_npc_town7_n5.dat	1464	1468	.
+ss_npc_town7_n5.dat	148C	14BA	I love New Year's!
+ss_npc_town7_n5.dat	1504	156A	I hope we meet again|someday!
+ss_npc_town7_n5.dat	1574	15C0	The last checkpoint!|Well done!
+ss_npc_town7_n5.dat	15C6	1604	Here's the question!
+ss_npc_town7_n5.dat	160A	1672	Who was active in|the Genroku era?
+ss_npc_town7_n5.dat	1682	16A2	  Basho Matsuo 
+ss_npc_town7_n5.dat	16AC	16CE	   Hiroshige    
+ss_npc_town7_n5.dat	16E4	1700	Correct!
+ss_npc_town7_n5.dat	1706	176A	Congrats! The|Tokaido quiz...
+ss_npc_town7_n5.dat	1770	17E6	is over! See you|again someday!
+ss_npc_town7_n5.dat	17F0	1834	You won 400 ryo!
+ss_npc_town7_n5.dat	185C	18F4	Wrong! So close to|the finish!
+ss_npc_town7_n5.dat	18FA	195A	Still, the Tokaido|quiz...
+ss_npc_town7_n5.dat	1960	19D6	is over! See you|again someday!
+ss_dojo.dat	020C	0216	End.
+ss_dojo.dat	0254	025E	End.
+ss_dojo.dat	029C	02A6	End.
+ss_dojo.dat	02E4	02EE	End.
+ss_dojo.dat	03DA	0404	Now for your lesson!
+ss_dojo.dat	051E	05B4	Hold R and press|Left or Right to|select an art.
+ss_dojo.dat	05BA	05FA	Press X to use it.
+ss_dojo.dat	0600	0692	Fill your Art Meter|to use an art.
+ss_dojo.dat	0736	07A2	Welcome to the Rage|Dojo!
+ss_dojo.dat	07AC	07F0	Sasuke, learn my|secret art!
+ss_dojo.dat	07FA	0824	500 ryo. Deal?
+ss_dojo.dat	087E	0902	You're short on|cash. Come back with|500 ryo.
+ss_dojo.dat	091C	096C	Learned the Giant|Octopus Art!
+ss_dojo.dat	0998	09F2	Only Sasuke may|learn this art.
+ss_dojo.dat	0A04	0A50	I see. Come back|anytime.
+ss_dojo.dat	0A62	0ACE	Welcome to the Chaos|Dojo!
+ss_dojo.dat	0AD8	0B1A	Yae, learn my secret|art!
+ss_dojo.dat	0B24	0B4E	500 ryo. Deal?
+ss_dojo.dat	0BA8	0C2C	You're short on|cash. Come back with|500 ryo.
+ss_dojo.dat	0C46	0C9C	Learned the Wild|Dice Art!
+ss_dojo.dat	0CC8	0D20	Only Yae may learn|this art.
+ss_dojo.dat	0D32	0D7E	I see. Come back|anytime.
+ss_dojo.dat	0D8E	0DFE	Welcome to the|Warring States Dojo!
+ss_dojo.dat	0E08	0E4E	Goemon, learn my|secret art!
+ss_dojo.dat	0E58	0E82	300 ryo. Deal?
+ss_dojo.dat	0EDC	0F60	You're short on|cash. Come back with|300 ryo.
+ss_dojo.dat	0F7A	0FD6	Learned the Sengoku|Impact Art!
+ss_dojo.dat	1002	105E	Only Goemon may|learn this art.
+ss_dojo.dat	1070	10BC	I see. Come back|anytime.
+ss_dojo.dat	10CE	113E	Welcome to the|Celestial Maiden|Dojo!
+ss_dojo.dat	1148	119C	Ebisumaru, learn my|secret art!
+ss_dojo.dat	11A6	11D0	500 ryo. Deal?
+ss_dojo.dat	122A	12AE	You're short on|cash. Come back with|500 ryo.
+ss_dojo.dat	12C8	131A	Learned the|Celestial Maiden|Art!
+ss_dojo.dat	1346	13B0	Only Ebisumaru may|learn this art.
+ss_dojo.dat	13C2	140E	I see. Come back|anytime.
+ss_npc_extra.dat	021E	027C	Hi! I'm Bakataru|Kato, editor of|Famitsu!
+ss_npc_extra.dat	0286	02CE	Read Famitsu every|week?
+ss_npc_extra.dat	030C	0356	Thanks! Here's a|special game!
+ss_npc_extra.dat	03A0	03AC	Bzzz!
+ss_npc_extra.dat	03B2	0410	No Famitsu? No|special game for|you!
+ss_npc_extra.dat	0862	0882	I'm Nostra!
+ss_npc_extra.dat	0888	090A	My brothers are|hiding all along the|road.
+ss_npc_extra.dat	0910	0960	Find them all for a|surprise!
+ss_npc_extra.dat	096A	098A	I'm Nostra!
+ss_npc_extra.dat	0990	09EE	Nice work! You found|15 of my brothers!
+ss_npc_extra.dat	09F4	0A40	Goemon Impact added|to Downloads!
+ss_npc_extra.dat	0A46	0A8E	Share it with your|pals! Bye!
+ss_npc_extra.dat	0A94	0AA4	Go, go!
+ss_npc_extra.dat	0ABC	0ACA	Bravo!
+ss_npc_extra.dat	0AD0	0B38	Wow! You finally|found all my|brothers!
+ss_npc_extra.dat	0B3E	0BAE	Your prize? Now you|can change costumes!
+ss_npc_extra.dat	0BB4	0BE4	Try pressing SELECT!
+ss_npc_extra.dat	0BEA	0C1A	See you around!
+ss_npc_extra.dat	0C2E	0C4E	I'm Nostra!
+ss_npc_extra.dat	0C54	0CB2	How'd you find me|way out here?
+ss_npc_extra.dat	0CB8	0D30	I've got more|brothers out there.|Find them all!
+ss_purazuma.dat	0196	01A8	P-p-p...
+ss_purazuma.dat	01C4	01D8	PLASMA!
+ss_purazuma.dat	01F6	020E	Well done!
+ss_purazuma.dat	0218	0262	You found every|Nostra!
+ss_purazuma.dat	026C	02D6	Press SELECT to|change costumes,|plasma!
+ss_purazuma.dat	02E0	0334	Try a new look for a|change, plasma!
+ss_purazuma.dat	033E	03AE	Plasma's parlor is|closed! See you|again, plasma!
+ss_purazuma.dat	03CE	0416	Plasma's Fortune|Parlor!
+ss_purazuma.dat	0420	0484	I'll read your|fortune for 50 ryo,|plasma!
+ss_purazuma.dat	04C2	04F6	No reading, plasma?
+ss_purazuma.dat	0514	0526	P-p-p...
+ss_purazuma.dat	0530	0568	You're short,|plasma!
+ss_purazuma.dat	0572	05B2	Save up and come|back!
+ss_purazuma.dat	05D6	05E8	P-p-p...
+ss_purazuma.dat	0604	0618	PLASMA!
+ss_purazuma.dat	1094	10F8	Tap the red bib at|Horohoro Temple.
+ss_purazuma.dat	1102	1174	Tap the golden body|of Ebisu in Hagure|Town.
+ss_purazuma.dat	117E	11E6	Those beans piled up|at the soy shop look|fishy.
+ss_purazuma.dat	11F0	1294	A rising artist left|a huge brush. It|hides a secret.
+ss_purazuma.dat	129E	132E	On Shinagawa's quiet|shore, seek a|peaceful face.
+ss_purazuma.dat	1338	13B8	The Tengu cult's|target hid a secret|in a pot at home.
+ss_purazuma.dat	13C2	145E	In a dark little|room, strike the|hanging skull.
+ss_purazuma.dat	1468	150C	By the river where|skulls fall, look|for Jizo.
+ss_purazuma.dat	1516	15A8	Three Jizo stand in|Fujisawa. Which|hides a secret?
+ss_purazuma.dat	15B2	1676	Parent and child sit|atop a rock with a|gaping mouth.
+ss_purazuma.dat	1680	170C	Phew! That manure|pit by the rice|field stinks!
+ss_purazuma.dat	1716	179E	Ninja Village: a pot|next to a fancy|house.
+ss_purazuma.dat	17A8	1834	Ninja Village: try|the back pot in the|poor tenement.
+ss_purazuma.dat	183E	189E	The land's biggest|Hyottoko has a|secret.
+ss_purazuma.dat	18A8	1916	Festival elder's|house: Happi! Happi!|Happi coats!
+ss_purazuma.dat	1920	199A	Night falls. A tub|sits by the tea shop|bench.
+ss_purazuma.dat	19A4	1A26	In the poor village,|look for the word|'Dream.'
+ss_purazuma.dat	1A30	1A7E	Find the king sign|on the shelf.
+ss_purazuma.dat	1A88	1B16	Sawdust in port!|Pray at the lumber|shop's altar.
+ss_purazuma.dat	1B20	1BB0	A blade pins a skull|where Masakado's|rage lives on.
+ss_purazuma.dat	1BBA	1C3E	Is that Ebisumaru on|the checkpoint sign?
+ss_purazuma.dat	1C48	1CAA	Try the hearth in a|Yamatai home.
+ss_purazuma.dat	1CB4	1D5C	Past the broken|bridge, tap the|Tengu's nose tip.
+ss_purazuma.dat	1D66	1DF6	Ooka Echizen loves|his little bird and|tiny bonsai.
+ss_purazuma.dat	1E00	1E6E	Find Jizo by a pig's|nose just outside|town.
+ss_purazuma.dat	1E78	1EE4	A Jizo in a hat|waits under the|shrine gate.
+ss_purazuma.dat	1EEE	1F80	At the Ise fork,|look for a giant|snowball.
+ss_purazuma.dat	1F8A	200E	Tap a lantern in the|huge Otafuku|mansion.
+ss_purazuma.dat	2018	208A	Snowmen block your|way. Try the far|right one.
+ss_purazuma.dat	2094	211C	Odd machines in a|row! Try the one on|the right.
+ss_purazuma.dat	2126	2136	Bravo!
+ss_purazuma.dat	2144	2156	P-p-p...
+ss_purazuma.dat	2172	2186	PLASMA!
+ss_stage_demo.dat	0646	0686	Ebisumaru|dances
+ss_stage_demo.dat	06A2	06E4	a cave|open!
+ss_stage_demo.dat	0728	0780	Who ate|a helm?
+ss_stage_demo.dat	079A	07EA	|A lone|Orochi!
+ss_stage_demo.dat	0818	0862	At last,|the sword!
+ss_stage_demo.dat	087E	08CA	Stolen|already!
+ss_stage_demo.dat	090E	094A	Off to
+ss_stage_demo.dat	0966	09C2	Akasaka,|sweet hell!
+ss_stage_demo.dat	0A0C	0A7C	What|comes|next?
+ss_stage_demo.dat	0B36	0B8A	Ninjas|on edge!
+ss_stage_demo.dat	0BA6	0BEA	Save|Yae!
+ss_stage_demo.dat	0C0E	0C72	Was it|the fake|Goemon?
+ss_stage_demo.dat	0C90	0CDE	|No! New|thieves!
+ss_stage_demo.dat	0D2C	0D5E	All seek
+ss_stage_demo.dat	0D7A	0DE4	three|sacred|treasures!
+ss_stage_demo.dat	0E08	0E50	Edo is|in peril!
+ss_stage_demo.dat	0E90	0ED8	Find the|fakes!
+ss_stage_demo.dat	0F1A	0F8A	What|comes|next?
+ss_stage_demo.dat	1046	1098	Cleared|at last,
+ss_stage_demo.dat	10B4	10FC	our two|can rest.
+ss_stage_demo.dat	1140	117E	But who
+ss_stage_demo.dat	119C	11DE	|used|their name?
+ss_stage_demo.dat	120C	124E	Where's|the loot
+ss_stage_demo.dat	126A	12B4	from the|temple?
+ss_stage_demo.dat	12D8	1328	Goemon's|got a pipe.
+ss_stage_demo.dat	1348	1388	His pal|has oden!
+ss_stage_demo.dat	13D2	141E	Off they|go!
+ss_stage_demo.dat	145E	14CC	What|comes|next?
+ss_stage_demo.dat	158A	15D4	Chasing|fakes,
+ss_stage_demo.dat	1610	1662	they beat|a Tengu!
+ss_stage_demo.dat	1686	16E8	The old|man saved,
+ss_stage_demo.dat	1708	174A	Sasuke|joins in!
+ss_stage_demo.dat	1778	17B0	Impact
+ss_stage_demo.dat	17D0	1806	beats|a giant!
+ss_stage_demo.dat	184A	1886	Thieves
+ss_stage_demo.dat	18A2	18F6	still|loose,
+ss_stage_demo.dat	1914	1962	|we ride|west!
+ss_stage_demo.dat	19AC	1A1C	What|comes|next?
+ss_stage_demo.dat	1ADA	1B16	Ebisu's|prize?
+ss_stage_demo.dat	1B32	1B74	Seven|Lucky Orbs!
+ss_stage_demo.dat	1BB0	1BE8	Tap away
+ss_stage_demo.dat	1C0C	1C5E	to find|the gods!
+ss_stage_demo.dat	1C7A	1CBE	Treasure|Ship, ho!
+ss_stage_demo.dat	1CDE	1D10	To Perry!
+ss_stage_demo.dat	1D3E	1D84	But when|we land,
+ss_stage_demo.dat	1DA0	1DDE	he's long|gone!
+ss_stage_demo.dat	1E22	1E6C	Snowy|Kyoto!
+ss_stage_demo.dat	1E86	1ECE	|It ends|here!
+ss_stage_demo.dat	1F1C	1F8C	What|comes|next?
+ss_stage_demo.dat	2046	208E	To save|a poor|village,
+ss_stage_demo.dat	20AA	20E8	a fake|weeps.
+ss_stage_demo.dat	210C	2144	The Tengu
+ss_stage_demo.dat	2160	21A0	made him|steal!
+ss_stage_demo.dat	21CE	2214	Now we|know!
+ss_stage_demo.dat	2234	228E	Blame|Tengu|Perry!
+ss_stage_demo.dat	22AE	22F0	Leave|the fair
+ss_stage_demo.dat	230C	2358	and its|dances!
+ss_stage_demo.dat	23A0	2414	Take|back the|mirror!
+ss_stage_demo.dat	242E	247A	|Guard the|rest!
+ss_stage_demo.dat	24BA	2524	What|comes|next?
+ss_stage_demo.dat	25E2	2638	With a|mighty|roar,
+ss_stage_demo.dat	2658	2690	Goemon
+ss_stage_demo.dat	269A	26A6	and
+ss_stage_demo.dat	26C6	274C	friends|foil|Kin'emon!
+ss_stage_demo.dat	279A	27E4	Evil|won't|win!
+ss_stage_demo.dat	2808	2856	Goemon,|Sasuke,|Yae...
+ss_stage_demo.dat	28A4	2938	and|Ebisumaru|save Edo!
+ss_stage_demo.dat	2966	299A	Time's|up!
+ss_stage_demo.dat	29B6	29F2	Till we|meet again!
+ss_stage_demo.dat	2A36	2A8C	So ends|our tale.
+ss_stage_demo.dat	2AAC	2ACC	Farewell,
+ss_stage_demo.dat	2AEC	2AFE	folks!
+ss_stage_demo.dat	2B9A	2BDC	A tunnel|to snow!
+ss_stage_demo.dat	2BFC	2C1E	Petals!
+ss_stage_demo.dat	2C26	2C4E	|Case shut!
+ss_stage_demo.dat	2C8E	2CAC	Or is it?
+ss_stage_demo.dat	2CD0	2D1C	Kin'emon
+ss_stage_demo.dat	2D38	2D88	has the|treasures!
+ss_stage_demo.dat	2DA6	2DF0	|Hear him|laugh!
+ss_stage_demo.dat	2E1E	2E5C	He uses|Perry
+ss_stage_demo.dat	2E7C	2EC4	like no|other!
+ss_stage_demo.dat	2EE8	2F2A	Our crew|sees red!
+ss_stage_demo.dat	2F4A	2F8C	He flees|in smoke!
+ss_stage_demo.dat	2FD6	3030	Hurry!|Save Edo!
+ss_stage_demo.dat	3070	30DA	What|comes|next?
+ss_stage_demo.dat	31B2	3250	One|sunny|day...
+ss_stage_demo.dat	3274	32C2	Goemon and|Ebisumaru
+ss_stage_demo.dat	32C8	3304	rested.
+ss_stage_demo.dat	3396	33AA	Yaaawn!
+ss_stage_demo.dat	33CA	33EA	Peace.
+ss_stage_demo.dat	3406	3410	Hm?
+ss_stage_demo.dat	3430	3454	Hey, pal!
+ss_stage_demo.dat	3478	34D0	Eating|again?
+ss_stage_demo.dat	3522	3580	Fresh|from|the shop!
+ss_stage_demo.dat	35A0	35C2	Tasty
+ss_stage_demo.dat	35C8	35D8	oden!
+ss_stage_demo.dat	35F4	3616	Want any?
+ss_stage_demo.dat	3632	3648	Too bad!
+ss_stage_demo.dat	3696	36AA	No way!
+ss_stage_demo.dat	36CA	3722	We just|ate|lunch!
+ss_stage_demo.dat	3746	377C	Keep that|up and
+ss_stage_demo.dat	379C	37D2	you'll|get fat!
+ss_stage_demo.dat	3828	385C	What?|Why,
+ss_stage_demo.dat	387C	38A4	these|curves
+ss_stage_demo.dat	38AE	38D8	charm!
+ss_stage_demo.dat	3906	3972	I eat|to keep|in top
+ss_stage_demo.dat	3978	398C	shape!
+ss_stage_demo.dat	39FA	3A36	Oh,|suit|yourself!
+ss_stage_demo.dat	3ADE	3B16	Thump!|Clack!|Bam!
+ss_stage_demo.dat	3B36	3B68	The door
+ss_stage_demo.dat	3B6E	3B7A	flies
+ss_stage_demo.dat	3B8A	3BA4	 open!
+ss_stage_demo.dat	3BB8	3BE8	It's
+ss_stage_demo.dat	3BEE	3C26	our own|Omitsu!
+ss_stage_demo.dat	3C54	3CEC	Out of|breath,|in a panic!
+ss_stage_demo.dat	3D6C	3DAE	Goemon!|Hey!|Ebisumaru!
+ss_stage_demo.dat	3DE4	3E06	Oh,|Omitsu!
+ss_stage_demo.dat	3E22	3E6A	What's|wrong?
+ss_stage_demo.dat	3EC0	3F1C	Look|what I|got!
+ss_stage_demo.dat	3FC4	402E	She|shows|them
+ss_stage_demo.dat	4038	405A	a paper,
+ss_stage_demo.dat	4064	40A2	crumpled.
+ss_stage_demo.dat	410E	411C	Why,
+ss_stage_demo.dat	4142	41AC	|you two|are WANTED!
+ss_stage_demo.dat	41E2	41F6	What?!
+ss_stage_demo.dat	4216	4262	We did|nothing!
+ss_stage_demo.dat	42B4	42C8	Goemon,
+ss_stage_demo.dat	42E8	4322	what's|wanted?
+ss_stage_demo.dat	4358	439A	It means
+ss_stage_demo.dat	43B4	441A	|we're|crooks!
+ss_stage_demo.dat	4468	4478	Honyi!
+ss_stage_demo.dat	4494	44DC	But we|only ate|oden!
+ss_stage_demo.dat	4528	4538	Quick!
+ss_stage_demo.dat	4558	45B2	Go to|court
+ss_stage_demo.dat	45CA	460C	and prove
+ss_stage_demo.dat	4612	463C	it wrong!
+ss_stage_demo.dat	46CE	46F2	No time|to lose!
+ss_stage_demo.dat	470E	473A	Come on,|pal!
+ss_stage_demo.dat	475E	47C8	Put down|that oden!|Let's go!
+ss_stage_demo.dat	481A	4860	But I'm|eating!
+ss_stage_demo.dat	487C	48B2	How|cruel!
+ss_stage_demo.dat	4908	499A	Just|as they|set out...
+ss_stage_demo.dat	4A0E	4A46	Thump!|Clack!|Bam!
+ss_stage_demo.dat	4A74	4AC6	There|goes|the door!
+ss_stage_demo.dat	4B50	4B90	Halt!|Halt!
+ss_stage_demo.dat	4C22	4CAA	In rush|the|guards!
+ss_stage_demo.dat	4CCE	4DAE	In a|flash,|they leap!
+ss_stage_demo.dat	4DEA	4E58	Hands|tied,
+ss_stage_demo.dat	4E76	4EBA	Goemon|is stuck!
+ss_stage_demo.dat	4F48	4F98	Ow!|Hang|on!
+ss_stage_demo.dat	4FBC	4FEE	We did
+ss_stage_demo.dat	4FF4	5026	nothing|wrong!
+ss_stage_demo.dat	5098	50E0	Quiet!|Off to|jail!
+ss_stage_demo.dat	510E	512E	Halt!
+ss_stage_demo.dat	51B2	51E2	Away|they go,
+ss_stage_demo.dat	5202	5248	none the|wiser.
+ss_stage_demo.dat	528C	52F6	What|comes|next?

@@ -1,5 +1,9 @@
 # Translation decisions
 
+## Beta 3 preview
+
+Preserve the Beta 2 baseline locally. Keep the original vertical storybook and shorten its English narration to fit. Treat a leading bar as a column break when the previous span had no final break. Reserve two cells for the dialogue advance icon. See [preview notes](beta3.md) for quiz wording, fixed-width answer padding and emulator coverage.
+
 Use natural English, official English names where available and Hepburn otherwise. Omit most honorifics. Keep the humor and use full terms. Include menus, graphics and credits. Test from a new game. Check with the project owner before major changes.
 
 The project owner approved English font support, a test conversation and subsequently the full courtroom sequence and its nameplates. This build includes the two hearings in ss_demo_a1_n0.dat. A separate QA image reaches the second without changing story progression in the playable patch.

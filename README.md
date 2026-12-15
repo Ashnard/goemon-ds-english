@@ -1,17 +1,17 @@
-# Goemon DS English translation preview (Beta 2)
+# Goemon DS English translation — Beta 3 preview
 
-Open `build/goemon-court.nds` (the Beta 2 snapshot is archived with its matching patch in `build/beta2/`; Beta 1 remains in `build/beta1/`) in a Nintendo DS emulator. The xdelta patch is for a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`. Use either the existing test ROM or apply the patch once to your clean dump; reapplying it to the clean dump matches the current Beta 2 build SHA-1 `edfd834502310156a25973fe142a1f11bda314d5`. See [Beta 2 notes and screenshots](docs/beta2.md).
+Play `build/goemon-court.nds` in a DS emulator or apply `build/goemon-court.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`. The [preview notes](docs/beta3.md) include checksums, screenshots and test coverage. Beta 2 remains in `build/beta2/` and its sources are tagged `beta2`.
 
 ## Find the translated scenes
 
 1. Press Start at the title. Choose an empty slot marked NEW GAME and press A.
 2. Confirm the new-game prompt with A, selecting YES with Left/Right if needed.
-3. Once the illustrated storybook appears, press Start to skip it. Advance the chapter card with A.
+3. Watch the illustrated opening. Read the columns from top to bottom, starting on the right. Press Start to skip to the chapter card and A to advance.
 4. At the courthouse, use A to advance through the verdict and arrest. After “Case closed!” the jail scene continues in English: Ebisumaru and Goemon talk, Yae rescues them, and the story continues through Horohoro Temple, the fake Goemon gang, Tokutaro, the talisman errand and Kensuke's shop/menu with Yes/No choices (scripts `ss_demo_a1_n1.dat` through `ss_demo_a1_n11.dat`).
 
-The patch covers every main-story script from Chapter 1 through Chapter 8, the ending and Goemon 12, eight regional shop scripts, tutorial hints, travel prompts, Hagure Town interior NPCs, Chapter 2 Tengu-town NPCs and Chapter 3 Hakone NPCs. It also translates the title screen logo and menu plaques, file-select labels, sound options, pause menu, controls/help guides, equipment labels, location signs, file-screen route maps and boss cards. It includes 3,007 text segments, 56 Yes/No-style menus, 130 speaker labels and 3,749 interface tile ranges. The three mystery labels retain their original question marks. See [project status](docs/status.md) for testing and remaining work.
+The preview covers 3,765 text segments, 74 choice blocks, 130 speaker labels and 3,904 graphics ranges. It includes Chapters 1–8, the ending and Goemon 12, regional shops and travel, all identified town scripts, the dojo, Plasma, the illustrated book and chapter cards.
 
-The illustrated prologue/storybook, chapter cards, remaining later town NPC scripts, some graphics/props and the credits still need translation. A small sliver of the wider English OPTIONS label remains visible between the title's options sub-plaques. This is a partial build.
+Later chapter cards still need in-context checks. Some props, the hero-select guide and end credits remain in Japanese. The OPTIONS plaque can show through the submenu. See [project status](docs/status.md).
 
 ## Rebuild from the project root
 
@@ -25,9 +25,9 @@ python -X utf8 tools/build.py
 python -X utf8 tools/verify.py
 ```
 
-The tables in `translation/` use hexadecimal file offsets. Edit `court.tsv` for both hearings, `dialogue.tsv` for other pages, `menus.tsv` for choice blocks and `plates.tsv` for the additional portrait graphics. Vertical bars separate lines or options. Keep to three lines of 20 characters or fewer. Leave space at the end of the third line for the advance icon. Check byte budgets with `tools/fit.py`.
+Translation tables use hexadecimal file offsets. Use `court.tsv` for hearings, `dialogue.tsv` for other text and `menus.tsv` for choices. Separate lines or options with vertical bars. Dialogue permits 20, 20 and 18 characters. In the vertical book a leading bar starts a fresh column. Preserve spaces in fixed-length quiz options.
 
-Interface and title graphics are compiled from `interface.tsv`, `controls.tsv`, `guides.tsv`, `bosses.tsv`, `locations.tsv`, `stations.tsv`, `gear.tsv` and `title.txt` by `tools/interface.py` and `tools/stations.py`. `tools/verify.py` reads back all 3,749 interface tile ranges along with the text and speaker labels.
+The interface graphics come from the tables in `translation/`, `tools/interface.py` and `tools/stations.py`. Chapter artwork and its two credits are compiled by `tools/storyart.py` and `tools/cardcredits.py`. Run `tools/verify.py` to check every translated range.
 
 ## Manually edit nameplates
 

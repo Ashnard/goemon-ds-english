@@ -30,6 +30,9 @@ def main():
             bad += 1
             continue
         lines = text.split("|")
+        if len(lines) == 3 and len(lines[2]) > 18:
+            print("ADVANCE ICON", name, a, lines[2])
+            bad += 1
         size = end-start
         for line in lines:
             if len(line) > 20 or any(ch not in CHARS for ch in line):
@@ -39,7 +42,7 @@ def main():
         if len(lines) > 3:
             print("COUNT", name, a, lines)
             bad += 1
-        extra = (size-speed_len)//2 - sum(map(len, lines)) - 2*len(lines) + 1
+        extra = (size-speed_len)//2 - sum(map(len, lines)) - 2*len(lines) + 1 + lines.count("")
         if extra < 0:
             caps = [(size-speed_len)//2 - (2*n-1) for n in (1, 2, 3)]
             print("FULL", name, a, "size", size, "speed", speed_len,

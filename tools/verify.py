@@ -3,6 +3,7 @@ from pathlib import Path
 from collections import Counter
 import struct
 import interface
+import storyart
 import sys
 import ndspy.rom
 from ndspy import _common
@@ -110,7 +111,11 @@ def verify(path):
                (ms+4, ms+8), (oldme-4, me), (fs, fe)]
     base, _ = bounds(original, 1458)
     portraits, _ = bounds(original, 985)
-    ui = interface.writes(ndspy.rom.NintendoDSRom(original).files)
+    files = ndspy.rom.NintendoDSRom(original).files
+    ui = interface.writes(files)
+    cards = storyart.writes(files)
+    assert ui.keys().isdisjoint(cards)
+    ui.update(cards)
     for (index, offset), data in ui.items():
         at = bounds(original,index)[0]+offset
         assert built[at:at+len(data)] == data

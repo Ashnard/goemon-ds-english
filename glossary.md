@@ -1,5 +1,7 @@
 # Working glossary
 
+Use Tengu Perry or Perry consistently for the name encoded as 02D6 016E リ. Use Ebisu for the Lucky God, Ebisumaru for Goemon's friend, Three Sacred Treasures for the set, and Roundshroom for マンマル茸.
+
 Use natural English, full names and few honorifics. Preserve jokes through adaptation. Check official English spellings before finalizing provisional readings.
 
 | Japanese | English draft |
