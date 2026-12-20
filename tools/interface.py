@@ -41,6 +41,10 @@ def paste(grid,x,y,label):
     for j,row in enumerate(label):
         grid[y+j][x:x+len(row)]=row
 
+# Small faces used only at their native sizes.
+CARD_FONT="04B_03__.TTF"
+GUIDE_FONT="ImpactfulBits.ttf"
+
 def controls(d,base,labels):
     # Each screen consists of 48 4x4-tile blocks. Rebuild the local dictionary
     # so editing a shared tile cannot change unrelated parts of the artwork.
@@ -69,8 +73,9 @@ def controls(d,base,labels):
             x=10+124*(j%2) if j<8 else 61
             y=12+32*(j//2)
             wide=42 if j<8 else 54
-            paste(img,x,y,bitmap(key,wide,22,15,0,4,2,pad=2))
-            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,2,pad=1))
+            paste(img,x,y,bitmap(key,wide,22,15,0,4,2,font=GUIDE_FONT,size=13))
+            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,2,
+                                      font=GUIDE_FONT,size=13))
     else:
         for x,y,w,h,t,pad in [(0,6,256,28,labels[0],2),(0,34,37,114,labels[1],3),
                               (218,62,38,115,labels[2],3),(42,160,180,20,labels[3],2)]:
@@ -105,8 +110,12 @@ def gear(files):
                     grid[y][x]=int(bg)
         # Six-letter labels need 35 pixels. Use the full face only for those.
         width=35 if max(map(len,text.split("|")))>5 else 30
-        label=bitmap(text,width,int(height),int(fg),0,int(bg),2)
-        paste(grid,(64-width)//2,8 if n in (3,8,13,18,28) else 6,label)
+        # One face at its native size keeps every card legible. Fitted sizes
+        # distort the pixel fonts (KUNAI read as RUMAI).
+        lines=text.split("|")
+        label=bitmap(text,width,min(int(height),8*len(lines)+4 if len(lines)>1 else 99),
+                     int(fg),0,int(bg),2,font=CARD_FONT,size=8)
+        paste(grid,(64-width)//2,20 if n in (3,8,13,18,28) else 6,label)
         yield bank,off,b"".join(pack(grid,x,y) for y in range(0,64,8) for x in range(0,64,8))
     # Small seal and scroll emblem are drawn directly on the item artwork.
     for n,x,y,w,h,fg,bg,text in [(29,25,10,26,14,0,5,"LUCK"),(42,11,14,21,25,1,12,"ART")]:
@@ -335,7 +344,11 @@ def writes(files):
             else:
                 paste(grid,0,2,bitmap(text,w,20,14,1,0,2))
         else:
-            grid=bitmap("" if text=="-" else text,w,h,*colors[style])
+            grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style])
+        if style=="pause":
+            # Same small face as the item cards, lines kept close together.
+            n=8*len(text.split("|"))+1
+            paste(grid,0,(h-n)//2,bitmap(text,w,n,*colors[style],font=CARD_FONT,size=8))
         if style=="pause":
             for j in range(h):
                 for i in range(w):

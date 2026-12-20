@@ -69,7 +69,7 @@ Beta 1 was QA'd in DeSmuME with fresh cold-boot runs and `--smoke` on the final 
 - `work/qa/beta1-title`: title route; title logo/subtitle, START/MINIGAMES/BOSS + IMPACT/OPTIONS plaques, Sound Options list and the new `-`/`+` volume marks render in English.
 - `work/qa/beta1-files`: file screen; FILE 1–3, NEW GAME, ERASE, COPY, the file prompt and YES/NO confirmation.
 - `work/qa/beta1-minigames`: PLAY MINIGAMES guide, QUARTH boss card, EXIT.
-- `work/qa/beta1-ui`: full UI route; file screen, pause menu (SAVE/ITEMS/MAP/HELP/TITLE), TUNNEL/NO GEAR/NO ITEM and the controls guide.
+- `work/qa/beta1-ui`: full UI route; file screen, pause menu (CONTROLS/ITEMS/MAP/SAVE/TITLE), TUNNEL/NO GEAR/NO ITEM and the controls guide.
 - `work/qa/beta1-story`: `tools/routes/court-read.txt`; opening trial, jail scene and Yae's arrival.
 
 The visual frames match the earlier `interface-final` and `mini2` QA captures where they overlap. Known cosmetic issue: on the title's options submenu, a sliver of the wider English OPTIONS plaque label remains visible in the gap between the two sub-plaques (the original Japanese layout leaves a character in the same spot). Normal progression through the story and quiz branches, the a1_n11 shop Yes/No menu, later chapters, hardware, the hero-select guide in context and the remaining architectural signs / officer's handheld prop are still untested or untranslated.

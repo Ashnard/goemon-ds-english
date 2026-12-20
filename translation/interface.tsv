@@ -22,10 +22,10 @@ bank	style	tile:x:y:width:height	english
 1453	slot	10	FILE 1
 1453	slot	61	FILE 2
 1453	slot	111	FILE 3
-983	pause	00:0:0:32:32	SAVE
+983	pause	00:0:0:32:32	CON-|TROLS
 983	pause	10:0:0:32:32	ITEMS
 983	pause	20:0:0:32:32	MAP
-983	pause	30:0:0:32:32	HELP
+983	pause	30:0:0:32:32	SAVE
 983	pause	40:0:0:32:32	TITLE
 1289	title	0:0:0:64:32	VOL
 1289	title	20:0:0:64:32	MUSIC

@@ -4,13 +4,13 @@ The preview adds 758 segments and 18 choice blocks to [Beta 2](beta2.md). Towns 
 
 ## Reproduce the patch
 
-Apply the 238,157-byte xdelta in `build/beta3-preview/` once to a clean A5EJ dump. The patch passed the local patch audit and a byte-for-byte comparison after reapplication.
+Apply the 236,217-byte xdelta in `build/beta3-preview/` once to a clean A5EJ dump. The patch passed the local patch audit and a byte-for-byte comparison after reapplication.
 
 | File | SHA-1 |
 | --- | --- |
 | Clean dump | `a90e1c3491a3120567385245fdb7302c9866fcd4` |
-| goemon-court.xdelta | `2c62ffcb326b2f421fee1263d024c69c9d415d9a` |
-| goemon-court.nds | `5b9581d644c9c30b52e1f36a1b10159bb50559ec` |
+| goemon-court.xdelta | `52e1dfcbde6f1f5df2b089aa28e331816751970d` |
+| goemon-court.nds | `b650df12ea85532374dd5951326b918e3941eec5` |
 
 ## Replacement text graphics fonts
 
