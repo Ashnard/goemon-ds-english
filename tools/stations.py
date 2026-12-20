@@ -4,7 +4,7 @@ import struct
 from check_rom import ROOT
 from fontrender import fit_line_mask
 
-STATION_FONT = "Microserif.ttf"
+# Microserif when it fits whole, else a smaller native pixel face.
 STATION_MAX_SIZE = 10
 
 
@@ -12,7 +12,7 @@ def panel(name, w, h):
     assert len(name)*4+2 <= h, name
     grid = [[1 if min(x, y, w-1-x, h-1-y) == 0 else 14 for x in range(w)]
             for y in range(h)]
-    mask, bw, bh = fit_line_mask(name, h-2, w-2, STATION_FONT, STATION_MAX_SIZE)
+    mask, bw, bh = fit_line_mask(name, h-2, w-2, None, STATION_MAX_SIZE)
     mp = mask.load()
     # Rotate the fitted horizontal label clockwise into the vertical panel.
     x0 = 1 + (w-2 - bh) // 2

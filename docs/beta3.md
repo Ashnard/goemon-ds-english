@@ -4,17 +4,17 @@ The preview adds 758 segments and 18 choice blocks to [Beta 2](beta2.md). Towns 
 
 ## Reproduce the patch
 
-Apply the 236,398-byte xdelta in `build/beta3-preview/` once to a clean A5EJ dump. The patch passed the local patch audit and a byte-for-byte comparison after reapplication.
+Apply the 225,878-byte xdelta in `build/beta3-preview/` once to a clean A5EJ dump. The patch passed the local patch audit and a byte-for-byte comparison after reapplication.
 
 | File | SHA-1 |
 | --- | --- |
 | Clean dump | `a90e1c3491a3120567385245fdb7302c9866fcd4` |
-| goemon-court.xdelta | `c8eee01bc949ce081146d3f0a6212912897d489e` |
-| goemon-court.nds | `57391c6c9e43179da62c8d44adcb8f909cc8ed58` |
+| goemon-court.xdelta | `11040a9581a4508679734a668befc087925e2f60` |
+| goemon-court.nds | `d72f1455ab02a0e93d9d0d993abb33f2d14b45e5` |
 
 ## Replacement text graphics fonts
 
-Text graphics are rendered from the pixel TTF fonts in `fonts/` by `tools/fontrender.py`. GrapeSoda is the primary display face for headings, plaques and large labels; Comicoro is the fallback when GrapeSoda cannot fit a larger box; Microserif at 10 px is used for small label boxes, including the station route-map labels. The renderer places text with inner padding in controls and guide screens so key boxes and headings no longer touch or overlap their borders, and the title subtitle fits the full width. Outlines now draw black borders around both the outer and inner (enclosed-counter) edges of glyphs, so letters such as A and p keep consistent borders. The scrolling end-credit columns and `THE END` card use the same font renderer. GrapeSoda is the selected chapter-card main font at its recommended 16 px size. The ordinal top labels (`1st Chapter`–`7th Chapter`, `Final Chapter`) render **every character at double size (32 px)**: each unique ordinal prefix occupies the left 64 px label window and the shared `Chapter` suffix spans the two right windows of the full three-window 192 px label line. The second-screen red title lines use double-size GrapeSoda 32 px where they fit (`TENGU CULT`, `HIDE AND SEEK`, `GREAT TENGU` and `GENERAL PERRY` fall back to regular 16 px because of the 64-cell / 1024-tile card budget); both production-credit lines use Comicoro 16 px. The actual-game emulator comparison of the previous 16 px title lines vs the new double-where-it-fits title lines is `work/chapter-cards-actual-16title-vs-32title.png`; the earlier mixed vs all-32 px top-label comparison remains `work/chapter-cards-actual-current-vs-all32.png`. `work/chapter-fonts-comparison.png` compares all 30 fonts in `fonts/` at their recommended pixel-perfect sizes using these chapter-card parameters and the inner/outer black outline. The current emulator captures of the eight chapter cards and four sample credit pages are in `docs/screenshots/beta3-cards1-4.png`, `beta3-cards5-8.png` and `beta3-credits.png`.
+Text graphics are rendered from the pixel TTF fonts in `fonts/` by `tools/fontrender.py`, always at a font's native size or, for GrapeSoda only, a whole multiple of it: scaling a pixel font to fit its box had made labels illegible (FILE read as FZLE). GrapeSoda is used wherever it fits; smaller boxes fall back to Microserif 10 px, then 04B_03 8 px, then NanoBits 10 px, all unscaled. Labels shown together (a menu's plaques, a guide screen's keys and actions, the item cards, the pause buttons) share one face and size. The controls screen and Boss Battle cards use ImpactfulBits 13 px. Chapter-card titles use GrapeSoda 32 px when both lines of a card fit and 16 px otherwise; the end credits use GrapeSoda 16 px with Comicoro as fallback. The emulator captures of the eight chapter cards and four sample credit pages are in `docs/screenshots/beta3-cards1-4.png`, `beta3-cards5-8.png` and `beta3-credits.png` (taken before this pass; the chapter 7 title now reads ADMIRAL PERRY).
 
 ## Chapter cards and end credits
 

@@ -136,34 +136,52 @@ def _small_fits(max_size):
     return max_size is None or max_size >= SMALL_FONT_SIZE
 
 
-def choose_font(lines, max_w, max_h, outline=0, font=None, max_size=None):
-    """Choose a face and fitted size.
+# Faces tried, in order, when a caller names none.  Each is drawn only at its
+# native size or an exact multiple: any other size distorts the glyph grid
+# (FILE read as FZLE, KUNAI as RUMAI).
+AUTO_FONTS = (PRIMARY_FONT, SMALL_FONT, "04B_03__.TTF", "NanoBits.ttf")
+NATIVE_ONLY = {SMALL_FONT, "04B_03__.TTF", "NanoBits.ttf"}
 
-    GrapeSoda is preferred when it fits cleanly at >= MIN_FONT_SIZE.  Small
-    label boxes use 10 px Microserif when it fits; otherwise Comicoro is the
-    fallback for larger constrained boxes.
+
+def _native_fit(lines, max_w, max_h, outline, font_name, max_size=None):
+    """Largest native multiple of font_name that fits, or 0."""
+    native = recommended_size(font_name)
+    # Only GrapeSoda survives enlargement with an outline; the small faces
+    # turn blocky or doubled, so they stay at 1x.
+    top = 1 if font_name in NATIVE_ONLY else 8
+    for k in range(top, 0, -1):
+        size = native * k
+        if max_size is not None and size > max_size:
+            continue
+        w, h = _measure(lines, size, outline, font_name)
+        if w <= max_w and h <= max_h:
+            return size
+    return 0
+
+
+def _best(fits):
+    """fits: [(font, size)] in AUTO_FONTS order, size 0 for no fit.  The first
+    face that fits wins, so GrapeSoda is kept wherever it fits at all."""
+    for name, size in fits:
+        if size:
+            return name, size
+    return None
+
+
+def choose_font(lines, max_w, max_h, outline=0, font=None, max_size=None):
+    """Choose a face and a size that is a whole multiple of its native size.
+
+    With no font named, the first face of AUTO_FONTS that fits is used.
     """
-    if font:
-        size = _fit_size(lines, max_w, max_h, outline, font, max_size)
-        return font, size
-    primary_size = _fit_size(lines, max_w, max_h, outline, PRIMARY_FONT, max_size)
-    if primary_size >= MIN_FONT_SIZE:
-        return PRIMARY_FONT, primary_size
-    if max_h <= SMALL_ROW_HEIGHT and _small_fits(max_size):
-        small_cap = SMALL_FONT_SIZE if max_size is None else min(SMALL_FONT_SIZE, max_size)
-        small_size = _fit_size(lines, max_w, max_h, outline, SMALL_FONT, small_cap)
-        if small_size == SMALL_FONT_SIZE:
-            return SMALL_FONT, small_size
-    fallback_size = _fit_size(lines, max_w, max_h, outline, FALLBACK_FONT, max_size)
-    if fallback_size >= 4:
-        return FALLBACK_FONT, fallback_size
-    if max_h <= SMALL_ROW_HEIGHT and _small_fits(max_size):
-        small_size = _fit_size(lines, max_w, max_h, outline, SMALL_FONT, SMALL_FONT_SIZE)
-        if small_size:
-            return SMALL_FONT, small_size
-    if primary_size:
-        return PRIMARY_FONT, primary_size
-    return PRIMARY_FONT, 4
+    names = (font,) if font else AUTO_FONTS
+    pick = _best([(n, _native_fit(lines, max_w, max_h, outline, n, max_size))
+                  for n in names])
+    if pick:
+        return pick
+    # Nothing fits whole: keep the smallest face at native size and let the
+    # caller clip, rather than distort it.
+    name = font or AUTO_FONTS[-1]
+    return name, recommended_size(name)
 
 
 def fit_line_mask(text, max_w, max_h, font=None, max_size=None):
@@ -228,3 +246,25 @@ def bitmap(text, width, height, fg=1, rim=15, bg=0, scale=2, font=None, pad=0,
            size=None):
     grid = _bitmap_cached(text, width, height, fg, rim, bg, scale, font, pad, size)
     return [list(row) for row in grid]
+
+
+def group_font(items):
+    """One face and size for labels shown together.
+
+    items: (text, width, height, rim, pad) as passed to bitmap().  Every face
+    of AUTO_FONTS is sized to the largest native multiple that fits all items;
+    the first that fits is used, so labels on one screen share a face and size.
+    """
+    fits = []
+    for name in AUTO_FONTS:
+        sizes = []
+        for text, width, height, rim, pad in items:
+            if not text.strip() or text == "-":
+                continue
+            lines = text.split("|")
+            margin = (2 if rim else 0) + pad
+            outline = 1 if rim else 0
+            sizes.append(_native_fit(lines, width - 2*margin,
+                                     height // len(lines) - 2*margin, outline, name))
+        fits.append((name, min(sizes) if sizes else 0))
+    return _best(fits) or (AUTO_FONTS[-1], recommended_size(AUTO_FONTS[-1]))

@@ -21,7 +21,7 @@ TITLES = [
     [("FESTIVAL", 4), ("MYSTERY", 4)],
     [("YAMATAI", 5), ("MASAKADO", 5)],
     [("LUCKY GODS", 5), ("HIDE AND SEEK", 4)],
-    [("GREAT TENGU", 3), ("GENERAL PERRY", 4)],
+    [("GREAT TENGU", 3), ("ADMIRAL PERRY", 4)],
     [("DUEL", 3), ("EDO CASTLE", 5)],
 ]
 
@@ -35,12 +35,17 @@ ROW_STRIDE = 0x66fc   # add r6, r6, #0x3c -> #0x43 (32px cell spacing)
 TITLE_DOUBLE_MAX_WIDTH = 154
 
 
+def _fits_double(text):
+    box = _font(DEFAULT_FONT, recommended_size(DEFAULT_FONT) * 2).getbbox(text)
+    return (box[2] - box[0] if box else 0) <= TITLE_DOUBLE_MAX_WIDTH
+
+
 @lru_cache(maxsize=32)
 def title_size(text):
-    double = recommended_size(DEFAULT_FONT) * 2
-    box = _font(DEFAULT_FONT, double).getbbox(text)
-    width = box[2] - box[0] if box else 0
-    return double if width <= TITLE_DOUBLE_MAX_WIDTH else recommended_size(DEFAULT_FONT)
+    # Both lines of a card share one size: double only when both fit.
+    lines = next(l for l in TITLES if text in (t for t, n in l))
+    double = all(_fits_double(t) for t, n in lines)
+    return recommended_size(DEFAULT_FONT) * (2 if double else 1)
 
 
 def banners():

@@ -27,6 +27,7 @@ def manual_arm9_writes():
 BASE = {1061:0x253c0, 1453:0x6930, 1638:0x138,983:0xd428,
         1289:0x7670,984:0x2430,1065:0x2720,971:0x108,976:0xe8,1637:0x12998}
 # Each piece is given in screen order. Original OAM entries can overlap.
+from fontrender import group_font
 # bitmap() is supplied by fontrender.py using the pixel fonts in fonts/.
 
 def pack(grid,x,y):
@@ -200,6 +201,11 @@ def logo(d):
 def guides(files):
     labels=(ROOT/"translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]
     assert len(labels)==6
+    rows=[l.split("\t") for l in labels]
+    pairs=[p.split(" ",1) for h,k in rows for p in k.split("|")]
+    head=group_font([(h,228,27,0,2) for h,k in rows])
+    keyf=group_font([(k,60,23,0,2) for k,a in pairs])
+    actf=group_font([(a,126,23,0,2) for k,a in pairs])
     for bank,base,maps,limit,red in [(1637,0,[(0,0x6020)],768,4),
             (1637,0x6620,[(i+1,0xe640+0x600*i) for i in range(4)],1024,4),
             (974,0,[(5,0x6020)],768,5)]:
@@ -209,12 +215,12 @@ def guides(files):
             heading,labels_text=labels[idx].split("\t")
             keys=labels_text.split("|")
             grid=[[15]*256 for _ in range(192)]
-            paste(grid,14,15,bitmap(heading,228,27,15,0,red,2,pad=2))
+            paste(grid,14,15,bitmap(heading,228,27,15,0,red,2,pad=2,font=head[0],size=head[1]))
             for j,pair in enumerate(keys):
                 key,action=pair.split(" ",1)
                 y=55+((4-len(keys))*15)+j*30
-                paste(grid,36,y,bitmap(key,60,23,15,0,red,2,pad=2))
-                paste(grid,98,y,bitmap(action,126,23,1,0,15,2,pad=2))
+                paste(grid,36,y,bitmap(key,60,23,15,0,red,2,pad=2,font=keyf[0],size=keyf[1]))
+                paste(grid,98,y,bitmap(action,126,23,1,0,15,2,pad=2,font=actf[0],size=actf[1]))
             refs=bytearray(1536)
             for j in range(768):
                 x,y=j%32,j//32
@@ -303,9 +309,26 @@ def writes(files):
             for at,data in controls(files[983],base,items).items():
                 put(983,at,data)
     if enabled("interface"):
-      for line in (ROOT/"translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]:
-        num,style,layout,text=line.split("\t")
+      rows=[l.split("\t") for l in (ROOT/"translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]]
+      RIM={"title":15,"option":15,"file":15,"choice":0,"game":15,"tab":15,"heading":1}
+      def box(style,layout):
+          ps=[list(map(int,p.split(":")[1:])) for p in layout.split(",")]
+          w=max(x+pw for x,y,pw,ph in ps); h=max(y+ph for x,y,pw,ph in ps)
+          return {"tab":(w-8,22),"heading":(w,20)}.get(style,(w,h))
+      def group(num,style,layout):
+          # Labels shown together share one size: same file, style and height;
+          # wide title plaques (main menu, GAME OVER) form their own group.
+          w,h=box(style,layout)
+          return num,style,h,w>=120
+      members={}
+      for num,style,layout,text in rows:
+          if style in RIM:
+              w,h=box(style,layout)
+              members.setdefault(group(num,style,layout),[]).append((text,w,h,RIM[style],0))
+      sizes={k:group_font(v) for k,v in members.items()}
+      for num,style,layout,text in rows:
         bank=int(num)
+        font,fsize=sizes[group(num,style,layout)] if style in RIM else (None,None)
         if style=="slot":
             # Map cells are 8 pixels to the left of the source tile sheet.
             y=int(layout)
@@ -328,7 +351,7 @@ def writes(files):
             start=0xe7d0
             style="title"
         if style=="game":
-            grid=bitmap(text,w,h,1,15,12,3)
+            grid=bitmap(text,w,h,1,15,12,3,font=font,size=fsize)
             for j in range(h):
                 for i in range(w):
                     edge=min(i,j,w-i-1,h-j-1)
@@ -338,13 +361,14 @@ def writes(files):
             start=0x27a0
             grid=[[0]*w for _ in range(h)]
             if style=="tab":
-                paste(grid,4,1,bitmap(text,w-8,22,1,15,7,2))
+                paste(grid,4,1,bitmap(text,w-8,22,1,15,7,2,font=font,size=fsize))
                 for y in (0,23):
                     grid[y][4:w-4]=[1]*(w-8)
             else:
-                paste(grid,0,2,bitmap(text,w,20,14,1,0,2))
+                paste(grid,0,2,bitmap(text,w,20,14,1,0,2,font=font,size=fsize))
         else:
-            grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style])
+            grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style],
+                         font=font,size=fsize)
         if style=="pause":
             # Same small face as the item cards, lines kept close together.
             n=8*len(text.split("|"))+1
