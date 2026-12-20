@@ -262,7 +262,7 @@ def writes(files):
             off=BASE[bank]+2048*int(card)
             grid=unpack(files[bank],off,64,64)
             x=4 if side=="left" else 31
-            strip=bitmap(name,56,29,15,0,1,2)
+            strip=bitmap(name,56,29,15,0,1,2,font=GUIDE_FONT,size=13)
             paste(grid,x,4,[list(row) for row in zip(*strip[::-1])])
             put(bank,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8)))
     if enabled("locations"):
