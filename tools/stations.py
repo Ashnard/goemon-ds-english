@@ -2,20 +2,28 @@
 from collections import Counter
 import struct
 from check_rom import ROOT
+from fontrender import fit_line_mask
 
-SMALL=dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-    "25755 65656 34443 65556 74647 74644 34553 55755 72227 11152 55655 44447 57755 57555 25552 65644 25573 65655 34216 72222 55557 55552 55775 55255 55222 71247".split()))
+STATION_FONT = "Microserif.ttf"
+STATION_MAX_SIZE = 10
 
-def panel(name,w,h):
-    assert len(name)*4+2<=h,name
-    grid=[[1 if min(x,y,w-1-x,h-1-y)==0 else 14 for x in range(w)] for y in range(h)]
-    for j,ch in enumerate(name):
-        for r,c in enumerate(SMALL[ch]):
-            for col in range(3):
-                if int(c)&(4>>col):
-                    x=(w-10)//2+8-r*2
-                    y=(h-len(name)*4+1)//2+4*j+col
-                    grid[y][x:x+2]=[1,1]
+
+def panel(name, w, h):
+    assert len(name)*4+2 <= h, name
+    grid = [[1 if min(x, y, w-1-x, h-1-y) == 0 else 14 for x in range(w)]
+            for y in range(h)]
+    mask, bw, bh = fit_line_mask(name, h-2, w-2, STATION_FONT, STATION_MAX_SIZE)
+    mp = mask.load()
+    # Rotate the fitted horizontal label clockwise into the vertical panel.
+    x0 = 1 + (w-2 - bh) // 2
+    y0 = 1 + (h-2 - bw) // 2
+    for y in range(bh):
+        for x in range(bw):
+            if mp[x, y]:
+                gx = x0 + (bh - 1 - y)
+                gy = y0 + x
+                if 0 < gx < w-1 and 0 < gy < h-1:
+                    grid[gy][gx] = 1
     return grid
 
 def strips(d):
@@ -46,6 +54,10 @@ def strips(d):
             num,x,y,h,name=line.split("\t")
             if int(num)!=n:continue
             x,y,h=int(x),int(y),int(h)
+            if n==4 and name=="FUTAGAWA":
+                # Align the panel to the 8 px tile column so its border
+                # reuses neighbouring dictionary tiles (fits 360/360).
+                x-=2
             w=22 if name in ("HAGURE","ARAI","HAKONE","KYOTO") else 16
             if n==5 and 0<=x<220:
                 # Cover whole background tiles to free dictionary space.

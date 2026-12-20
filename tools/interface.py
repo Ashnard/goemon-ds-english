@@ -4,48 +4,30 @@ from check_rom import ROOT
 from lettering import SHAPES
 import struct
 from stations import strips
+from fontrender import bitmap
 
 GRAPHIC_OVERRIDES = ROOT / "translation/graphic_overrides.json"
+
+
+def overridden_sections():
+    if not GRAPHIC_OVERRIDES.exists():
+        return set()
+    stored = json.loads(GRAPHIC_OVERRIDES.read_text(encoding="utf8"))
+    return set(stored.get("sections", []))
+
+
+def manual_arm9_writes():
+    if not GRAPHIC_OVERRIDES.exists():
+        return {}
+    stored = json.loads(GRAPHIC_OVERRIDES.read_text(encoding="utf8"))
+    return {int(key, 16): bytes.fromhex(value)
+            for key, value in stored.get("arm9_writes", {}).items()}
 
 # offset of the first OBJ tile for each bank
 BASE = {1061:0x253c0, 1453:0x6930, 1638:0x138,983:0xd428,
         1289:0x7670,984:0x2430,1065:0x2720,971:0x108,976:0xe8,1637:0x12998}
 # Each piece is given in screen order. Original OAM entries can overlap.
-def bitmap(text,w,h,fg=1,rim=15,bg=0,scale=2):
-    grid=[[bg]*w for _ in range(h)]
-    if not text:
-        return grid
-    lines=text.split("|")
-    for row,line in enumerate(lines):
-        dots=set()
-        x=0
-        for ch in line:
-            if ch==" ":
-                x+=3
-                continue
-            ink={(i,j) for j,k in enumerate(SHAPES[ch]) for i in range(5)
-                 if int(k,32)&(16>>i)}
-            lo=min(i for i,j in ink)
-            dots.update((x+i-lo,j) for i,j in ink)
-            x+=max(i for i,j in ink)-lo+2
-        span=x-1
-        margin=2 if rim else 0
-        sw=min(w-2*margin,span*scale)
-        height=h//len(lines)
-        sh=min(height-2*margin,8*scale,16 if scale==3 and sw<100 else 20)
-        assert sw>=span and sh>=8,(line,w,h)
-        ox=(w-sw)//2
-        oy=row*height+(height-sh)//2
-        pixels={(ox+i,oy+j) for i in range(sw) for j in range(sh)
-                if (i*span//sw,j*8//sh) in dots}
-        if rim:
-            for i,j in pixels:
-                for dy in (-1,0,1):
-                    for dx in (-1,0,1):
-                        grid[j+dy][i+dx]=rim
-        for i,j in pixels:
-            grid[j][i]=fg
-    return grid
+# bitmap() is supplied by fontrender.py using the pixel fonts in fonts/.
 
 def pack(grid,x,y):
     return bytes(grid[j][i]+16*grid[j][i+1] for j in range(y,y+8)
@@ -86,13 +68,13 @@ def controls(d,base,labels):
         for j,(key,caption) in enumerate(labels):
             x=10+124*(j%2) if j<8 else 61
             y=12+32*(j//2)
-            wide=36 if j<8 else 54
-            paste(img,x,y,bitmap(key,wide,22,15,0,4,2))
-            paste(img,x+wide+2,y,bitmap(caption,76 if j<8 else 94,22,1,0,15,2))
+            wide=42 if j<8 else 54
+            paste(img,x,y,bitmap(key,wide,22,15,0,4,2,pad=2))
+            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,2,pad=1))
     else:
-        for x,y,w,h,t in [(0,6,256,28,labels[0]),(0,34,37,114,labels[1]),
-                          (218,62,38,115,labels[2]),(42,160,180,20,labels[3])]:
-            paste(img,x,y,bitmap(t,w,h,1,0,15,2))
+        for x,y,w,h,t,pad in [(0,6,256,28,labels[0],2),(0,34,37,114,labels[1],3),
+                              (218,62,38,115,labels[2],3),(42,160,180,20,labels[3],2)]:
+            paste(img,x,y,bitmap(t,w,h,1,0,15,2,pad=pad))
     pointers=bytearray(1536)
     tiles={}
     for p,x,y,flags in cells:
@@ -218,12 +200,12 @@ def guides(files):
             heading,labels_text=labels[idx].split("\t")
             keys=labels_text.split("|")
             grid=[[15]*256 for _ in range(192)]
-            paste(grid,14,15,bitmap(heading,228,27,15,0,red,2))
+            paste(grid,14,15,bitmap(heading,228,27,15,0,red,2,pad=2))
             for j,pair in enumerate(keys):
                 key,action=pair.split(" ",1)
                 y=55+((4-len(keys))*15)+j*30
-                paste(grid,36,y,bitmap(key,60,23,15,0,red,2))
-                paste(grid,98,y,bitmap(action,126,23,1,0,15,2))
+                paste(grid,36,y,bitmap(key,60,23,15,0,red,2,pad=2))
+                paste(grid,98,y,bitmap(action,126,23,1,0,15,2,pad=2))
             refs=bytearray(1536)
             for j in range(768):
                 x,y=j%32,j//32
@@ -275,8 +257,10 @@ def writes(files):
             paste(grid,x,4,[list(row) for row in zip(*strip[::-1])])
             put(bank,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8)))
     if enabled("locations"):
-        for off,data in locations(files[1007]):
-            put(1007,off,data)
+        # Location and town signs share one lettering style (tools/signs.py).
+        import signs
+        for (bank,off),data in signs.writes(files).items():
+            put(bank,off,data)
     if enabled("logo"):
         for off,data in logo(files[1061]):
             put(1061,off,data)

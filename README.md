@@ -9,9 +9,9 @@ Play `build/goemon-court.nds` in a DS emulator or apply `build/goemon-court.xdel
 3. Watch the illustrated opening. Read the columns from top to bottom, starting on the right. Press Start to skip to the chapter card and A to advance.
 4. At the courthouse, use A to advance through the verdict and arrest. After “Case closed!” the jail scene continues in English: Ebisumaru and Goemon talk, Yae rescues them, and the story continues through Horohoro Temple, the fake Goemon gang, Tokutaro, the talisman errand and Kensuke's shop/menu with Yes/No choices (scripts `ss_demo_a1_n1.dat` through `ss_demo_a1_n11.dat`).
 
-The preview covers 3,765 text segments, 74 choice blocks, 130 speaker labels and 3,904 graphics ranges. It includes Chapters 1–8, the ending and Goemon 12, regional shops and travel, all identified town scripts, the dojo, Plasma, the illustrated book and chapter cards.
+The preview covers 3,765 text segments, 74 choice blocks, 130 speaker labels, 3,850 interface graphics ranges, 24 credit-page ranges and 4 chapter-card layouts. It includes Chapters 1–8, the ending and Goemon 12, regional shops and travel, all identified town scripts, the dojo, Plasma, the illustrated book, chapter cards and end credits.
 
-Later chapter cards still need in-context checks. Some props, the hero-select guide and end credits remain in Japanese. The OPTIONS plaque can show through the submenu. See [project status](docs/status.md).
+Normal progression QA, live quiz branches, architectural signs, the officer's handheld prop, the hero-select guide in context and hardware remain to check. The OPTIONS plaque can show through the submenu. See [project status](docs/status.md).
 
 ## Rebuild from the project root
 
@@ -27,7 +27,7 @@ python -X utf8 tools/verify.py
 
 Translation tables use hexadecimal file offsets. Use `court.tsv` for hearings, `dialogue.tsv` for other text and `menus.tsv` for choices. Separate lines or options with vertical bars. Dialogue permits 20, 20 and 18 characters. In the vertical book a leading bar starts a fresh column. Preserve spaces in fixed-length quiz options.
 
-The interface graphics come from the tables in `translation/`, `tools/interface.py` and `tools/stations.py`. Chapter artwork and its two credits are compiled by `tools/storyart.py` and `tools/cardcredits.py`. Run `tools/verify.py` to check every translated range.
+The interface graphics come from the tables in `translation/`, `tools/interface.py` and `tools/stations.py` using the pixel TTF fonts in `fonts/` through `tools/fontrender.py` (GrapeSoda primary, Comicoro fallback, and 10 px Microserif for small labels). Chapter artwork and its two credits are compiled by `tools/storyart.py`, `tools/cardlayout.py` and `tools/cardcredits.py`; the scrolling end credits are compiled by `tools/credits.py`. Run `tools/verify.py` to check every translated range.
 
 ## Manually edit nameplates
 
@@ -49,14 +49,16 @@ This writes the images as overrides in `translation/plate_overrides.json`, patch
 |---|---:|---|---|
 | `interface/` | 61 | 192x48 | Title plaques, file-select labels, pause/option/sound/game-over labels, tabs, slots |
 | `controls/` | 2 | 256x192 | Controls guide and Impact Controls screen |
-| `guides/` | 5 | 256x192 | Five linear guide screens (Sound Test, Minigames, Send, Boss Battles, Impact Battles) |
+| `guides/` | 6 | 256x192 | All six guide screens (Sound Test, Choose a Hero, Minigames, Send, Boss Battles, Impact Battles) |
+| `chapters/` | 28 | variable | 11 chapter-card labels (64x64), 16 title-line banners (height 32), and the 160x32 card credits image |
+| `credits/` | 25 | 256x192 | Original scrolling end-credit pages (including the final card and shared blank page) |
 | `stations/` | 7 | 256x192 | File-screen route maps |
 | `gear/` | 39 | 64x64 | Equipment/item icons with their labels |
 | `bosses/` | 14 | 64x64 | Boss cards |
 | `locations/` | 96 | 61x132 | Vertical location signs |
 | `title/` | 1 | 256x192 | Full title background/logo |
 
-The five guide screens in the linear guide table are exported; the hero-select guide screen (`env_cs.dat`, guide 5) is not decoded by this export and stays original.
+All six guide screens, including the hero-select screen (`env_cs.dat`, guide 5), are exported and editable. Chapter-card files use the translated label, title-line, or credit text in their filenames (for example `CHAPTER.png`, `GOEMON.png`, `Script Madoka Yamauchi - Goemon Production Committee.png`); the filename-safe `RETURNS_.png` corresponds to `RETURNS?`. The `credits/` PNGs are the original 256x192 end-credit page sheets named after their translated first column (blank pages collapse to `Blank.png`, and the standalone final card is `THE END.png`). The hero-select guide is compiled and its original screen exported, but it still needs an in-context emulator check.
 
 Edit any PNG, then reinsert it:
 

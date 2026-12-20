@@ -1,0 +1,35 @@
+id	japanese	english
+model	お手本	MODEL
+choose	土を選んでください	CHOOSE YOUR CLAY
+tilt	傾き	TILT
+speed	速さ	SPEED
+rules_title	つぼ作りの心得	THE POTTER'S RULES
+rule1	一、お手本通りに作るべし	Make it just like the model.
+rule2	二、ろくろを右へこすってスピードを上げるべし（左へこするとスピードダウン）	Rub the wheel right to|speed it up.|(Rub left to slow down.)
+rule3	三、少しずつ形をかえて傾かぬようにすべし	Shape it bit by bit so|it doesn't tilt.
+rule4	四、完成したら「完成」失敗したら「やり直し」のボタンを押すべし	Finished? Press DONE.|Messed up? Press REDO.
+red	あか土	RED|CLAY
+black	くろ土	BLACK|CLAY
+super	すごい土	SUPER|CLAY
+done	完成	DONE
+redo	やり直し	REDO
+ok	決定	OK
+time	じかん	TIME
+grade_great	優	A
+grade_good	良	B
+grade_fail	不	F
+imaemon	今右衛門	IMAEMON
+pottery	陶芸工房	POTTERY
+kyu	級	KYU
+dan	段	DAN
+times	倍	x
+stamp_great	優	GREAT
+stamp_good	良	GOOD
+stamp_fail	不	FAIL
+rank1	見習い	NOVICE
+rank2	師範	EXPERT
+rank3	名人	MASTER
+rank4	人間国宝	NATIONAL|TREASURE
+begin	開始	BEGIN
+start	スタート	START
+rub	コスレ！	RUB!

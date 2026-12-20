@@ -3,6 +3,10 @@ from pathlib import Path
 from collections import Counter
 import struct
 import interface
+import cardlayout
+import credits
+import hudart
+import pottery
 import storyart
 import sys
 import ndspy.rom
@@ -111,16 +115,40 @@ def verify(path):
                (ms+4, ms+8), (oldme-4, me), (fs, fe)]
     base, _ = bounds(original, 1458)
     portraits, _ = bounds(original, 985)
-    files = ndspy.rom.NintendoDSRom(original).files
+    rom_obj = ndspy.rom.NintendoDSRom(original)
+    files = rom_obj.files
     ui = interface.writes(files)
     cards = storyart.writes(files)
+    credit_pages = credits.writes(rom_obj)
     assert ui.keys().isdisjoint(cards)
+    assert ui.keys().isdisjoint(credit_pages)
+    assert cards.keys().isdisjoint(credit_pages)
     ui.update(cards)
     for (index, offset), data in ui.items():
         at = bounds(original,index)[0]+offset
         assert built[at:at+len(data)] == data
         allowed.append((at,at+len(data)))
-    print(f"{len(ui)} interface ranges verified")
+    for (index, offset), data in credit_pages.items():
+        at = bounds(original,index)[0]+offset
+        assert built[at:at+len(data)] == data
+        allowed.append((at,at+len(data)))
+    pottery_art = pottery.writes(files)
+    hud = hudart.writes(files)
+    for (index, offset), data in (pottery_art | hud).items():
+        at = bounds(original,index)[0]+offset
+        assert built[at:at+len(data)] == data
+        allowed.append((at,at+len(data)))
+    arm9, = struct.unpack_from("<I", original, 0x20)
+    card_writes = ({} if "chapters" in interface.overridden_sections()
+                   else cardlayout.writes(files[975]))
+    arm9_overrides = hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()
+    for offset, data in (card_writes | arm9_overrides).items():
+        at = arm9+offset
+        assert built[at:at+len(data)] == data
+        allowed.append((at,at+len(data)))
+    print(f"{len(ui)} interface ranges, {len(credit_pages)} credit-page ranges and "
+          f"{len(card_writes) + len(arm9_overrides)} ARM9 layout ranges, "
+          f"{len(pottery_art)} pottery ranges and {len(hud)} HUD ranges verified")
     specs = list(plate_specs())
     # The other three OAM labels are already question marks.
     assert Counter(row[1] for row in specs) == {16:11,32:25,40:1,48:49,64:41,72:3}

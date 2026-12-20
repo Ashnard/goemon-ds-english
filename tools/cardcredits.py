@@ -1,5 +1,6 @@
 """Replace the two chapter credits on the grayscale mountain backdrop."""
 from interface import bitmap, pack, paste, unpack
+from fontrender import FALLBACK_FONT, recommended_size
 
 
 def credits(files):
@@ -25,7 +26,8 @@ def credits(files):
             row[x] = round(sum(nearby)/len(nearby)) if nearby else 6
     for top, label in [(0, "Script: Madoka Yamauchi"),
                        (16, "Goemon Production Committee")]:
-        ink = bitmap(label, 160, 16, 15, 1, scale=1)
+        ink = bitmap(label, 160, 16, 15, 1, scale=1, font=FALLBACK_FONT,
+                     size=recommended_size(FALLBACK_FONT))
         for y, row in enumerate(ink):
             for x, value in enumerate(row):
                 if value:

@@ -1,6 +1,10 @@
 """Build the A5EJ translation without overwriting any original glyph."""
 import struct
 import interface
+import cardlayout
+import credits
+import hudart
+import pottery
 import storyart
 import ndspy.rom
 from ndspy import _common
@@ -140,11 +144,26 @@ def build():
 
     ui = interface.writes(rom_obj.files)
     cards = storyart.writes(rom_obj.files)
+    credit_pages = credits.writes(rom_obj)
+    pottery_art = pottery.writes(rom_obj.files)
     assert ui.keys().isdisjoint(cards)
-    for (index, offset), data in (ui | cards).items():
+    assert ui.keys().isdisjoint(credit_pages)
+    assert cards.keys().isdisjoint(credit_pages)
+    assert all(index == pottery.FILE for index, _ in pottery_art)
+    assert all(index != pottery.FILE for index, _ in ui | cards | credit_pages)
+    hud = hudart.writes(rom_obj.files)
+    assert {index for index, _ in hud}.isdisjoint(
+        {index for index, _ in ui | cards | credit_pages | pottery_art})
+    for (index, offset), data in (ui | cards | credit_pages | pottery_art | hud).items():
         start, end = bounds(index)
         assert start <= start+offset <= end-len(data)
         rom[start+offset:start+offset+len(data)] = data
+    arm9, = struct.unpack_from("<I", rom, 0x20)
+    if "chapters" not in interface.overridden_sections():
+        for offset, data in cardlayout.writes(rom_obj.files[975]).items():
+            rom[arm9+offset:arm9+offset+len(data)] = data
+    for offset, data in (hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()).items():
+        rom[arm9+offset:arm9+offset+len(data)] = data
     portraits, _ = bounds(985)
     for offset,part in plate_writes().items():
         pos = portraits+offset

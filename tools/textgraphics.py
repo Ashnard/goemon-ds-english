@@ -22,6 +22,8 @@ import struct
 
 from PIL import Image
 
+import cardlayout
+import credits as creditpages
 from check_rom import ROOT
 from interface import BASE, pack, paste, unpack
 from plates import _grid as _generated_grid
@@ -519,9 +521,10 @@ def encode_stations(folder, rows, files):
     return writes
 
 
-# --- guides screens (the five linear screens; index 5 kept original) --------
+# --- guides screens (all six tables, including env_cs.dat guide 5) ----------
 GUIDE_MAPS = [(1637, 0, [(0, 0x6020)], 768),
-              (1637, 0x6620, [(i + 1, 0xe640 + 0x600 * i) for i in range(4)], 1024)]
+              (1637, 0x6620, [(i + 1, 0xe640 + 0x600 * i) for i in range(4)], 1024),
+              (974, 0, [(5, 0x6020)], 768)]
 
 
 def _guide_names():
@@ -530,11 +533,19 @@ def _guide_names():
             (_P(ROOT) / "translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]]
 
 
-def _decode_guide_screen(d, base, m):
+def _guide_map_index(bank, j):
+    if bank != 974:
+        return j
+    x, y = j % 32, j // 32
+    return (47 - (y // 4 * 8 + x // 4)) * 16 + y % 4 * 4 + x % 4
+
+
+def _decode_guide_screen(d, base, m, bank):
     img = [[0] * 256 for _ in range(192)]
     for j in range(768):
         x, y = j % 32 * 8, j // 32 * 8
-        value = struct.unpack_from("<H", d, m + 2 * j)[0]
+        k = _guide_map_index(bank, j)
+        value = struct.unpack_from("<H", d, m + 2 * k)[0]
         tile = unpack(d, base + (value & 1023) * 32, 8, 8)
         if value & 1024:
             tile = [row[::-1] for row in tile]
@@ -550,7 +561,7 @@ def export_guides(out_dir, files, old_rows=None):
     for bank, base, maps, limit in GUIDE_MAPS:
         d = files[bank]
         for idx, m in maps:
-            grid = _decode_guide_screen(d, base, m)
+            grid = _decode_guide_screen(d, base, m, bank)
             entries.append({"name": names[idx], "width": 256, "height": 192,
                             "grid": grid, "occurrence": idx})
     return write_section(out_dir, "guides", group_entries(entries), 256, 192, False, old_rows), 256, 192, False
@@ -575,7 +586,7 @@ def encode_guides(folder, rows, files):
         grids = {}
         changed = False
         for idx, m in maps:
-            original = _decode_guide_screen(d, base, m)
+            original = _decode_guide_screen(d, base, m, bank)
             grid = overridden.get(idx, original)
             if grid != original:
                 changed = True
@@ -602,7 +613,8 @@ def encode_guides(folder, rows, files):
                         if flag & 1024:
                             flipped = [rr[::-1] for rr in flipped]
                         alias[pack(flipped, 0, 0)] = flag | ix
-                struct.pack_into("<H", refs, 2 * j, alias[tile])
+                k = _guide_map_index(bank, j)
+                struct.pack_into("<H", refs, 2 * k, alias[tile])
             map_data[m] = bytes(refs)
         writes[(bank, base)] = b"".join(tiles)
         for m, refs in map_data.items():
@@ -684,6 +696,406 @@ def encode_locations(folder, rows, files):
                 if key in writes and writes[key] != data:
                     raise ValueError(f"shared location tile range 0x{t:X} conflicts between edited signs")
                 writes[key] = data
+    return writes
+
+
+# --- chapter cards ----------------------------------------------------------
+CHAPTER_LABELS = ["CHAPTER", "1", "2", "3", "4", "5", "6", "7",
+                  "FINAL", "CHAPTER", "Blank"]
+CHAPTER_CREDITS_NAME = "Script Madoka Yamauchi - Goemon Production Committee"
+CHAPTER_BANK = 975
+
+
+def _chapter_rows(rom):
+    """Return original row cell indices and X offsets from ARM9 tables."""
+    env = rom.files[CHAPTER_BANK]
+    arm9 = rom.arm9
+    entries = cardlayout.cell_entries(env)
+    entry_cell = {off: cell for cell, off in entries.items()}
+    rows, xoffs = [], []
+    for row in range(16):
+        base = cardlayout.TABLE + row * 0x24
+        cells = []
+        for j in range(9):
+            value = struct.unpack_from("<I", arm9, base + j * 4)[0]
+            if not value:
+                break
+            off = value - 0x80000000
+            if off not in entry_cell:
+                raise ValueError(f"unknown chapter row pointer 0x{value:08X}")
+            cells.append(entry_cell[off])
+        rows.append(cells)
+        xoffs.append(arm9[cardlayout.XOFF + row])
+    return rows, xoffs
+
+
+def _chapter_line_width(cells, english_count):
+    span = (len(cells) - 1) * 25 + 32 if cells else 0
+    return max(span, english_count * 25)
+
+
+def _chapter_line_grid(env, cells, width):
+    img = [[0] * width for _ in range(32)]
+    for j, cell in enumerate(cells):
+        tile = unpack(env, 0x178e0 + cell * 512, 32, 32)
+        x0 = j * 25
+        for y in range(32):
+            for x in range(32):
+                if tile[y][x] and x0 + x < width:
+                    img[y][x0 + x] = tile[y][x]
+    return img
+
+
+def _chapter_credits_grid(env):
+    grid = [[0] * 160 for _ in range(32)]
+    for y in range(4):
+        for x in range(20):
+            tile = unpack(env, 0xe1a0 - (y * 32 + x) * 32, 8, 8)
+            for j in range(8):
+                for i in range(8):
+                    grid[y * 8 + j][x * 8 + i] = tile[j][i]
+    return grid
+
+
+def _pack_area(grid, width, height):
+    return b"".join(pack(grid, x, y)
+                    for y in range(0, height, 8) for x in range(0, width, 8))
+
+
+def _chapter_section(out_dir, groups, old_rows):
+    folder = out_dir / "chapters"
+    folder.mkdir(parents=True, exist_ok=True)
+    old_files = ({r["file"] for r in old_rows if r["section"] == "chapters"}
+                 if old_rows else set())
+    rows = []
+    new_files = set()
+    for g in groups:
+        save_grid(g["grid"], folder / g["file"], True)
+        new_files.add(g["file"])
+        rows.append({
+            "section": "chapters",
+            "file": g["file"],
+            "name": g["name"],
+            "width": g["width"],
+            "height": g["height"],
+            "copies": len(g["occurrences"]),
+            "occurrences": "|".join(str(o) for o in g["occurrences"]),
+        })
+    for old in old_files - new_files:
+        p = folder / old
+        if p.exists():
+            p.unlink()
+    return rows
+
+
+def export_chapters(out_dir, rom, old_rows=None):
+    env = rom.files[CHAPTER_BANK]
+    rows, _ = _chapter_rows(rom)
+    entries = []
+    for i, label in enumerate(CHAPTER_LABELS):
+        grid = unpack(env, 0x120e0 + i * 2048, 64, 64)
+        entries.append({"name": label, "width": 64, "height": 64, "grid": grid,
+                        "occurrence": f"label:{i}"})
+    for row, cells in enumerate(rows):
+        text, english_count = cardlayout.TITLES[row // 2][row % 2]
+        width = _chapter_line_width(cells, english_count)
+        entries.append({"name": text, "width": width, "height": 32,
+                        "grid": _chapter_line_grid(env, cells, width),
+                        "occurrence": f"line:{row}"})
+    entries.append({"name": CHAPTER_CREDITS_NAME, "width": 160, "height": 32,
+                    "grid": _chapter_credits_grid(env), "occurrence": "credits"})
+    return _chapter_section(out_dir, group_entries(entries), old_rows), None, None, True
+
+
+def encode_chapters(folder, rows, files, rom):
+    env = files[CHAPTER_BANK]
+    entries = cardlayout.cell_entries(env)
+    orig_rows, orig_xoffs = _chapter_rows(rom)
+    writes = {}
+    arm9_writes = {}
+    line_grids = {}
+    for row in rows:
+        if row["section"] != "chapters":
+            continue
+        path = folder / "chapters" / row["file"]
+        if not path.exists():
+            continue
+        width, height = int(row["width"]), int(row["height"])
+        grid = load_grid(path, width, height, True)
+        for token in row["occurrences"].split("|"):
+            if token.startswith("label:"):
+                i = int(token.split(":", 1)[1])
+                if width != 64 or height != 64:
+                    raise ValueError(f"{path}: chapter label must be 64x64")
+                if grid == unpack(env, 0x120e0 + i * 2048, 64, 64):
+                    continue
+                writes[(CHAPTER_BANK, 0x120e0 + i * 2048)] = _pack_area(grid, 64, 64)
+            elif token == "credits":
+                if width != 160 or height != 32:
+                    raise ValueError(f"{path}: card credits must be 160x32")
+                if grid == _chapter_credits_grid(env):
+                    continue
+                for y in range(4):
+                    for x in range(20):
+                        off = 0xe1a0 - (y * 32 + x) * 32
+                        writes[(CHAPTER_BANK, off)] = pack(grid, x * 8, y * 8)
+            elif token.startswith("line:"):
+                ri = int(token.split(":", 1)[1])
+                line_grids[ri] = (grid, width, height)
+            else:
+                raise ValueError(f"{path}: unknown chapter occurrence {token}")
+
+    edited = {}
+    for ri, (grid, width, height) in line_grids.items():
+        if height != 32:
+            raise ValueError(f"chapter title line {ri} must be 32 pixels high")
+        original = _chapter_line_grid(env, orig_rows[ri], width)
+        if grid != original:
+            edited[ri] = (grid, width)
+    if edited:
+        orig_cells = [bytes(env[0x178e0 + i * 512:0x178e0 + (i + 1) * 512])
+                      for i in range(64)]
+        locked_slots = set()
+        for ri in range(16):
+            if ri not in edited:
+                locked_slots.update(orig_rows[ri])
+
+        def decompose(ri, locked_positions=frozenset()):
+            grid, width = edited[ri]
+            maxx = -1
+            for y in range(32):
+                row_grid = grid[y]
+                for x in range(width - 1, -1, -1):
+                    if row_grid[x]:
+                        if x > maxx:
+                            maxx = x
+                        break
+            if maxx < 0:
+                return [None if 0 in locked_positions else bytes(512)]
+            count = 1 + max(0, (maxx - 7) // 25)
+            if count > 8:
+                raise ValueError(f"chapter title line {ri} is wider than 8 sprites")
+            chunks = []
+            for j in range(count):
+                if j in locked_positions:
+                    chunks.append(None)
+                    continue
+                win = [[0] * 32 for _ in range(32)]
+                last = j == count - 1
+                span_x = 32 if last or (j + 1) in locked_positions else 25
+                for y in range(32):
+                    for cx in range(span_x):
+                        x = j * 25 + cx
+                        if x < width:
+                            win[y][cx] = grid[y][x]
+                chunks.append(_pack_area(win, 32, 32))
+            return chunks
+
+        def row_matches(ri, cell_data):
+            grid, width = edited[ri]
+            comp = [[0] * width for _ in range(32)]
+            for j, data in enumerate(cell_data):
+                tile = unpack(bytearray(data), 0, 32, 32)
+                x0 = j * 25
+                for y in range(32):
+                    for x in range(32):
+                        if tile[y][x] and x0 + x < width:
+                            comp[y][x0 + x] = tile[y][x]
+            return all(comp[y][x] == grid[y][x]
+                       for y in range(32) for x in range(width))
+
+        def allocate(plans):
+            slot_used = [False] * 64
+            for slot in locked_slots:
+                slot_used[slot] = True
+            free = [i for i in range(64) if not slot_used[i]]
+            content_slot = {}
+            for i, data in enumerate(orig_cells):
+                content_slot.setdefault(data, i)
+            writes_local = {}
+            assigned_plan = {}
+            for ri, entries_ in plans.items():
+                slots = []
+                for kind, data in entries_:
+                    if kind == "locked":
+                        slots.append(data)
+                        continue
+                    if data in content_slot:
+                        slot = content_slot[data]
+                        if not slot_used[slot]:
+                            slot_used[slot] = True
+                            free.remove(slot)
+                    else:
+                        if not free:
+                            return None
+                        slot = free.pop(0)
+                        slot_used[slot] = True
+                        content_slot[data] = slot
+                        writes_local[0x178e0 + slot * 512] = data
+                    slots.append(slot)
+                assigned_plan[ri] = slots
+            for ri, entries_ in plans.items():
+                cell_data = [orig_cells[data] if kind == "locked" else data
+                             for kind, data in entries_]
+                if not row_matches(ri, cell_data):
+                    return None
+            return assigned_plan, writes_local
+
+        plans_a = {ri: [("chunk", data) for data in decompose(ri)]
+                   for ri in sorted(edited)}
+        result = allocate(plans_a)
+        if result is None:
+            plans_b = {}
+            for ri in sorted(edited):
+                orig = orig_rows[ri]
+                count = len(decompose(ri))
+                accepted = set()
+                candidates = [j for j in range(count)
+                              if j < len(orig) and orig[j] in locked_slots]
+                for j in candidates:
+                    trial = accepted | {j}
+                    chunks = decompose(ri, trial)
+                    entries_ = [
+                        ("locked", orig[pos]) if pos in trial else ("chunk", chunks[pos])
+                        for pos in range(len(chunks))]
+                    cell_data = [orig_cells[data] if kind == "locked" else data
+                                 for kind, data in entries_]
+                    if row_matches(ri, cell_data):
+                        accepted = trial
+                chunks = decompose(ri, accepted)
+                plans_b[ri] = [
+                    ("locked", orig[pos]) if pos in accepted else ("chunk", chunks[pos])
+                    for pos in range(len(chunks))]
+            result = allocate(plans_b)
+        if result is None:
+            raise ValueError(
+                "edited chapter title graphics need more than 64 unique "
+                "32x32 sprites, or change a glyph shared with unedited lines; "
+                "shorten/simplify the title lines or edit all of them")
+        assigned, cell_writes = result
+        for off, data in cell_writes.items():
+            writes[(CHAPTER_BANK, off)] = data
+
+        layout = bytearray()
+        xoff = bytearray()
+        for ri in range(16):
+            if ri in assigned:
+                cells = assigned[ri]
+                words = [0x80000000 + entries[cell] for cell in cells]
+                words += [0] * (9 - len(words))
+                layout += struct.pack("<9I", *words)
+                xoff.append(cardlayout.centred_x(len(cells)))
+            else:
+                cells = orig_rows[ri]
+                words = [0x80000000 + entries[cell] for cell in cells]
+                words += [0] * (9 - len(words))
+                layout += struct.pack("<9I", *words)
+                xoff.append(orig_xoffs[ri])
+        arm9_writes[cardlayout.TABLE] = bytes(layout)
+        arm9_writes[cardlayout.XOFF] = bytes(xoff)
+    return writes, arm9_writes
+
+
+# --- end-credit pages -------------------------------------------------------
+def _credit_page_grid(data, p):
+    aux = struct.unpack_from("<48H", data, p["aux"])
+    grid = [[0] * 256 for _ in range(192)]
+    for idx in range(48):
+        bx, by = idx % 8, idx // 8
+        block = aux[idx]
+        for j in range(4):
+            for i in range(4):
+                word = struct.unpack_from(
+                    "<H", data, p["map"] + (block * 16 + j * 4 + i) * 2)[0]
+                tile = data[p["tiles"] + (word & 1023) * 32:
+                            p["tiles"] + (word & 1023) * 32 + 32]
+                x0 = (bx * 4 + i) * 8
+                y0 = (by * 4 + j) * 8
+                for y in range(8):
+                    for x in range(0, 8, 2):
+                        byte = tile[y * 4 + x // 2]
+                        grid[y0 + y][x0 + x] = byte & 15
+                        grid[y0 + y][x0 + x + 1] = byte >> 4
+    return grid
+
+
+def export_credits(out_dir, rom, old_rows=None):
+    infos = creditpages.page_info(rom)
+    data = rom.files[creditpages.FILE_ID]
+    entries = []
+    for page in range(40, 68):
+        if page in creditpages.PAGES and creditpages.PAGES[page] is not None:
+            name = creditpages.PAGES[page][0]
+        elif page == 67:
+            name = "THE END"
+        else:
+            name = "Blank"
+        entries.append({"name": name, "width": 256, "height": 192,
+                        "grid": _credit_page_grid(data, infos[page]),
+                        "occurrence": f"credits:{page}"})
+    return write_section(out_dir, "credits", group_entries(entries),
+                         256, 192, True, old_rows), 256, 192, True
+
+
+def encode_credits(folder, rows, files, rom):
+    infos = creditpages.page_info(rom)
+    original_data = files[creditpages.FILE_ID]
+    writes = {}
+    for row in rows:
+        if row["section"] != "credits":
+            continue
+        path = folder / "credits" / row["file"]
+        if not path.exists():
+            continue
+        if (int(row["width"]), int(row["height"])) != (256, 192):
+            raise ValueError(f"{path}: credit page must be 256x192")
+        grid = load_grid(path, 256, 192, True)
+        for token in row["occurrences"].split("|"):
+            page = int(token.split(":", 1)[1])
+            p = infos[page]
+            if grid == _credit_page_grid(original_data, p):
+                continue
+            tiles = [bytes(32)]
+            tile_map = {bytes(32): 0}
+            screen_blocks = []
+            for by in range(6):
+                for bx in range(8):
+                    block = []
+                    for j in range(4):
+                        for i in range(4):
+                            tile = pack(grid, (bx * 4 + i) * 8,
+                                        (by * 4 + j) * 8)
+                            if tile not in tile_map:
+                                tile_map[tile] = len(tiles)
+                                tiles.append(tile)
+                            block.append(tile_map[tile])
+                    screen_blocks.append(tuple(block))
+            blank = (0,) * 16
+            blocks = [blank]
+            block_map = {blank: 0}
+            aux = []
+            for block in screen_blocks:
+                if block not in block_map:
+                    if len(blocks) >= p["blocks"]:
+                        raise ValueError(
+                            f"{path}: credit page {page} needs more than "
+                            f"{p['blocks']} tile-map blocks")
+                    block_map[block] = len(blocks)
+                    blocks.append(block)
+                aux.append(block_map[block])
+            assert len(tiles) * 32 <= p["tile_capacity"], (
+                path, len(tiles), p["tile_capacity"] // 32)
+            map_bytes = bytearray()
+            for block in blocks:
+                for index in block:
+                    map_bytes += struct.pack("<H", 0x3000 | index)
+            map_bytes += bytes(p["blocks"] * 32 - len(map_bytes))
+            tile_bytes = bytearray()
+            for tile in tiles:
+                tile_bytes += tile
+            tile_bytes += bytes(p["tile_capacity"] - len(tile_bytes))
+            payload = struct.pack("<48H", *aux) + bytes(map_bytes) + bytes(tile_bytes)
+            writes[(creditpages.FILE_ID, p["aux"])] = payload
     return writes
 
 
@@ -792,6 +1204,8 @@ SECTIONS = {
     "interface": (export_interface, encode_interface),
     "controls": (export_controls, encode_controls),
     "guides": (export_guides, encode_guides),
+    "chapters": (export_chapters, encode_chapters),
+    "credits": (export_credits, encode_credits),
     "stations": (export_stations, encode_stations),
     "gear": (export_gear, encode_gear),
     "bosses": (export_bosses, encode_bosses),
@@ -801,15 +1215,25 @@ SECTIONS = {
 
 
 def do_export(out_dir, rom_path):
+    from ndspy.rom import NintendoDSRom
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     old_rows = load_manifest(out_dir) or []
-    files = all_files(rom_path)
+    rom = NintendoDSRom.fromFile(str(rom_path))
+    files = rom.files
     rows = []
     for section, (exporter, _) in SECTIONS.items():
-        section_rows, w, h, transparent = exporter(out_dir, files, old_rows)
+        if section == "chapters":
+            section_rows, w, h, transparent = export_chapters(out_dir, rom, old_rows)
+        elif section == "credits":
+            section_rows, w, h, transparent = export_credits(out_dir, rom, old_rows)
+        else:
+            section_rows, w, h, transparent = exporter(out_dir, files, old_rows)
         rows.extend(section_rows)
-        print(f"{section}: {sum(1 for r in section_rows)} unique PNGs ({w}x{h})")
+        if w is None:
+            print(f"{section}: {sum(1 for r in section_rows)} unique PNGs (variable canvas)")
+        else:
+            print(f"{section}: {sum(1 for r in section_rows)} unique PNGs ({w}x{h})")
     with (out_dir / "manifest.tsv").open("w", encoding="utf8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=MANIFEST_FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
@@ -823,14 +1247,23 @@ def do_import(directory, rom_path):
     rows = load_manifest(directory)
     if rows is None:
         raise ValueError("manifest.tsv not found; run export first")
-    original = all_files(ROOT / "rom/goemon.nds")
+    original_rom = NintendoDSRom.fromFile(str(ROOT / "rom/goemon.nds"))
+    original = original_rom.files
     writes = {}
+    arm9_writes = {}
     sections = []
     for section, (_, encoder) in SECTIONS.items():
         if not any(r["section"] == section for r in rows):
             continue
         sections.append(section)
-        writes.update(encoder(directory, rows, original))
+        if section == "chapters":
+            chapter_writes, chapter_arm9 = encoder(directory, rows, original, original_rom)
+            writes.update(chapter_writes)
+            arm9_writes.update(chapter_arm9)
+        elif section == "credits":
+            writes.update(encoder(directory, rows, original, original_rom))
+        else:
+            writes.update(encoder(directory, rows, original))
     # Keep only writes that differ from the clean dump; skipped sections keep original data.
     manual = {}
     for (bank, off), data in writes.items():
@@ -838,7 +1271,15 @@ def do_import(directory, rom_path):
         assert 0 <= off <= len(src) - len(data), (bank, hex(off), len(data))
         if src[off:off + len(data)] != data:
             manual[f"{bank}:0x{off:X}"] = data.hex()
+    manual_arm9 = {}
+    for off, data in arm9_writes.items():
+        src = original_rom.arm9
+        assert 0 <= off <= len(src) - len(data), (hex(off), len(data))
+        if src[off:off + len(data)] != data:
+            manual_arm9[f"0x{off:X}"] = data.hex()
     payload = {"format": 1, "sections": sections, "writes": manual}
+    if manual_arm9:
+        payload["arm9_writes"] = manual_arm9
     OVERRIDES.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf8")
     builder.build()
     target = Path(rom_path)

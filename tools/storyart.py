@@ -1,9 +1,14 @@
 """English chapter card OBJ tiles in env_eyecatch.dat."""
-from interface import bitmap, pack, paste
+import cardlabels
+import cardlayout
+from interface import bitmap, pack, paste, overridden_sections
 from cardcredits import credits
+from fontrender import DEFAULT_FONT, recommended_size
 
 
 def writes(files):
+    if "chapters" in overridden_sections():
+        return {}
     assert len(files[975]) == 0x1f94c
     out = credits(files)
 
@@ -11,36 +16,22 @@ def writes(files):
         out[975, offset] = b"".join(pack(grid, x, y)
             for y in range(0, len(grid), 8) for x in range(0, len(grid), 8))
 
-    # The last card uses two sprites, 'final' and 'chapter'.
-    for i, label in enumerate(["CHAPTER", "1", "2", "3", "4", "5", "6", "7",
-                               "FINAL", "CHAPTER", ""]):
-        emit(0x120e0 + i*2048, bitmap(label, 64, 64, 6, 1, scale=3))
+    # Ordinal chapter labels (1st Chapter ... 7th Chapter, Final Chapter):
+    # unique prefix sprites in the left 64px window and a shared Chapter
+    # suffix in the right window, all at one consistent fitted font size.
+    for i, grid in enumerate(cardlabels.sprites()):
+        emit(0x120e0 + i*2048, [list(row) for row in grid])
 
     # The game spaces 32px sprites 25px apart. Keep the 7px overlap clear.
-    # Shared punctuation and the Japanese chapter suffix are silent.
+    # Cells are assigned sequentially to match the row pointers compiled
+    # into the ARM9 title-row table by cardlayout.py.
     cells = [[[0]*32 for _ in range(32)] for _ in range(64)]
-    def banner(first, count, label):
-        strip = bitmap(label, count*25, 32, 5, 1, scale=2)
+    for first, count, label in cardlayout.banners():
+        strip = bitmap(label, count*32, 32, 5, 1, scale=2,
+                       size=cardlayout.title_size(label))
         for j in range(count):
-            paste(cells[first+j], 3, 0, [r[j*25:j*25+25] for r in strip])
-
-    banner(3, 5, "GOEMON")
-    banner(8, 5, "RETURNS?")
-    banner(13, 2, "RAID")
-    banner(16, 3, "TENGU CULT")
-    banner(19, 4, "FESTIVAL")
-    banner(24, 1, "?!")
-    banner(25, 4, "CAPTIVE")
-    banner(29, 2, "SISTER")
-    banner(31, 5, "YAMATAI")
-    banner(36, 1, "AND")
-    banner(37, 5, "MASAKADO")
-    banner(42, 3, "LUCKY GODS")
-    banner(45, 5, "HIDE AND SEEK")
-    banner(50, 3, "TENGU")
-    banner(53, 5, "PERRY")
-    banner(58, 2, "DUEL")
-    banner(60, 3, "EDO CASTLE")
+            paste(cells[first+j], 0, 0,
+                  [r[j*32:j*32+32] for r in strip])
     for i, grid in enumerate(cells):
         emit(0x178e0+i*512, grid)
     return out

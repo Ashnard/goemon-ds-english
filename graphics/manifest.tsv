@@ -67,6 +67,60 @@ guides	PLAY MINIGAMES.png	PLAY MINIGAMES	256	192	1	1
 guides	SEND MINIGAMES.png	SEND MINIGAMES	256	192	1	2
 guides	BOSS BATTLES.png	BOSS BATTLES	256	192	1	3
 guides	IMPACT BATTLES.png	IMPACT BATTLES	256	192	1	4
+guides	CHOOSE A HERO.png	CHOOSE A HERO	256	192	1	5
+chapters	CHAPTER.png	CHAPTER	64	64	1	label:0
+chapters	1.png	1	64	64	1	label:1
+chapters	2.png	2	64	64	1	label:2
+chapters	3.png	3	64	64	1	label:3
+chapters	4.png	4	64	64	1	label:4
+chapters	5.png	5	64	64	1	label:5
+chapters	6.png	6	64	64	1	label:6
+chapters	7.png	7	64	64	1	label:7
+chapters	FINAL.png	FINAL	64	64	1	label:8
+chapters	CHAPTER (2).png	CHAPTER	64	64	1	label:9
+chapters	Blank.png	Blank	64	64	1	label:10
+chapters	GOEMON.png	GOEMON	182	32	1	line:0
+chapters	RETURNS_.png	RETURNS?	182	32	1	line:1
+chapters	RAID.png	RAID	82	32	1	line:2
+chapters	TENGU CULT.png	TENGU CULT	132	32	1	line:3
+chapters	CAPTIVE.png	CAPTIVE	182	32	1	line:4
+chapters	SISTER.png	SISTER	75	32	1	line:5
+chapters	FESTIVAL.png	FESTIVAL	157	32	1	line:6
+chapters	MYSTERY.png	MYSTERY	100	32	1	line:7
+chapters	YAMATAI.png	YAMATAI	182	32	1	line:8
+chapters	MASAKADO.png	MASAKADO	207	32	1	line:9
+chapters	LUCKY GODS.png	LUCKY GODS	107	32	1	line:10
+chapters	HIDE AND SEEK.png	HIDE AND SEEK	182	32	1	line:11
+chapters	GREAT TENGU.png	GREAT TENGU	125	32	1	line:12
+chapters	GENERAL PERRY.png	GENERAL PERRY	182	32	1	line:13
+chapters	DUEL.png	DUEL	82	32	1	line:14
+chapters	EDO CASTLE.png	EDO CASTLE	157	32	1	line:15
+chapters	Script Madoka Yamauchi - Goemon Production Committee.png	Script Madoka Yamauchi - Goemon Production Committee	160	32	1	credits
+credits	PRODUCED BY.png	PRODUCED BY	256	192	1	credits:40
+credits	PLANNING.png	PLANNING	256	192	1	credits:41
+credits	PROGRAMMER.png	PROGRAMMER	256	192	1	credits:42
+credits	TAKASHI KAMIO.png	TAKASHI KAMIO	256	192	1	credits:43
+credits	Blank.png	Blank	256	192	4	credits:44|credits:49|credits:61|credits:64
+credits	DESIGNER.png	DESIGNER	256	192	1	credits:45
+credits	NAOYUKI ADA.png	NAOYUKI ADA	256	192	1	credits:46
+credits	BACKGROUND ART.png	BACKGROUND ART	256	192	1	credits:47
+credits	COLORING.png	COLORING	256	192	1	credits:48
+credits	SOUND PRODUCER.png	SOUND PRODUCER	256	192	1	credits:50
+credits	SOUND EFFECTS.png	SOUND EFFECTS	256	192	1	credits:51
+credits	PRODUCT ART DIRECTOR.png	PRODUCT ART DIRECTOR	256	192	1	credits:52
+credits	SUPPORT.png	SUPPORT	256	192	1	credits:53
+credits	KONAMI CORPORATION.png	KONAMI CORPORATION	256	192	1	credits:54
+credits	VOICE CAST.png	VOICE CAST	256	192	1	credits:55
+credits	SASUKE.png	SASUKE	256	192	1	credits:56
+credits	DAI-CHANKO.png	DAI-CHANKO	256	192	1	credits:57
+credits	GOEMON PRODUCTION COMMITTEE.png	GOEMON PRODUCTION COMMITTEE	256	192	1	credits:58
+credits	SPECIAL THANKS.png	SPECIAL THANKS	256	192	1	credits:59
+credits	COMIC BOMBOM.png	COMIC BOMBOM	256	192	1	credits:60
+credits	PRODUCER.png	PRODUCER	256	192	1	credits:62
+credits	EXECUTIVE PRODUCER.png	EXECUTIVE PRODUCER	256	192	1	credits:63
+credits	PRODUCTION DIRECTOR.png	PRODUCTION DIRECTOR	256	192	1	credits:65
+credits	KONAMI CORPORATION (2).png	KONAMI CORPORATION	256	192	1	credits:66
+credits	THE END.png	THE END	256	192	1	credits:67
 stations	Route Map 1.png	Route Map 1	256	192	1	0
 stations	Route Map 2.png	Route Map 2	256	192	1	1
 stations	Route Map 3.png	Route Map 3	256	192	1	2
