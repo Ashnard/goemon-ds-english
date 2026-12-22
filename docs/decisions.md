@@ -9,7 +9,7 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - Text uses the 76-glyph English font and stays inside each page's original byte budget.
 - The third line stops at 18 characters to leave room for the advance icon.
 - Choice blocks keep their original length: Yes is one glyph longer than はい and No one shorter than いいえ. True/false quizzes use T|F where space is short. The ship quiz uses True/False and the walking quiz Yes/No, to keep the option order without shortening names. The yen and poet/artist answers are padded with spaces.
-- The storybook keeps its vertical layout, so its narration is condensed.
+- The storybook keeps its vertical layout, so its narration is condensed. Columns under a speaker's head start two spaces down, as in the original, and columns on the right page stop above the narrator. `tools/bookfit.py` checks both.
 - Perry's name matches his nameplate throughout, and Ebisu (the god) is kept distinct from Ebisumaru. In the ending, Goemon answers the promised gift with “I won't hold my breath!”
 
 ## Menus and item cards

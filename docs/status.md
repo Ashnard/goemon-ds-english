@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 5 (RC5). Checksums, screenshots and evidence are in [rc5.md](rc5.md).
+The current release is release candidate 5 (RC5). Checksums, screenshots and evidence are in [rc5.md](rc5.md). The storybook text that was hidden by the pictures on its pages is fixed since RC5 and will be in the next release.
 
 ## Translated
 
@@ -35,7 +35,7 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Checked
 
 - Every translated range is read back by `tools/verify.py`, which also confirms nothing else in the ROM changed.
-- Seen in the emulator: title, file select, pause menu, controls, title submenus, sound options, minigame menu, GAME OVER, opening trial and jail, storybook samples, all eight chapter cards, the clear banner, a pottery round and the end credits.
+- Seen in the emulator: title, file select, pause menu, controls, title submenus, sound options, minigame menu, GAME OVER, opening trial and jail, all storybook pages, all eight chapter cards, the clear banner, a pottery round and the end credits.
 - Every text graphic was compared with its Japanese original.
 
 ## Still to check
