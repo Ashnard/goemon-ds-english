@@ -2,7 +2,7 @@
 
 ## Style
 
-Natural English, official English names where they exist and Hepburn otherwise. Most honorifics are dropped. Keep the humor and use full terms. Translate menus, graphics and credits too. Test from a new game. Check with the project owner before major changes. Names are in the [glossary](../glossary.md).
+Natural English, official English names where they exist and Hepburn otherwise. Most honorifics are dropped. Keep the humor and use full terms. Translate menus, graphics and credits too. Test from a new game. Names are in the [glossary](../glossary.md).
 
 ## Awaiting review
 
@@ -30,13 +30,13 @@ Proposed and not yet confirmed:
 ## Bosses
 
 - ガブリエル is GABRIEL (was KARAKURI EL), ニセペルリ FAKE PERRY (was ONE-EYED PERRY), 大チャンコ DAI-CHANKO as in the credits (was TENCHINKO), タイサンバ TAISANBA, the series' fish-shaped mecha (was DYSON X), and 天狗りキング TENGURI KING, the pun in the game's title (was TENGU KING).
-- Japanese Wikipedia and a fan wiki, saved by the project owner, confirm the boss list. The first boss とうろうき, a giant candle yōkai, is TOROKI.
+- Japanese Wikipedia and a fan wiki confirm the boss list. The first boss とうろうき, a giant candle yōkai, is TOROKI.
 - Two spellings follow the card in the game, not the wiki: はにわりゅう HANIWA DRAGON (wiki: ハニハリュウ) and タイサンバ TAISANBA (wiki: タイサンバDS).
 
 ## Chapter cards, banner and credits
 
 - Titles: GOEMON RETURNS?, RAID TENGU CULT, CAPTIVE SISTER, FESTIVAL MYSTERY, YAMATAI MASAKADO, LUCKY GODS HIDE AND SEEK, GREAT TENGU ADMIRAL PERRY, DUEL EDO CASTLE. ペルリ提督 is ADMIRAL PERRY (was GENERAL PERRY).
-- The project owner chose ordinal labels (`1st Chapter` to `Final Chapter`) at 32 px, GrapeSoda as the main face and Comicoro for the production credits.
+- Labels are ordinals (`1st Chapter` to `Final Chapter`) at 32 px. GrapeSoda is the main face and Comicoro is used for the production credits.
 - Both title lines on a card share one size.
 - The clear banner is CHAPTER N CLEAR!, two letters per original sprite.
 - Pottery ranks 見習い/師範/名人/人間国宝 are NOVICE, EXPERT, MASTER and NATIONAL TREASURE. Furigana is dropped.
@@ -44,7 +44,7 @@ Proposed and not yet confirmed:
 
 ## Text graphics
 
-- The project owner chose the pixel fonts in `fonts/`. They are drawn only at native size, or whole multiples for GrapeSoda and Comicoro. Many labels are smaller than before, but all are crisp. See [fonts.md](fonts.md).
+- The pixel fonts in `fonts/` are drawn only at native size, or whole multiples for GrapeSoda and Comicoro. Many labels are smaller than before, but all are crisp. See [fonts.md](fonts.md).
 - Labels shown together share one face and size.
 - Small Japanese sub-captions stay blank on purpose: the ミニゲーム/サウンド/データ headers and the GAME OVER sub-line.
 - Nameplates keep the hand-made lettering in `tools/plates.py`.

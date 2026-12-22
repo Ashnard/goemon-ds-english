@@ -1,16 +1,16 @@
-# Beta 3 preview
+# Release candidate 1
 
-Beta 3 adds everything [Beta 2](beta2.md) still had in Japanese: the later towns, side scripts, illustrated book, chapter cards, signs, pottery minigame and end credits. It also revises the story text and redraws the text graphics.
+RC1 has the same game data as the Beta 3 preview, repackaged for release. It adds everything [Beta 2](beta2.md) still had in Japanese: the later towns, side scripts, illustrated book, chapter cards, signs, pottery minigame and end credits. It also revises the story text and redraws the text graphics.
 
 ## Files
 
-Apply the 225,878-byte patch in `build/beta3-preview/` to a clean A5EJ dump.
+`build/rc1/` holds the patch, a playable ROM for testing, and a zip with only the patch and a readme. `python -X utf8 tools/release.py rc1` makes all of them.
 
 | File | SHA-1 |
 | --- | --- |
 | Clean dump | `a90e1c3491a3120567385245fdb7302c9866fcd4` |
-| goemon-court.xdelta | `11040a9581a4508679734a668befc087925e2f60` |
-| goemon-court.nds | `d72f1455ab02a0e93d9d0d993abb33f2d14b45e5` |
+| goemon-ds-english-rc1.xdelta (225,848 bytes) | `0851af9671a78db49bb7afe4608d90bba18b8582` |
+| goemon-ds-english-rc1.nds | `d72f1455ab02a0e93d9d0d993abb33f2d14b45e5` |
 
 ## Changes since Beta 2
 
@@ -22,7 +22,7 @@ Apply the 225,878-byte patch in `build/beta3-preview/` to a clean A5EJ dump.
 
 ## Verification
 
-`tools/check.py`, `fit.py` and `verify.py` pass. The build reads back 3,765 pages, 74 menus, 130 nameplates, 76 glyphs, 3,848 interface ranges, 24 credit pages, 60 pottery ranges, 18 HUD ranges and 8 ARM9 ranges, with no unexpected writes. The patch reproduces the ROM byte for byte, passes the patch audit, and the ROM passes a 900-frame cold boot.
+`tools/check.py`, `fit.py` and `verify.py` pass. The build reads back 3,765 pages, 74 menus, 130 nameplates, 76 glyphs, 3,848 interface ranges, 24 credit pages, 60 pottery ranges, 18 HUD ranges and 8 ARM9 ranges, with no unexpected writes. The patch reproduces the ROM byte for byte, passes the patch audit, and the ROM passes a 900-frame cold boot. The title, file select, minigame menu, storybook, opening trial (up to the jail), pottery and clear-banner routes were replayed on this build.
 
 [Status](status.md) lists what has not been tested. [Testing scenes](qa.md) explains how the captures below were made.
 

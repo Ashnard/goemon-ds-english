@@ -1,6 +1,6 @@
 # Status
 
-The current build is the Beta 3 preview. Checksums, screenshots and evidence are in [beta3.md](beta3.md).
+The current build is release candidate 1 (RC1). Checksums, screenshots and evidence are in [rc1.md](rc1.md).
 
 ## Translated
 
@@ -48,9 +48,9 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Known gaps
 
 - Architectural signs in the scenery and the officer's handheld prop are still in Japanese.
-- On the title's options submenu, a sliver of the OPTIONS plaque shows between the two sub-plaques. The original has the same flaw.
+- On the title's Minigames and Options submenus, a sliver of the plaque behind shows between the two sub-plaques. The original has the same flaw.
 - Some rare glyph readings, names and short job titles are provisional.
 - Three nameplates read only question marks and are unchanged.
 - Unused test scripts and stray control-like runs in `ss_eneb04`/`05` were left alone.
 
-Wording that still needs the owner's approval is listed in [decisions.md](decisions.md#awaiting-review).
+Wording that still needs approval is listed in [decisions.md](decisions.md#awaiting-review).

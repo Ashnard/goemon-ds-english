@@ -90,3 +90,7 @@ The top labels `1st Chapter`–`7th Chapter` and `Final Chapter` are 32 px acros
 ## Location and town signs (`tools/signs.py`)
 
 Both kinds use stacked GrapeSoda capitals in one or two columns; the formats are in the module's header. `translation/locations.tsv` and `translation/towns.tsv` hold the names (`|` splits columns).
+
+## Finding sprite layouts
+
+Minigame and HUD files have layout tables even when their sprites look code-built. Search the overlay for words with bit 31 set (file offset | `0x80000000`) to find the descriptor, cell and upload tables.

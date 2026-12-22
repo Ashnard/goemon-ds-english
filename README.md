@@ -1,8 +1,8 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **Beta 3 preview**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 1 (RC1)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
-- [Beta 3 notes](docs/beta3.md): checksums, screenshots and test coverage
+- [RC1 notes](docs/rc1.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
@@ -11,7 +11,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 
 ## Play
 
-Apply `build/beta3-preview/goemon-court.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc1.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 
@@ -23,6 +23,8 @@ python -X utf8 tools/fit.py      # dialogue and menus fit their space
 python -X utf8 tools/build.py    # writes build/goemon-court.nds
 python -X utf8 tools/verify.py   # reads everything back, finds stray writes
 ```
+
+To package a release, put an xdelta3 executable in `tools/xdelta3/` and run `python -X utf8 tools/release.py VERSION`. It repeats the checks above, tests the patch and writes `build/VERSION/`.
 
 `tools/check.py` is also the pre-commit hook. Enable it in a new clone with `git config core.hooksPath tools/hooks`.
 
