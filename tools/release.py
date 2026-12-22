@@ -1,4 +1,5 @@
-"""Build, check and package a release into build/<version>/.
+"""Build, check and package a release into <repo>-releases/<version>/,
+a folder beside the repository.
 
     python -X utf8 tools/release.py rc1
 
@@ -83,7 +84,7 @@ def main(version):
     if len(tools) != 1:
         sys.exit("expected one xdelta3 executable in tools/xdelta3/")
     xdelta, = tools
-    out = ROOT / "build" / version
+    out = ROOT.parent / f"{ROOT.name}-releases" / version
     if out.exists():
         sys.exit(f"{out} already exists; pick a new version or remove it")
     for tool in ("check.py", "fit.py", "build.py", "verify.py"):

@@ -30,7 +30,7 @@ python -X utf8 tools/build.py    # writes build/goemon-court.nds
 python -X utf8 tools/verify.py   # reads everything back, finds stray writes
 ```
 
-To package a release, put an xdelta3 executable in `tools/xdelta3/` and run `python -X utf8 tools/release.py VERSION`. It repeats the checks above, tests the patch and writes `build/VERSION/`.
+To package a release, put an xdelta3 executable in `tools/xdelta3/` and run `python -X utf8 tools/release.py VERSION`. It repeats the checks above, tests the patch and writes `VERSION/` in a releases folder beside the repository (`goemonds-releases/` for a repository in `goemonds/`).
 
 `tools/check.py` is also the pre-commit hook. Enable it in a new clone with `git config core.hooksPath tools/hooks`.
 

@@ -4,11 +4,11 @@ Beta 2 completes the main story translation: every story script from Chapter 1 t
 
 ## Build files
 
-- ROM: `build/beta2/goemon-court.nds` — SHA-1 `edfd834502310156a25973fe142a1f11bda314d5`
-- Patch: `build/beta2/goemon-court.xdelta` — SHA-1 `ab324c46d8a04ea81552c35580b3c81ec8f6ffa9`
+- ROM: `goemon-court.nds` — SHA-1 `edfd834502310156a25973fe142a1f11bda314d5`
+- Patch: `goemon-court.xdelta` — SHA-1 `ab324c46d8a04ea81552c35580b3c81ec8f6ffa9`
 - Clean A5EJ dump: SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`
 
-The same files are mirrored in `build/`. Reapplying the patch to the clean dump reproduces the Beta 2 ROM byte for byte, and `patchaudit.py` passes.
+Reapplying the patch to the clean dump reproduces the Beta 2 ROM byte for byte, and `patchaudit.py` passes.
 
 ## What is translated in Beta 2
 

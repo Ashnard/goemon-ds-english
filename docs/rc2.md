@@ -4,7 +4,7 @@ RC2 redraws the large lettering. The dialogue and story text are the same as in 
 
 ## Files
 
-`build/rc2/` holds the patch, a playable ROM for testing, and a zip with only the patch and a readme. `python -X utf8 tools/release.py rc2` makes all of them.
+The release is a patch, a playable ROM for testing, and a zip with only the patch and a readme. They are kept outside the repository. `python -X utf8 tools/release.py rc2` makes all of them.
 
 | File | SHA-1 |
 | --- | --- |

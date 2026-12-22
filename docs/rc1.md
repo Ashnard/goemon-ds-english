@@ -4,7 +4,7 @@ RC1 has the same game data as the Beta 3 preview, repackaged for release. It add
 
 ## Files
 
-`build/rc1/` holds the patch, a playable ROM for testing, and a zip with only the patch and a readme. `python -X utf8 tools/release.py rc1` makes all of them.
+The release is a patch, a playable ROM for testing, and a zip with only the patch and a readme. They are kept outside the repository. `python -X utf8 tools/release.py rc1` makes all of them.
 
 | File | SHA-1 |
 | --- | --- |
