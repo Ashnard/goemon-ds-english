@@ -2,6 +2,12 @@
 
 An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 1 (RC1)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
+| Title screen | Storybook | Chapter card | Goemon on trial |
+| :---: | :---: | :---: | :---: |
+| ![Title screen with a START plaque](docs/screenshots/rc1-title.png) | ![Storybook narration in vertical English columns](docs/screenshots/rc1-storybook.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/rc1-chapter.png) | ![Goemon: Hah! We didn't do anything wrong!](docs/screenshots/rc1-goemon.png) |
+| **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
+| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc1-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc1-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/rc1-controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/rc1-pottery.png) |
+
 - [RC1 notes](docs/rc1.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
