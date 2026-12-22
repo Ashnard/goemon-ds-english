@@ -55,6 +55,14 @@ KNOWN ISSUES
 - A few signs in the scenery and an officer's handheld prop are in Japanese.
 - On the title's Minigames and Options submenus, a sliver of the plaque behind
   shows between the two buttons. The original has the same flaw.
+
+CREDITS
+Fonts: GrapeSoda, Microserif and Comicoro by jeti (fontenddev.com), CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/, drawn into the game's graphics;
+04B_03 by Yuji Oshimoto, freeware; Impactful Bits and Nano Bits by SpicyGame
+Studios, CC0. This patch is free and may not be sold.
+
+This translation was made largely with AI agents, under human direction.
 """
 
 

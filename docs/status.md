@@ -52,5 +52,3 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 - Some rare glyph readings, names and short job titles are provisional.
 - Three nameplates read only question marks and are unchanged.
 - Unused test scripts and stray control-like runs in `ss_eneb04`/`05` were left alone.
-
-Wording that still needs approval is listed in [decisions.md](decisions.md#awaiting-review).
