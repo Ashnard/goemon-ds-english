@@ -190,26 +190,3 @@ def plate_writes():
         assert len(data) == len(tiles[offset]), (hex(offset), len(data))
         tiles[offset] = data
     return tiles
-
-
-def court_sign():
-    # Only this location uses the two old reading sprites. Reuse their tiles
-    # for the bottom letters because the original 所 is shared with other signs.
-    edits = {0xd0: b"\x2c\x01", 0xd8: b"\x2c\x01", 0xe4: b"\xd8\x00"}
-    for offset, letters in [(0x3b30, "COU"), (0x3930, "RT"), (0x3530, "")]:
-        grid = [[0]*32 for _ in range(32)]
-        if not letters:
-            for y in range(11):
-                for x in range(11):
-                    if abs(x-5)+abs(y-5) in (1, 2, 5):
-                        grid[4+y][14+x] = 15
-        for j, ch in enumerate(letters):
-            top = j*12 if len(letters) == 3 else 1+j*12
-            for y, k in enumerate(range(8)):
-                bits = int(SHAPES[ch][k], 32)
-                for x in range(5):
-                    if bits & (16 >> x):
-                        grid[top+y][15+2*x:17+2*x] = [15]*2
-        edits[offset] = bytes(row[x]+16*row[x+1] for ty in range(0, 32, 8)
-            for tx in range(0, 32, 8) for row in grid[ty:ty+8] for x in range(tx, tx+8, 2))
-    return edits

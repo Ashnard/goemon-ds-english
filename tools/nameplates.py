@@ -11,6 +11,7 @@ Usage (from the project root, with Pillow installed):
     python -X utf8 tools/nameplates.py export [--out nameplates] [--rom rom/goemon.nds]
     python -X utf8 tools/nameplates.py import [--dir nameplates] [--rom build/goemon-court.nds]
 
+Import ignores PNGs that still match the clean ROM, so only edited plates change.
 Export defaults to the clean original ROM (original graphics); pass
 --rom build/goemon-court.nds to export the current translated graphics.
 """
@@ -190,6 +191,10 @@ def import_plates(directory, rom_path):
     if rows is None:
         rows = fallback_manifest_rows(specs)
     baseline = generated_plate_writes()
+    clean = (ROOT / "rom/goemon.nds").read_bytes()
+    fat, = struct.unpack_from("<I", clean, 0x48)
+    first, last = struct.unpack_from("<II", clean, fat + 8 * 985)
+    clean = clean[first:last]
     existing = {}
     if OVERRIDES.exists():
         stored = json.loads(OVERRIDES.read_text(encoding="utf8"))
@@ -219,6 +224,14 @@ def import_plates(directory, rom_path):
                         "the plate is anchored at the top-left of the 72x16 canvas"
                     )
         parts = encode_parts(grid, width, widths)
+        if all(clean[offset:offset + len(part)] == part
+               for occurrence in occurrences for offset, part in zip(occurrence, parts)):
+            # Still the Japanese original, so not an edit: use the English plate.
+            for occurrence in occurrences:
+                for offset in occurrence:
+                    existing.pop(offset, None)
+            continue
+        print("edited:", filename)
         for occurrence in occurrences:
             assert len(occurrence) == len(parts), (filename, occurrence, parts)
             for offset, part in zip(occurrence, parts):
@@ -260,7 +273,7 @@ def import_plates(directory, rom_path):
         patched = f"patched {rom_path}"
     else:
         patched = f"{rom_path} not found; run tools/build.py to apply"
-    print(f"Processed {processed} PNGs ({found} files found); {len(existing)} changed piece override(s) written; {patched}")
+    print(f"{processed} edited of {found} PNGs; {len(existing)} piece override(s) stored; {patched}")
 
 
 def main():

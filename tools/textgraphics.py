@@ -5,8 +5,9 @@ top-left.  PNGs are 16-color indexed images whose palette stores the game's
 4bpp nibble index as a distinct grayscale level (0..15), so editing pixels and
 importing them preserves palette indices.  Identical repeated graphics share
 one file and manifest.tsv lists every occurrence.  Export defaults to the
-clean original ROM; import writes translation/graphic_overrides.json and
-rebuilds build/goemon-court.nds.  tools/interface.py honours the overrides.
+clean original ROM.  Import ignores PNGs that still match that ROM, writes the
+edited ones to translation/graphic_overrides.json and rebuilds
+build/goemon-court.nds.  tools/interface.py honours the overrides.
 
 Usage (project root, Pillow installed):
     python -X utf8 tools/textgraphics.py export [--dir graphics] [--rom rom/goemon.nds]
@@ -26,21 +27,10 @@ import cardlayout
 import credits as creditpages
 from check_rom import ROOT
 from interface import BASE, pack, paste, unpack
-from plates import _grid as _generated_grid
 
 OVERRIDES = ROOT / "translation/graphic_overrides.json"
 LEVEL = tuple(v * 17 for v in range(16))
 MANIFEST_FIELDS = ["section", "file", "name", "width", "height", "copies", "occurrences"]
-
-
-def read_bank(rom_path, index):
-    from ndspy.rom import NintendoDSRom
-    return NintendoDSRom.fromFile(str(rom_path)).files[index]
-
-
-def all_files(rom_path):
-    from ndspy.rom import NintendoDSRom
-    return NintendoDSRom.fromFile(str(rom_path)).files
 
 
 def safe_name(name):
@@ -170,8 +160,7 @@ GEAR_SPECIAL = [(29, "LUCK"), (42, "ART")]
 
 
 def gear_specs():
-    from pathlib import Path as _P
-    rows = (_P(ROOT) / "translation/gear.tsv").read_text(encoding="utf8").splitlines()[1:]
+    rows = (ROOT / "translation/gear.tsv").read_text(encoding="utf8").splitlines()[1:]
     specs = []
     for line in rows:
         num, bg, fg, height, text, coords = line.split("\t")
@@ -215,8 +204,7 @@ def encode_gear(folder, rows, files):
 
 # --- boss cards -------------------------------------------------------------
 def boss_specs():
-    from pathlib import Path as _P
-    rows = (_P(ROOT) / "translation/bosses.tsv").read_text(encoding="utf8").splitlines()[1:]
+    rows = (ROOT / "translation/bosses.tsv").read_text(encoding="utf8").splitlines()[1:]
     specs = []
     for line in rows:
         bank, card, side, name = line.split("\t")
@@ -254,8 +242,7 @@ def encode_bosses(folder, rows, files):
 
 # --- interface labels -------------------------------------------------------
 def interface_specs():
-    from pathlib import Path as _P
-    rows = (_P(ROOT) / "translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]
+    rows = (ROOT / "translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]
     specs = []
     for idx, line in enumerate(rows):
         bank, style, layout, text = line.split("\t")
@@ -497,6 +484,7 @@ def encode_stations(folder, rows, files):
             if grid == _station_grid(d, meta):
                 continue
             refs = bytearray(end - start)
+            placed = {}
             tiles = {}
             aliases = {}
             for j, b in enumerate(blocks):
@@ -514,7 +502,11 @@ def encode_stations(folder, rows, files):
                             if flag & 1024:
                                 flipped = [rr[::-1] for rr in flipped]
                             aliases[pack(flipped, 0, 0)] = flag | (origin + ix)
-                    struct.pack_into("<H", refs, p, 0xf000 | aliases[tile])
+                    ref = 0xf000 | aliases[tile]
+                    if placed.setdefault(p, ref) != ref:
+                        raise ValueError(f"{path}: the 8x8 cell at x={x}, y={y} is reused "
+                                         "elsewhere on this map and cannot be edited")
+                    struct.pack_into("<H", refs, p, ref)
             assert len(tiles) * 32 <= size
             writes[(1453, base)] = b"".join(tiles)
             writes[(1453, start)] = bytes(refs)
@@ -528,9 +520,8 @@ GUIDE_MAPS = [(1637, 0, [(0, 0x6020)], 768),
 
 
 def _guide_names():
-    from pathlib import Path as _P
     return [line.split("\t")[0] for line in
-            (_P(ROOT) / "translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]]
+            (ROOT / "translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]]
 
 
 def _guide_map_index(bank, j):
@@ -624,9 +615,8 @@ def encode_guides(folder, rows, files):
 
 # --- location signs ---------------------------------------------------------
 def location_specs(files):
-    from pathlib import Path as _P
     names = [line.split("\t")[1] for line in
-             (_P(ROOT) / "translation/locations.tsv").read_text(encoding="utf8").splitlines()[1:]]
+             (ROOT / "translation/locations.tsv").read_text(encoding="utf8").splitlines()[1:]]
     d = files[1007]
     groups = []
     pieces = []
@@ -1214,6 +1204,10 @@ SECTIONS = {
 }
 
 
+# Sections whose files own their tiles, so one can be edited without the rest.
+PER_FILE = {"interface", "controls", "stations", "gear", "bosses"}
+
+
 def do_export(out_dir, rom_path):
     from ndspy.rom import NintendoDSRom
     out_dir = Path(out_dir)
@@ -1240,7 +1234,7 @@ def do_export(out_dir, rom_path):
         writer.writerows(rows)
 
 
-def do_import(directory, rom_path):
+def do_import(directory):
     from ndspy.rom import NintendoDSRom
     import build as builder
     directory = Path(directory)
@@ -1249,44 +1243,58 @@ def do_import(directory, rom_path):
         raise ValueError("manifest.tsv not found; run export first")
     original_rom = NintendoDSRom.fromFile(str(ROOT / "rom/goemon.nds"))
     original = original_rom.files
-    writes = {}
-    arm9_writes = {}
-    sections = []
-    for section, (_, encoder) in SECTIONS.items():
-        if not any(r["section"] == section for r in rows):
-            continue
-        sections.append(section)
-        if section == "chapters":
-            chapter_writes, chapter_arm9 = encoder(directory, rows, original, original_rom)
-            writes.update(chapter_writes)
-            arm9_writes.update(chapter_arm9)
-        elif section == "credits":
-            writes.update(encoder(directory, rows, original, original_rom))
-        else:
-            writes.update(encoder(directory, rows, original))
-    # Keep only writes that differ from the clean dump; skipped sections keep original data.
     manual = {}
-    for (bank, off), data in writes.items():
-        src = original[bank]
-        assert 0 <= off <= len(src) - len(data), (bank, hex(off), len(data))
-        if src[off:off + len(data)] != data:
-            manual[f"{bank}:0x{off:X}"] = data.hex()
     manual_arm9 = {}
-    for off, data in arm9_writes.items():
-        src = original_rom.arm9
-        assert 0 <= off <= len(src) - len(data), (hex(off), len(data))
-        if src[off:off + len(data)] != data:
-            manual_arm9[f"0x{off:X}"] = data.hex()
-    payload = {"format": 1, "sections": sections, "writes": manual}
+    sections = []
+    edited = []
+
+    def differs(bank, off, data):
+        assert 0 <= off <= len(original[bank]) - len(data), (bank, hex(off), len(data))
+        return original[bank][off:off + len(data)] != data
+
+    for section, (_, encoder) in SECTIONS.items():
+        section_rows = [r for r in rows if r["section"] == section]
+        if section in PER_FILE:
+            # Keep all of an edited file: tiles it shares with the clean dump
+            # must still replace the generated English ones.
+            for row in section_rows:
+                writes = encoder(directory, [row], original)
+                if any(differs(*at, data) for at, data in writes.items()):
+                    manual.update(writes)
+                    edited.append(f"{section}/{row['file']}")
+            continue
+        arm9_writes = {}
+        if section == "chapters":
+            writes, arm9_writes = encoder(directory, section_rows, original, original_rom)
+        elif section == "credits":
+            writes = encoder(directory, section_rows, original, original_rom)
+        else:
+            writes = encoder(directory, section_rows, original)
+        writes = {at: data for at, data in writes.items() if differs(*at, data)}
+        arm9_writes = {off: data for off, data in arm9_writes.items()
+                       if original_rom.arm9[off:off + len(data)] != data}
+        if writes or arm9_writes:
+            sections.append(section)
+            manual.update(writes)
+            manual_arm9.update(arm9_writes)
+    for name in edited:
+        print("edited:", name)
+    for section in sections:
+        print(f"edited: {section}/ - this whole section now comes from the PNGs, "
+              "so any file still in Japanese there shows in Japanese in the game")
+    if not manual and not manual_arm9:
+        OVERRIDES.unlink(missing_ok=True)
+        builder.build()
+        print("No edited PNGs found; the build uses the generated English graphics")
+        return
+    payload = {"format": 1, "sections": sections,
+               "writes": {f"{bank}:0x{off:X}": data.hex() for (bank, off), data in manual.items()}}
     if manual_arm9:
-        payload["arm9_writes"] = manual_arm9
+        payload["arm9_writes"] = {f"0x{off:X}": data.hex()
+                                  for off, data in manual_arm9.items()}
     OVERRIDES.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf8")
     builder.build()
-    target = Path(rom_path)
-    built = ROOT / "build/goemon-court.nds"
-    if target.resolve() != built.resolve():
-        target.write_bytes(built.read_bytes())
-    print(f"Imported {len(sections)} sections, {len(manual)} override writes into {built}")
+    print(f"Imported {len(edited)} files and {len(sections)} whole sections")
 
 
 def main():
@@ -1297,12 +1305,11 @@ def main():
     ex.add_argument("--rom", default=str(ROOT / "rom/goemon.nds"))
     im = sub.add_parser("import", help="reinsert edited text graphics")
     im.add_argument("--dir", default=str(ROOT / "graphics"))
-    im.add_argument("--rom", default=str(ROOT / "build/goemon-court.nds"))
     args = ap.parse_args()
     if args.command == "export":
         do_export(args.dir, args.rom)
     else:
-        do_import(args.dir, args.rom)
+        do_import(args.dir)
 
 
 if __name__ == "__main__":

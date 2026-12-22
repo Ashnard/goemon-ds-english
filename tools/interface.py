@@ -1,10 +1,9 @@
 """Compile menu captions into the game's own 4bpp tiles without moving any data."""
 import json
 from check_rom import ROOT
-from lettering import SHAPES
 import struct
 from stations import strips
-from fontrender import bitmap
+from fontrender import bitmap, group_font
 
 GRAPHIC_OVERRIDES = ROOT / "translation/graphic_overrides.json"
 
@@ -27,7 +26,6 @@ def manual_arm9_writes():
 BASE = {1061:0x253c0, 1453:0x6930, 1638:0x138,983:0xd428,
         1289:0x7670,984:0x2430,1065:0x2720,971:0x108,976:0xe8,1637:0x12998}
 # Each piece is given in screen order. Original OAM entries can overlap.
-from fontrender import group_font
 # bitmap() is supplied by fontrender.py using the pixel fonts in fonts/.
 
 def pack(grid,x,y):
@@ -74,13 +72,13 @@ def controls(d,base,labels):
             x=10+124*(j%2) if j<8 else 61
             y=12+32*(j//2)
             wide=42 if j<8 else 54
-            paste(img,x,y,bitmap(key,wide,22,15,0,4,2,font=GUIDE_FONT,size=13))
-            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,2,
+            paste(img,x,y,bitmap(key,wide,22,15,0,4,font=GUIDE_FONT,size=13))
+            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,
                                       font=GUIDE_FONT,size=13))
     else:
         for x,y,w,h,t,pad in [(0,6,256,28,labels[0],2),(0,34,37,114,labels[1],3),
                               (218,62,38,115,labels[2],3),(42,160,180,20,labels[3],2)]:
-            paste(img,x,y,bitmap(t,w,h,1,0,15,2,pad=pad))
+            paste(img,x,y,bitmap(t,w,h,1,0,15,pad=pad))
     pointers=bytearray(1536)
     tiles={}
     for p,x,y,flags in cells:
@@ -115,7 +113,7 @@ def gear(files):
         # distort the pixel fonts (KUNAI read as RUMAI).
         lines=text.split("|")
         label=bitmap(text,width,min(int(height),8*len(lines)+4 if len(lines)>1 else 99),
-                     int(fg),0,int(bg),2,font=CARD_FONT,size=8)
+                     int(fg),0,int(bg),font=CARD_FONT,size=8)
         paste(grid,(64-width)//2,20 if n in (3,8,13,18,28) else 6,label)
         yield bank,off,b"".join(pack(grid,x,y) for y in range(0,64,8) for x in range(0,64,8))
     # Small seal and scroll emblem are drawn directly on the item artwork.
@@ -126,59 +124,15 @@ def gear(files):
             for j in range(34):
                 for i in range(21,55):
                     if (i-38)**2+(j-16)**2<=16**2:grid[j][i]=5
-        paste(grid,x,y,bitmap(text,w,h,fg,0,bg,1))
+        paste(grid,x,y,bitmap(text,w,h,fg,0,bg))
         yield 996,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8))
-
-def locations(d):
-    names=(ROOT/"translation/locations.tsv").read_text(encoding="utf8").splitlines()[1:]
-    # Original plate frames use tiles 48-67 hex. Allocate new lettering around
-    # those two sprites, reusing the original count and size of all objects.
-    first=0x1a30
-    blank=0
-    yield first,bytes(512)
-    cursor=16
-    group=[]
-    n=0
-    for p in range(0,first,8):
-        x,y,t,s=struct.unpack_from("<hhHH",d,p)
-        if x!=0 or t not in (0x48,0x58):
-            group.append((p,s))
-        if s!=0x85:
-            continue
-        idx,name=names[n].split("\t")
-        assert int(idx)==n
-        count=min(2,sum(s==0x84 for p,s in group))
-        h=count*32
-        if count==2 and len(name)<=7 and " " not in name:
-            grid=[[0]*32 for _ in range(h)]
-            step=min(12,h//len(name))
-            for i,ch in enumerate(name):
-                paste(grid,0,i*step,bitmap(ch,32,step-1,15,0,0,2))
-        elif count==1:
-            grid=bitmap(name,32,h,15,0,0,1)
-        else:
-            grid=[list(row) for row in zip(*bitmap(name,h,24,15,0,0,2)[::-1])]
-            grid=[[0]*4+row+[0]*4 for row in grid]
-        row=0
-        for off,shape in reversed(group):
-            if shape==0x84 and row<count:
-                if cursor<0x68 and cursor+16>0x48: cursor=0x68
-                yield off,struct.pack("<hhH",-4,5+row*32,cursor)
-                yield first+32*cursor,b"".join(pack(grid,x,y+32*row) for y in range(0,32,8) for x in range(0,32,8))
-                row+=1
-                cursor+=16
-            else:
-                yield off+4,struct.pack("<H",blank)
-        group=[]
-        n+=1
-    assert n==len(names)==96 and not group
 
 def logo(d):
     # Only point the affected cells at new tiles. The original art, its
     # transparency, copyright and all shared blank blocks stay in place.
     title,subtitle=(ROOT/"translation/title.txt").read_text(encoding="utf8").splitlines()
-    patches=[(96,0,bitmap(title,64,16,206,65,0,2)),
-             (96,165,bitmap(subtitle,160,14,253,65,0,1))]
+    patches=[(96,0,bitmap(title,64,16,206,65,0)),
+             (96,165,bitmap(subtitle,160,14,253,65,0))]
     updates={}
     for x,y,caption in patches:
         for j,row in enumerate(caption,y):
@@ -215,12 +169,12 @@ def guides(files):
             heading,labels_text=labels[idx].split("\t")
             keys=labels_text.split("|")
             grid=[[15]*256 for _ in range(192)]
-            paste(grid,14,15,bitmap(heading,228,27,15,0,red,2,pad=2,font=head[0],size=head[1]))
+            paste(grid,14,15,bitmap(heading,228,27,15,0,red,pad=2,font=head[0],size=head[1]))
             for j,pair in enumerate(keys):
                 key,action=pair.split(" ",1)
                 y=55+((4-len(keys))*15)+j*30
-                paste(grid,36,y,bitmap(key,60,23,15,0,red,2,pad=2,font=keyf[0],size=keyf[1]))
-                paste(grid,98,y,bitmap(action,126,23,1,0,15,2,pad=2,font=actf[0],size=actf[1]))
+                paste(grid,36,y,bitmap(key,60,23,15,0,red,pad=2,font=keyf[0],size=keyf[1]))
+                paste(grid,98,y,bitmap(action,126,23,1,0,15,pad=2,font=actf[0],size=actf[1]))
             refs=bytearray(1536)
             for j in range(768):
                 x,y=j%32,j//32
@@ -237,6 +191,18 @@ def guides(files):
             yield bank,m,bytes(refs)
         assert len(tiles)<=limit
         yield bank,base,b"".join(tiles)
+
+def overlay(result,manual):
+    """Lay hand-edited ranges over the generated ones, patching any overlap."""
+    for (bank,at),data in manual.items():
+        end=at+len(data)
+        for (b,lo),old in list(result.items()):
+            hi=lo+len(old)
+            if b==bank and lo<end and at<hi:
+                a,z=max(lo,at),min(hi,end)
+                result[b,lo]=old[:a-lo]+data[a-at:z-at]+old[z-lo:]
+        if len(result.get((bank,at),b""))<len(data):
+            result[bank,at]=data
 
 def writes(files):
     result={}
@@ -268,15 +234,15 @@ def writes(files):
             off=BASE[bank]+2048*int(card)
             grid=unpack(files[bank],off,64,64)
             x=4 if side=="left" else 31
-            strip=bitmap(name,56,29,15,0,1,2,font=GUIDE_FONT,size=13)
+            strip=bitmap(name,56,29,15,0,1,font=GUIDE_FONT,size=13)
             paste(grid,x,4,[list(row) for row in zip(*strip[::-1])])
             put(bank,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8)))
-    if enabled("locations"):
-        # Location and town signs share one lettering style (tools/signs.py).
-        import signs
-        for (bank,off),data in signs.writes(files).items():
+    # Location and town signs share one lettering style (tools/signs.py).
+    import signs
+    for (bank,off),data in signs.writes(files).items():
+        if bank!=signs.LOCATIONS or enabled("locations"):
             put(bank,off,data)
-    if enabled("logo"):
+    if enabled("title"):
         for off,data in logo(files[1061]):
             put(1061,off,data)
     if enabled("stations"):
@@ -285,7 +251,7 @@ def writes(files):
     if enabled("interface"):
         for tile,w,x,symbol in [(0x1c0,64,32,"-"),(0x60,32,0,"+")]:
             # The high mark straddles the boundary of two adjacent sprites.
-            mark=bitmap(symbol,22,20,15,1,4,2)
+            mark=bitmap(symbol,22,20,15,1,4)
             for t,width,left,right,at in ([(tile,w,0,22,21)] if x else
                     [(0xc0,64,0,11,53),(tile,w,11,22,0)]):
                 off=0x7670+t*32
@@ -345,13 +311,13 @@ def writes(files):
             pieces.append((int(t,16),int(x),int(y),int(w),int(h)))
         w=max(x+pw for t,x,y,pw,ph in pieces)
         h=max(y+ph for t,x,y,pw,ph in pieces)
-        colors={"title":(1,15,0,3),"file":(1,15,0,2),"choice":(15,0,1,2),"pause":(15,0,2,1)}
+        colors={"title":(1,15,0),"file":(1,15,0),"choice":(15,0,1),"pause":(15,0,2)}
         start=BASE[bank]
         if style=="option":
             start=0xe7d0
             style="title"
         if style=="game":
-            grid=bitmap(text,w,h,1,15,12,3,font=font,size=fsize)
+            grid=bitmap(text,w,h,1,15,12,font=font,size=fsize)
             for j in range(h):
                 for i in range(w):
                     edge=min(i,j,w-i-1,h-j-1)
@@ -361,11 +327,11 @@ def writes(files):
             start=0x27a0
             grid=[[0]*w for _ in range(h)]
             if style=="tab":
-                paste(grid,4,1,bitmap(text,w-8,22,1,15,7,2,font=font,size=fsize))
+                paste(grid,4,1,bitmap(text,w-8,22,1,15,7,font=font,size=fsize))
                 for y in (0,23):
                     grid[y][4:w-4]=[1]*(w-8)
             else:
-                paste(grid,0,2,bitmap(text,w,20,14,1,0,2,font=font,size=fsize))
+                paste(grid,0,2,bitmap(text,w,20,14,1,0,font=font,size=fsize))
         else:
             grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style],
                          font=font,size=fsize)
@@ -394,5 +360,5 @@ def writes(files):
                     t+=1
     for (bank,offset),data in manual.items():
         assert 0<=offset<=len(files[bank])-len(data),(bank,hex(offset))
-        result[(bank,offset)]=data
+    overlay(result,manual)
     return result

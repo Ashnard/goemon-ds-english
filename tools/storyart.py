@@ -3,7 +3,6 @@ import cardlabels
 import cardlayout
 from interface import bitmap, pack, paste, overridden_sections
 from cardcredits import credits
-from fontrender import DEFAULT_FONT, recommended_size
 
 
 def writes(files):
@@ -27,7 +26,7 @@ def writes(files):
     # into the ARM9 title-row table by cardlayout.py.
     cells = [[[0]*32 for _ in range(32)] for _ in range(64)]
     for first, count, label in cardlayout.banners():
-        strip = bitmap(label, count*32, 32, 5, 1, scale=2,
+        strip = bitmap(label, count*32, 32, 5, 1,
                        size=cardlayout.title_size(label))
         for j in range(count):
             paste(cells[first+j], 0, 0,

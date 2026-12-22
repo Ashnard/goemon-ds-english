@@ -1,11 +1,12 @@
 """Render replacement text graphics with the project's pixel TTF fonts.
 
-GrapeSoda is the primary display face chosen to match the game's chunky
-original graphics lettering.  It is used at sizes where its pixel glyphs stay
-clean; Comicoro is the secondary fallback for larger boxes, and Microserif at
-10 px is used for small label boxes.  All rendering is binary (no
-antialiasing) and goes through the integer pixel grid used by the original
-4bpp graphics.
+A pixel font is only legible at its native size, so nothing here scales a face
+to fill a box.  GrapeSoda, the face closest to the game's chunky lettering, is
+drawn at 16 px or a whole multiple; boxes it does not fit fall back, in order,
+to Microserif 10, 04B_03 8 and NanoBits 10, all at native size.  Callers may
+name another face (Comicoro for the credits, ImpactfulBits for the controls
+screen).  Rendering is binary, without antialiasing.  docs/fonts.md has the
+full list of where each face is used.
 """
 from functools import lru_cache
 from pathlib import Path
@@ -17,9 +18,6 @@ PRIMARY_FONT = "GrapeSoda.ttf"
 FALLBACK_FONT = "Comicoro.ttf"
 SMALL_FONT = "Microserif.ttf"
 DEFAULT_FONT = PRIMARY_FONT
-MIN_FONT_SIZE = 14
-SMALL_FONT_SIZE = 10
-SMALL_ROW_HEIGHT = 32
 
 # Pixel-perfect 1x font sizes inferred from each TTF's glyph grid (and the
 # official size listings where they match the file).  Rendering at another
@@ -92,34 +90,6 @@ def line_mask(text, size, font=None):
     return mask, bw, bh
 
 
-def _fit_size(lines, max_w, max_h, outline, font_name, max_size=None):
-    """Largest integer font size fitting every line in max_w x max_h, or 0."""
-    best = 0
-    lo = 4
-    hi = max(8, max(max_w, max_h) * 2)
-    if max_size is not None:
-        hi = min(hi, max_size)
-    while lo <= hi:
-        mid = (lo + hi) // 2
-        font = _font(font_name, mid)
-        ok = True
-        for line in lines:
-            box = _line_bbox(line, font)
-            if box is None:
-                continue
-            ink_w = box[2] - box[0] + 2 * outline
-            ink_h = box[3] - box[1] + 2 * outline
-            if ink_w > max_w or ink_h > max_h:
-                ok = False
-                break
-        if ok:
-            best = mid
-            lo = mid + 1
-        else:
-            hi = mid - 1
-    return best
-
-
 def _measure(lines, size, outline, font_name):
     font = _font(font_name, size)
     max_w = max_h = 0
@@ -130,10 +100,6 @@ def _measure(lines, size, outline, font_name):
         max_w = max(max_w, box[2] - box[0] + 2 * outline)
         max_h = max(max_h, box[3] - box[1] + 2 * outline)
     return max_w, max_h
-
-
-def _small_fits(max_size):
-    return max_size is None or max_size >= SMALL_FONT_SIZE
 
 
 # Faces tried, in order, when a caller names none.  Each is drawn only at its
@@ -191,7 +157,7 @@ def fit_line_mask(text, max_w, max_h, font=None, max_size=None):
 
 
 @lru_cache(maxsize=4096)
-def _bitmap_cached(text, width, height, fg, rim, bg, scale, font, pad, fixed_size):
+def _bitmap_cached(text, width, height, fg, rim, bg, font, pad, fixed_size):
     lines = text.split("|")
     margin = (2 if rim else 0) + pad
     outline = 1 if rim else 0
@@ -242,9 +208,8 @@ def _bitmap_cached(text, width, height, fg, rim, bg, scale, font, pad, fixed_siz
     return tuple(tuple(row) for row in grid)
 
 
-def bitmap(text, width, height, fg=1, rim=15, bg=0, scale=2, font=None, pad=0,
-           size=None):
-    grid = _bitmap_cached(text, width, height, fg, rim, bg, scale, font, pad, size)
+def bitmap(text, width, height, fg=1, rim=15, bg=0, font=None, pad=0, size=None):
+    grid = _bitmap_cached(text, width, height, fg, rim, bg, font, pad, size)
     return [list(row) for row in grid]
 
 

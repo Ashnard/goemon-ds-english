@@ -91,29 +91,6 @@ def _column_image(text):
                 rotated[x][bh - 1 - y] = 1
     width = bh + 2
     height = bw + 2
-    if width > 16 or height > 192:
-        # If Comicoro still overflows, shrink that column within the cell.
-        for font_name in (PRIMARY_FONT, FALLBACK_FONT):
-            for size in range(CREDIT_FONT_SIZE, 5, -1):
-                candidate = line_mask(text, size, font_name)
-                if candidate is None:
-                    continue
-                _, bw, bh = candidate
-                if bh + 2 <= 16 and bw + 2 <= 192:
-                    mask, bw, bh = candidate
-                    raw = candidate
-                    break
-            else:
-                continue
-            break
-        width = bh + 2
-        height = bw + 2
-        mp = mask.load()
-        rotated = [[0] * bh for _ in range(bw)]
-        for y in range(bh):
-            for x in range(bw):
-                if mp[x, y]:
-                    rotated[x][bh - 1 - y] = 1
     assert width <= 16 and height <= 192, (text, width, height)
     x0 = (16 - width) // 2
     out = [[0] * 16 for _ in range(height)]
@@ -256,7 +233,7 @@ def _draw_page(columns, max_blocks):
 
 def _draw_end_card():
     grid = [[1] * 256 for _ in range(192)]
-    text = text_bitmap("THE END", 240, 110, 15, 0, 1, 3)
+    text = text_bitmap("THE END", 240, 110, 15, 0, 1)
     x0 = (256 - 240) // 2
     y0 = (192 - 110) // 2
     for y, row in enumerate(text):

@@ -23,13 +23,11 @@ LABELS = [
     ("Final", "Chapter"),
 ]
 
-SPRITE_W = SPRITE_H = 64
 # Slots: 0-7 = 1st..7th/Final prefix sprites, 8/9 = shared Chapter suffix
 # halves, 10 = blank.  A row uses [prefix, suffix_left, suffix_right].
 SUFFIX_LEFT_SLOT = 8
 SUFFIX_RIGHT_SLOT = 9
 PREFIX_SLOTS = list(range(8))
-BLANK_SLOT = 10
 
 # env_eyecatch.dat object-entry offsets for the eleven label sprites.
 LABEL_ENTRIES = {

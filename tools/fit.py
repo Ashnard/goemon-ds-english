@@ -1,5 +1,4 @@
 """Check dialogue.tsv line lengths, glyphs and fixed byte budgets before a build."""
-from pathlib import Path
 import ndspy.rom
 from check_rom import ROOT
 from lettering import CHARS
