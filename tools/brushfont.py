@@ -198,3 +198,19 @@ def raised(mask):
     for step in ((1, 1), (2, 2), (2, 3)):
         shadow = ImageChops.lighter(shadow, moved(rim, *step))
     return [(grow(shadow, .7), False), (shadow, True), (rim, False), (mask, True)]
+
+
+def painted(mask, stops, light, edge=1.1):
+    """Colour one letter as (mask, picture) layers: a top-to-bottom blend of
+    stops that leaves an ink outline, and a lit upper-left edge."""
+    inside = ImageChops.invert(grow(ImageChops.invert(mask), edge))
+    _, top, _, bottom = inside.getbbox()
+    blend = Image.new("RGB", mask.size)
+    pen = ImageDraw.Draw(blend)
+    for y in range(top, bottom):
+        at = (y - top) / (bottom - top - 1) * (len(stops) - 1)
+        k = min(int(at), len(stops) - 2)
+        pen.line((0, y, mask.width, y), fill=tuple(
+            round(a + (b - a) * (at - k)) for a, b in zip(stops[k], stops[k + 1])))
+    lit = ImageChops.multiply(inside, ImageChops.invert(moved(inside, 1, 2)))
+    return [(inside, blend), (lit.point(lambda v: v * 3 // 4), Image.new("RGB", mask.size, light))]

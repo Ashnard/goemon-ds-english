@@ -6,7 +6,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 | :---: | :---: | :---: | :---: |
 | ![Title screen with a START plaque](docs/screenshots/title.png) | ![Storybook narration in vertical English columns](docs/screenshots/rc1-storybook.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/chapter.png) | ![Goemon: Hah! We didn't do anything wrong!](docs/screenshots/rc3-goemon.png) |
 | **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
-| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc3-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc3-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/rc1-controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/pottery.png) |
+| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc3-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc3-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/pottery.png) |
 
 - [RC4 notes](docs/rc4.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check

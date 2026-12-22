@@ -36,15 +36,16 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 
 ## Title and menu lettering
 
-- The title logo is English: a large GOEMON over the original flower emblem and tengu mask, with a small GANBARE above it, as がんばれ is in the original, and TENGU TROUBLE / ON THE TOKAIDO staggered below. The letters are hand-drawn after the Japanese ones: heavy level strokes, blunt slanted ends, uneven heights, a thin white rim and a drop shadow. The tengu mask and the red stamp stay uncovered.
+- The title logo is English: a large GOEMON over the original flower emblem and tengu mask, with a small GANBARE above it, as がんばれ is in the original, and TENGU TROUBLE / ON THE TOKAIDO staggered below. The letters are hand-drawn after the Japanese ones: heavy level strokes, blunt slanted ends, uneven heights, a thin white rim and a drop shadow. GOEMON shades from gold to red inside a dark outline, in the colours of the emblem; the original lettering is black. GANBARE and the subtitle stay dark so they read at their size. The tengu mask and the red stamp stay uncovered.
 - The title's wooden planks alternate cream-edged black and black-edged cream lettering, as in the original.
 - `art/title_emblem.png` is the emblem with the Japanese lettering removed and the art behind it repaired: its round golden lobes, the clouds and the blossoms.
 - Large lettering fills its plaque as the Japanese did, and the original textured frames and minigame artwork are kept.
 - ボス＆インパクト is BOSS & IMPACT (was BOSS + IMPACT).
 - Menus, guides, cards and banners use the same brush letters as the title, so they match it.
 - The minigame plaques keep their artwork. The light burst behind the name and the SPACE MANBOW night skyline are redrawn where the Japanese covered them.
+- The controls screens keep their artwork too: the same console drawing and red seals, and on IMPACT CONTROLS the red GOEMON and blue IMPACT plaques (ゴエモン操作, インパクト操作).
 - STEREO is red and MONO blue-grey, as in the original.
-- The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five screens that share it, because each one covers a different part with text.
+- The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five guides and the controls screen, which share it, because each one covers a different part with text; what none of them shows is blended in.
 - Vertical signs, pause icons and small text keep the 16 px or smaller faces: their boxes have no room for more.
 
 ## Chapter cards, banner and credits
@@ -52,7 +53,7 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - Titles: GOEMON RETURNS?, RAID TENGU CULT, CAPTIVE SISTER, FESTIVAL MYSTERY, YAMATAI MASAKADO, LUCKY GODS HIDE AND SEEK, GREAT TENGU ADMIRAL PERRY, DUEL EDO CASTLE. ペルリ提督 is ADMIRAL PERRY (was GENERAL PERRY).
 - Labels are ordinals (`1st Chapter` to `Final Chapter`) at 32 px. They use the brush letters, and the production credits use Comicoro.
 - The cards follow the Japanese art: red label, purple first line at the left, green second line at the right, all shaded with a white border and black edge. Every title is the same size.
-- The clear banner is CHAPTER N CLEAR!, two letters per original sprite.
+- The clear banner is CHAPTER N CLEAR!, evenly spaced and centred, cut across the original eight sprites.
 - End credits follow the game's published English credits, including the nicknames in parentheses.
 
 ## Text graphics

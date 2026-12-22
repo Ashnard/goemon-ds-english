@@ -38,7 +38,7 @@ Hand edits go through `tools/textgraphics.py`; the workflow is in the [README](.
 
 - Interface labels, controls, route maps, item cards and boss cards own their tiles, so `tools/interface.py` lays each edited file over the generated art.
 - Guides, chapter cards, credits, location signs and the title are replaced as whole sections. The town signs are not exported and stay generated.
-- `tools/guides.py` rebuilds the six guide screens; `python -X utf8 tools/guides.py preview` writes them to `work/guides.png`. The hero-select guide (`env_cs.dat`, guide 5) uses a permuted 4x4-block map order and its own palette.
+- `tools/guides.py` rebuilds the six guide screens and the two controls screens; `python -X utf8 tools/guides.py preview` writes them to `work/guides.png`. The hero-select guide (`env_cs.dat`, guide 5) uses a permuted 4x4-block map order and its own palette.
 - Route maps and the title reject edits to blocks the game reuses elsewhere.
 - Credit pages keep their original block-map and tile capacities, so painting into an empty block can be rejected.
 
@@ -86,7 +86,7 @@ The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px wi
 
 ## Clear banner, boss gauge and map seals (`tools/hudart.py`)
 
-- **`env_main_clear.dat` (979)**: the same streamed-sprite format, descriptors at `0xe68`, cells at `0x1110`, one 32x32 sprite per character of 第N話クリアー！ (`0x1198` 第, `0x1398`–`0x1f98` 一–七, `0x2198` 話, `0x2398`–`0x2b98` ク リ ア ー ！). ARM9 code at `0x207ae34` places eight sprites at x = 24 + 32 * slot and picks each one through the branch table at `0x207b24c`; slot 1 reads the chapter byte `0x0210f216`. English is two letters per sprite (CH AP TE R, number, CL EA R!), so `arm9_writes()` swaps the slot 1 and slot 4 branches.
+- **`env_main_clear.dat` (979)**: the same streamed-sprite format, descriptors at `0xe68`, cells at `0x1110`, one 32x32 sprite per character of 第N話クリアー！ (`0x1198` 第, `0x1398`–`0x1f98` 一–七, `0x2198` 話, `0x2398`–`0x2b98` ク リ ア ー ！). ARM9 code at `0x207ae34` places eight sprites at x = 24 + 32 * slot and picks each one through the branch table at `0x207b24c`; slot 1 reads the chapter byte `0x0210f216`. English is one line cut across the sprites, with the number in slot 4 (each number sprite also holds the edge of the next letter), so `arm9_writes()` swaps the slot 1 and slot 4 branches.
 - **`env_main_km01.dat` (982)**: the boss-gauge label ぼす is one 32x16 sprite at `0x8e8`.
 - **`env_sub_ko01f.dat` (1002)**: map seals, 32x32 at tiles 0 (入口 IN), 16 (出口 OUT) and 57 (出入 IN OUT). Tiles 41 and 73 are building pictograms and stay.
 - QA: `tools/scene_warp.py clear|d|11 OUT.nds` with `tools/routes/scene-warp.txt` reaches the clear banner, the pottery minigame or the chapter-end recap about 9,800 frames after a cold boot.

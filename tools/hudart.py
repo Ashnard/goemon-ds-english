@@ -3,9 +3,10 @@
 Clear banner (env_main_clear.dat, file 979): eight 32x32 sprites in one row at
 x = 24 + 32 * slot (centres), so slot n covers screen x 8 + 32n .. 40 + 32n.
 The original reads 第 N 話 ク リ ア ー ！ with the chapter number in slot 1.
-English puts two letters in each sprite, CH AP TE R# 1 CL EA R!, which needs
-the number in slot 4: arm9_writes() swaps those two entries of the slot
-switch at 0x207b24c. Numbers have their own sprite for chapters 1-7.
+English is one line cut across the sprites, CHAPTER N CLEAR!, with the number
+in slot 4: arm9_writes() swaps slots 1 and 4 in the switch at 0x207b24c.
+Numbers have their own sprite for chapters 1-7, which also holds the parts of
+the neighbouring letters that reach into it.
 
 Boss gauge (env_main_km01.dat, file 982): one 32x16 sprite at 0x8e8 (ぼす).
 
@@ -30,11 +31,8 @@ CELL = {"dai": 0x1198, "ri": 0x2598, "wa": 0x2198, "ku": 0x2398,
 NUMBER = {n: 0x1198 + 0x200 * n for n in range(1, 8)}
 SLOTS = ["dai", "ri", "wa", "ku", None, "a", "bar", "bang"]
 NUMBER_SLOT = 4
-# (slot, centre x inside the sprite, character)
-TITLE = [(0, 8, "C"), (0, 24, "H"), (1, 8, "A"), (1, 24, "P"), (2, 8, "T"), (2, 24, "E"),
-         (3, 8, "R"), (5, 8, "C"), (5, 24, "L"), (6, 8, "E"), (6, 24, "A"), (7, 8, "R"),
-         (7, 19, "!")]
-NUMBER_X = 8
+CENTRE = 125                    # row x of the visible screen's centre
+LETTER, GAP, SPACE = 13, 3, 9   # widest letter, gaps between letters and words
 
 FIRST_X = 0x7b1e0                # ARM9 offset: mov r8, #0x18 (slot 0 centre x)
 BRANCH_TABLE = 0x7b24c          # ARM9 offset: `b` per slot, slots 0-7
@@ -42,12 +40,12 @@ SEAL_TEXT = {0: "IN", 16: "OUT", 57: "IN|OUT"}
 
 
 def tall(ch):
-    """A brush capital 22 pixels high and at most 14 wide: ink points from (0, 0)."""
-    wide = 14
+    """A brush capital 22 pixels high and at most LETTER wide: ink points from (0, 0)."""
+    wide = LETTER
     while True:
         mask, _ = line(ch, min(1.8, wide / native_width(ch)), 2.2, 1.0)
         mask = mask.crop(mask.getbbox())
-        if mask.width <= 14:
+        if mask.width <= LETTER:
             break
         wide -= .5            # broad stroke ends reach past the letter's width
     if mask.height > 22:
@@ -65,23 +63,45 @@ def grow(points):
     return {(x + i, y + j) for x, y in points for i in (-1, 0, 1) for j in (-1, 0, 1)}
 
 
-def banner_cell(marks):
-    """One 32x32 sprite with [(centre x, char)]: gradient ink, white ring, dark edge."""
+def banner(number):
+    """The 256x32 row for one chapter: gradient ink, white ring, dark edge.
+    Only slot NUMBER_SLOT depends on the number."""
+    def size(ch):
+        return max(x for x, y in tall(ch)) + 1
+
+    def width(word):
+        return sum(map(size, word)) + GAP * (len(word) - 1)
+
+    total = width("CHAPTER") + width("CLEAR!") + 2 * SPACE + LETTER
+    x = CENTRE - total // 2
+    middle = x + width("CHAPTER") + SPACE + LETTER / 2
     ink = set()
-    for cx, ch in marks:
-        pts = tall(ch)
-        width = max(x for x, y in pts) + 1
-        assert width <= 14 and max(y for x, y in pts) < 22, (ch, width)
-        high = max(y for x, y in pts) + 1
-        ox = cx - (width + 1) // 2
-        ink |= {(ox + x, 27 - high + y) for x, y in pts}
+
+    def put(ch, x):
+        points = tall(ch)
+        high = max(y for _, y in points) + 1
+        ink.update((x + i, 27 - high + j) for i, j in points)
+        return x + size(ch) + GAP
+
+    for ch in "CHAPTER":
+        x = put(ch, x)
+    x += 2 * SPACE + LETTER - GAP
+    for ch in "CLEAR!":
+        x = put(ch, x)
+    left = round(middle - size(number) / 2)
+    assert 32 * NUMBER_SLOT + 2 <= left <= 32 * NUMBER_SLOT + 30 - size(number), left
+    put(number, left)
     ring = grow(ink)
-    grid = blank(32, 32)
+    grid = blank(256, 32)
     for points, value in ((grow(ring), EDGE), (ring, RING), (ink, None)):
         for x, y in points:
-            if 0 <= x < 32 and 0 <= y < 32:
+            if 0 <= x < 256 and 0 <= y < 32:
                 grid[y][x] = value if value is not None else shade(y)
     return grid
+
+
+def banner_cell(number, slot):
+    return [row[32 * slot:32 * slot + 32] for row in banner(number)]
 
 
 def seal(text):
@@ -104,10 +124,9 @@ def writes(files):
     out = {}
     for slot, role in enumerate(SLOTS):
         if role:
-            cell = banner_cell([(x, ch) for s, x, ch in TITLE if s == slot])
-            out[(CLEAR, CELL[role])] = encode_sprite(cell)
+            out[(CLEAR, CELL[role])] = encode_sprite(banner_cell("1", slot))
     for n, off in NUMBER.items():
-        out[(CLEAR, off)] = encode_sprite(banner_cell([(NUMBER_X, str(n))]))
+        out[(CLEAR, off)] = encode_sprite(banner_cell(str(n), NUMBER_SLOT))
     label = blank(32, 16)
     letter(label, "BOSS", (0, 0, 32, 15), 2, 9, "Comicoro.ttf", 16)
     out[(GAUGE, 0x8e8)] = encode_sprite(label)

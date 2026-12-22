@@ -52,11 +52,12 @@ GUIDE_FONT="ImpactfulBits.ttf"
 # Title logo: palette indices of the original black ink and white border.
 INK,WHITE=65,253
 
-def controls(d,base,labels):
+def controls(files,base,labels):
+    import guides
+    d=files[983]
     # Each screen consists of 48 4x4-tile blocks. Rebuild the local dictionary
     # so editing a shared tile cannot change unrelated parts of the artwork.
     m=base+0x6020
-    img=[[0]*256 for _ in range(192)]
     cells=[]
     for j in range(48):
         block=struct.unpack_from("<H",d,m+1536+2*j)[0]
@@ -66,27 +67,9 @@ def controls(d,base,labels):
             attr=struct.unpack_from("<H",d,p)[0]
             ix=(attr&1023)-320
             assert 0<=ix<704
-            tile=unpack(d,base+ix*32,8,8)
-            if attr&1024: tile=[row[::-1] for row in tile]
-            if attr&2048: tile.reverse()
             x,y=j%8*32+k%4*8,j//8*32+k//4*8
-            paste(img,x,y,tile)
             cells.append((p-m,x,y,attr&0xf000))
-    if base==0:
-        for y in range(8,174):
-            img[y]=[15]*256
-        # Keep the existing border, match red button stamps to palette entry 4.
-        for j,(key,caption) in enumerate(labels):
-            x=10+124*(j%2) if j<8 else 61
-            y=12+32*(j//2)
-            wide=42 if j<8 else 54
-            paste(img,x,y,bitmap(key,wide,22,15,0,4,font=GUIDE_FONT,size=13))
-            paste(img,x+wide+2,y,bitmap(caption,70 if j<8 else 94,22,1,0,15,
-                                      font=GUIDE_FONT,size=13))
-    else:
-        for x,y,w,h,t,pad in [(0,6,256,28,labels[0],2),(0,34,37,114,labels[1],3),
-                              (218,62,38,115,labels[2],3),(42,160,180,20,labels[3],2)]:
-            paste(img,x,y,bitmap(t,w,h,1,0,15,pad=pad))
+    img=guides.impact_page(files,*labels) if base else guides.controls_page(files,labels)
     pointers=bytearray(1536)
     tiles={}
     for p,x,y,flags in cells:
@@ -160,6 +143,9 @@ def gear(files):
 # The logo's letters: (y, height, narrowing, tilt), staggered like ゴエモン.
 LOGO_LEFT,LOGO_GAP=36,.8
 LOGO_LETTERS=[(46,48,.665,-4),(54,40,.67,3),(47,44,.645,-2),(51,46,.655,2),(46,42,.67,-4),(50,46,.645,3)]
+# GOEMON from top to bottom, in the emblem's gold, orange and red, and its shine.
+LOGO_FIRE=[(255,222,74),(255,173,49),(239,82,41),(181,24,24)]
+LOGO_SHINE=(255,247,198)
 # Small lines: (x, y, height, narrowing).
 SUBTITLE=[(38,103,12,.76),(44,119,12,.76),(38,34,11,.92)]
 
@@ -184,11 +170,17 @@ def logo(d):
     colour=[tuple(flat[3*i:3*i+3]) for i in range(256)]
     usable=sorted({v for row in grid for v in row}-{0})
     nearest={}
-    layers=brushfont.raised(big)+[(brushfont.grow(small,1.3),False),(small,True)]
-    layers=[(mask.load(),colour[INK if dark else WHITE]) for mask,dark in layers]
+    def flat_layers(layers):
+        return [(mask,Image.new("RGB",image.size,colour[INK if dark else WHITE])) for mask,dark in layers]
+    layers=flat_layers(brushfont.raised(big))
+    for letter in letters:
+        mask=brushfont.draw(image.size,[letter],.95,.4,glyphs=brushfont.LOGO)
+        layers+=brushfont.painted(mask,LOGO_FIRE,LOGO_SHINE)
+    layers+=flat_layers([(brushfont.grow(small,1.3),False),(small,True)])
+    layers=[(mask.load(),paint.load()) for mask,paint in layers]
     for y in range(192):
         for x in range(256):
-            cover=[(m[x,y],c) for m,c in layers if m[x,y]]
+            cover=[(m[x,y],c[x,y]) for m,c in layers if m[x,y]]
             if not cover: continue
             under=colour[grid[y][x]]
             if not grid[y][x]:
@@ -448,7 +440,7 @@ def writes(files):
         labels=(ROOT/"translation/controls.tsv").read_text(encoding="utf8").splitlines()[1:]
         for base,items in [(0,[s.split("\t") for s in labels[:9]]),
                            (0x6680,[s.split("\t")[1] for s in labels[9:]])]:
-            for at,data in controls(files[983],base,items).items():
+            for at,data in controls(files,base,items).items():
                 put(983,at,data)
     if enabled("interface"):
       rows=[l.split("\t") for l in (ROOT/"translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]]

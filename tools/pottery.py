@@ -187,8 +187,9 @@ def text_mask(grid, box, values, grow=1):
     return mask
 
 
-def fill(grid, mask, steps):
-    """Replace masked pixels with the nearest unmasked pixel along `steps`."""
+def fill(grid, mask, steps, allowed=range(16)):
+    """Replace masked pixels with the nearest unmasked pixel along `steps`
+    that has one of the `allowed` values."""
     h, w = len(grid), len(grid[0])
     out = [row[:] for row in grid]
     for y in range(h):
@@ -199,7 +200,7 @@ def fill(grid, mask, steps):
                 found = None
                 for dx, dy in steps:
                     xx, yy = x + dx * n, y + dy * n
-                    if 0 <= xx < w and 0 <= yy < h and not mask[yy][xx]:
+                    if 0 <= xx < w and 0 <= yy < h and not mask[yy][xx] and grid[yy][xx] in allowed:
                         found = grid[yy][xx]
                         break
                 if found is not None:
@@ -212,8 +213,8 @@ ROW = ((-1, 0), (1, 0))           # wood grain, banners and frame edges
 GRAIN = ((1, -1), (-1, 1))        # the paper's diagonal streaks
 
 
-def erase(grid, box, values, steps, grow=1):
-    fill(grid, text_mask(grid, box, values, grow), steps)
+def erase(grid, box, values, steps, grow=1, allowed=range(16)):
+    fill(grid, text_mask(grid, box, values, grow), steps, allowed)
 
 
 def repaper(grid, box):
@@ -313,7 +314,10 @@ def edit_screen(n, g, t):
     elif n == 3:  # つぼ作りの心得 rules board
         erase(g, (64, 6, 190, 31), {14, 15, 13, 12}, ROW, grow=1)
         brush(g, t["rules_title"], (62, 7, 132, 23), 15, [(4, 1)], 1.6)
-        erase(g, (22, 36, 236, 176), {1, 2, 3, 6}, GRAIN, grow=1)
+        erase(g, (22, 36, 236, 176), {1, 2, 3, 6}, GRAIN, grow=1, allowed={13, 14, 15})
+        # Loose specks of the old lettering, clear of the swirls and the torn edge.
+        erase(g, (50, 42, 226, 165), set(range(13)), GRAIN, grow=0, allowed={13, 14, 15})
+        erase(g, (22, 42, 50, 165), {4, 5, 7, 8}, GRAIN, grow=0, allowed={11, 12, 13, 14, 15})
         for key, num, base in RULES:
             pts, lw = line_points(num + ".")
             draw(g, pts, 36 - lw // 2, base, 1, None)

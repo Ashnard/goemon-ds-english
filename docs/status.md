@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 4 (RC4). Checksums, screenshots and evidence are in [rc4.md](rc4.md).
+The current release is release candidate 4 (RC4). Checksums, screenshots and evidence are in [rc4.md](rc4.md). The red and gold title logo, the redrawn controls screens and the cleaned-up clear banner, guides and pottery rules are newer than RC4 and will be in the next release.
 
 ## Translated
 
@@ -41,7 +41,7 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
-- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, and every guide screen except PLAY MINIGAMES.
+- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES, and the Impact controls.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware.
 
