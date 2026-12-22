@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 3 (RC3). Checksums, screenshots and evidence are in [rc3.md](rc3.md). The hand-drawn lettering on the title, menus, guides, chapter cards and banners is newer than RC3 and will be in the next release.
+The current release is release candidate 4 (RC4). Checksums, screenshots and evidence are in [rc4.md](rc4.md).
 
 ## Translated
 

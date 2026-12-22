@@ -1,6 +1,6 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 3 (RC3)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 4 (RC4)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
 | Title screen | Storybook | Chapter card | Goemon on trial |
 | :---: | :---: | :---: | :---: |
@@ -8,7 +8,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 | **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
 | ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc3-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc3-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/rc1-controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/pottery.png) |
 
-- [RC3 notes](docs/rc3.md): checksums, screenshots and test coverage
+- [RC4 notes](docs/rc4.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
@@ -17,7 +17,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 
 ## Play
 
-Apply `goemon-ds-english-rc3.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc4.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 
