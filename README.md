@@ -88,21 +88,12 @@ To undo your edits, run both `export` commands without options, which restores t
 
 `nameplates/` has 102 files on a 72x16 canvas for all 130 speaker labels. The six Hyottoko brothers share one half of their plate, so keep that half identical. An edit that needs more tiles than the original graphic has is rejected; [graphics formats](docs/re/graphics.md) gives the limits.
 
-## Font credits
+## Credits
 
-GrapeSoda, Microserif and Comicoro by [jeti](https://fontenddev.com/fonts/) (CC BY 4.0), 04B_03 by Yuji Oshimoto (freeware, non-commercial distribution only), and Impactful Bits and Nano Bits by [SpicyGame Studios](https://spicygame.itch.io/fonts) (CC0). Details and the unused fonts are in [fonts/LICENSES.md](fonts/LICENSES.md).
+- **Original game:** Konami, 2005. This is an unofficial fan translation, not affiliated with or endorsed by Konami.
+- **Fonts:** GrapeSoda, Microserif and Comicoro by [jeti](https://fontenddev.com/fonts/) (CC BY 4.0); 04B_03 by [Yuji Oshimoto](http://www.dsg4.com/04/extra/bitmap/about.html) (freeware, non-commercial distribution only); Impactful Bits and Nano Bits by [SpicyGame Studios](https://spicygame.itch.io/fonts) (CC0). See [fonts/LICENSES.md](fonts/LICENSES.md).
+- **Tools:** [ndspy](https://github.com/RoadrunnerWMC/ndspy), [Pillow](https://python-pillow.org/), [xdelta3](https://github.com/jmacd/xdelta), [DeSmuME](https://desmume.org/) and [translate-retro-game](https://github.com/mtlgames/translate-retro-game).
 
 ## AI disclaimer
 
 This translation, its tools and its documentation were made largely with AI agents, under human direction. Expect some mistakes: most later scenes have not been played through. Corrections are welcome.
-
-### Tips for agents
-
-- Read [status](docs/status.md) and [decisions](docs/decisions.md) first. Don't change approved wording without asking.
-- Never commit or upload ROMs, savestates or patched games. Keep scratch files in `work/`.
-- Edit the tables in `translation/`, not the built ROM. Then run `fit.py`, `build.py` and `verify.py`.
-- Check wording against the Japanese original, not only the current English. For a menu label, also check what the button does in the original game.
-- A passing `verify.py` proves the data is right, not that it looks right. Look at the screen in an emulator; [Testing scenes](docs/qa.md) shows how to reach it.
-- Use pixel fonts only at the sizes in [fonts.md](docs/fonts.md).
-- `graphics/` and `nameplates/` are Japanese on purpose. Don't replace them with English exports.
-- Say plainly what you did not test, and ask before pushing or publishing.

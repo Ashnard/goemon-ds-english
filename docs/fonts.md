@@ -25,6 +25,6 @@ Menus, cards, signs and credits are drawn from the pixel TTFs in `fonts/`.
 
 `tools/fontrender.py` picks the first face that fits. Labels shown together (a menu's plaques, a guide's keys and actions) share one face and size through `group_font`. Outlines also surround enclosed counters. The nameplates do not use these fonts: `tools/plates.py` has its own hand-made lettering.
 
-The other 24 files in `fonts/` are candidates that were compared but are not used; `RECOMMENDED_SIZES` in `tools/fontrender.py` lists the native size of all 30. Licences and credits are in [fonts/LICENSES.md](../fonts/LICENSES.md); 04B_03 is limited to non-commercial distribution.
+`RECOMMENDED_SIZES` in `tools/fontrender.py` lists the native sizes. Licences and credits are in [fonts/LICENSES.md](../fonts/LICENSES.md); 04B_03 is limited to non-commercial distribution.
 
 FreeType on Linux renders some of these glyphs differently from Windows, so a build's SHA-1 only reproduces on the same OS and Pillow version.
