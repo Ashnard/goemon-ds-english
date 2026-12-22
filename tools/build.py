@@ -6,6 +6,7 @@ import credits
 import hudart
 import pottery
 import storyart
+import storybook
 import ndspy.rom
 from ndspy import _common
 from check_rom import ROOT, check
@@ -18,8 +19,6 @@ def page(lines, size, speed=b""):
     assert len(lines) < 3 or len(lines[2]) <= 18, lines
     assert all(ch in CHARS for line in lines for ch in line), lines
     # Keep the run count low. Reuse short pauses for spare words.
-    # A leading bar in a storybook continuation starts a column
-    # without an empty text opcode.
     extra = (size-len(speed))//2 - sum(map(len,lines)) - 2*len(lines)+1 + lines.count("")
     assert extra >= 0, (lines, extra)
     waits, extra = divmod(extra, 2)
@@ -141,6 +140,9 @@ def build():
             for a, b, labels in items:
                 assert b <= fe-fs, (name, hex(a), hex(b))
                 rom[fs+a:fs+b] = menu_bytes(original, fs+a, fs+b, labels)
+
+    bs, be = bounds(rom_obj.filenames.idOf(storybook.BOOK))
+    rom[bs:be] = storybook.build(original[bs:be])
 
     ui = interface.writes(rom_obj.files)
     cards = storyart.writes(rom_obj.files)

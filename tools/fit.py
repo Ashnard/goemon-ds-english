@@ -1,9 +1,9 @@
 """Check dialogue.tsv line lengths, glyphs, fixed byte budgets and storybook
-columns before a build."""
+pages before a build."""
 import ndspy.rom
 from check_rom import ROOT
 from lettering import CHARS
-import bookfit
+import storybook
 
 
 def main():
@@ -49,7 +49,7 @@ def main():
             print("FULL", name, a, "size", size, "speed", speed_len,
                   "lines", [len(x) for x in lines], "total", sum(map(len, lines)), "caps", caps)
             bad += 1
-    for problem in bookfit.problems(*bookfit.load()):
+    for problem in storybook.problems(storybook.original_file()):
         print("BOOK", problem)
         bad += 1
     menu_count = 0

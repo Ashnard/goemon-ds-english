@@ -8,6 +8,7 @@ import credits
 import hudart
 import pottery
 import storyart
+import storybook
 import sys
 import ndspy.rom
 from ndspy import _common
@@ -54,6 +55,45 @@ def check_rows(original, built, base, rows, allowed):
             else:
                 assert (op, args) == (5, (1,))
         assert p == stop and text == expected and speeds == original_speeds
+
+
+def check_storybook(original, built, base, end, allowed):
+    """Every English word in order, every other command untouched, same size."""
+    old, new = original[base:end], built[base:end]
+    allowed.append((base, end))
+    setup = {off: (133 if op == 136 else op, value)
+             for off, (op, was, value) in storybook.SETUP.items()}
+    rows = storybook.table()
+    outside = 0
+
+    def read(data, start, stop):
+        words, rest, p = "", [], start
+        for p, op, args in storybook.commands(data, start, stop):
+            if op == 3:
+                words += "".join(CHARS[k-1500] if k >= 1500 else "" for k in args)
+            elif op == 6 or op == 98:
+                words += " "
+            if op not in (3, 5, 6, 7, 96, 97):
+                rest.append((op, args))
+        while rest and rest[-1] == (0, ()):
+            rest.pop()
+        return words.split(), rest
+
+    for name, (start, stop) in sorted(storybook.sequences(old).items(), key=lambda x: x[1]):
+        assert old[outside:start] == new[outside:start]
+        outside = stop
+        texts = [text for a, (b, text) in sorted(rows.items()) if start <= a < stop]
+        if not texts:
+            for (p, op, args), (q, op2, args2) in zip(storybook.commands(old, start, stop),
+                                                      storybook.commands(new, start, stop)):
+                assert p == q and (op2, args2) == setup.pop(p, (op, args)), hex(p)
+            continue
+        assert storybook.waits(new[start:stop]), name
+        english, commands = read(new, start, stop)
+        assert english == " ".join(texts).replace("|", " ").split(), name
+        assert commands == read(old, start, stop)[1], name
+    assert not setup and old[outside:] == new[outside:]
+    return len(rows), [(a, b) for a, (b, text) in rows.items()]
 
 
 def menu_chunks(data, start, stop, english):
@@ -200,6 +240,9 @@ def verify(path):
             menu_count += len(items)
             covered.setdefault(name, []).extend((a, b) for a, b, labels in items)
 
+    book_base, book_end = bounds(original, rom.filenames.idOf(storybook.BOOK))
+    book_count, covered[storybook.BOOK] = check_storybook(original, built, book_base, book_end, allowed)
+
     # Every text run found in a translated script must belong to a translated page/menu.
     for name, ranges in covered.items():
         file_base, file_end = bounds(original, rom.filenames.idOf(name))
@@ -215,7 +258,7 @@ def verify(path):
         assert cursor <= a and original[cursor:a] == built[cursor:a]
         cursor = b
     assert original[cursor:] == built[cursor:]
-    print(f"{len(court)+extra_count} pages, {menu_count} menus, {len(specs)} plates and {len(CHARS)} glyphs verified. No unexpected writes.")
+    print(f"{len(court)+extra_count+book_count} pages, {menu_count} menus, {len(specs)} plates and {len(CHARS)} glyphs verified. No unexpected writes.")
 
 
 if __name__ == "__main__":

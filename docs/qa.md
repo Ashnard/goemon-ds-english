@@ -28,7 +28,8 @@ Add `--smoke` with `--frames 900` and no route for a cold-boot check.
 | `python tools/scene_warp.py clear OUT.nds` | Chapter-clear banner, about 9,800 frames in |
 | `python tools/scene_warp.py d OUT.nds` | Pottery minigame |
 | `python tools/scene_warp.py 11 OUT.nds` | Chapter-end recap and save |
-| `python tools/book_preview.py 2` | `work/book2.nds`: New Game plays the chapter 2 book (1–8); use `storybook.txt` to frame 3664 |
+| `python tools/book_preview.py 2` | `work/book2.nds`: New Game plays the chapter 2 book (1–8, or 9 for the ending); use `storybook.txt` to frame 3664 |
+| `python -X utf8 tools/book_check.py 2 DIR` | Reads the captures of a book run with `storybook-all.txt` and reports cut text or a right page that starts early |
 | `python tools/revisit.py` | `work/revisit.nds`: the later hearing replaces the first |
 | `python tools/story_preview.py [side]` | Ten story pages, or seven side-script pages, in the courtroom window |
 | `python tools/preview_scene.py` | `work/preview-scene.nds`: samples of other dialogue in the courtroom |
