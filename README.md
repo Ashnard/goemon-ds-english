@@ -1,73 +1,87 @@
-# Goemon DS English translation — Beta 3 preview
+# Goemon DS English translation
 
-Play `build/goemon-court.nds` in a DS emulator or apply `build/goemon-court.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`. The [preview notes](docs/beta3.md) include checksums, screenshots and test coverage. Beta 2 remains in `build/beta2/` and its sources are tagged `beta2`.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **Beta 3 preview**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
-## Find the translated scenes
+- [Beta 3 notes](docs/beta3.md): checksums, screenshots and test coverage
+- [Status](docs/status.md): what is done and what is left to check
+- [Decisions](docs/decisions.md): wording and layout choices, and why
+- [Testing scenes](docs/qa.md): how to reach any scene in an emulator
+- [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
+- [Beta 2 notes](docs/beta2.md): the previous release, source tag `beta2`
 
-1. Press Start at the title. Choose an empty slot marked NEW GAME and press A.
-2. Confirm the new-game prompt with A, selecting YES with Left/Right if needed.
-3. Watch the illustrated opening. Read the columns from top to bottom, starting on the right. Press Start to skip to the chapter card and A to advance.
-4. At the courthouse, use A to advance through the verdict and arrest. After “Case closed!” the jail scene continues in English: Ebisumaru and Goemon talk, Yae rescues them, and the story continues through Horohoro Temple, the fake Goemon gang, Tokutaro, the talisman errand and Kensuke's shop/menu with Yes/No choices (scripts `ss_demo_a1_n1.dat` through `ss_demo_a1_n11.dat`).
+## Play
 
-The preview covers 3,765 text segments, 74 choice blocks, 130 speaker labels, 3,850 interface graphics ranges, 24 credit-page ranges and 4 chapter-card layouts. It includes Chapters 1–8, the ending and Goemon 12, regional shops and travel, all identified town scripts, the dojo, Plasma, the illustrated book, chapter cards and end credits.
+Apply `build/beta3-preview/goemon-court.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
-Normal progression QA, live quiz branches, architectural signs, the officer's handheld prop, the hero-select guide in context and hardware remain to check. The OPTIONS plaque can show through the submenu. See [project status](docs/status.md).
+## Build
 
-## Rebuild from the project root
-
-Use Python 3.14 with ndspy installed. Keep the clean file at `rom/goemon.nds`.
+You need Python 3.14 with `ndspy` and `Pillow`, and the clean dump at `rom/goemon.nds`.
 
 ```powershell
-python -X utf8 tools/check.py
-python -X utf8 tools/pages.py ss_demo_a1_n1.dat
-python -X utf8 tools/fit.py
-python -X utf8 tools/build.py
-python -X utf8 tools/verify.py
+python -X utf8 tools/check.py    # clean dump, byte-identical rebuild
+python -X utf8 tools/fit.py      # dialogue and menus fit their space
+python -X utf8 tools/build.py    # writes build/goemon-court.nds
+python -X utf8 tools/verify.py   # reads everything back, finds stray writes
 ```
 
-Translation tables use hexadecimal file offsets. Use `court.tsv` for hearings, `dialogue.tsv` for other text and `menus.tsv` for choices. Separate lines or options with vertical bars. Dialogue permits 20, 20 and 18 characters. In the vertical book a leading bar starts a fresh column. Preserve spaces in fixed-length quiz options.
+`tools/check.py` is also the pre-commit hook. Enable it in a new clone with `git config core.hooksPath tools/hooks`.
 
-The interface graphics come from the tables in `translation/`, `tools/interface.py` and `tools/stations.py` using the pixel TTF fonts in `fonts/` through `tools/fontrender.py` (GrapeSoda primary, Comicoro fallback, and 10 px Microserif for small labels). Chapter artwork and its two credits are compiled by `tools/storyart.py`, `tools/cardlayout.py` and `tools/cardcredits.py`; the scrolling end credits are compiled by `tools/credits.py`. Run `tools/verify.py` to check every translated range.
+## Edit the text
 
-## Manually edit nameplates
+The tables in `translation/` hold all the text. Vertical bars separate lines or options.
 
-`nameplates/` holds the original nameplate graphics from the clean Japanese dump (`rom/goemon.nds`) as PNGs with a consistent 72x16 canvas (the maximum nameplate size), named after the speaker in plain text. The 102 unique original images cover all 130 speaker layouts. Identical repeated nameplates share one PNG, so editing it updates every copy that reuses the same original image (`Yae.png` covers both scenes, `Guest.png` covers all eight). Same-name labels with different artwork or size get a parenthesized number (`Sasuke (2).png`, `Bath Clerk (2).png`, `Local (2).png`, `Girl (2).png`, `Porter (2).png`). `nameplates/manifest.tsv` records each file's name, width, piece widths and every offset group that uses it. The plate is anchored at the top-left and the rest of the 72x16 canvas is transparent padding.
+| Table | Contents |
+| --- | --- |
+| `dialogue.tsv`, `court.tsv` | Dialogue; `court.tsv` has the two court hearings |
+| `menus.tsv` | Choices such as Yes/No |
+| `plates.tsv` | Speaker nameplates |
+| `interface.tsv`, `controls.tsv`, `guides.tsv`, `title.txt` | Menus, controls, guide screens, title |
+| `gear.tsv`, `bosses.tsv`, `pottery.tsv` | Item cards, boss cards, pottery minigame |
+| `locations.tsv`, `towns.tsv`, `stations.tsv` | Signs and route maps |
 
-Edit any PNG in `nameplates/`, then reinsert it:
+- Offsets are hexadecimal positions in the game file.
+- A dialogue page has at most three lines, of 20, 20 and 18 characters.
+- In the vertical storybook, a leading bar starts a new column.
+- Keep the padding spaces in quiz options; those records have a fixed length.
+- `python -X utf8 tools/pages.py ss_demo_a1_n1.dat` lists a script's pages with the Japanese.
+
+Chapter-card titles are in `tools/cardlayout.py` and the end credits in `tools/credits.py`.
+
+## Edit the graphics by hand
+
+`nameplates/` and `graphics/` hold the original Japanese graphics as PNGs, named after their English text. Identical graphics share one file, so one edit changes every copy. `(2)` marks different artwork with the same name. Each folder's `manifest.tsv` lists where every file is used. Keep the canvas size and palette.
+
+To start from the English version of a graphic, export the current build to another folder, then copy the PNG you want over the Japanese one:
+
+```powershell
+python -X utf8 tools/nameplates.py export --out work/english/nameplates --rom build/goemon-court.nds
+python -X utf8 tools/textgraphics.py export --dir work/english/graphics --rom build/goemon-court.nds
+```
+
+After editing, put the PNGs back into the game:
 
 ```powershell
 python -X utf8 tools/nameplates.py import
-```
-
-This writes the images as overrides in `translation/plate_overrides.json`, patches `build/goemon-court.nds`, and is honored by `tools/build.py` and `tools/verify.py`. To refresh the original-graphics folder from the clean dump, run `python -X utf8 tools/nameplates.py export --rom rom/goemon.nds` (the default). To export the current translated graphics instead, pass `--rom build/goemon-court.nds`. The six Hyottoko brothers share one piece; keep their shared half identical if editing it.
-
-## Manually edit other text graphics
-
-`graphics/` contains editable original graphics for the other text-bearing assets, all with consistent per-section canvases and plain-text filenames, deduplicated so identical graphics share one PNG. Repeated names with distinct artwork use a parenthesized number such as `IMPACT (2).png`. `graphics/manifest.tsv` records each file's section, size and every occurrence it maps to.
-
-| Folder | Unique PNGs | Canvas | Contents |
-|---|---:|---|---|
-| `interface/` | 61 | 192x48 | Title plaques, file-select labels, pause/option/sound/game-over labels, tabs, slots |
-| `controls/` | 2 | 256x192 | Controls guide and Impact Controls screen |
-| `guides/` | 6 | 256x192 | All six guide screens (Sound Test, Choose a Hero, Minigames, Send, Boss Battles, Impact Battles) |
-| `chapters/` | 28 | variable | 11 chapter-card labels (64x64), 16 title-line banners (height 32), and the 160x32 card credits image |
-| `credits/` | 25 | 256x192 | Original scrolling end-credit pages (including the final card and shared blank page) |
-| `stations/` | 7 | 256x192 | File-screen route maps |
-| `gear/` | 39 | 64x64 | Equipment/item icons with their labels |
-| `bosses/` | 14 | 64x64 | Boss cards |
-| `locations/` | 96 | 61x132 | Vertical location signs |
-| `title/` | 1 | 256x192 | Full title background/logo |
-
-All six guide screens, including the hero-select screen (`env_cs.dat`, guide 5), are exported and editable. Chapter-card files use the translated label, title-line, or credit text in their filenames (for example `CHAPTER.png`, `GOEMON.png`, `Script Madoka Yamauchi - Goemon Production Committee.png`); the filename-safe `RETURNS_.png` corresponds to `RETURNS?`. The `credits/` PNGs are the original 256x192 end-credit page sheets named after their translated first column (blank pages collapse to `Blank.png`, and the standalone final card is `THE END.png`). The hero-select guide is compiled and its original screen exported, but it still needs an in-context emulator check.
-
-Edit any PNG, then reinsert it:
-
-```powershell
 python -X utf8 tools/textgraphics.py import
 ```
 
-This writes `translation/graphic_overrides.json`, rebuilds `build/goemon-court.nds`, and is honored by `tools/build.py` and `tools/verify.py`. Refresh the folder from the clean dump with `python -X utf8 tools/textgraphics.py export`.
+Files that still match the Japanese original are skipped and keep their generated English art. Edits are stored in `translation/plate_overrides.json` and `translation/graphic_overrides.json`, and later builds use them.
 
-Run `python tools/plate_sheet.py` with Pillow installed to compare the original and rebuilt sprites in `work/bank0.png` through `work/bank3.png`. The optional `python tools/preview_scene.py` stages samples in a separate QA ROM at `work/preview-scene.nds`.
+**Guides, chapter cards, end credits and location signs go in as a whole section.** Their files share tiles, so once you edit one, every file still in Japanese in that folder shows in Japanese in the game. Redraw the whole folder, or change the text tables instead.
 
-The opening and jail scene can be replayed with `tools/routes/court-read.txt`. For QA only, `python tools/revisit.py` creates a temporary image at `work/revisit.nds` that substitutes the later hearing at the first trial. This shortcut is excluded from the patch. For both runs, use the headless DeSmuME runner `emu.py` with the route, `--smoke` and screenshots every 20 frames. With Pillow installed, `python tools/frames.py <capture-dirs>` matches visible text against `translation/court.tsv` and `translation/dialogue.tsv`; add `--files ss_demo_a1_n1.dat` while only the courtroom and jail scene have emulator captures. `docs/re/scripts.md` records the story-script record format and the fixed-budget rule.
+To undo your edits, run both `export` commands without options, which restores the Japanese PNGs, then import again.
+
+| `graphics/` folder | Files | Canvas | Contents |
+|---|---:|---|---|
+| `interface/` | 61 | 192x48 | Title plaques, file select, pause, options, sound, tabs |
+| `controls/` | 2 | 256x192 | Controls and Impact controls |
+| `guides/` | 6 | 256x192 | Guide screens |
+| `chapters/` | 28 | varies | Chapter-card labels, titles and credits |
+| `credits/` | 25 | 256x192 | End-credit pages |
+| `stations/` | 7 | 256x192 | File-screen route maps |
+| `gear/` | 39 | 64x64 | Item cards |
+| `bosses/` | 14 | 64x64 | Boss cards |
+| `locations/` | 96 | 61x132 | Location signs |
+| `title/` | 1 | 256x192 | Title screen |
+
+`nameplates/` has 102 files on a 72x16 canvas for all 130 speaker labels. The six Hyottoko brothers share one half of their plate, so keep that half identical. An edit that needs more tiles than the original graphic has is rejected; [graphics formats](docs/re/graphics.md) gives the limits.

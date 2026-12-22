@@ -33,7 +33,16 @@ Use natural English, full names and few honorifics. Preserve jokes through adapt
 | サスケ | Sasuke |
 | 物知りじいさん | Wise Old Man |
 | 今右衛門 | Imaemon |
-| ケン助 | Kensuke |
 | みの | Straw Cape |
 | バレリーナドリル | Ballerina Drill |
 | ホニィー | Honyii! (Honyi in one five-glyph line) |
+| とうろうき | Toroki |
+| すけろく | Sukeroku |
+| ガブリエル | Gabriel |
+| ちょうちん魔人 | Lantern Genie |
+| はにわりゅう | Haniwa Dragon |
+| ニセペルリ | Fake Perry |
+| 天狗岩 | Tengu Rock |
+| 大チャンコ | Dai-Chanko |
+| タイサンバ | Taisanba |
+| 天狗りキング | Tenguri King |
