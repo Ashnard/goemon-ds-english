@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 5 (RC5). Checksums, screenshots and evidence are in [rc5.md](rc5.md). The storybook text that was hidden by the pictures on its pages is fixed since RC5 and will be in the next release.
+The current release is release candidate 5 (RC5). Checksums, screenshots and evidence are in [rc5.md](rc5.md). The storybook text that was hidden by the pictures on its pages is fixed since RC5, and so are the location signs cut off by the dialogue box. Both will be in the next release.
 
 ## Translated
 

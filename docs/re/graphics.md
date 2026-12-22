@@ -93,7 +93,7 @@ The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px wi
 
 ## Location and town signs (`tools/signs.py`)
 
-Both kinds use stacked GrapeSoda capitals in one or two columns; the formats are in the module's header. `translation/locations.tsv` and `translation/towns.tsv` hold the names (`|` splits columns).
+Both kinds use stacked brush capitals in one or two columns, or pixel capitals for the longest names. The dialogue box covers the location signs from about 65 px below their top edge, so the build stops if a name does not fit above that; the formats are in the module's header. `translation/locations.tsv` and `translation/towns.tsv` hold the names (`|` splits columns).
 
 ## Finding sprite layouts
 

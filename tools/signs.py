@@ -1,10 +1,12 @@
 """Location signs (env_sub_ko04f.dat) and town signs (env_sub_ko05f.dat) in one style.
 
-Every sign letters its name as stacked white GrapeSoda 16 px capitals, one per
-row at a 10 px pitch, centred on the black board, like the original vertical
-Japanese. A name with '|' uses two columns (left column first), split where
-the Japanese compound splits (HAKONE|GATE, NIHON|BASHI). A name that appears
-on both kinds of sign uses the same split on both.
+Every sign letters its name as stacked white brush capitals (brushfont.py) on
+the black board, like the original vertical Japanese.  During dialogue the text
+box covers the lower third of the location signs, so names are fitted into the
+part above it; the longest use small pixel capitals.  A name with '|' uses two
+columns (left column first), split where the Japanese compound splits
+(HAKONE|GATE, NIHON|BASHI). A name that appears on both kinds of sign uses the
+same split on both.
 
 Location signs (file 1007): 96 OAM groups at 0..0x1a30, 8-byte records
 (s16 x, s16 y, u16 tile, u16 shape << 14 | size << 6 | 4, or | 5 on the last
@@ -24,14 +26,33 @@ import struct
 import sys
 
 from check_rom import ROOT
-from pottery import line_points, cap_height, decode_sprite, encode_sprite
+from cardstyle import CAP, line
+from pottery import decode_sprite, encode_sprite
 
 LOCATIONS, TOWNS = 1007, 1009
 FIRST = 0x1a30                  # first tile of env_sub_ko04f.dat
 FRAME_TILES = (0x48, 0x68)      # board frame tiles, never reused
 TOWN_COUNT = 7
-PITCH, APOSTROPHE, SPACE = 10, 4, 6   # row pitch; apostrophes and spaces take short rows
-COLUMN_GAP = 11                 # distance between the two column centres
+PITCH = 7, 14                   # smallest and largest distance between rows
+GAP = 1.5                       # space between two letters
+SHORT = {"'": 0, " ": .6}       # rows taken; an apostrophe sits beside its letter
+COLUMN = 13                     # distance between the two column centres
+SMALL = 9                       # rows closer than this use the pixel capitals
+# 5x6 capitals for the long names: brush letters blur together at this size.
+PIXELS = {ch: rows.split("/") for ch, rows in (
+    ("A", ".###./#...#/#...#/#####/#...#/#...#"), ("B", "####./#...#/####./#...#/#...#/####."),
+    ("C", ".####/#..../#..../#..../#..../.####"), ("D", "####./#...#/#...#/#...#/#...#/####."),
+    ("W", "#...#/#...#/#...#/#.#.#/##.##/#...#"), ("E", "#####/#..../####./#..../#..../#####"),
+    ("F", "#####/#..../####./#..../#..../#...."), ("G", ".####/#..../#..../#..##/#...#/.####"),
+    ("H", "#...#/#...#/#####/#...#/#...#/#...#"), ("I", "###/.#./.#./.#./.#./###"),
+    ("J", "..###/...#./...#./...#./#..#./.##.."), ("K", "#...#/#..#./###../#..#./#...#/#...#"),
+    ("L", "#..../#..../#..../#..../#..../#####"), ("M", "#...#/##.##/#.#.#/#...#/#...#/#...#"),
+    ("N", "#...#/##..#/#.#.#/#..##/#...#/#...#"), ("O", ".###./#...#/#...#/#...#/#...#/.###."),
+    ("P", "####./#...#/#...#/####./#..../#...."), ("R", "####./#...#/#...#/####./#..#./#...#"),
+    ("S", ".####/#..../.###./....#/....#/####."), ("T", "#####/..#../..#../..#../..#../..#.."),
+    ("U", "#...#/#...#/#...#/#...#/#...#/.###."), ("V", "#...#/#...#/#...#/#...#/.#.#./..#.."),
+    ("Y", "#...#/#...#/.#.#./..#../..#../..#.."), ("'", "#/#"))}
+VISIBLE = 61                    # part of a location sign above the dialogue box
 INK, PAPER = 15, 1              # white lettering on the black board
 
 
@@ -46,44 +67,66 @@ def names(path):
 
 
 # --- lettering -----------------------------------------------------------------
-def glyphs(name):
-    """[(column, char, slot_top)] for a name; returns (glyphs, block height)."""
-    cap = cap_height()
-    out, height = [], 0
+def layout(name, limit):
+    """Rows of a name as [(column, char, position in rows)], the number of rows
+    and the row pitch that fits them in limit pixels."""
+    rows, longest = [], 0
     for c, word in enumerate(name.split("|")):
-        y = 0
+        at = 0
         for ch in word:
-            if ch == " ":
-                y += SPACE
-                continue
-            out.append((c, ch, y))
-            y += APOSTROPHE if ch == "'" else PITCH
-        last = APOSTROPHE if word[-1] == "'" else cap
-        height = max(height, y - (APOSTROPHE if word[-1] == "'" else PITCH) + last)
-    return out, height, len(name.split("|"))
+            if ch == "'":
+                rows.append((c, ch, at - 1))
+            elif ch != " ":
+                rows.append((c, ch, at))
+            at += SHORT.get(ch, 1)
+        longest = max(longest, at)
+    return rows, longest, max(PITCH[0], min(PITCH[1], (limit + GAP) / longest))
 
 
-def letter_sign(grid, name, box):
-    """Draw `name` centred in box=(x0, y0, x1, y1) of grid; returns the ink box."""
+def brush(ch, cap, wide):
+    """A brush capital `cap` pixels tall and at most `wide` pixels across."""
+    scale = cap / CAP
+    while True:
+        mask, _ = line(ch, scale, cap / CAP, 1.15)
+        mask = mask.crop(mask.getbbox())
+        if mask.width <= wide:
+            break
+        scale *= .96
+    if ch != "'" and mask.height > cap:
+        mask = mask.resize((mask.width, round(cap)))
+    px = mask.load()
+    return [[px[x, y] >= 128 for x in range(mask.width)] for y in range(mask.height)]
+
+
+def letter_sign(grid, name, box, visible):
+    """Draw `name` in box=(x0, y0, x1, y1) of grid; returns the ink box.  Names
+    are centred in the upper `visible` pixels, above the dialogue box."""
     x0, y0, x1, y1 = box
-    marks, height, ncols = glyphs(name)
-    assert ncols <= 2, name
-    assert height <= y1 - y0, f"{name}: {height} px tall, {y1 - y0} available"
-    top = y0 + (y1 - y0 - height) // 2
+    rows, longest, pitch = layout(name, visible)
+    columns = name.count("|") + 1
+    height = round(longest * pitch - GAP)
+    assert columns <= 2 and height <= visible + 1, f"{name}: too long for its sign"
+    top = y0 + max(0, (visible - height) // 2)
     mid = (x0 + x1) / 2
-    centres = [mid] if ncols == 1 else [mid - COLUMN_GAP / 2, mid + COLUMN_GAP / 2]
+    centres = [mid] if columns == 1 else [mid - COLUMN / 2, mid + COLUMN / 2]
+    wide = 15 if columns == 1 else COLUMN - 2
+    cap = pitch - GAP
     ink = [x1, y1, x0, y0]
-    for c, ch, slot in marks:
-        pts, lw = line_points(ch)
-        assert ncols == 1 or lw <= COLUMN_GAP, (name, ch, lw)
-        lo = min(py for px, py in pts)
-        ox = round(centres[c] - lw / 2)
-        oy = top + slot - lo
-        for px, py in pts:
-            x, y = ox + px, oy + py
-            assert x0 <= x < x1 and y0 <= y < y1, (name, ch)
-            grid[y][x] = INK
-            ink = [min(ink[0], x), min(ink[1], y), max(ink[2], x + 1), max(ink[3], y + 1)]
+    for c, ch, at in rows:
+        if pitch < SMALL:
+            shape = [[dot == "#" for dot in row] for row in PIXELS[ch]]
+        else:
+            shape = brush(ch, cap, wide)
+        ox, oy = round(centres[c] - len(shape[0]) / 2), top + round(at * pitch)
+        if ch == "'":
+            ox = right + 1
+        right = ox + len(shape[0])
+        for y, row in enumerate(shape, oy):
+            for x, dot in enumerate(row, ox):
+                if dot:
+                    assert x0 <= x < x1 and y0 <= y < y1, (name, ch)
+                    grid[y][x] = INK
+                    ink = [min(ink[0], x), min(ink[1], y), max(ink[2], x + 1), max(ink[3], y + 1)]
     return ink
 
 
@@ -138,7 +181,7 @@ def locations(d):
     for group, name in zip(groups(d), labels):
         x0, y0, x1, y1 = board_box(group)
         canvas = [[0] * 32 for _ in range(y1 + 8)]
-        ix0, iy0, ix1, iy1 = letter_sign(canvas, name, (x0, y0, x1, y1))
+        ix0, iy0, ix1, iy1 = letter_sign(canvas, name, (x0, y0, x1, y1), VISIBLE)
         two = "|" in name
         cw, cx = (32, 0) if two else (16, 8)
         assert two or (cx <= ix0 and ix1 <= cx + cw), name
@@ -175,7 +218,7 @@ def towns(d):
         for row in g:            # the readings cut into the right frame line: mirror the left
             row[30], row[31] = row[1], row[0]
         g[62], g[63] = g[1][:], g[0][:]
-        letter_sign(g, name, (3, 2, 29, 62))
+        letter_sign(g, name, (3, 4, 29, 62), 56)
         yield off, encode_sprite(g)
 
 

@@ -46,7 +46,8 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - The controls screens keep their artwork too: the same console drawing and red seals, and on IMPACT CONTROLS the red GOEMON and blue IMPACT plaques (ゴエモン操作, インパクト操作).
 - STEREO is red and MONO blue-grey, as in the original.
 - The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five guides and the controls screen, which share it, because each one covers a different part with text; what none of them shows is blended in.
-- Vertical signs, pause icons and small text keep the 16 px or smaller faces: their boxes have no room for more.
+- Location and town signs use the brush letters, fitted into the part of the sign that stays visible above the dialogue box. Long place names split into two columns where the Japanese name divides (SHINA|GAWA); names that would still be too small use a plain pixel alphabet. The Tengu Cult signs read TENGU BRANCH and TENGU HOME, because the full name does not fit.
+- Pause icons and small text keep the 16 px or smaller faces: their boxes have no room for more.
 
 ## Chapter cards, banner and credits
 
