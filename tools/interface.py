@@ -1,9 +1,13 @@
 """Compile menu captions into the game's own 4bpp tiles without moving any data."""
+from collections import Counter
 import json
 from check_rom import ROOT
 import struct
 from stations import strips
+from PIL import Image
+from cardstyle import brush_mask, fit, line, stamp
 from fontrender import bitmap, group_font
+from pottery import ROW, fill
 
 GRAPHIC_OVERRIDES = ROOT / "translation/graphic_overrides.json"
 
@@ -43,6 +47,8 @@ def paste(grid,x,y,label):
 # Small faces used only at their native sizes.
 CARD_FONT="04B_03__.TTF"
 GUIDE_FONT="ImpactfulBits.ttf"
+# Title logo: palette indices of the original black ink and white border.
+INK,WHITE,LOGO_CENTRE,LOGO_BASE=65,253,128,96
 
 def controls(d,base,labels):
     # Each screen consists of 48 4x4-tile blocks. Rebuild the local dictionary
@@ -128,29 +134,96 @@ def gear(files):
         yield 996,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8))
 
 def logo(d):
-    # Only point the affected cells at new tiles. The original art, its
-    # transparency, copyright and all shared blank blocks stay in place.
-    title,subtitle=(ROOT/"translation/title.txt").read_text(encoding="utf8").splitlines()
-    patches=[(96,0,bitmap(title,64,16,206,65,0)),
-             (96,165,bitmap(subtitle,160,14,253,65,0))]
-    updates={}
-    for x,y,caption in patches:
-        for j,row in enumerate(caption,y):
-            for i,value in enumerate(row,x):
-                if not value: continue
-                b=struct.unpack_from("<H",d,0x214a0+2*(j//32*8+i//32))[0]
-                assert b<30
-                at=0x210c0+b*32+2*(j//8%4*4+i//8%4)
-                if at not in updates:
-                    src=struct.unpack_from("<H",d,at)[0]
-                    o=0x190c0+64*(src&1023)
-                    mask=(7 if src&1024 else 0)|(56 if src&2048 else 0)
-                    updates[at]=bytearray(d[o+(k^mask)] for k in range(64))
-                updates[at][j%8*8+i%8]=value
-    for k,(at,tile) in enumerate(updates.items(),320):
-        assert k<512
-        yield at,struct.pack("<H",k)
-        yield 0x190c0+64*k,bytes(tile)
+    """Rebuild the logo screen: the emblem without its Japanese lettering
+    (art/title_emblem.png, palette indices of the original) and the English."""
+    name,first,second=(ROOT/"translation/title.txt").read_text(encoding="utf8").splitlines()
+    image=Image.open(ROOT/"art/title_emblem.png")
+    assert image.mode=="P" and image.size==(256,192)
+    flat=image.tobytes()
+    grid=[list(flat[y*256:y*256+256]) for y in range(192)]
+    big=line(name,3.3,3.6)[0]
+    stamp(grid,big.crop((-4,-4,big.width+4,big.height+4)),INK,[(WHITE,3),(INK,1)],
+          LOGO_CENTRE-big.width//2-4,LOGO_BASE-round(16*3.6)-4)
+    # Staggered so that both lines stay inside the emblem's own map blocks.
+    for text,x,y in ((first,38,136),(second,102,158)):
+        stamp(grid,brush_mask(text,148,24,1.35),INK,[(WHITE,2),(INK,1)],x,y)
+    # Keep the tiles still in use where they are and reuse the freed slots.
+    cells=[(x,y,0x210c0+struct.unpack_from("<H",d,0x214a0+2*(y//32*8+x//32))[0]*32
+            +2*(y//8%4*4+x//8%4)) for y in range(0,192,8) for x in range(0,256,8)]
+    wanted={}
+    for x,y,at in cells:
+        tile=bytes(v for row in grid[y:y+8] for v in row[x:x+8])
+        assert wanted.setdefault(at,tile)==tile,(x,y)
+    kept,fresh={},[]
+    for at,tile in wanted.items():
+        src=struct.unpack_from("<H",d,at)[0]
+        o=0x190c0+64*(src&1023)
+        mask=(7 if src&1024 else 0)|(56 if src&2048 else 0)
+        if bytes(d[o+(k^mask)] for k in range(64))==tile: kept[src&1023]=at
+        else: fresh.append((at,tile))
+    free=(k for k in range(512) if k not in kept)
+    slots={}
+    for at,tile in fresh:
+        if tile not in slots:
+            slots[tile]=next(free)
+            yield 0x190c0+64*slots[tile],tile
+        yield at,struct.pack("<H",slots[tile])
+
+def mirrored(grid,box,x0,x1):
+    """Fill box with the clean columns x0..x1 repeated back and forth."""
+    n=x1-x0
+    for y in range(box[1],box[3]):
+        source=grid[y][x0:x1]
+        for x in range(box[0],box[2]):
+            k=(x-x0)%(2*n)
+            grid[y][x]=source[k if k<n else 2*n-1-k]
+
+def row_ramp(art,skip):
+    """The commonest lettering index of each row, top to bottom."""
+    rows=[Counter(v for v in row if v not in skip) for row in art]
+    used=[y for y,c in enumerate(rows) if sum(c.values())>4]
+    return [rows[y].most_common(1)[0][0] for y in range(used[0],used[-1]+1)]
+
+def ramped(ramp,mask):
+    _,top,_,bottom=mask.getbbox()
+    return lambda y:ramp[max(0,min(len(ramp)-1,(y-top)*len(ramp)//(bottom-top)))]
+
+# Minigame plaques: the part of each that is lettering, not artwork.
+GAME_TEXT={"IMPACT":(46,155),"QUARTH":(42,130),"EXIT":(5,75),"SPACE|MANBOW":(29,155)}
+
+def plaque(style,text,art,scale):
+    """Letter one label over its original art, with the Japanese removed."""
+    h,w=len(art),len(art[0])
+    if style=="game":
+        x0,x1=GAME_TEXT[text]
+        for y in range(h):
+            edge=min(y,h-1-y)
+            # Its own gradient for EXIT, the main background colour otherwise.
+            back=art[y][6] if text=="EXIT" else 9 if text=="IMPACT" else 10
+            art[y][x0:x1]=[(1,1,15,15,1)[edge] if edge<5 else back]*(x1-x0)
+        stamp(art,brush_mask(text,x1-x0,h-10,scale),1,[(15,2)],x0,5)
+    elif style=="tab":
+        if w>150:
+            mirrored(art,(30,3,160,21),8,30)
+        else:
+            for y in range(4,20): art[y][10:78]=[art[y][9]]*68
+        stamp(art,brush_mask(text,w-24,24,scale),1,[(15,2)],8)
+    elif style=="heading":
+        ramp=row_ramp([row[24:136] for row in art],{0,1,2,3,15})
+        art=[[row[0]]*w for row in art]
+        mask=brush_mask(text,w-16,26,scale)
+        stamp(art,mask,ramped(ramp,mask),[(1,2)],8)
+    elif style=="choice":
+        mirrored(art,(10,0,w-4,h),1,10)
+        stamp(art,brush_mask(text,w,h,scale,0),15)
+    else:
+        ramp=row_ramp(art,{0,1,15}) if style=="shaded" else [1]
+        art=[[0]*w for _ in range(h)]
+        # IMPACT's box is wider than the title plaque behind it.
+        margin=6 if text=="IMPACT" else 0
+        mask=brush_mask(text,w-2*margin,h,scale)
+        stamp(art,mask,ramped(ramp,mask),[(15,2)],margin)
+    return art
 
 def guides(files):
     labels=(ROOT/"translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]
@@ -249,24 +322,37 @@ def writes(files):
         for off,data in strips(files[1453]):
             put(1453,off,data)
     if enabled("interface"):
-        for tile,w,x,symbol in [(0x1c0,64,32,"-"),(0x60,32,0,"+")]:
-            # The high mark straddles the boundary of two adjacent sprites.
-            mark=bitmap(symbol,22,20,15,1,4)
-            for t,width,left,right,at in ([(tile,w,0,22,21)] if x else
-                    [(0xc0,64,0,11,53),(tile,w,11,22,0)]):
-                off=0x7670+t*32
-                grid=unpack(files[1289],off,width,64)
-                paste(grid,at,46,[row[left:right] for row in mark[:18]])
-                for j in range(40,64,8):
-                    for i in range(at//8*8,at+right-left,8):
-                        put(1289,off+32*(j//8*(width//8)+i//8),pack(grid,i,j))
-    # Center the new single-word labels on the animated title plaques.
+        # The volume plank is two rows of sprites: (upper tile, lower tile, width).
+        # The high mark straddles two of them.
+        for parts,at,symbol in [([(0x1c0,0x180,64)],21,"-"),
+                                ([(0xc0,0x80,64),(0x60,0x40,32)],53,"+")]:
+            sheets=[unpack(files[1289],0x7670+a*32,w,64)+unpack(files[1289],0x7670+b*32,w,64)
+                    for a,b,w in parts]
+            grid=[sum(rows,[]) for rows in zip(*sheets)]
+            mask=[[45<=y<68 and at-2<=x<at+24 for x in range(len(grid[0]))] for y in range(128)]
+            fill(grid,mask,ROW)
+            mark=Image.new("L",(22,18))
+            mark.paste(255,(4,8,18,12))
+            if symbol=="+": mark.paste(255,(9,3,13,17))
+            stamp(grid,mark,1,[(15,2)],at,46)
+            left=0
+            for a,b,w in parts:
+                for j in range(40,72,8):
+                    t=a if j<64 else b
+                    for i in range(0,w,8):
+                        if left+i+8>at-2 and left+i<at+24:
+                            put(1289,0x7670+t*32+32*(j%64//8*(w//8)+i//8),pack(grid,left+i,j))
+                left+=w
+    # Center the new single-word labels on the animated title plaques:
+    # PLAY, SEND, SOUND, TEST, BOSS, IMPACT.
+    PLAQUE_SHIFT={0x26c:(-29,2),0x2bc:(-27,-2),0x33c:(-7,-16),0x334:(-7,-16),
+                  0x384:(-18,-16),0x37c:(-18,-16),0x2e4:(0,-8),0x2dc:(0,-8),
+                  0x314:(-4,-8),0x304:(-4,-8)}
     if enabled("interface"):
         for at in range(0x24690,0x253c0,8):
             x,y,k,s=struct.unpack_from("<hhHH",files[1061],at)
-            if k in (0x26c,0x2bc,0x33c,0x334,0x384,0x37c):
-                dx,dy={0x26c:(-29,8),0x2bc:(-27,4),0x33c:(-7,-9),
-                       0x334:(-7,-9),0x384:(-18,-9),0x37c:(-18,-9)}[k]
+            if k in PLAQUE_SHIFT:
+                dx,dy=PLAQUE_SHIFT[k]
                 put(1061,at,struct.pack("<hh",x+dx,y+dy))
     if enabled("controls"):
         labels=(ROOT/"translation/controls.tsv").read_text(encoding="utf8").splitlines()[1:]
@@ -276,7 +362,7 @@ def writes(files):
                 put(983,at,data)
     if enabled("interface"):
       rows=[l.split("\t") for l in (ROOT/"translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]]
-      RIM={"title":15,"option":15,"file":15,"choice":0,"game":15,"tab":15,"heading":1}
+      RIM={"file":15}
       def box(style,layout):
           ps=[list(map(int,p.split(":")[1:])) for p in layout.split(",")]
           w=max(x+pw for x,y,pw,ph in ps); h=max(y+ph for x,y,pw,ph in ps)
@@ -286,12 +372,25 @@ def writes(files):
           # wide title plaques (main menu, GAME OVER) form their own group.
           w,h=box(style,layout)
           return num,style,h,w>=120
+      def game_scale(text):
+          x0,x1=GAME_TEXT[text]
+          return fit([(text,x1-x0,38 if text!="EXIT" else 22)],limit=2.6)
       members={}
       for num,style,layout,text in rows:
           if style in RIM:
               w,h=box(style,layout)
               members.setdefault(group(num,style,layout),[]).append((text,w,h,RIM[style],0))
       sizes={k:group_font(v) for k,v in members.items()}
+      BRUSH={"title","option","choice","tab","heading"}
+      # Labels shown together also share one brush scale.
+      inner={"tab":(16,2),"heading":(16,0)}
+      scales={}
+      for num,style,layout,text in rows:
+          if style in BRUSH and style!="game" and text!="-":
+              w,h=box(style,layout)
+              a,b=inner.get(style,(0,0))
+              scales.setdefault(group(num,style,layout),[]).append((text,w-a,h-b))
+      scales={k:fit(v,0 if k[1]=="choice" else 2) for k,v in scales.items()}
       for num,style,layout,text in rows:
         bank=int(num)
         font,fsize=sizes[group(num,style,layout)] if style in RIM else (None,None)
@@ -299,8 +398,10 @@ def writes(files):
             # Map cells are 8 pixels to the left of the source tile sheet.
             y=int(layout)
             grid=unpack(files[bank],0,256,192)
-            paste(grid,36,y,[[1]*65 for _ in range(15)])
-            paste(grid,38,y+2,bitmap(text,61,11,15,0,1))
+            for j in range(y+1,y+14):
+                for i in range(36,101):
+                    if grid[j][i]>3: grid[j][i]=1
+            stamp(grid,brush_mask(text,64,15,1.3,0),15,(),36,y-1)
             for j in range(y//8,(y+14)//8+1):
                 for i in range(4,13):
                     put(bank,(j*32+i)*32,pack(grid,i*8,j*8))
@@ -311,27 +412,27 @@ def writes(files):
             pieces.append((int(t,16),int(x),int(y),int(w),int(h)))
         w=max(x+pw for t,x,y,pw,ph in pieces)
         h=max(y+ph for t,x,y,pw,ph in pieces)
+        key=group(num,style,layout)
         colors={"title":(1,15,0),"file":(1,15,0),"choice":(15,0,1),"pause":(15,0,2)}
         start=BASE[bank]
         if style=="option":
             start=0xe7d0
             style="title"
-        if style=="game":
-            grid=bitmap(text,w,h,1,15,12,font=font,size=fsize)
-            for j in range(h):
-                for i in range(w):
-                    edge=min(i,j,w-i-1,h-j-1)
-                    if edge<4:grid[j][i]=(1,1,15,1)[edge]
-                    elif grid[j][i]==12:grid[j][i]=max(5,13-j//6)
-        elif style in ("tab","heading"):
+        if style in ("tab","heading"):
             start=0x27a0
-            grid=[[0]*w for _ in range(h)]
-            if style=="tab":
-                paste(grid,4,1,bitmap(text,w-8,22,1,15,7,font=font,size=fsize))
-                for y in (0,23):
-                    grid[y][4:w-4]=[1]*(w-8)
-            else:
-                paste(grid,0,2,bitmap(text,w,20,14,1,0,font=font,size=fsize))
+        if (key in scales or style=="game") and text!="-":
+            art=[[0]*w for _ in range(h)]
+            for t,x,y,pw,ph in reversed(pieces):
+                paste(art,x,y,unpack(files[bank],start+t*32,pw,ph))
+            if style=="choice":
+                # YES has the wider clean end of the shared texture.
+                paste(art,0,0,unpack(files[bank],start+0x2c*32,32,16))
+            if style=="tab" and w>150:
+                # The music tab has the widest clean ends of the shared pattern.
+                for t,x in ((0xb4,128),(0xd4,64),(0xf4,0)):
+                    paste(art,x,0,unpack(files[bank],start+t*32,64,32))
+            grid=plaque("shaded" if bank==1065 else style,text,art,
+                        game_scale(text) if style=="game" else scales[key])
         else:
             grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style],
                          font=font,size=fsize)

@@ -1,33 +1,31 @@
 """Shared chapter-card ordinal labels: 1st Chapter ... 7th Chapter, Final Chapter.
 
-The game draws three 64x64 label sprites per card.  This variant uses the full
-three-window 192-pixel label line at double the recommended font size for every
-character: a unique ordinal prefix ("1st".."7th", "Final") in the left 64px
-window and the shared "Chapter" suffix split across the two right windows.
+The game draws three 64x64 label sprites per card, but the lettering is under
+32 pixels tall.  The label sprites are reshaped to 64x32, which frees half of
+their tiles for the title lines (see cardlayout.py).  Each card uses its own
+prefix ("1st".."7th", "Final") in the left window and the shared "Chapter"
+split across the two right windows.  "Final" is 2 pixels too wide for its
+window, so it reaches into a middle sprite of its own.
 """
 from functools import lru_cache
+import struct
 
-from PIL import Image, ImageDraw
+from PIL import Image
 
-from fontrender import _font, PRIMARY_FONT, recommended_size
+from cardstyle import HALO, RED, lettering, shade
 
-LABEL_FONT = PRIMARY_FONT
-LABELS = [
-    ("1st", "Chapter"),
-    ("2nd", "Chapter"),
-    ("3rd", "Chapter"),
-    ("4th", "Chapter"),
-    ("5th", "Chapter"),
-    ("6th", "Chapter"),
-    ("7th", "Chapter"),
-    ("Final", "Chapter"),
-]
+PREFIXES = ("1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "Final")
+SUFFIX = "Chapter"
+WINDOW, HEIGHT = 64, 32
+SUFFIX_LEFT_SLOT, SUFFIX_RIGHT_SLOT, FINAL_MIDDLE_SLOT = 8, 9, 10
+SLOTS = 11
+PREFIX_RIGHT = WINDOW - HALO     # the halo ends at the window edge
+SUFFIX_X = PREFIX_RIGHT + 12     # a normal word space
 
-# Slots: 0-7 = 1st..7th/Final prefix sprites, 8/9 = shared Chapter suffix
-# halves, 10 = blank.  A row uses [prefix, suffix_left, suffix_right].
-SUFFIX_LEFT_SLOT = 8
-SUFFIX_RIGHT_SLOT = 9
-PREFIX_SLOTS = list(range(8))
+TILES = 0x120e0                  # first label tile
+SLOT_BYTES = WINDOW * HEIGHT // 2
+CELLS = 0x11e80                  # 8-byte OAM cells, indexed by entry id
+SHAPE = struct.pack("<hhHH", -32, -16, 0, 0x40c7)   # 64x32
 
 # env_eyecatch.dat object-entry offsets for the eleven label sprites.
 LABEL_ENTRIES = {
@@ -37,133 +35,78 @@ LABEL_ENTRIES = {
 }
 
 
-def _outline_grid(mask, width, height, fg=6, rim=1):
-    points = []
-    mp = mask.load()
-    for y in range(height):
-        for x in range(width):
-            if mp[x, y]:
-                points.append((x, y))
-    grid = [[0] * width for _ in range(height)]
-    for x, y in points:
-        grid[y][x] = fg
-    # Outline every stroke edge, including inside enclosed counters.
-    for x, y in points:
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                if dx == 0 and dy == 0:
-                    continue
-                gx, gy = x + dx, y + dy
-                if (0 <= gx < width and 0 <= gy < height
-                        and grid[gy][gx] == 0):
-                    grid[gy][gx] = rim
-    return grid
+@lru_cache(maxsize=1)
+def _layout():
+    """Return the masks, their y and the rows where the shading starts and ends."""
+    masks = [lettering(t) for t in (*PREFIXES, SUFFIX)]
+    boxes = [m.getbbox() for m in masks]
+    top, bottom = min(b[1] for b in boxes), max(b[3] for b in boxes)
+    ink = bottom - top
+    assert ink + 2 * HALO <= HEIGHT, ink
+    y = (HEIGHT - ink) // 2 - top
+    # Shade down to the baseline, not to the tail of the "p".
+    return masks, y, y + top, y + max(b[3] for b in boxes[:-1])
 
 
-@lru_cache(maxsize=128)
-def layout(font_name=None):
-    """Largest fitting double-size layout for the full 3-window label."""
-    name = font_name or LABEL_FONT
-    preferred = recommended_size(name) * 2
-    for size in range(preferred, 5, -1):
-        font = _font(name, size)
-        sb = font.getbbox(LABELS[0][1])
-        if not sb:
-            continue
-        width_s = int(sb[2]) - int(sb[0])
-        # Keep the shared suffix inside the two right 64px windows.
-        suffix_pen = 63 + round(font.getlength(" "))
-        suffix_left = suffix_pen + int(sb[0])
-        suffix_right = suffix_pen + int(sb[2])
-        if suffix_left < 66 or suffix_right > 190 or width_s > 124:
-            continue
-        entries = []
-        ok = True
-        for prefix, _ in LABELS:
-            pb = font.getbbox(prefix)
-            if not pb:
-                ok = False
-                break
-            width_p = int(pb[2]) - int(pb[0])
-            if width_p > 62:
-                ok = False
-                break
-            prefix_pen = 63 - int(pb[2])
-            left = prefix_pen + int(pb[0])
-            if left < 1:
-                ok = False
-                break
-            entries.append((prefix_pen, left))
-        if not ok:
-            continue
-        # Same baseline for all characters; centre the union ink box.
-        min_y = min(int(font.getbbox(p)[1]) for p, _ in LABELS)
-        max_y = max(max(int(font.getbbox(p)[3]) for p, _ in LABELS),
-                    int(sb[3]))
-        ink_h = max_y - min_y
-        y = (64 - ink_h) // 2 - min_y
-        if y + min_y < 1 or y + max_y > 62:
-            continue
-        centers = [(left + suffix_right) / 2 for _, left in entries]
-        avg_center = sum(centers) / len(centers)
-        start_x = round(128 - avg_center)
-        imm = start_x + 32
-        if not (0 <= start_x and start_x + 192 <= 256 and 0 <= imm <= 255):
-            continue
-        return {
-            "font": name,
-            "size": size,
-            "prefix_size": size,
-            "y": y,
-            "suffix_y": y,
-            "prefix_ys": [y] * len(entries),
-            "suffix_pen": suffix_pen,
-            "prefix_pens": [e[0] for e in entries],
-            "start_x": start_x,
-            "imm": imm,
-        }
-    raise ValueError(f"no layout fits chapter labels for {name}")
+def _strip(index):
+    masks, y, top, baseline = _layout()
+    strip = Image.new("L", (WINDOW * 3, HEIGHT))
+    prefix, suffix = masks[index], masks[-1]
+    right = max(PREFIX_RIGHT, prefix.width + HALO)
+    assert SUFFIX_X - right >= 2 * HALO
+    assert SUFFIX_X + suffix.width + HALO <= WINDOW * 3
+    strip.paste(prefix, (right - prefix.width, y))
+    strip.paste(suffix, (SUFFIX_X, y))
+    return shade(strip, RED, top, baseline)
 
 
-def render_pair(index, font_name=None):
-    """Return the combined 192x64 grid and layout for one full label."""
-    name = font_name or LABEL_FONT
-    info = layout(name)
-    prefix, suffix = LABELS[index]
-    font = _font(name, info["size"])
-    mask = Image.new("L", (192, 64), 0)
-    draw = ImageDraw.Draw(mask)
-    draw.fontmode = "1"
-    draw.text((info["prefix_pens"][index], info["y"]),
-              prefix, font=font, fill=255)
-    draw.text((info["suffix_pen"], info["y"]),
-              suffix, font=font, fill=255)
-    return _outline_grid(mask, 192, 64), info
+@lru_cache(maxsize=1)
+def sprites():
+    """Return the eleven 64x32 label grids."""
+    strips = [_strip(i) for i in range(len(PREFIXES))]
+    left, middle, right = ([[row[x:x + WINDOW] for row in s] for s in strips]
+                           for x in range(0, WINDOW * 3, WINDOW))
+    assert all(m == middle[0] for m in middle[:-1]), "shared sprites differ"
+    assert all(r == right[0] for r in right), "shared sprites differ"
+    result = [*left, middle[0], right[0], middle[-1]]
+    assert len(result) == SLOTS
+    return result
 
 
-@lru_cache(maxsize=32)
-def sprites(font_name=None):
-    """Return the eleven 64x64 label sprite grids for env_eyecatch.dat."""
-    name = font_name or LABEL_FONT
-    pairs = [render_pair(i, name)[0] for i in range(len(LABELS))]
-    # The shared suffix must be identical in the two right windows.
-    tails = [tuple(tuple(row[64:]) for row in grid) for grid in pairs]
-    assert all(t == tails[0] for t in tails), "shared suffix sprites differ"
-    result = [[list(row[:64]) for row in grid] for grid in pairs]  # prefixes 0-7
-    shared = pairs[0]
-    result.append([list(row[64:128]) for row in shared])  # suffix left
-    result.append([list(row[128:192]) for row in shared])  # suffix right
-    result.append([[0] * 64 for _ in range(64)])           # slot 10 blank
-    assert len(result) == 11
-    return tuple(tuple(tuple(row) for row in grid) for grid in result)
-
-
-def start_instruction(font_name=None):
-    imm = layout(font_name)["imm"]
+def start_instruction():
+    """mov r8, #x: the sprite origin that centres the average label."""
+    masks = _layout()[0]
+    lefts = [PREFIX_RIGHT - m.width for m in masks[:-1]]
+    centre = (sum(lefts) / len(lefts) + SUFFIX_X + masks[-1].width) / 2
+    imm = round(128 - centre) + WINDOW // 2
+    assert 0 <= imm <= 255
     return 0xe3a08000 | imm
 
 
 def row_slots():
     """Return the (prefix, suffix_left, suffix_right) slots per chapter row."""
-    return [(prefix, SUFFIX_LEFT_SLOT, SUFFIX_RIGHT_SLOT)
-            for prefix in PREFIX_SLOTS]
+    last = len(PREFIXES) - 1
+    return [(i, FINAL_MIDDLE_SLOT if i == last else SUFFIX_LEFT_SLOT,
+             SUFFIX_RIGHT_SLOT) for i in range(len(PREFIXES))]
+
+
+def writes(env):
+    """Return the reshaped label records and tiles as {offset: data}."""
+    from interface import pack
+    out = {}
+    for slot, grid in enumerate(sprites()):
+        entry = LABEL_ENTRIES[slot]
+        _, _, ident, pointer = struct.unpack_from("<4I", env, entry)
+        assert ident == slot
+        record = pointer - 0x80000000
+        tile, _, flags = struct.unpack_from("<3I", env, record)
+        assert (tile, flags) == (0x80000000 + TILES + slot * 2048, 0x10800)
+        at = TILES + slot * SLOT_BYTES
+        out[record] = struct.pack("<3I", 0x80000000 + at, 0, 0x10000 | SLOT_BYTES)
+        out[CELLS + slot * 8] = SHAPE
+        out[at] = b"".join(pack(grid, x, y) for y in range(0, HEIGHT, 8)
+                           for x in range(0, WINDOW, 8))
+    return out
+
+
+FREE = (TILES + SLOTS * SLOT_BYTES, TILES + SLOTS * 2048)

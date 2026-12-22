@@ -32,7 +32,7 @@ The vertical location signs come from env_sub_ko04f.dat, file 1007; see [Locatio
 
 ## Interface and title graphics
 
-`tools/interface.py` and `tools/stations.py` edit the game's existing 4bpp tiles and tile maps in place, without relocating data. They cover the title logo and subtitle (`translation/title.txt`), title plaques, file-select labels and slots, sound options, pause menu, controls and guide screens, item cards, boss cards and the file-screen route maps. The tables are `translation/interface.tsv` (hex tile layouts), `controls.tsv`, `guides.tsv`, `bosses.tsv`, `stations.tsv` and `gear.tsv`. Map 4 has a 360-tile dictionary and uses all of it, so its FUTAGAWA panel is aligned to an 8 px tile column. `tools/verify.py` reads back every written range.
+`tools/interface.py` and `tools/stations.py` edit the game's existing 4bpp tiles and tile maps in place, without relocating data. They cover the title logo and subtitle (`translation/title.txt`, drawn on `art/title_emblem.png`), title plaques, file-select labels and slots, sound options, pause menu, controls and guide screens, item cards, boss cards and the file-screen route maps. The tables are `translation/interface.tsv` (hex tile layouts), `controls.tsv`, `guides.tsv`, `bosses.tsv`, `stations.tsv` and `gear.tsv`. Map 4 has a 360-tile dictionary and uses all of it, so its FUTAGAWA panel is aligned to an 8 px tile column. `tools/verify.py` reads back every written range.
 
 Hand edits go through `tools/textgraphics.py`; the workflow is in the [README](../../README.md#edit-the-graphics-by-hand). Edits are stored in `translation/graphic_overrides.json`.
 
@@ -48,9 +48,13 @@ The `graphics/chapters/` section exports the original chapter-card art with tran
 
 ## Chapter cards
 
-The card title rows are ARM9 tables rather than sequential sprite cells. `env_eyecatch.dat` (file 975) holds 64 cells of 32x32 pixels, the ARM9 table at `0xdec5c` holds 16 rows of 9 cell-entry pointers, and `0xbcb34` holds the 16 per-line X offsets. `tools/cardlayout.py` writes those tables for the eight two-line titles and patches the title-row stride at `0x66fc` (`add r6,r6,#0x3c` to `#0x43`) for 32 px spacing; `tools/storyart.py` writes the cells. The titles use exactly 64 cells. A card's lines are both 32 px when both fit in 154 px, otherwise both 16 px (chapters 2, 6 and 7).
+The card title rows are ARM9 tables rather than sequential sprite cells. `env_eyecatch.dat` (file 975) holds 64 cells of 32x32 pixels, the ARM9 table at `0xdec5c` holds 16 rows of 9 cell-entry pointers, and `0xbcb34` holds the 16 per-line X offsets. `tools/cardlayout.py` writes those tables and patches the title-row stride at `0x66fc` (`add r6,r6,#0x3c` to `#0x43`) for 32 px spacing.
 
-The top labels `1st Chapter`–`7th Chapter` and `Final Chapter` are 32 px across a line of three 64 px windows (`tools/cardlabels.py`). Slots 0–7 hold the ordinal prefixes for the left window, slots 8 and 9 the two halves of the shared `Chapter` suffix, and slot 10 is blank. The label table is at `0xdeb5c` and the label-origin instruction at `0x6b58`. `tools/cardcredits.py` draws the two production-credit lines.
+An entry is `{u16 3, u16 4, u32 1, u32 id, u32 record}` and a record `{u32 tiles, u32 0, u32 0x10000 | byte size}`. The id also selects the sprite shape from the 8-byte OAM cells at `0x11e80`: ids 0–10 are the labels, 11 and up the 32x32 title cells. Each sprite uploads its own tiles, so the cell count is limited by file space, not video memory.
+
+The English titles need 75 cells. The label lettering is under 32 px tall, so `tools/cardlabels.py` changes the eleven label shapes from 64x64 to 64x32 and packs their tiles; the 11 KB this frees holds the other 11 cells with their entries and records.
+
+The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px windows. Slots 0–7 hold the ordinals, 8 and 9 the two halves of `Chapter`, and 10 the middle window of `Final Chapter`. The label table is at `0xdeb5c` and the label-origin instruction at `0x6b58`. `tools/cardstyle.py` draws the lettering in the original palettes: label colors 2–7, first line 5, 3 and 2, second line 4, 6, 8 and 10, border 15 and edge 1. `tools/cardcredits.py` draws the two production-credit lines.
 
 ## End credits
 

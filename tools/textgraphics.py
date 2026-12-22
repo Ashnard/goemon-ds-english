@@ -787,7 +787,8 @@ def export_chapters(out_dir, rom, old_rows=None):
         entries.append({"name": label, "width": 64, "height": 64, "grid": grid,
                         "occurrence": f"label:{i}"})
     for row, cells in enumerate(rows):
-        text, english_count = cardlayout.TITLES[row // 2][row % 2]
+        text = cardlayout.TITLES[row // 2][row % 2]
+        english_count = cardlayout.MANUAL_CELLS[row // 2][row % 2]
         width = _chapter_line_width(cells, english_count)
         entries.append({"name": text, "width": width, "height": 32,
                         "grid": _chapter_line_grid(env, cells, width),

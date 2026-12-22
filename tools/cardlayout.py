@@ -2,62 +2,65 @@
 
 Each chapter has two title lines.  Row records in the ARM9 table at 0xdec5c
 hold nine words: up to eight pointers to env_eyecatch.dat object entries and
-a zero terminator.  Bytes at 0xbcb34 hold the per-chapter/line base X for the
-three 64x64 chapter labels.  Patch only those tables (and the label start
-coordinate) so the English titles are laid out by the game's own renderer.
+a zero terminator.  Bytes at 0xbcb34 hold the base X of each line.  Only those
+tables, the label table and two instructions are patched, so the titles are
+laid out by the game's own renderer.
+
+The file has 64 title cells of 32x32.  The lines need more, so the rest go in
+the space freed by cardlabels.py, with new object entries beside them.
 """
 from functools import lru_cache
 import struct
 
 import cardlabels
-from fontrender import _font, DEFAULT_FONT, recommended_size
+from cardstyle import GREEN, HALO, PURPLE, lettering, shade
 
-# (chapter title lines) top to bottom.  The integer is the number of 32x32
-# sprites used for the line, matching the cell allocation in storyart.py.
 TITLES = [
-    [("GOEMON", 4), ("RETURNS?", 5)],
-    [("RAID", 3), ("TENGU CULT", 3)],
-    [("CAPTIVE", 4), ("SISTER", 3)],
-    [("FESTIVAL", 4), ("MYSTERY", 4)],
-    [("YAMATAI", 5), ("MASAKADO", 5)],
-    [("LUCKY GODS", 5), ("HIDE AND SEEK", 4)],
-    [("GREAT TENGU", 3), ("ADMIRAL PERRY", 4)],
-    [("DUEL", 3), ("EDO CASTLE", 5)],
+    ("GOEMON", "RETURNS?"),
+    ("RAID", "TENGU CULT"),
+    ("CAPTIVE", "SISTER"),
+    ("FESTIVAL", "MYSTERY"),
+    ("YAMATAI", "MASAKADO"),
+    ("LUCKY GODS", "HIDE AND SEEK"),
+    ("GREAT TENGU", "ADMIRAL PERRY"),
+    ("DUEL", "EDO CASTLE"),
 ]
+# Sprites per line that an edited PNG in graphics/chapters may use.
+MANUAL_CELLS = [(4, 5), (3, 3), (4, 3), (4, 4), (5, 5), (5, 4), (3, 4), (3, 5)]
 
 TABLE = 0xdec5c       # 8 chapters * 2 lines * 9 words
 XOFF = 0xbcb34        # 8 chapters * 2 lines * 1 byte
 LABEL_START = 0x6b58  # mov r8, #imm (centres the ordinal label windows)
 LABEL_TABLE = 0xdeb5c  # 8 chapters * 3 label object pointers
 ROW_STRIDE = 0x66fc   # add r6, r6, #0x3c -> #0x43 (32px cell spacing)
-# Double-size title text is used only when it fits in 154px; wider lines fall
-# back to regular 16px so every card fits the 64-cell / 1024-tile budget.
-TITLE_DOUBLE_MAX_WIDTH = 154
+CELL = 32
+CELL_BYTES = 512
+CELL_TILES = 0x178e0
+SHARED_CELLS = 64
+MARGIN = 14                   # first line starts here, second ends here
 
 
-def _fits_double(text):
-    box = _font(DEFAULT_FONT, recommended_size(DEFAULT_FONT) * 2).getbbox(text)
-    return (box[2] - box[0] if box else 0) <= TITLE_DOUBLE_MAX_WIDTH
-
-
-@lru_cache(maxsize=32)
-def title_size(text):
-    # Both lines of a card share one size: double only when both fit.
-    lines = next(l for l in TITLES if text in (t for t, n in l))
-    double = all(_fits_double(t) for t, n in lines)
-    return recommended_size(DEFAULT_FONT) * (2 if double else 1)
-
-
-def banners():
-    """Return [(first_cell, count, text)] for the sequential cell layout."""
+@lru_cache(maxsize=1)
+def lines():
+    """Return [(first_cell, count, x, grid)] for the sixteen title lines."""
     result = []
     first = 0
-    for lines in TITLES:
-        for text, count in lines:
-            assert 1 <= count <= 8
-            result.append((first, count, text))
+    masks = [[lettering(t) for t in pair] for pair in TITLES]
+    boxes = [m.getbbox() for pair in masks for m in pair]
+    top, bottom = min(b[1] for b in boxes), max(b[3] for b in boxes)
+    ink = bottom - top
+    assert ink + 2 * HALO <= CELL, ink
+    y = (CELL - ink) // 2
+    for pair in masks:
+        for line, mask in enumerate(pair):
+            width = mask.width + 2 * HALO
+            count = -(-width // CELL)
+            strip = mask.crop((-HALO, top - y, count * CELL - HALO, top - y + CELL))
+            grid = shade(strip, GREEN if line else PURPLE, y, y + ink)
+            x = 256 - MARGIN - width if line else MARGIN
+            assert count <= 8 and x >= 0
+            result.append((first, count, x, grid))
             first += count
-    assert first == 64, first
     return result
 
 
@@ -83,32 +86,54 @@ def centred_x(count):
     return 144 - 16 * count
 
 
+def _extra():
+    """Return [(entry, record, tiles)] offsets for the cells past the 64th."""
+    count = sum(line[1] for line in lines()) - SHARED_CELLS
+    start, end = cardlabels.FREE
+    entries = start + count * CELL_BYTES
+    records = entries + count * 16
+    assert records + count * 24 <= end, "chapter titles are too wide"
+    return [(entries + i * 16, records + i * 24, start + i * CELL_BYTES)
+            for i in range(count)]
+
+
+def env_writes(env):
+    """Return the title cells and their extra records as {offset: data}."""
+    from interface import pack
+    out = {}
+    extra = _extra()
+    source = cell_entries(env)[0]
+    kind, one, ident, _ = struct.unpack_from("<4I", env, source)
+    for entry, record, tiles in extra:
+        # Every title entry has the same 32x32 shape, so the id can repeat.
+        out[entry] = struct.pack("<4I", kind, one, ident, 0x80000000 + record)
+        out[record] = struct.pack("<6I", 0x80000000 + tiles, 0, 0x10000 | CELL_BYTES,
+                                  0, 0, 0)
+    for first, count, _, grid in lines():
+        for j in range(count):
+            cell = first + j
+            at = (CELL_TILES + cell * CELL_BYTES if cell < SHARED_CELLS
+                  else extra[cell - SHARED_CELLS][2])
+            out[at] = b"".join(pack(grid, j * CELL + x, y)
+                               for y in range(0, CELL, 8) for x in range(0, CELL, 8))
+    return out
+
+
 def writes(env):
+    """Return the ARM9 table and instruction patches as {offset: data}."""
     entries = cell_entries(env)
+    pointers = [entries[i] for i in range(SHARED_CELLS)] + [e[0] for e in _extra()]
     layout = bytearray()
     xoff = bytearray()
-    first = 0
-    for lines in TITLES:
-        for text, count in lines:
-            row = [0x80000000 + entries[first + j] for j in range(count)]
-            row += [0] * (9 - len(row))
-            layout += struct.pack("<9I", *row)
-            xoff.append(centred_x(count))
-            first += count
+    for first, count, x, _ in lines():
+        row = [0x80000000 + p for p in pointers[first:first + count]]
+        layout += struct.pack("<9I", *row, *[0] * (9 - count))
+        xoff.append(x + 16)
     assert len(layout) == 16 * 0x24 and len(xoff) == 16
-    # Ordinal labels: each row uses its own prefix sprite, the shared
-    # "Chapter" suffix sprite and a blank third window.
-    label_table = bytearray()
-    slots = cardlabels.row_slots()
-    assert len(slots) == 8
-    for prefix_slot, suffix_slot, blank_slot in slots:
-        row = [0x80000000 + cardlabels.LABEL_ENTRIES[s]
-               for s in (prefix_slot, suffix_slot, blank_slot)]
-        label_table += struct.pack("<3I", *row)
+    label_table = b"".join(
+        struct.pack("<3I", *(0x80000000 + cardlabels.LABEL_ENTRIES[s] for s in row))
+        for row in cardlabels.row_slots())
     assert len(label_table) == 8 * 12
-    start = struct.pack("<I", cardlabels.start_instruction())
-    stride = struct.pack("<I", 0xE2866043)  # add r6, r6, #0x43
-    assert env is not None
-    return {TABLE: bytes(layout), XOFF: bytes(xoff),
-            LABEL_TABLE: bytes(label_table), LABEL_START: start,
-            ROW_STRIDE: stride}
+    return {TABLE: bytes(layout), XOFF: bytes(xoff), LABEL_TABLE: label_table,
+            LABEL_START: struct.pack("<I", cardlabels.start_instruction()),
+            ROW_STRIDE: struct.pack("<I", 0xE2866043)}  # add r6, r6, #0x43

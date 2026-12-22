@@ -32,17 +32,24 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - Japanese Wikipedia and a fan wiki confirm the boss list. The first boss とうろうき, a giant candle yōkai, is TOROKI.
 - Two spellings follow the card in the game, not the wiki: はにわりゅう HANIWA DRAGON (wiki: ハニハリュウ) and タイサンバ TAISANBA (wiki: タイサンバDS).
 
+## Title and menu lettering
+
+- The title logo is English: a large GOEMON over the original flower emblem and tengu mask, with TENGU TROUBLE / ON THE TOKAIDO staggered below. `art/title_emblem.png` is the emblem with the Japanese lettering removed and the art behind it repaired.
+- Large lettering fills its plaque as the Japanese did, and the original textured frames and minigame artwork are kept.
+- ボス＆インパクト is BOSS & IMPACT (was BOSS + IMPACT).
+- Vertical signs, pause icons, guides and small text keep the 16 px or smaller faces: their boxes have no room for more.
+
 ## Chapter cards, banner and credits
 
 - Titles: GOEMON RETURNS?, RAID TENGU CULT, CAPTIVE SISTER, FESTIVAL MYSTERY, YAMATAI MASAKADO, LUCKY GODS HIDE AND SEEK, GREAT TENGU ADMIRAL PERRY, DUEL EDO CASTLE. ペルリ提督 is ADMIRAL PERRY (was GENERAL PERRY).
 - Labels are ordinals (`1st Chapter` to `Final Chapter`) at 32 px. GrapeSoda is the main face and Comicoro is used for the production credits.
-- Both title lines on a card share one size.
+- The cards follow the Japanese art: red label, purple first line at the left, green second line at the right, all shaded with a white border and black edge. Every title is the same size. The letters are GrapeSoda at 32 px with rounded corners.
 - The clear banner is CHAPTER N CLEAR!, two letters per original sprite.
 - End credits follow the game's published English credits, including the nicknames in parentheses.
 
 ## Text graphics
 
-- The pixel fonts in `fonts/` are drawn only at native size, or whole multiples for GrapeSoda and Comicoro. Many labels are smaller than before, but all are crisp. See [fonts.md](fonts.md).
+- The pixel fonts in `fonts/` are drawn only at native size, except for the large GrapeSoda lettering, which is enlarged with rounded corners. See [fonts.md](fonts.md).
 - Labels shown together share one face and size.
 - Small Japanese sub-captions stay blank on purpose: the ミニゲーム/サウンド/データ headers and the GAME OVER sub-line.
 - Nameplates keep the hand-made lettering in `tools/plates.py`.

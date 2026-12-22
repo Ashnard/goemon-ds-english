@@ -17,6 +17,7 @@ The two other seals there (tiles 41 and 73) are building pictograms, not text.
 import struct
 import sys
 
+from cardstyle import line, native_width
 from check_rom import ROOT
 from pottery import blank, decode_sprite, encode_sprite, letter, line_points
 
@@ -41,15 +42,13 @@ SEAL_TEXT = {0: "IN", 16: "OUT", 57: "IN|OUT"}
 
 
 def tall(ch):
-    """Comicoro glyph at 2x width and 3x height, one pixel bolder: ink points from (0, 0)."""
-    pts, _ = line_points(ch, "Comicoro.ttf", 16)
-    left, top = min(x for x, y in pts), -7
-    out = set()
-    for x, y in pts:
-        for i in range(3):
-            for j in range(3):
-                out.add(((x - left) * 2 + i, (y - top) * 3 + j))
-    return out
+    """A brush capital 22 pixels high and at most 14 wide: ink points from (0, 0)."""
+    mask, _ = line(ch, min(1.8, 14 / native_width(ch)), 2.2)
+    mask = mask.crop(mask.getbbox())
+    if mask.height > 22:
+        mask = mask.resize((mask.width, 22))
+    px = mask.load()
+    return {(x, y) for y in range(mask.height) for x in range(mask.width) if px[x, y]}
 
 
 def shade(y):
@@ -67,9 +66,10 @@ def banner_cell(marks):
     for cx, ch in marks:
         pts = tall(ch)
         width = max(x for x, y in pts) + 1
-        assert width <= 13 and max(y for x, y in pts) < 22, (ch, width)
+        assert width <= 14 and max(y for x, y in pts) < 22, (ch, width)
+        high = max(y for x, y in pts) + 1
         ox = cx - (width + 1) // 2
-        ink |= {(ox + x, 5 + y) for x, y in pts}
+        ink |= {(ox + x, 27 - high + y) for x, y in pts}
     ring = grow(ink)
     grid = blank(32, 32)
     for points, value in ((grow(ring), EDGE), (ring, RING), (ink, None)):

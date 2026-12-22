@@ -12,16 +12,18 @@ A dialogue box holds three lines of 20, 20 and 18 characters; the advance icon t
 
 Menus, cards, signs and credits are drawn from the pixel TTFs in `fonts/`.
 
-**A pixel font is only legible at its native size.** Fitting one to a box had turned FILE into FZLE and KUNAI into RUMAI. GrapeSoda, which is closest to the game's chunky lettering, is drawn at 16 px or a whole multiple. Comicoro is enlarged by whole pixels for the MODEL header and the clear banner. The other faces stay at their native size.
+**A pixel font is only legible at its native size.** Fitting one to a box had turned FILE into FZLE and KUNAI into RUMAI. GrapeSoda, which is closest to the game's chunky lettering, is drawn at 16 px for small text. The other faces stay at their native size.
+
+**Large lettering** (title, plaques, sound menu, GAME OVER, minigame plaques, chapter cards, clear banner and pottery) uses `tools/cardstyle.py`. It enlarges GrapeSoda eight-fold with rounded corners and scales it down to the size that fills the space, so the letters look brushed instead of blocky. Labels shown together share one height; a long one may be narrowed to 75%, or 55% for the pottery ranks.
 
 | Face | Size | Used for |
 | --- | --- | --- |
-| GrapeSoda | 16, 32 | First choice everywhere: plaques, guides, signs, pottery, chapter cards, end credits |
+| GrapeSoda | 16, or brush lettering at any size | First choice everywhere |
 | Microserif | 10 | First fallback for boxes GrapeSoda does not fit; pottery seals |
 | 04B_03 | 8 | Second fallback; item cards and pause buttons |
 | NanoBits | 10 | Last fallback |
 | ImpactfulBits | 13 | Controls screen and Boss Battle cards |
-| Comicoro | 16 and multiples | Card production credits, end-credit lines too long for GrapeSoda, clear banner, BOSS label, some pottery lettering |
+| Comicoro | 16 | Card production credits, end-credit lines too long for GrapeSoda, BOSS label |
 
 `tools/fontrender.py` picks the first face that fits. Labels shown together (a menu's plaques, a guide's keys and actions) share one face and size through `group_font`. Outlines also surround enclosed counters. The nameplates do not use these fonts: `tools/plates.py` has its own hand-made lettering.
 

@@ -16,7 +16,8 @@ Layout of tubo2d.dat (no header; offsets are fixed in the minigame code):
   and the 256x64 スタート banner (see SETS).
 
 English comes from translation/pottery.tsv and is lettered with the project
-pixel fonts (GrapeSoda 16 px, Microserif 10 px for the 16x16 icons).
+pixel fonts: large words with cardstyle's brush lettering, small text with
+GrapeSoda 16 px, and Microserif 10 px for the 16x16 icons.
 Japanese pixels are removed by filling from neighbouring art in the same row
 (wood, frames, banners) or along the paper's diagonal grain, so only the old
 lettering changes.
@@ -28,6 +29,7 @@ import sys
 
 from PIL import Image, ImageDraw
 
+from cardstyle import brush_mask, fit, stamp
 from check_rom import ROOT
 from fontrender import _font
 
@@ -47,7 +49,6 @@ SIZE = {(0, 0): (8, 8), (0, 1): (16, 16), (0, 2): (32, 32), (0, 3): (64, 64),
         (2, 0): (8, 16), (2, 1): (8, 32), (2, 2): (16, 32), (2, 3): (32, 64)}
 FONT = "GrapeSoda.ttf"
 SMALL = "Microserif.ttf"
-FALLBACK = "Comicoro.ttf"
 
 
 def texts():
@@ -304,11 +305,10 @@ RULES = [  # (tsv id, numeral, first baseline) aligned with the original swirls
 def edit_screen(n, g, t):
     if n == 0:   # お手本 header of the hanging model board
         erase(g, (26, 26, 94, 63), INK | {4, 5, 8, 10, 11, 12, 13}, GRAIN)
-        # GrapeSoda 32 px is too wide; the project's fallback face fits at 2x.
-        letter(g, t["model"], (24, 30, 72, 30), 1, 1, FALLBACK, 32)  # rim in ink = bold
+        brush(g, t["model"], (27, 30, 65, 30), 1)
     elif n == 1:  # 土を選んでください plaque
         erase(g, (14, 4, 197, 38), {1, 15, 14, 13, 12, 3}, ROW, grow=1)
-        letter(g, t["choose"], (12, 10, 190, 26), 1, 15)
+        brush(g, t["choose"], (12, 6, 188, 30), 1, [(15, 2)])
     elif n == 2:  # 傾き / 速さ gauge captions
         for key, box in (("tilt", (14, 0, 56, 22)), ("speed", (136, 0, 178, 22))):
             erase(g, box, {1, 2, 3}, ROW, grow=2)
@@ -316,7 +316,7 @@ def edit_screen(n, g, t):
             letter(g, t[key], (x0, 5, x1 - x0, 16), 1, 15)
     elif n == 3:  # つぼ作りの心得 rules board
         erase(g, (64, 6, 190, 31), {14, 15, 13, 12}, ROW, grow=1)
-        letter(g, t["rules_title"], (58, 9, 140, 22), 15, 4)
+        brush(g, t["rules_title"], (62, 7, 132, 23), 15, [(4, 1)], 1.6)
         erase(g, (22, 36, 236, 176), {1, 2, 3, 6}, GRAIN, grow=1)
         for key, num, base in RULES:
             pts, lw = line_points(num + ".")
@@ -343,9 +343,9 @@ def edit_cells(d, t):
     cs = cells(d)
     grids = {i: decode_sprite(d, *(cell_span(cs[i])[0:1] + cell_span(cs[i])[2:4])) for i in SPRITES}
     out = {}
-    for i in (1, 3, 5):        # clay names: white lettering, black rim, transparent
+    for i in (1, 3, 5):        # clay names: dark lettering, white rim, transparent
         g = blank(64, 32)
-        letter(g, t[SPRITES[i]], (0, 0, 64, 32), 15, 1, pitch=13)
+        brush(g, t[SPRITES[i]], (0, 0, 64, 32), 1, [(15, 2)])
         out[i] = g
     for i in (6, 7, 8, 9):     # tall DONE / REDO buttons: keep the frame, clear the paper
         g = grids[i]
@@ -359,11 +359,11 @@ def edit_cells(d, t):
             for x in range(21, 30):
                 g[y][x] = g[y][x - 12]
         repaper(g, (5, 4, 30, 28))
-        letter(g, t["ok"], (5, 5, 24, 22), 1)
+        brush(g, t["ok"], (6, 5, 22, 22), 1)
         out[i] = g
     # TIME: one 64x16 label split over cell 11 (left) and cell 10 (right)
     whole = blank(64, 16)
-    letter(whole, t["time"], (0, 0, 64, 16), 1, 15)
+    brush(whole, t["time"], (0, 0, 64, 16), 1, [(15, 1)])
     out[11] = [row[:32] for row in whole]
     out[10] = [row[32:] for row in whole]
     for i in (12, 13, 14):     # small graded seals: keep the ring, re-letter inside
@@ -378,11 +378,11 @@ def edit_cells(d, t):
         for y in range(5, 21):   # stop above the hanging tab
             for x in xs:
                 g[y][x] = 14
-        letter(g, t[SPRITES[i]], (xs[0], 5, len(xs), 16), 1, None, FALLBACK)
+        brush(g, t[SPRITES[i]], (xs[0] + (1 if i == 16 else 4), 5, len(xs) - 5, 16), 1, limit=1.3)
         out[i] = g
     for i in (47, 48):         # rank units after the big digits
         g = blank(32, 32)
-        letter(g, t[SPRITES[i]], (0, 6, 32, 24), 15, 1)
+        brush(g, t[SPRITES[i]], (0, 0, 32, 32), 1, [(15, 2)])
         out[i] = g
     g = blank(16, 16)          # 倍 after a multiplier digit
     letter(g, t["times"], (0, 0, 16, 16), 15, 1)
@@ -411,7 +411,7 @@ def edit_stamps(d, t):
             for x in range(64):
                 if (x, y) not in keep and r[y][x] < 29:
                     g[y][x] = 0
-        letter(g, t[key], (8, 22, 48, 20), 15, 1)
+        brush(g, t[key], (7, 14, 50, 36), 15, limit=3.0)
         out[key] = g
     return out
 
@@ -439,63 +439,42 @@ def decode_set(d, key):
     return g
 
 
-def big_line(text, font, size, tracking, bold):
-    """Ink points of one line from (0, 0), with adjusted tracking and weight."""
-    cap, x, ink = cap_height(font, size), 0, set()
-    for ch in text:
-        pts, lw = line_points(ch, font, size)
-        left = min(px for px, py in pts)
-        ink |= {(x + px - left + b, py + cap) for px, py in pts for b in range(bold + 1)}
-        x = max(px for px, py in ink) + 1 + tracking
-    return ink, max(px for px, py in ink) + 1
+def brush(g, text, box, ink, rims=(), limit=2.0, squeeze=0.75):
+    """Letter `text` in box=(x, y, w, h) as large as fits, up to `limit`."""
+    x, y, w, h = box
+    halo = sum(n for _, n in rims)
+    scale = fit([(text, w, h)], halo, limit, squeeze)
+    mask = brush_mask(text, w, h, scale, halo)
+    stamp(g, mask, ink(mask) if callable(ink) else ink, rims, x, y)
 
 
-def spread(points, n=1):
-    for _ in range(n):
-        points = {(x + i, y + j) for x, y in points for i in (-1, 0, 1) for j in (-1, 0, 1)}
-    return points
-
-
-def paint(g, points, value):
-    for x, y in points:
-        if 0 <= y < len(g) and 0 <= x < len(g[0]):
-            g[y][x] = value(y) if callable(value) else value
+def fade(mask):
+    """The rank titles' white-to-grey fade, restarted on every line."""
+    steps = (15, 14, 13, 11, 10, 9, 8)
+    rows = [any(mask.crop((0, y, mask.width, y + 1)).tobytes()) for y in range(mask.height)]
+    out, y = {}, 0
+    while y < len(rows):
+        if rows[y]:
+            end = y
+            while end < len(rows) and rows[end]:
+                end += 1
+            for n in range(y, end):
+                out[n] = steps[(n - y) * len(steps) // (end - y)]
+            y = end
+        y += 1
+    return lambda y: out.get(y, 15)
 
 
 def edit_rank(g, text):
-    """Rank titles: the original's white-to-grey vertical fade on a heavy dark rim."""
+    """Rank titles: the original's vertical fade on a heavy dark rim."""
     w, h = len(g[0]), len(g)
     g[:] = blank(w, h)
-    lines = text.split("|")
-    fade = (15, 14, 13, 11, 10, 9, 8)
-    if len(lines) == 1:      # Comicoro at 2x width and 3x height fills the sprite
-        pts, lw = big_line(text, FALLBACK, 32, 1, 0)
-        rows = [{(x, y // 2 * 3 + k) for x, y in pts for k in range(3)}]
-    else:
-        rows = [big_line(line, FONT, 16, 2, 0)[0] for line in lines]
-    tall = max(y for pts in rows for x, y in pts) + 1
-    pitch = tall + 8
-    top = (h - tall - pitch * (len(rows) - 1)) // 2
-    placed = []
-    for n, pts in enumerate(rows):
-        lw = max(x for x, y in pts) + 1
-        assert lw + 4 <= w, (text, lw, w)
-        placed.append({(x + (w - lw) // 2, y + top + n * pitch) for x, y in pts})
-    paint(g, spread(set().union(*placed), 2), 1)
-    for pts in placed:
-        lo = min(y for x, y in pts)
-        paint(g, pts, lambda y: fade[(y - lo) * len(fade) // tall])
+    brush(g, text, (0, 0, w, h), fade, [(1, 2)], 2.8, 0.55)
 
 
 def edit_begin(g, text):
     g[:] = blank(64, 32)
-    pts, lw = big_line(text, FALLBACK, 32, 1, 0)
-    assert lw + 4 <= 64, lw
-    ink = {(x + (64 - lw) // 2, y + 8) for x, y in pts}
-    ring = spread(ink)
-    paint(g, {(x + i, y + i) for x, y in ring for i in (0, 1, 2)}, 1)
-    paint(g, ring, 15)
-    paint(g, ink, 1)
+    brush(g, text, (0, 0, 64, 32), 1, [(15, 2), (1, 1)])
 
 
 def edit_start(g, text):
@@ -503,13 +482,7 @@ def edit_start(g, text):
     for y in range(16, 48):
         for x in range(64, 158):
             g[y][x] = g[y][32 + x % 32]
-    pts, lw = big_line(text, FONT, 32, 3, 0)
-    ox = 111 - lw // 2
-    ink = {(ox + x, 23 + y) for x, y in pts}
-    assert min(x for x, y in ink) >= 68 and max(x for x, y in ink) <= 153, lw
-    paint(g, spread(ink, 3), 2)
-    paint(g, spread(ink, 2), 15)
-    paint(g, ink, 3)
+    brush(g, text, (66, 17, 90, 30), 3, [(15, 2), (2, 1)])
 
 
 def edit_sets(d, t):
@@ -529,7 +502,7 @@ def rub_span(d):
 
 def edit_rub(t):
     g = blank(32, 16)
-    letter(g, t["rub"], (0, 0, 32, 15), 1, 15)
+    brush(g, t["rub"], (0, 0, 32, 16), 1, [(15, 1)])
     return g
 
 
