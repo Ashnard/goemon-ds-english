@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 4 (RC4). Checksums, screenshots and evidence are in [rc4.md](rc4.md). The red and gold title logo, the redrawn controls screens and the cleaned-up clear banner, guides and pottery rules are newer than RC4 and will be in the next release.
+The current release is release candidate 5 (RC5). Checksums, screenshots and evidence are in [rc5.md](rc5.md).
 
 ## Translated
 
