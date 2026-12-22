@@ -1,6 +1,6 @@
 # Status
 
-The current build is release candidate 2 (RC2). Checksums, screenshots and evidence are in [rc2.md](rc2.md).
+The current release is release candidate 3 (RC3). Checksums, screenshots and evidence are in [rc3.md](rc3.md).
 
 ## Translated
 
@@ -41,7 +41,7 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
-- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the TEST label, BOSS label on the health gauge, town signs, most boss and minigame cards, and the hero-select guide.
+- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the TEST label, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, and the hero-select guide.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware.
 

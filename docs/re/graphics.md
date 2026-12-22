@@ -24,7 +24,7 @@ Run `python tools/plate_sheet.py` to render the original and built ROMs side by 
 | Horohoro Monk | 0x1705C | 64 |
 | Mr. Goemon | 0x17FF0 | 64 |
 
-The nameplates are shared across scenes. Suzu has a single 16-pixel sprite, so her mixed-case lettering is condensed into it (4px S, 3px lowercase u/z with lowercase x-height) rather than using the 5px glyphs of the wider labels. Longer English labels use tight 5px spacing when it fits, otherwise the same condensed mixed-case face with x-height; `tools/plates.py` picks the layout automatically. Pointing a wider sprite into an extended file caused the name to disappear in DeSmuME; the changed labels stay within their original sprite widths and offsets.
+The nameplates are shared across scenes. `tools/platefont.py` draws every name with capitals 9 px tall, small letters 6 px and tails 3 px, one pixel between letters and a full white outline. Names that do not fit get narrower B and t shapes, and the 16 px plates (Suzu, Guest, Bushi) use a narrow set of the same height. The six Hyottoko names start at the same x because they share one left sprite. Pointing a wider sprite into an extended file caused the name to disappear in DeSmuME; the changed labels stay within their original sprite widths and offsets.
 
 Hand edits go through `tools/nameplates.py`; the workflow is in the [README](../../README.md#edit-the-graphics-by-hand). Each PNG is a 72x16 transparent canvas with the plate anchored top-left. `nameplates/manifest.tsv` lists the pieces and every offset group. Edited pieces are stored in `translation/plate_overrides.json` and laid over the generated plates by `tools/build.py` and `tools/verify.py`.
 

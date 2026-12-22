@@ -163,7 +163,7 @@ def gear_specs():
     rows = (ROOT / "translation/gear.tsv").read_text(encoding="utf8").splitlines()[1:]
     specs = []
     for line in rows:
-        num, bg, fg, height, text, coords = line.split("\t")
+        num, paper, text, outline = line.split("\t")
         n = int(num)
         bank = min(992 + n // 5, 996)
         off = 0x210 + n % 5 * 2048 if n < 20 else 0x480 + (n - 20) * 2048

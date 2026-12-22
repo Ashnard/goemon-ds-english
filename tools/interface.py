@@ -4,7 +4,7 @@ import json
 from check_rom import ROOT
 import struct
 from stations import strips
-from PIL import Image
+from PIL import Image, ImageDraw
 from cardstyle import brush_mask, fit, line, stamp
 from fontrender import bitmap, group_font
 from pottery import ROW, fill
@@ -93,34 +93,56 @@ def controls(d,base,labels):
         struct.pack_into("<H",pointers,p,flags|(320+ix))
     return {base:b"".join(tiles),m:bytes(pointers)}
 
+def picture(points,grid,paper):
+    """Pixels of a card's picture: the traced outline minus the paper around it."""
+    image=Image.new("1",(64,64))
+    ImageDraw.Draw(image).polygon(points,fill=1,outline=1)
+    keep={(x,y) for y in range(64) for x in range(64) if image.getpixel((x,y))}
+    near=lambda x,y:((x+1,y),(x-1,y),(x,y+1),(x,y-1))
+    todo=[p for p in keep if not keep.issuperset(near(*p))]
+    while todo:
+        x,y=p=todo.pop()
+        if x>14 and p in keep and grid[y][x]==paper:
+            keep.discard(p)
+            todo+=near(x,y)
+    return keep
+
+def card_label(grid,text,top):
+    """White lettering with a dark edge, readable on every paper colour."""
+    ink=[]
+    for n,row in enumerate(text.split("|")):
+        # The small face is drawn at its native size.
+        label=bitmap(row,42,11,1,0,0,font=CARD_FONT,size=8)
+        dots=[(x,y) for y in range(11) for x in range(42) if label[y][x]==1]
+        first=min(y for x,y in dots)
+        ink+=[(11+x,top+7*n+y-first) for x,y in dots]
+    for x,y in ink:
+        for j in range(y-1,y+2): grid[j][x-1:x+2]=[1]*3
+    for x,y in ink: grid[y][x]=15
+
 def gear(files):
-    for line in (ROOT/"translation/gear.tsv").read_text(encoding="utf8").splitlines()[1:]:
-        num,bg,fg,height,text,coords=line.split("\t")
-        n=int(num)
+    for row in (ROOT/"translation/gear.tsv").read_text(encoding="utf8").splitlines()[1:]:
+        num,paper,text,outline=row.split("\t")
+        n,paper=int(num),int(paper)
         bank=min(992+n//5,996)
         off=0x210+n%5*2048 if n<20 else 0x480+(n-20)*2048
         grid=unpack(files[bank],off,64,64)
-        poly=[] if coords=="-" else [tuple(map(int,p.split(","))) for p in coords.split()]
         if n in (4,14,19):
-            # Restore the paper edge behind the old diagonal upgrade stamp.
-            for y in range(0,56):
-                grid[y][44:64]=grid[y][0:20][::-1] if y<20 else grid[15][0:20][::-1]
+            # Restore the frame that the diagonal upgrade stamp crosses.
+            for y in range(5): grid[y][34:49]=[grid[y][32]]*15
+            for y in range(10,52): grid[y][49:64]=grid[52][49:64]
+        if outline=="-":
+            # NO GEAR / NO ITEM: keep the background's own vertical gradient.
+            back=[Counter(row[15:17]+row[47:49]).most_common(1)[0][0] for row in grid]
+            keep=set()
+        else:
+            back=[paper]*64
+            keep=picture([tuple(map(int,p.split(","))) for p in outline.split()],grid,paper)
         for y in range(5,55):
             for x in range(15,49):
-                inside=False
-                for (a,b),(c,d) in zip(poly,poly[1:]+poly[:1]):
-                    if (b>y)!=(d>y) and x<a+(y-b)*(c-a)/(d-b):
-                        inside=not inside
-                if not inside:
-                    grid[y][x]=int(bg)
-        # Six-letter labels need 35 pixels. Use the full face only for those.
-        width=35 if max(map(len,text.split("|")))>5 else 30
-        # One face at its native size keeps every card legible. Fitted sizes
-        # distort the pixel fonts (KUNAI read as RUMAI).
-        lines=text.split("|")
-        label=bitmap(text,width,min(int(height),8*len(lines)+4 if len(lines)>1 else 99),
-                     int(fg),0,int(bg),font=CARD_FONT,size=8)
-        paste(grid,(64-width)//2,20 if n in (3,8,13,18,28) else 6,label)
+                if (x,y) not in keep: grid[y][x]=back[y]
+        # On the map screen the L and R tags cover the card down to row 12.
+        card_label(grid,text,26 if outline=="-" else 14)
         yield bank,off,b"".join(pack(grid,x,y) for y in range(0,64,8) for x in range(0,64,8))
     # Small seal and scroll emblem are drawn directly on the item artwork.
     for n,x,y,w,h,fg,bg,text in [(29,25,10,26,14,0,5,"LUCK"),(42,11,14,21,25,1,12,"ART")]:

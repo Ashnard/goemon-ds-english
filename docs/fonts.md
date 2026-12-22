@@ -25,7 +25,7 @@ Menus, cards, signs and credits are drawn from the pixel TTFs in `fonts/`.
 | ImpactfulBits | 13 | Controls screen and Boss Battle cards |
 | Comicoro | 16 | Card production credits, end-credit lines too long for GrapeSoda, BOSS label |
 
-`tools/fontrender.py` picks the first face that fits. Labels shown together (a menu's plaques, a guide's keys and actions) share one face and size through `group_font`. Outlines also surround enclosed counters. The nameplates do not use these fonts: `tools/plates.py` has its own hand-made lettering.
+`tools/fontrender.py` picks the first face that fits. Labels shown together (a menu's plaques, a guide's keys and actions) share one face and size through `group_font`. Outlines also surround enclosed counters. The nameplates do not use these fonts: `tools/platefont.py` has its own hand-drawn alphabet.
 
 `RECOMMENDED_SIZES` in `tools/fontrender.py` lists the native sizes. Licences and credits are in [fonts/LICENSES.md](../fonts/LICENSES.md); 04B_03 is limited to non-commercial distribution.
 

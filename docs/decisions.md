@@ -17,6 +17,8 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - The pause buttons read そうさ/アイテム/ちず/セーブ/タイトル. In the original ROM the first opens the controls and the fourth asks to save, so they are CONTROLS, ITEMS, MAP, SAVE and TITLE (were SAVE/ITEMS/MAP/HELP/TITLE).
 - 武器チェンジ/アイテムチェンジ are SWAP WEAPON and SWAP ITEM.
 - Item cards follow the Japanese and the dialogue: おでん ODEN (was FAN), 人魚 MERMAID (was TAIL), 武者の兜 HELMET (was SCROLL), 信者のツボ JAR (was RELIC), 勾玉 JEWEL (was ORB, which clashed with the Seven Lucky Orbs), 小判 KOBAN and SUPER KOBAN (was COIN), バズーカ BAZOOKA and HOMING BAZOOKA (was GUN), 風船 BALLOON (was BALL), 鮭おにぎり SALMON RICE (was FISH RICE).
+- Item cards keep the original picture whole: `translation/gear.tsv` holds a traced outline for each one. Only the Japanese name is removed. Keeping the kanji under outlined English was tried, but the text covered the art.
+- Card names are white with a dark edge, below the L and R tags that cover the top corners on the map screen.
 - The minigame card スペースマンボウ is SPACE MANBOW (was IMPACT).
 
 ## Signs, pottery and sound test
@@ -52,5 +54,6 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - The pixel fonts in `fonts/` are drawn only at native size, except for the large GrapeSoda lettering, which is enlarged with rounded corners. See [fonts.md](fonts.md).
 - Labels shown together share one face and size.
 - Small Japanese sub-captions stay blank on purpose: the ミニゲーム/サウンド/データ headers and the GAME OVER sub-line.
-- Nameplates keep the hand-made lettering in `tools/plates.py`.
+- Nameplates use one hand-drawn alphabet at one size, `tools/platefont.py`. Suzu, Guest and Bushi have a 16 px plate and use narrower letters of the same height.
+- Nameplate corrections: 織田さん MR. ODA (was MR. KANDA; neighbours call him Oda), 今川さん MR. IMAGAWA, 萬屋だんな and おかみ SHOPKEEPER and SHOP LADY (were BATH CLERK and BATH OWNER), 飯屋おかみ DINER LADY (was COOK), 呉服屋だんな and おかみ KIMONO DEALER and KIMONO LADY (were CLOTH DEALER and CLOTHIER), 棟梁 BUILDER (was SAILOR), かご屋 BEARER (was PORTER), すりすり地蔵 RUBBING JIZO, 旅人 TRAVELER (was HIKER), 新世代 NEW GEN (was NEW AGE).
 - `graphics/` and `nameplates/` hold the Japanese originals, so that hand edits start from the original art.

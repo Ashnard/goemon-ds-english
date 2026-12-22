@@ -1,23 +1,23 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 2 (RC2)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 3 (RC3)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
 | Title screen | Storybook | Chapter card | Goemon on trial |
 | :---: | :---: | :---: | :---: |
-| ![Title screen with a START plaque](docs/screenshots/rc2-title.png) | ![Storybook narration in vertical English columns](docs/screenshots/rc1-storybook.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/rc2-chapter.png) | ![Goemon: Hah! We didn't do anything wrong!](docs/screenshots/rc1-goemon.png) |
+| ![Title screen with a START plaque](docs/screenshots/rc2-title.png) | ![Storybook narration in vertical English columns](docs/screenshots/rc1-storybook.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/rc2-chapter.png) | ![Goemon: Hah! We didn't do anything wrong!](docs/screenshots/rc3-goemon.png) |
 | **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
-| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc1-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc1-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/rc1-controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/rc2-pottery.png) |
+| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc3-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc3-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/rc1-controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/rc2-pottery.png) |
 
-- [RC2 notes](docs/rc2.md): checksums, screenshots and test coverage
+- [RC3 notes](docs/rc3.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
 - [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
-- Earlier releases: [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
+- Earlier releases: [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
 
 ## Play
 
-Apply `goemon-ds-english-rc2.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc3.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 
