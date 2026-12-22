@@ -1,23 +1,23 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 5 (RC5)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 6 (RC6)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
-| Title screen | Storybook | Chapter card | Goemon on trial |
+| Title screen | Storybook | Storybook dialogue | Chapter card |
 | :---: | :---: | :---: | :---: |
-| ![Title screen with a START plaque](docs/screenshots/title.png) | ![Storybook narration in vertical English columns](docs/screenshots/rc1-storybook.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/chapter.png) | ![Goemon: Hah! We didn't do anything wrong!](docs/screenshots/rc3-goemon.png) |
+| ![Title screen with a START plaque](docs/screenshots/title.png) | ![Storybook: A calm, sunny afternoon here in Hagure, a town in Great Edo.](docs/screenshots/storybook.png) | ![Goemon in the storybook: Ow! Hey, hold on a second! We haven't done anything wrong!](docs/screenshots/storybook-speaker.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/chapter.png) |
 | **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
-| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/rc3-trial.png) | ![Tunnel map with English signs and item slots](docs/screenshots/rc3-tunnel.png) | ![Controls list above the pause menu](docs/screenshots/controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/pottery.png) |
+| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/trial.png) | ![Tunnel map with its English sign and item slots](docs/screenshots/tunnel.png) | ![Controls list above the pause menu](docs/screenshots/controls.png) | ![Pottery wheel with RUB!, DONE and REDO](docs/screenshots/pottery.png) |
 
-- [RC5 notes](docs/rc5.md): checksums, screenshots and test coverage
+- [RC6 notes](docs/rc6.md): checksums, screenshots and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
 - [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
-- Earlier releases: [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
+- Earlier releases: [RC5](docs/rc5.md), [RC4](docs/rc4.md), [RC3](docs/rc3.md), [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
 
 ## Play
 
-Apply `goemon-ds-english-rc5.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc6.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 
@@ -41,6 +41,7 @@ The tables in `translation/` hold all the text. Vertical bars separate lines or 
 | Table | Contents |
 | --- | --- |
 | `dialogue.tsv`, `court.tsv` | Dialogue; `court.tsv` has the two court hearings |
+| `storybook.tsv` | The illustrated storybook |
 | `menus.tsv` | Choices such as Yes/No |
 | `plates.tsv` | Speaker nameplates |
 | `interface.tsv`, `controls.tsv`, `guides.tsv`, `title.txt` | Menus, controls, guide screens, title |
@@ -49,7 +50,7 @@ The tables in `translation/` hold all the text. Vertical bars separate lines or 
 
 - Offsets are hexadecimal positions in the game file.
 - A dialogue page has at most three lines, of 20, 20 and 18 characters.
-- In the vertical storybook, a leading bar starts a new column.
+- The storybook wraps its words by itself; a bar starts a new line. `python -X utf8 tools/storybook.py` prints every page as laid out.
 - Keep the padding spaces in quiz options; those records have a fixed length.
 - `python -X utf8 tools/pages.py ss_demo_a1_n1.dat` lists a script's pages with the Japanese.
 

@@ -51,7 +51,7 @@ Story, towns, shops, storybook, menus, item and boss cards, signs, minigame
 graphics, chapter cards and end credits.
 
 KNOWN ISSUES
-- Tested in the DeSmuME emulator, not on real hardware.
+- Tested in the DeSmuME emulator. An earlier build was tried on a real DS.
 - Most later story and town scenes were checked as data, not played through.
 - A few signs in the scenery and an officer's handheld prop are in Japanese.
 - On the title's Minigames and Options submenus, a sliver of the plaque behind
