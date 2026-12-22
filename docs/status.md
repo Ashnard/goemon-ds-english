@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 6 (RC6). Checksums, screenshots and evidence are in [rc6.md](rc6.md).
+The current release is release candidate 7 (RC7). Checksums, screenshots and evidence are in [rc7.md](rc7.md).
 
 ## Translated
 
@@ -41,7 +41,7 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
-- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES, and the Impact controls.
+- Graphics seen only as rendered images: pottery rank titles and clay choice, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES, and the Impact controls.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware. A build shortly before RC6 was tried on a DS; the storybook faults found there are fixed in RC6 but have only been rechecked in the emulator.
 
