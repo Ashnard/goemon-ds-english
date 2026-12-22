@@ -2,7 +2,8 @@
 
 Layout of tubo2d.dat (no header; offsets are fixed in the minigame code):
 - Four full-screen BG images at 0x0, 0x6680, 0xcd00 and 0x13380. Each holds
-  769 4bpp tile slots (0x6020 bytes, slot 0 blank), then 768 u16 BG entries in
+  768 4bpp tile slots (0x6000 bytes, slot 0 blank), the 16-colour palette
+  (32 bytes, never written: without it the screen is black), then 768 u16 BG entries in
   48 blocks of 4x4 tiles (tile | 0x400 hflip | 0x800 vflip | palette << 12),
   then 48 u16 block numbers (always 0..47). Same block layout as the controls
   screens in interface.py.
@@ -35,7 +36,7 @@ from fontrender import _font
 
 FILE = 1634
 SCREENS = (0x0, 0x6680, 0xcd00, 0x13380)
-SLOTS = 0x6020 // 32
+SLOTS, PALETTE, MAP = 768, 0x6000, 0x6020
 CELLS, CELL_COUNT, CELL_TILES = 0x19a00, 53, 0x19ba8
 STAMPS = {"stamp_great": 0x29614, "stamp_good": 0x29e14, "stamp_fail": 0x2a614}
 EFFECT_CELLS, EFFECT_TILES = 0x20a30, 0x20b38
@@ -85,7 +86,7 @@ def sub(grid, x, y, w=8, h=8):
 
 # --- full screens --------------------------------------------------------------
 def decode_screen(d, base):
-    m = base + SLOTS * 32
+    m = base + MAP
     grid = blank(256, 192)
     entries = []
     for j in range(48):
@@ -107,7 +108,7 @@ def decode_screen(d, base):
 
 
 def encode_screen(grid, entries):
-    """Re-deduplicate the screen (flips included) into its own 769 tile slots."""
+    """Re-deduplicate the screen (flips included) into its own 768 tile slots."""
     order = [bytes(32)]
     index = {order[0]: 0}
     entry_map = bytearray(1536)
@@ -125,7 +126,7 @@ def encode_screen(grid, entries):
             key = pack_rows(raw)
             index[key] = hit = len(order)
             order.append(key)
-        assert len(order) <= SLOTS, "screen needs more than 769 tiles"
+        assert len(order) <= SLOTS, "screen needs more than 768 tiles"
         struct.pack_into("<H", entry_map, p, pal | hit)
     return b"".join(order).ljust(SLOTS * 32, b"\0"), bytes(entry_map)
 
@@ -217,6 +218,13 @@ def erase(grid, box, values, steps, grow=1, allowed=range(16)):
     fill(grid, text_mask(grid, box, values, grow), steps, allowed)
 
 
+def copy(grid, box, clean):
+    """Cover box with the same rows of the untouched art that starts at x = clean."""
+    x0, y0, x1, y1 = box
+    for y in range(y0, y1):
+        grid[y][x0:x1] = grid[y][clean:clean + x1 - x0]
+
+
 def repaper(grid, box):
     """Repaint a button's paper as a clean vertical gradient.
 
@@ -301,20 +309,25 @@ RULES = [  # (tsv id, numeral, first baseline) aligned with the original swirls
 
 def edit_screen(n, g, t):
     if n == 0:   # お手本 header of the hanging model board
-        erase(g, (26, 26, 94, 63), INK | {4, 5, 8, 10, 11, 12, 13}, GRAIN)
-        brush(g, t["model"], (27, 30, 65, 30), 1)
+        copy(g, (51, 27, 72, 31), 22)       # readings over the paper's top edge
+        copy(g, (72, 27, 93, 31), 22)
+        erase(g, (26, 31, 94, 63), INK | {4, 5, 8, 9, 10, 11, 12, 13}, GRAIN, allowed={14, 15})
+        brush(g, t["model"], (27, 32, 65, 30), 1)
     elif n == 1:  # 土を選んでください plaque
         erase(g, (14, 4, 197, 38), {1, 15, 14, 13, 12, 3}, ROW, grow=1)
-        brush(g, t["choose"], (12, 6, 188, 30), 1, [(15, 2)])
+        brush(g, t["choose"], (12, 6, 180, 30), 3, [(15, 2)])
     elif n == 2:  # 傾き / 速さ gauge captions
-        for key, box in (("tilt", (14, 0, 56, 22)), ("speed", (136, 0, 178, 22))):
-            erase(g, box, {1, 2, 3}, ROW, grow=2)
-            x0, y0, x1, y1 = box
-            letter(g, t[key], (x0, 5, x1 - x0, 16), 1, 15)
+        for key, x0, x1, clean in (("tilt", 14, 54, 60), ("speed", 137, 171, 76)):
+            copy(g, (x0, 0, x1, 11), clean)
+            for y in range(10 if key == "speed" else 11, 21):
+                g[y][x0:x1] = [14] * (x1 - x0)
+            brush(g, t[key], (x0 - 1, 2, 46, 17), 1, [(15, 1)], 1.2)
     elif n == 3:  # つぼ作りの心得 rules board
         erase(g, (64, 6, 190, 31), {14, 15, 13, 12}, ROW, grow=1)
         brush(g, t["rules_title"], (62, 7, 132, 23), 15, [(4, 1)], 1.6)
-        erase(g, (22, 36, 236, 176), {1, 2, 3, 6}, GRAIN, grow=1, allowed={13, 14, 15})
+        for x0, x1, clean in ((26, 45, 184), (66, 119, 170), (142, 167, 204)):
+            copy(g, (x0, 33, x1, 42), clean)
+        erase(g, (22, 42, 236, 176), {1, 2, 3, 6}, GRAIN, grow=1, allowed={13, 14, 15})
         # Loose specks of the old lettering, clear of the swirls and the torn edge.
         erase(g, (50, 42, 226, 165), set(range(13)), GRAIN, grow=0, allowed={13, 14, 15})
         erase(g, (22, 42, 50, 165), {4, 5, 7, 8}, GRAIN, grow=0, allowed={11, 12, 13, 14, 15})
@@ -333,7 +346,7 @@ SPRITES = {  # cell index -> (tsv id, how)
     10: "time", 11: "time",
     12: "grade_great", 13: "grade_good", 14: "grade_fail",
     15: "pottery", 16: "imaemon",
-    47: "kyu", 48: "dan", 49: "times",
+    47: "kyu", 48: "dan", 49: "danger",
     50: "ok", 51: "ok",
 }
 
@@ -368,7 +381,10 @@ def edit_cells(d, t):
     out[10] = [row[32:] for row in whole]
     for i in (12, 13, 14):     # small graded seals: keep the ring, re-letter inside
         g = grids[i]
-        erase(g, (3, 3, 13, 13), {1, 2, 3, 4, 5, 6, 7, 8, 9}, ROW, grow=0)
+        for y in range(16):
+            for x in range(16):
+                if (x - 7.5) ** 2 + (y - 7.5) ** 2 < 6.2 ** 2:
+                    g[y][x] = 14
         letter(g, t[SPRITES[i]], (3, 3, 10, 10), 1, None, SMALL, 10)
         out[i] = g
     for i in (15, 16):         # signboard halves: IMAEMON | POTTERY
@@ -384,8 +400,8 @@ def edit_cells(d, t):
         g = blank(32, 32)
         brush(g, t[SPRITES[i]], (0, 0, 32, 32), 1, [(15, 2)])
         out[i] = g
-    g = blank(16, 16)          # 倍 after a multiplier digit
-    letter(g, t["times"], (0, 0, 16, 16), 15, 1)
+    g = blank(16, 16)          # red 危 at the end of the tilt gauge
+    brush(g, t["danger"], (0, 0, 16, 16), 1, limit=3.0)
     out[49] = g
     return out
 
@@ -517,7 +533,7 @@ def writes(files):
         edit_screen(n, g, t)
         tiles, entry_map = encode_screen(g, entries)
         out[(FILE, base)] = tiles
-        out[(FILE, base + SLOTS * 32)] = entry_map
+        out[(FILE, base + MAP)] = entry_map
     cs = cells(d)
     edited = edit_cells(d, t)
     spans = {i: cell_span(c) for i, c in enumerate(cs)}
@@ -541,6 +557,8 @@ def writes(files):
             if o < off + len(data) and off < o + len(old):
                 assert o == off and old == data, f"overlapping pottery writes at {o:x}/{off:x}"
         seen[off] = data
+        for base in SCREENS:
+            assert off + len(data) <= base + PALETTE or off >= base + MAP, "pottery palette overwritten"
     return out
 
 

@@ -57,6 +57,16 @@ def check_rows(original, built, base, rows, allowed):
         assert p == stop and text == expected and speeds == original_speeds
 
 
+def check_palettes(original, built, bounds, rom_obj):
+    """No edit may touch the colours stored beside the graphics."""
+    rows = (ROOT / "tools/palettes.tsv").read_text(encoding="utf8").splitlines()[1:]
+    for row in rows:
+        name, offset = row.split("\t")
+        at = bounds(original, rom_obj.filenames.idOf(name))[0] + int(offset, 16)
+        assert built[at:at+32] == original[at:at+32], f"palette overwritten: {name} {offset}"
+    return len(rows)
+
+
 def check_storybook(original, built, base, end, allowed):
     """Every English word in order, every other command untouched, same size."""
     old, new = original[base:end], built[base:end]
@@ -178,6 +188,7 @@ def verify(path):
         at = bounds(original,index)[0]+offset
         assert built[at:at+len(data)] == data
         allowed.append((at,at+len(data)))
+    print(check_palettes(original, built, bounds, rom_obj), "palettes unchanged")
     arm9, = struct.unpack_from("<I", original, 0x20)
     card_writes = ({} if "chapters" in interface.overridden_sections()
                    else cardlayout.writes(files[975]))

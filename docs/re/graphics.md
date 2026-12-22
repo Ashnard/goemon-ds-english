@@ -62,12 +62,16 @@ The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px wi
 
 `tools/credits.py` redraws the 23 scrolling non-blank pages and the page-67 card in place as text columns rotated 90 degrees clockwise. The columns are reflowed within each page's existing block and tile capacities; blank tiles and identical 32x32 blocks are shared. Palette bank 3, the descriptor offsets and the shared palette stay as they were.
 
+## Palettes
+
+Many files keep 16-colour palettes (32 bytes) right beside the tiles they colour. `tools/palettes.tsv` lists the ones found in the files the translation edits: those the original game loads in the title, menu, pause, chapter, recap and pottery scenes, and those in front of a full-screen map. `tools/verify.py` stops if one changes.
+
 ## Pottery minigame (tubo2d.dat, file 1634)
 
 `tubo2d.dat` has no header; the minigame code uses fixed offsets (ARM9 file-name table entry at `0xde56c`).
 
-- **Four full screens** at `0x0`, `0x6680`, `0xcd00`, `0x13380`: 769 4bpp tile slots (`0x6020` bytes, slot 0 blank), then 768 u16 BG entries in 48 blocks of 4x4 tiles (`tile | 0x400 hflip | 0x800 vflip | palette << 12`), then 48 u16 block numbers (always 0..47). Screen 0 is the hanging model board (お手本), 1 the clay-select plaque (土を選んでください), 2 the tilt/speed gauges (傾き/速さ), 3 the rules page (つぼ作りの心得).
-- **53 sprite cells** at `0x19a00` (8 bytes: s16 x, s16 y, u16 `tile | palette << 12`, u16 `shape << 14 | size << 6 | 5`), 1D 4bpp tiles from `0x19ba8` in 32-byte units. Text cells: 1/3/5 clay names, 6–9 DONE/REDO tall buttons (normal/pressed), 10+11 じかん (11 is the left half), 12–14 small graded seals 優良不, 15+16 signboard (16 left 今右衛門, 15 right 陶芸工房), 47/48 級/段, 49 倍, 50/51 OK buttons.
+- **Four full screens** at `0x0`, `0x6680`, `0xcd00`, `0x13380`: 768 4bpp tile slots (`0x6000` bytes, slot 0 blank), the 16-colour palette (32 bytes), then 768 u16 BG entries in 48 blocks of 4x4 tiles (`tile | 0x400 hflip | 0x800 vflip | palette << 12`), then 48 u16 block numbers (always 0..47). Screen 0 is the hanging model board (お手本), 1 the clay-select plaque (土を選んでください), 2 the tilt/speed gauges (傾き/速さ), 3 the rules page (つぼ作りの心得).
+- **53 sprite cells** at `0x19a00` (8 bytes: s16 x, s16 y, u16 `tile | palette << 12`, u16 `shape << 14 | size << 6 | 5`), 1D 4bpp tiles from `0x19ba8` in 32-byte units. Text cells: 1/3/5 clay names, 6–9 DONE/REDO tall buttons (normal/pressed), 10+11 じかん (11 is the left half), 12–14 small graded seals 優良不, 15+16 signboard (16 left 今右衛門, 15 right 陶芸工房), 47/48 級/段, 49 危 (danger mark on the tilt gauge), 50/51 OK buttons.
 - A second cell table at `0x1f738` (157 entries, cursor frame) and a third at `0x20a30` (33, effects) carry no text.
 - **Effects cells** at `0x20a30` (33 entries), tiles from `0x20b38`. Entry 16 is the コスレ！ (RUB!) prompt beside the wheel's arrow.
 - **Streamed sprites**: nine 16-byte descriptors at `0x26d98` (`u16 3, 1, 1, 0`, `u32` first cell, `u32` upload list), cells at `0x27014` (same 8-byte record; the last record of a set has flag bit 0), uploads of `{u32 source, u32 VRAM offset, u16 size, u16 1}` ended by a zero source. Each list is contiguous in the file, so tile `t` of a set is at its base `+ 32 * t`. File pointers are offsets with bit 31 set.
@@ -82,7 +86,7 @@ The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px wi
 | 25, 26, 27 | `0x29614`, `0x29e14`, `0x2a614` | 64x64 | 優 / 良 / 不 stamps |
 | 28 | `0x2ae14` | 256x64 | スタート START banner with the button icon |
 
-`tools/pottery.py` decodes these, removes the Japanese by filling from neighbouring art (row fill for wood, banners and frames; diagonal fill along the paper grain; button paper rebuilt as a row gradient; stamp rings kept by connectivity), letters `translation/pottery.tsv` with the brush alphabet of `tools/brushfont.py` (GrapeSoda 16 px for small text, Microserif 10 px for the 16x16 seals), and re-deduplicates each screen into its own 769 slots (used: 706, 735, 699, 761). `python -X utf8 tools/pottery.py preview` writes original | English sheets to `work/pottery/`. `tools/build.py` and `tools/verify.py` apply and read back the 60 ranges.
+`tools/pottery.py` decodes these, removes the Japanese by filling from neighbouring art (row fill for wood, banners and frames; diagonal fill along the paper grain; button paper rebuilt as a row gradient; stamp rings kept by connectivity), letters `translation/pottery.tsv` with the brush alphabet of `tools/brushfont.py` (GrapeSoda 16 px for small text, Microserif 10 px for the 16x16 seals), and re-deduplicates each screen into its own 768 slots (used: 706, 735, 699, 761). `python -X utf8 tools/pottery.py preview` writes original | English sheets to `work/pottery/`. `tools/build.py` and `tools/verify.py` apply and read back the 60 ranges.
 
 ## Clear banner, boss gauge and map seals (`tools/hudart.py`)
 

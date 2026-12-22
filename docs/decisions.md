@@ -24,7 +24,7 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 ## Signs, pottery and sound test
 
 - **Sign names:** corrected against the Japanese: 由比忍び村 YUI NINJA VILLAGE (was YUI GATE), 藤枝牢屋 FUJIEDA JAIL (was TEAHOUSE), 池鯉鮒 CHIRYU (was CARP), 天狗教支部 TENGU CULT BRANCH (was TENGU ROCK), 天狗教の家 TENGU CULT HOME (was TENGU HIDEOUT). Fuller names where two columns allow: HOROHORO TEMPLE, KANNON HALL, TOKUTARO'S HOME, HYOTTOKO HOME, GRANNY'S HOME, OTAFUKU ESTATE (was OKAME; matches the dialogue), TRAINING ROOM, and MITSUMAME, the teahouse's own name.
-- **Pottery grades:** 優/良/不 are GREAT/GOOD/FAIL on the big stamps and A/B/F on the small seals. 級/段 stay KYU/DAN, 倍 is `x` after the digit, and the signboard 今右衛門 | 陶芸工房 is IMAEMON | POTTERY.
+- **Pottery grades:** 優/良/不 are GREAT/GOOD/FAIL on the big stamps and A/B/F on the small seals. 級/段 stay KYU/DAN, the red 危 (danger) at the end of the tilt gauge is `!`, and the signboard 今右衛門 | 陶芸工房 is IMAEMON | POTTERY.
 - **Pottery ranks:** 見習い/師範/名人/人間国宝 are NOVICE, EXPERT, MASTER and NATIONAL TREASURE. Furigana is dropped.
 - **Sound-test song:** やったぜ天晴れ日本晴れ is HOORAY FOR SUNNY JAPAN! (was GOEMON ONDO).
 
