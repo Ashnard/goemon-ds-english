@@ -1,54 +1,45 @@
-"""Brush lettering for the title, menus, banners and chapter cards.
+"""Layout and colouring of the brush lettering on menus, banners and cards.
 
-GrapeSoda is enlarged with Scale2x, which rounds the pixel corners.  The
-chapter cards use it at exactly double size.  Labels that must fill a plaque go
-through an eight-fold enlargement and back down to any size, so the letters
-stay smooth instead of gaining uneven pixels.
+The letters come from brushfont.py and are drawn at the size each place needs,
+so no enlarged pixel font is involved.  stamp() paints hard-edged letters where
+the palette has only the lettering's own colours; soften() blends the edges
+like the original wherever the palette allows it.
 """
 from functools import lru_cache
+import struct
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageFilter
 
-from fontrender import _font, PRIMARY_FONT, recommended_size
+import brushfont
 
-SIZE = recommended_size(PRIMARY_FONT)
 HALO = 3                     # 2 px white border and 1 px black edge
 EDGE, BORDER = 1, 15         # palette indices shared by both card palettes
 RED = (2, 3, 4, 5, 6, 7)     # labels
 PURPLE = (5, 5, 3, 2)        # first title line
 GREEN = (4, 6, 8, 10)        # second title line
+CAP = 10                     # height of a capital at scale 1
+UNITS = 96                   # the same height in brushfont's units
 
 
-def _scale2x(mask):
-    w, h = mask.size
-    src = mask.load()
-    out = Image.new("L", (w * 2, h * 2))
-    dst = out.load()
-
-    def at(x, y):
-        return src[x, y] if 0 <= x < w and 0 <= y < h else 0
-
-    for y in range(h):
-        for x in range(w):
-            p = at(x, y)
-            up, right, left, down = at(x, y-1), at(x+1, y), at(x-1, y), at(x, y+1)
-            dst[2*x, 2*y] = up if left == up != down and up != right else p
-            dst[2*x+1, 2*y] = right if up == right != left and right != down else p
-            dst[2*x, 2*y+1] = left if down == left != right and left != up else p
-            dst[2*x+1, 2*y+1] = down if right == down != up and down != left else p
-    return out
-
-
-def lettering(text):
-    """Return a double-size mask cropped sideways, with the full line height."""
-    font = _font(PRIMARY_FONT, SIZE)
-    mask = Image.new("L", (int(font.getlength(text)) + 8, SIZE * 2))
-    draw = ImageDraw.Draw(mask)
-    draw.fontmode = "1"
-    draw.text((4, SIZE // 2), text, font=font, fill=255)
-    mask = _scale2x(mask)
+@lru_cache(maxsize=512)
+def line(text, sx, sy, weight=None, soft=False):
+    """Return (mask, baseline row) for one line scaled by sx and sy."""
+    high = CAP * sy * 100 / UNITS
+    narrow = sx / sy
+    if weight is None:
+        # Narrowed and small lines need lighter strokes to stay open.
+        weight = max(.85, min(1.2, .55 + .65 * narrow)) * (1 if high > 15 else .96)
+    size = round(brushfont.natural_width(text) * narrow * high / 100) + 8, round(high * 1.3) + 4
+    mask = brushfont.draw(size, brushfont.row(text, 4, 2, high, narrow), weight, .3)
+    if not soft:
+        mask = mask.point(lambda v: 255 if v >= 120 else 0)
     left, _, right, _ = mask.getbbox()
-    return mask.crop((left, 0, right, mask.height))
+    return mask.crop((left, 0, right, mask.height)), round(2 + high * .96)
+
+
+def lettering(text, scale=2.0, narrow=.9):
+    """Return a card-size mask cropped sideways, with the full line height."""
+    return line(text, scale * narrow, scale, 1.08)[0]
 
 
 def shade(mask, ramp, top, bottom):
@@ -65,35 +56,9 @@ def shade(mask, ramp, top, bottom):
     return grid
 
 
-# --- lettering at any size -----------------------------------------------------
-CAP = 10                     # height of a GrapeSoda capital at its native size
-
-
-@lru_cache(maxsize=256)
-def _large(text):
-    """Eight-fold smoothed mask of a line, cropped sideways, and its cap rows."""
-    font = _font(PRIMARY_FONT, SIZE)
-    mask = Image.new("L", (int(font.getlength(text)) + 8, SIZE * 2))
-    draw = ImageDraw.Draw(mask)
-    draw.fontmode = "1"
-    draw.text((4, SIZE), text, font=font, anchor="ls", fill=255)
-    left, _, right, _ = mask.getbbox()
-    mask = mask.crop((left - 1, 0, right + 1, mask.height))
-    for _ in range(3):
-        mask = _scale2x(mask)
-    return mask.crop((8, 0, mask.width - 8, mask.height))
-
-
 def native_width(text):
-    return _large(text).width / 8
-
-
-def line(text, sx, sy):
-    """Return (mask, baseline row) for one line scaled by sx and sy."""
-    big = _large(text)
-    size = max(1, round(big.width * sx / 8)), max(1, round(big.height * sy / 8))
-    mask = big.resize(size, Image.Resampling.BOX)
-    return mask.point(lambda v: 255 if v >= 116 else 0), round(SIZE * sy)
+    """Width of a line at scale 1."""
+    return brushfont.natural_width(text) * CAP / UNITS
 
 
 def fit(labels, halo=2, limit=2.0, squeeze=0.75):
@@ -111,7 +76,7 @@ def fit(labels, halo=2, limit=2.0, squeeze=0.75):
     return scale
 
 
-def brush_mask(text, width, height, scale, halo=2):
+def brush_mask(text, width, height, scale, halo=2, soft=False, weight=None):
     """Centre a label ('|' = new line) in a width x height mask."""
     out = Image.new("L", (width, height))
     rows = text.split("|")
@@ -119,8 +84,8 @@ def brush_mask(text, width, height, scale, halo=2):
     base = (height - cap - pitch * (len(rows) - 1)) // 2 + cap
     for n, row in enumerate(rows):
         sx = min(scale, (width - 2 * halo) / native_width(row))
-        mask, at = line(row, sx, scale)
-        out.paste(255, ((width - mask.width) // 2, base + n * pitch - at), mask)
+        mask, at = line(row, sx, scale, weight, soft)
+        out.paste(mask, ((width - mask.width) // 2, base + n * pitch - at), mask)
     return out
 
 
@@ -156,3 +121,33 @@ def stamp(grid, mask, ink, rims=(), x=0, y=0):
             for i in range(layer.width):
                 if px[i, j] and 0 <= x + i < len(grid[0]):
                     grid[y + j][x + i] = v
+
+
+def palette(data, offset):
+    """The sixteen colours stored at offset as (r, g, b)."""
+    return [tuple((c >> s & 31) * 255 // 31 for s in (0, 5, 10))
+            for c in struct.unpack_from("<16H", data, offset)]
+
+
+def soften(grid, mask, ink, rim, thick, colours, x=0, y=0):
+    """Paint a soft-edged mask and its rim on grid, matching blended edges to
+    the palette.  Index 0 stays transparent, so edges against it are crisp."""
+    edge = brushfont.grow(mask, thick).load()
+    core = mask.load()
+    found = {}
+    mix = lambda a, b, t: tuple(p + (q - p) * t / 255 for p, q in zip(a, b))
+    for j in range(mask.height):
+        for i in range(mask.width):
+            a, b = edge[i, j], core[i, j]
+            if not a or not (0 <= y + j < len(grid) and 0 <= x + i < len(grid[0])):
+                continue
+            under = grid[y + j][x + i]
+            if not under and a < 128:
+                continue
+            index = ink(j) if callable(ink) else ink
+            colour = mix(colours[under or rim], colours[rim], a)
+            colour = mix(colour, colours[index], b)
+            if colour not in found:
+                found[colour] = min(range(1, 16), key=lambda k: sum(
+                    (p - q) ** 2 for p, q in zip(colour, colours[k])))
+            grid[y + j][x + i] = found[colour]

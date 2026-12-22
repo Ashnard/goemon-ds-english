@@ -38,7 +38,7 @@ LABEL_ENTRIES = {
 @lru_cache(maxsize=1)
 def _layout():
     """Return the masks, their y and the rows where the shading starts and ends."""
-    masks = [lettering(t) for t in (*PREFIXES, SUFFIX)]
+    masks = [lettering(t, 1.9) for t in (*PREFIXES, SUFFIX)]
     boxes = [m.getbbox() for m in masks]
     top, bottom = min(b[1] for b in boxes), max(b[3] for b in boxes)
     ink = bottom - top

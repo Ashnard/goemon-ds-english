@@ -19,7 +19,7 @@ import sys
 
 from cardstyle import line, native_width
 from check_rom import ROOT
-from pottery import blank, decode_sprite, encode_sprite, letter, line_points
+from pottery import blank, decode_sprite, encode_sprite, letter
 
 CLEAR, GAUGE, SEALS = 979, 982, 1002
 RING, EDGE = 15, 1
@@ -33,7 +33,7 @@ NUMBER_SLOT = 4
 # (slot, centre x inside the sprite, character)
 TITLE = [(0, 8, "C"), (0, 24, "H"), (1, 8, "A"), (1, 24, "P"), (2, 8, "T"), (2, 24, "E"),
          (3, 8, "R"), (5, 8, "C"), (5, 24, "L"), (6, 8, "E"), (6, 24, "A"), (7, 8, "R"),
-         (7, 18, "!")]
+         (7, 19, "!")]
 NUMBER_X = 8
 
 FIRST_X = 0x7b1e0                # ARM9 offset: mov r8, #0x18 (slot 0 centre x)
@@ -43,8 +43,13 @@ SEAL_TEXT = {0: "IN", 16: "OUT", 57: "IN|OUT"}
 
 def tall(ch):
     """A brush capital 22 pixels high and at most 14 wide: ink points from (0, 0)."""
-    mask, _ = line(ch, min(1.8, 14 / native_width(ch)), 2.2)
-    mask = mask.crop(mask.getbbox())
+    wide = 14
+    while True:
+        mask, _ = line(ch, min(1.8, wide / native_width(ch)), 2.2, 1.0)
+        mask = mask.crop(mask.getbbox())
+        if mask.width <= 14:
+            break
+        wide -= .5            # broad stroke ends reach past the letter's width
     if mask.height > 22:
         mask = mask.resize((mask.width, 22))
     px = mask.load()

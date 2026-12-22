@@ -2,11 +2,13 @@
 from collections import Counter
 import json
 from check_rom import ROOT
+from math import atan2, hypot, pi
 import struct
 from stations import strips
 from PIL import Image, ImageDraw
-from cardstyle import brush_mask, fit, line, stamp
-from fontrender import bitmap, group_font
+import brushfont
+from cardstyle import brush_mask, fit, palette, soften, stamp
+from fontrender import bitmap
 from pottery import ROW, fill
 
 GRAPHIC_OVERRIDES = ROOT / "translation/graphic_overrides.json"
@@ -48,7 +50,7 @@ def paste(grid,x,y,label):
 CARD_FONT="04B_03__.TTF"
 GUIDE_FONT="ImpactfulBits.ttf"
 # Title logo: palette indices of the original black ink and white border.
-INK,WHITE,LOGO_CENTRE,LOGO_BASE=65,253,128,96
+INK,WHITE=65,253
 
 def controls(d,base,labels):
     # Each screen consists of 48 4x4-tile blocks. Rebuild the local dictionary
@@ -155,20 +157,49 @@ def gear(files):
         paste(grid,x,y,bitmap(text,w,h,fg,0,bg))
         yield 996,off,b"".join(pack(grid,i,j) for j in range(0,64,8) for i in range(0,64,8))
 
+# The logo's letters: (y, height, narrowing, tilt), staggered like ゴエモン.
+LOGO_LEFT,LOGO_GAP=36,.8
+LOGO_LETTERS=[(46,48,.665,-4),(54,40,.67,3),(47,44,.645,-2),(51,46,.655,2),(46,42,.67,-4),(50,46,.645,3)]
+# Small lines: (x, y, height, narrowing).
+SUBTITLE=[(38,103,12,.76),(44,119,12,.76),(38,34,11,.92)]
+
 def logo(d):
     """Rebuild the logo screen: the emblem without its Japanese lettering
     (art/title_emblem.png, palette indices of the original) and the English."""
-    name,first,second=(ROOT/"translation/title.txt").read_text(encoding="utf8").splitlines()
+    name,*lines=(ROOT/"translation/title.txt").read_text(encoding="utf8").splitlines()
     image=Image.open(ROOT/"art/title_emblem.png")
     assert image.mode=="P" and image.size==(256,192)
     flat=image.tobytes()
     grid=[list(flat[y*256:y*256+256]) for y in range(192)]
-    big=line(name,3.3,3.6)[0]
-    stamp(grid,big.crop((-4,-4,big.width+4,big.height+4)),INK,[(WHITE,3),(INK,1)],
-          LOGO_CENTRE-big.width//2-4,LOGO_BASE-round(16*3.6)-4)
-    # Staggered so that both lines stay inside the emblem's own map blocks.
-    for text,x,y in ((first,38,136),(second,102,158)):
-        stamp(grid,brush_mask(text,148,24,1.35),INK,[(WHITE,2),(INK,1)],x,y)
+    letters,x=[],LOGO_LEFT
+    assert len(name)==len(LOGO_LETTERS)
+    for ch,(y,high,narrow,tilt) in zip(name,LOGO_LETTERS):
+        letters.append((ch,x,y,high,narrow,tilt))
+        x+=brushfont.LOGO[ch][0]*narrow*high/100+LOGO_GAP
+    big=brushfont.draw(image.size,letters,.95,.4,glyphs=brushfont.LOGO)
+    small=brushfont.draw(image.size,[l for text,at in zip(lines,SUBTITLE,strict=True)
+                                     for l in brushfont.row(text,*at)],.95,.35)
+    # Soft edges are blended with the emblem and matched to its own palette.
+    flat=image.getpalette()
+    colour=[tuple(flat[3*i:3*i+3]) for i in range(256)]
+    usable=sorted({v for row in grid for v in row}-{0})
+    nearest={}
+    layers=brushfont.raised(big)+[(brushfont.grow(small,1.3),False),(small,True)]
+    layers=[(mask.load(),colour[INK if dark else WHITE]) for mask,dark in layers]
+    for y in range(192):
+        for x in range(256):
+            cover=[(m[x,y],c) for m,c in layers if m[x,y]]
+            if not cover: continue
+            under=colour[grid[y][x]]
+            if not grid[y][x]:
+                # The scene behind shows through here, so the edge stays crisp.
+                if max(a for a,c in cover)<128: continue
+                under=colour[WHITE]
+            for a,c in cover:
+                under=tuple(round(u+(v-u)*a/255) for u,v in zip(under,c))
+            if under not in nearest:
+                nearest[under]=min(usable,key=lambda i:sum((u-v)**2 for u,v in zip(under,colour[i])))
+            grid[y][x]=nearest[under]
     # Keep the tiles still in use where they are and reuse the freed slots.
     cells=[(x,y,0x210c0+struct.unpack_from("<H",d,0x214a0+2*(y//32*8+x//32))[0]*32
             +2*(y//8%4*4+x//8%4)) for y in range(0,192,8) for x in range(0,256,8)]
@@ -191,6 +222,40 @@ def logo(d):
             yield 0x190c0+64*slots[tile],tile
         yield at,struct.pack("<H",slots[tile])
 
+# Title plaques: cream lettering on a dark edge; the others are the reverse.
+PALE_TITLES={"MINIGAMES","OPTIONS","BOSS","IMPACT"}
+
+def title_label(text,art):
+    """One wooden plaque of the title screen, over the empty plank."""
+    h,w=len(art),len(art[0])
+    main=w>=120
+    high=21 if main else 18
+    middle,centre=h/2,w/2
+    if main:
+        # The original artwork is centred on the plank; its sprites are not.
+        rows=[y for y,row in enumerate(art) if sum(map(bool,row))>w//2]
+        columns=[x for x in range(w) if sum(bool(row[x]) for row in art)>8]
+        middle=(rows[0]+rows[-1]+1)/2
+        centre=(columns[0]+columns[-1]+1)/2
+    natural=brushfont.natural_width(text)*high/100
+    narrow=min(1,(2*min(centre,w-centre)-(5 if main else 10))/natural)
+    x=centre-natural*narrow/2
+    # Condensed lines need lighter strokes to keep the letters open.
+    weight=max(.8,min(1.1,1.1*narrow+.15))
+    ink=brushfont.draw((w,h),brushfont.row(text,x,middle-high/2,high,narrow),weight,.35)
+    rim=brushfont.grow(ink,2).load()
+    ink=ink.load()
+    # Dark to light in the plaque palette; the main menu's light is cream.
+    ramp=[1,3,5,8,13,14 if main else 15]
+    level=[0,55,110,140,217,235]
+    grid=[[0]*w for _ in range(h)]
+    for y in range(h):
+        for x in range(w):
+            if rim[x,y]<128: continue
+            light=ink[x,y] if text in PALE_TITLES else 255-ink[x,y]
+            grid[y][x]=ramp[min(range(6),key=lambda i:abs(level[i]-light*235/255))]
+    return grid
+
 def mirrored(grid,box,x0,x1):
     """Fill box with the clean columns x0..x1 repeated back and forth."""
     n=x1-x0
@@ -211,33 +276,75 @@ def ramped(ramp,mask):
     return lambda y:ramp[max(0,min(len(ramp)-1,(y-top)*len(ramp)//(bottom-top)))]
 
 # Minigame plaques: the part of each that is lettering, not artwork.
-GAME_TEXT={"IMPACT":(46,155),"QUARTH":(42,130),"EXIT":(5,75),"SPACE|MANBOW":(29,155)}
+GAME_TEXT={"IMPACT":(46,155),"QUARTH":(42,130),"EXIT":(5,75),"SPACE|MANBOW":(25,155)}
+# The coloured rays around the white burst of light behind the lettering.
+RAYS={"IMPACT":(6,9,6,6,9),"QUARTH":(5,7,10,7,5,10),"SPACE|MANBOW":(7,5,7,10,7)}
+# Palettes (file, offset) of the soft-edged labels.
+COLOURS={"game":(1637,0x176b8),"EXIT":(1637,0x176d8),"tab":(1289,0x7440),
+         "RESTORE DEFAULTS":(1289,0x7460),"BACK":(1289,0x7480),
+         "title":(1289,0xe670),"heading":(1289,0x7420),"STEREO":(1289,0xe690),"MONO":(1289,0xe690)}
+SPEAKER={"STEREO":6,"MONO":4}
+# Row on which the original centres each label of the small option plank.
+OPTION_ROW={"RESTORE DEFAULTS":23,"RETURN TO TITLE":12,"DONE":11}
 
-def plaque(style,text,art,scale):
+def burst(art,x0,x1,y0,y1,rays,wide=.34):
+    """Rays of colour around a ragged white glow, as behind the original titles."""
+    cx,cy=(x0+x1)/2,(y0+y1)/2
+    for y in range(y0,y1):
+        for x in range(x0,x1):
+            dx,dy=x+.5-cx,y+.5-cy
+            turn=(atan2(dy*1.6,dx)/(2*pi)+.5)*60
+            # The glow ends in points that follow the rays.
+            point=abs(turn%3-1.5)/1.5
+            lit=hypot(dx/((x1-x0)*wide),dy/((y1-y0)*.8))<.9+.25*point
+            art[y][x]=15 if lit else rays[int(turn)%len(rays)]
+
+def plaque(style,text,art,scale,files):
     """Letter one label over its original art, with the Japanese removed."""
     h,w=len(art),len(art[0])
+    colours=palette(files[COLOURS[style][0]],COLOURS[style][1]) if style in COLOURS else None
+    if text in COLOURS and style!="shaded":
+        colours=palette(files[COLOURS[text][0]],COLOURS[text][1])
     if style=="game":
         x0,x1=GAME_TEXT[text]
         for y in range(h):
             edge=min(y,h-1-y)
-            # Its own gradient for EXIT, the main background colour otherwise.
-            back=art[y][6] if text=="EXIT" else 9 if text=="IMPACT" else 10
-            art[y][x0:x1]=[(1,1,15,15,1)[edge] if edge<5 else back]*(x1-x0)
-        stamp(art,brush_mask(text,x1-x0,h-10,scale),1,[(15,2)],x0,5)
+            # EXIT keeps its own gradient.
+            art[y][x0:x1]=[(1,1,15,15,1)[edge] if edge<5 else art[y][6]]*(x1-x0)
+        city="|" in text
+        if text in RAYS: burst(art,x0,x1,5,h-5,RAYS[text],.26 if city else .34)
+        if city:
+            # The night skyline with lit windows runs on along the bottom.
+            for x in range(x0,x1):
+                roof=(8,8,8,5,5,10,10,10,10,6,6,6,9,9,4,4,4,7,7,7,7)[(x-x0)%21]
+                for y in range(h-5-roof,h-5):
+                    window=x%3==1 and (h-y)%3==0 and (x*7+y*5)%11<7
+                    art[y][x]=6 if window else 1
+        mask=brush_mask(text,x1-x0,h-10-2*city,scale,soft=True,
+                        weight=1.2 if city else 1 if text in RAYS else None)
+        soften(art,mask,1,15,2,colours,x0,5)
     elif style=="tab":
         if w>150:
             mirrored(art,(30,3,160,21),8,30)
         else:
             for y in range(4,20): art[y][10:78]=[art[y][9]]*68
-        stamp(art,brush_mask(text,w-24,24,scale),1,[(15,2)],8)
+        soften(art,brush_mask(text,w-24,24,scale,soft=True),1,15,2,colours,8)
     elif style=="heading":
         ramp=row_ramp([row[24:136] for row in art],{0,1,2,3,15})
         art=[[row[0]]*w for row in art]
-        mask=brush_mask(text,w-16,26,scale)
-        stamp(art,mask,ramped(ramp,mask),[(1,2)],8)
+        mask=brush_mask(text,w-10,26,scale,soft=True,weight=.95)
+        soften(art,mask,ramped(ramp,mask),1,2,colours,5)
+    elif style=="option":
+        art=[[0]*w for _ in range(h)]
+        # The original leaves the right end of the sprites empty.
+        stamp(art,brush_mask(text,w*23//25,18,scale),1,[(15,2)],0,OPTION_ROW[text]-9)
     elif style=="choice":
         mirrored(art,(10,0,w-4,h),1,10)
         stamp(art,brush_mask(text,w,h,scale,0),15)
+    elif colours:
+        # Like the original, the lettering sits in the upper part of its sprite.
+        art=[[0]*w for _ in range(h)]
+        soften(art,brush_mask(text,w,24,scale,soft=True),SPEAKER.get(text,1),15,2,colours)
     else:
         ramp=row_ramp(art,{0,1,15}) if style=="shaded" else [1]
         art=[[0]*w for _ in range(h)]
@@ -246,46 +353,6 @@ def plaque(style,text,art,scale):
         mask=brush_mask(text,w-2*margin,h,scale)
         stamp(art,mask,ramped(ramp,mask),[(15,2)],margin)
     return art
-
-def guides(files):
-    labels=(ROOT/"translation/guides.tsv").read_text(encoding="utf8").splitlines()[1:]
-    assert len(labels)==6
-    rows=[l.split("\t") for l in labels]
-    pairs=[p.split(" ",1) for h,k in rows for p in k.split("|")]
-    head=group_font([(h,228,27,0,2) for h,k in rows])
-    keyf=group_font([(k,60,23,0,2) for k,a in pairs])
-    actf=group_font([(a,126,23,0,2) for k,a in pairs])
-    for bank,base,maps,limit,red in [(1637,0,[(0,0x6020)],768,4),
-            (1637,0x6620,[(i+1,0xe640+0x600*i) for i in range(4)],1024,4),
-            (974,0,[(5,0x6020)],768,5)]:
-        data=files[bank]
-        tiles={bytes(32):0}
-        for idx,m in maps:
-            heading,labels_text=labels[idx].split("\t")
-            keys=labels_text.split("|")
-            grid=[[15]*256 for _ in range(192)]
-            paste(grid,14,15,bitmap(heading,228,27,15,0,red,pad=2,font=head[0],size=head[1]))
-            for j,pair in enumerate(keys):
-                key,action=pair.split(" ",1)
-                y=55+((4-len(keys))*15)+j*30
-                paste(grid,36,y,bitmap(key,60,23,15,0,red,pad=2,font=keyf[0],size=keyf[1]))
-                paste(grid,98,y,bitmap(action,126,23,1,0,15,pad=2,font=actf[0],size=actf[1]))
-            refs=bytearray(1536)
-            for j in range(768):
-                x,y=j%32,j//32
-                k=(47-(y//4*8+x//4))*16+y%4*4+x%4 if bank==974 else j
-                if y in (0,23):
-                    value=struct.unpack_from("<H",data,m+2*k)[0]
-                    off=base+(value&1023)*32
-                    tile=bytes(data[off:off+32])
-                    flags=value&0xfc00
-                else:
-                    tile=pack(grid,x*8,y*8)
-                    flags=0
-                struct.pack_into("<H",refs,k*2,flags|tiles.setdefault(tile,len(tiles)))
-            yield bank,m,bytes(refs)
-        assert len(tiles)<=limit
-        yield bank,base,b"".join(tiles)
 
 def overlay(result,manual):
     """Lay hand-edited ranges over the generated ones, patching any overlap."""
@@ -320,7 +387,8 @@ def writes(files):
         for bank,off,data in gear(files):
             put(bank,off,data)
     if enabled("guides"):
-        for bank,off,data in guides(files):
+        import guides
+        for bank,off,data in guides.writes(files):
             put(bank,off,data)
     if enabled("bosses"):
         for line in (ROOT/"translation/bosses.tsv").read_text(encoding="utf8").splitlines()[1:]:
@@ -367,9 +435,9 @@ def writes(files):
                 left+=w
     # Center the new single-word labels on the animated title plaques:
     # PLAY, SEND, SOUND, TEST, BOSS, IMPACT.
-    PLAQUE_SHIFT={0x26c:(-29,2),0x2bc:(-27,-2),0x33c:(-7,-16),0x334:(-7,-16),
-                  0x384:(-18,-16),0x37c:(-18,-16),0x2e4:(0,-8),0x2dc:(0,-8),
-                  0x314:(-4,-8),0x304:(-4,-8)}
+    PLAQUE_SHIFT={0x26c:(-29,6),0x2bc:(-27,1),0x33c:(-7,-12),0x334:(-7,-12),
+                  0x384:(-18,-13),0x37c:(-18,-13),0x2e4:(-4,-4),0x2dc:(-4,-4),
+                  0x314:(-4,-4),0x304:(-4,-4)}
     if enabled("interface"):
         for at in range(0x24690,0x253c0,8):
             x,y,k,s=struct.unpack_from("<hhHH",files[1061],at)
@@ -384,11 +452,10 @@ def writes(files):
                 put(983,at,data)
     if enabled("interface"):
       rows=[l.split("\t") for l in (ROOT/"translation/interface.tsv").read_text(encoding="utf8").splitlines()[1:]]
-      RIM={"file":15}
       def box(style,layout):
           ps=[list(map(int,p.split(":")[1:])) for p in layout.split(",")]
           w=max(x+pw for x,y,pw,ph in ps); h=max(y+ph for x,y,pw,ph in ps)
-          return {"tab":(w-8,22),"heading":(w,20)}.get(style,(w,h))
+          return {"tab":(w-8,22),"heading":(w,20),"option":(w*23//25,17)}.get(style,(w,h))
       def group(num,style,layout):
           # Labels shown together share one size: same file, style and height;
           # wide title plaques (main menu, GAME OVER) form their own group.
@@ -396,16 +463,10 @@ def writes(files):
           return num,style,h,w>=120
       def game_scale(text):
           x0,x1=GAME_TEXT[text]
-          return fit([(text,x1-x0,38 if text!="EXIT" else 22)],limit=2.6)
-      members={}
-      for num,style,layout,text in rows:
-          if style in RIM:
-              w,h=box(style,layout)
-              members.setdefault(group(num,style,layout),[]).append((text,w,h,RIM[style],0))
-      sizes={k:group_font(v) for k,v in members.items()}
-      BRUSH={"title","option","choice","tab","heading"}
+          return fit([(text,x1-x0,{"EXIT":22,"SPACE|MANBOW":35}.get(text,38))],limit=3,squeeze=.62)
+      BRUSH={"title","option","choice","tab","heading","file"}
       # Labels shown together also share one brush scale.
-      inner={"tab":(16,2),"heading":(16,0)}
+      inner={"tab":(28,4),"heading":(10,0),"choice":(8,3)}
       scales={}
       for num,style,layout,text in rows:
           if style in BRUSH and style!="game" and text!="-":
@@ -415,7 +476,6 @@ def writes(files):
       scales={k:fit(v,0 if k[1]=="choice" else 2) for k,v in scales.items()}
       for num,style,layout,text in rows:
         bank=int(num)
-        font,fsize=sizes[group(num,style,layout)] if style in RIM else (None,None)
         if style=="slot":
             # Map cells are 8 pixels to the left of the source tile sheet.
             y=int(layout)
@@ -435,11 +495,10 @@ def writes(files):
         w=max(x+pw for t,x,y,pw,ph in pieces)
         h=max(y+ph for t,x,y,pw,ph in pieces)
         key=group(num,style,layout)
-        colors={"title":(1,15,0),"file":(1,15,0),"choice":(15,0,1),"pause":(15,0,2)}
+        colors={"title":(1,15,0),"file":(1,15,0),"pause":(15,0,2)}
         start=BASE[bank]
         if style=="option":
             start=0xe7d0
-            style="title"
         if style in ("tab","heading"):
             start=0x27a0
         if (key in scales or style=="game") and text!="-":
@@ -453,11 +512,12 @@ def writes(files):
                 # The music tab has the widest clean ends of the shared pattern.
                 for t,x in ((0xb4,128),(0xd4,64),(0xf4,0)):
                     paste(art,x,0,unpack(files[bank],start+t*32,64,32))
-            grid=plaque("shaded" if bank==1065 else style,text,art,
-                        game_scale(text) if style=="game" else scales[key])
+            # Only the sound menu's own labels are known to use these palettes.
+            how="shaded" if bank==1065 else "plain" if style in ("title","file") and bank!=1289 else style
+            grid=title_label(text,art) if bank==1061 else plaque(how,text,art,
+                        game_scale(text) if style=="game" else scales[key],files)
         else:
-            grid=bitmap("" if text=="-" or style=="pause" else text,w,h,*colors[style],
-                         font=font,size=fsize)
+            grid=[[colors[style][2]]*w for _ in range(h)]
         if style=="pause":
             # Same small face as the item cards, lines kept close together.
             n=8*len(text.split("|"))+1

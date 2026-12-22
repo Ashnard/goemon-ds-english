@@ -32,13 +32,13 @@ The vertical location signs come from env_sub_ko04f.dat, file 1007; see [Locatio
 
 ## Interface and title graphics
 
-`tools/interface.py` and `tools/stations.py` edit the game's existing 4bpp tiles and tile maps in place, without relocating data. They cover the title logo and subtitle (`translation/title.txt`, drawn on `art/title_emblem.png`), title plaques, file-select labels and slots, sound options, pause menu, controls and guide screens, item cards, boss cards and the file-screen route maps. The tables are `translation/interface.tsv` (hex tile layouts), `controls.tsv`, `guides.tsv`, `bosses.tsv`, `stations.tsv` and `gear.tsv`. Map 4 has a 360-tile dictionary and uses all of it, so its FUTAGAWA panel is aligned to an 8 px tile column. `tools/verify.py` reads back every written range.
+`tools/interface.py` and `tools/stations.py` edit the game's existing 4bpp tiles and tile maps in place, without relocating data. They cover the title logo and subtitle (`translation/title.txt`, drawn on `art/title_emblem.png` inside x 32–223, because the outer map blocks are shared), title plaques, file-select labels and slots, sound options, pause menu, controls and guide screens, item cards, boss cards and the file-screen route maps. The tables are `translation/interface.tsv` (hex tile layouts), `controls.tsv`, `guides.tsv`, `bosses.tsv`, `stations.tsv` and `gear.tsv`. Map 4 has a 360-tile dictionary and uses all of it, so its FUTAGAWA panel is aligned to an 8 px tile column. `tools/verify.py` reads back every written range.
 
 Hand edits go through `tools/textgraphics.py`; the workflow is in the [README](../../README.md#edit-the-graphics-by-hand). Edits are stored in `translation/graphic_overrides.json`.
 
 - Interface labels, controls, route maps, item cards and boss cards own their tiles, so `tools/interface.py` lays each edited file over the generated art.
 - Guides, chapter cards, credits, location signs and the title are replaced as whole sections. The town signs are not exported and stay generated.
-- The hero-select guide (`env_cs.dat`, guide 5) uses a permuted 4x4-block map order.
+- `tools/guides.py` rebuilds the six guide screens; `python -X utf8 tools/guides.py preview` writes them to `work/guides.png`. The hero-select guide (`env_cs.dat`, guide 5) uses a permuted 4x4-block map order and its own palette.
 - Route maps and the title reject edits to blocks the game reuses elsewhere.
 - Credit pages keep their original block-map and tile capacities, so painting into an empty block can be rejected.
 
@@ -82,7 +82,7 @@ The labels `1st Chapter`–`7th Chapter` and `Final Chapter` span three 64 px wi
 | 25, 26, 27 | `0x29614`, `0x29e14`, `0x2a614` | 64x64 | 優 / 良 / 不 stamps |
 | 28 | `0x2ae14` | 256x64 | スタート START banner with the button icon |
 
-`tools/pottery.py` decodes these, removes the Japanese by filling from neighbouring art (row fill for wood, banners and frames; diagonal fill along the paper grain; button paper rebuilt as a row gradient; stamp rings kept by connectivity), letters `translation/pottery.tsv` with GrapeSoda 16 px (Comicoro for the signboard halves and, at 32 px with an ink-colour rim for weight, the MODEL header; Microserif 10 px for the 16x16 seals), and re-deduplicates each screen into its own 769 slots (used: 706, 730, 699, 761). `python -X utf8 tools/pottery.py preview` writes original | English sheets to `work/pottery/`. `tools/build.py` and `tools/verify.py` apply and read back the 60 ranges.
+`tools/pottery.py` decodes these, removes the Japanese by filling from neighbouring art (row fill for wood, banners and frames; diagonal fill along the paper grain; button paper rebuilt as a row gradient; stamp rings kept by connectivity), letters `translation/pottery.tsv` with the brush alphabet of `tools/brushfont.py` (GrapeSoda 16 px for small text, Microserif 10 px for the 16x16 seals), and re-deduplicates each screen into its own 769 slots (used: 706, 735, 699, 761). `python -X utf8 tools/pottery.py preview` writes original | English sheets to `work/pottery/`. `tools/build.py` and `tools/verify.py` apply and read back the 60 ranges.
 
 ## Clear banner, boss gauge and map seals (`tools/hudart.py`)
 

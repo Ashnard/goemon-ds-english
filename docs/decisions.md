@@ -36,22 +36,28 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 
 ## Title and menu lettering
 
-- The title logo is English: a large GOEMON over the original flower emblem and tengu mask, with TENGU TROUBLE / ON THE TOKAIDO staggered below. `art/title_emblem.png` is the emblem with the Japanese lettering removed and the art behind it repaired.
+- The title logo is English: a large GOEMON over the original flower emblem and tengu mask, with a small GANBARE above it, as がんばれ is in the original, and TENGU TROUBLE / ON THE TOKAIDO staggered below. The letters are hand-drawn after the Japanese ones: heavy level strokes, blunt slanted ends, uneven heights, a thin white rim and a drop shadow. The tengu mask and the red stamp stay uncovered.
+- The title's wooden planks alternate cream-edged black and black-edged cream lettering, as in the original.
+- `art/title_emblem.png` is the emblem with the Japanese lettering removed and the art behind it repaired: its round golden lobes, the clouds and the blossoms.
 - Large lettering fills its plaque as the Japanese did, and the original textured frames and minigame artwork are kept.
 - ボス＆インパクト is BOSS & IMPACT (was BOSS + IMPACT).
-- Vertical signs, pause icons, guides and small text keep the 16 px or smaller faces: their boxes have no room for more.
+- Menus, guides, cards and banners use the same brush letters as the title, so they match it.
+- The minigame plaques keep their artwork. The light burst behind the name and the SPACE MANBOW night skyline are redrawn where the Japanese covered them.
+- STEREO is red and MONO blue-grey, as in the original.
+- The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five screens that share it, because each one covers a different part with text.
+- Vertical signs, pause icons and small text keep the 16 px or smaller faces: their boxes have no room for more.
 
 ## Chapter cards, banner and credits
 
 - Titles: GOEMON RETURNS?, RAID TENGU CULT, CAPTIVE SISTER, FESTIVAL MYSTERY, YAMATAI MASAKADO, LUCKY GODS HIDE AND SEEK, GREAT TENGU ADMIRAL PERRY, DUEL EDO CASTLE. ペルリ提督 is ADMIRAL PERRY (was GENERAL PERRY).
-- Labels are ordinals (`1st Chapter` to `Final Chapter`) at 32 px. GrapeSoda is the main face and Comicoro is used for the production credits.
-- The cards follow the Japanese art: red label, purple first line at the left, green second line at the right, all shaded with a white border and black edge. Every title is the same size. The letters are GrapeSoda at 32 px with rounded corners.
+- Labels are ordinals (`1st Chapter` to `Final Chapter`) at 32 px. They use the brush letters, and the production credits use Comicoro.
+- The cards follow the Japanese art: red label, purple first line at the left, green second line at the right, all shaded with a white border and black edge. Every title is the same size.
 - The clear banner is CHAPTER N CLEAR!, two letters per original sprite.
 - End credits follow the game's published English credits, including the nicknames in parentheses.
 
 ## Text graphics
 
-- The pixel fonts in `fonts/` are drawn only at native size, except for the large GrapeSoda lettering, which is enlarged with rounded corners. See [fonts.md](fonts.md).
+- The pixel fonts in `fonts/` are drawn only at native size. Large lettering is hand-drawn. See [fonts.md](fonts.md).
 - Labels shown together share one face and size.
 - Small Japanese sub-captions stay blank on purpose: the ミニゲーム/サウンド/データ headers and the GAME OVER sub-line.
 - Nameplates use one hand-drawn alphabet at one size, `tools/platefont.py`. Suzu, Guest and Bushi have a 16 px plate and use narrower letters of the same height.

@@ -283,16 +283,12 @@ def letter(grid, text, box, fg, rim=None, font=FONT, size=16, pitch=None, align=
         draw(grid, pts, ox, base + n * pitch, fg, rim)
 
 
-def stack(grid, text, box, fg, rim=None, font=FONT, size=16, gap=3):
-    """Letter a word vertically, one centred capital per row (tall buttons)."""
+def stack(grid, text, box, fg, pitch=12):
+    """Letter a word vertically, one centred brush capital per row (tall buttons)."""
     x, y, w, h = box
-    cap = cap_height(font, size)
-    block = len(text) * cap + (len(text) - 1) * gap
-    assert block <= h, (text, block, h)
-    top = y + (h - block) // 2
+    top = y + (h - pitch * len(text)) // 2
     for n, ch in enumerate(text):
-        pts, lw = line_points(ch, font, size)
-        draw(grid, pts, x + (w - lw) // 2, top + n * (cap + gap) + cap, fg, rim)
+        stamp(grid, brush_mask(ch, w, pitch, 1.1, 0), fg, (), x, top + n * pitch)
 
 
 # --- the edits -----------------------------------------------------------------
@@ -350,7 +346,7 @@ def edit_cells(d, t):
     for i in (6, 7, 8, 9):     # tall DONE / REDO buttons: keep the frame, clear the paper
         g = grids[i]
         repaper(g, (5, 5, 29, 59))
-        stack(g, t[SPRITES[i]], (5, 5, 24, 54), 1, gap=4)
+        stack(g, t[SPRITES[i]], (5, 5, 24, 54), 1)
         out[i] = g
     for i in (50, 51):         # square OK buttons
         g = grids[i]

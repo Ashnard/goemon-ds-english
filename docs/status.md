@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 3 (RC3). Checksums, screenshots and evidence are in [rc3.md](rc3.md).
+The current release is release candidate 3 (RC3). Checksums, screenshots and evidence are in [rc3.md](rc3.md). The hand-drawn lettering on the title, menus, guides, chapter cards and banners is newer than RC3 and will be in the next release.
 
 ## Translated
 
@@ -35,13 +35,13 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Checked
 
 - Every translated range is read back by `tools/verify.py`, which also confirms nothing else in the ROM changed.
-- Seen in the emulator: title, file select, pause menu, controls, title submenus, minigame menu, GAME OVER, opening trial and jail, storybook samples, all eight chapter cards, the clear banner, a pottery round and the end credits.
+- Seen in the emulator: title, file select, pause menu, controls, title submenus, sound options, minigame menu, GAME OVER, opening trial and jail, storybook samples, all eight chapter cards, the clear banner, a pottery round and the end credits.
 - Every text graphic was compared with its Japanese original.
 
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
-- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the TEST label, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, and the hero-select guide.
+- Graphics seen only as rendered images: pottery rank titles, clay choice and rules, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, and every guide screen except PLAY MINIGAMES.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware.
 
