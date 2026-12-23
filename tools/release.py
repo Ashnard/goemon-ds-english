@@ -47,8 +47,8 @@ Patched game:
 Start a fresh game from a cold boot; do not load an old savestate.
 
 TRANSLATED
-Story, towns, shops, storybook, menus, item and boss cards, signs, minigame
-graphics, chapter cards and end credits.
+Story, towns, shops, storybook, menus, item and boss cards, signs, minigame and
+Goemon Impact graphics, chapter cards and end credits.
 
 KNOWN ISSUES
 - Tested in the DeSmuME emulator. An earlier build was tried on a real DS.
