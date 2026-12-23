@@ -12,7 +12,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
-- [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
+- [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [Impact battle files](docs/re/impact.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
 - Earlier releases: [RC6](docs/rc6.md), [RC5](docs/rc5.md), [RC4](docs/rc4.md), [RC3](docs/rc3.md), [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
 
 ## Play
@@ -46,6 +46,7 @@ The tables in `translation/` hold all the text. Vertical bars separate lines or 
 | `plates.tsv` | Speaker nameplates |
 | `interface.tsv`, `controls.tsv`, `guides.tsv`, `title.txt` | Menus, controls, guide screens, title |
 | `gear.tsv`, `bosses.tsv`, `pottery.tsv` | Item cards, boss cards, pottery minigame |
+| `impact.tsv` | Goemon Impact battles: controller, mails, cards, pop-ups |
 | `locations.tsv`, `towns.tsv`, `stations.tsv` | Signs and route maps |
 
 - Offsets are hexadecimal positions in the game file.

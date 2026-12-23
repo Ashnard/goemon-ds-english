@@ -52,6 +52,52 @@ GUIDE_FONT="ImpactfulBits.ttf"
 # Title logo: palette indices of the original black ink and white border.
 INK,WHITE=65,253
 
+# Room for a letter on the pause buttons, where it differs from the usual 85.
+PAUSE_WIDTH={"M":125,"I":42,"-":45,"N":95,"A":100,"V":112,"E":75,"L":75}
+
+def pause_letter(ch,wide,high):
+    """One brush letter at most `wide` pixels across, cropped to its ink."""
+    # Letters with slanted strokes fill up first; they get a thinner brush.
+    weight=.5 if ch in "AMNRV" else .72
+    narrow=1.0
+    while True:
+        ink=brushfont.draw((48,high+6),[(ch,8,2,high,narrow,0)],weight,.2)
+        ink=ink.point(lambda v:255 if v>=120 else 0)
+        left,_,right,_=ink.getbbox()
+        if right-left<=wide: return ink.crop((left,2,right,2+high))
+        narrow-=.02
+
+def pause_button(text,data,tile):
+    """A 32x32 pause button: black brush letters on the original's wave pattern.
+
+    Pixels under or beside the Japanese ink come from the other four buttons,
+    or from the mirror image: ink only darkens, so the lightest one is clean.
+    """
+    old=[unpack(data,BASE[983]+512*k,32,32) for k in range(5)]
+    grid=[[max(g[y][i] for g in old for i in (x,31-x)) for x in range(32)] for y in range(32)]
+    own=old[tile//16]
+    for y in range(32):
+        for x in range(32):
+            if min(own[j][i] for j in range(max(0,y-1),min(32,y+2))
+                   for i in range(max(0,x-1),min(32,x+2)))>6: grid[y][x]=own[y][x]
+    rows=text.split("|")
+    high,step={1:(15,0),2:(12,13)}[len(rows)]
+    mask=Image.new("L",(26,26))
+    for n,row in enumerate(rows):
+        # Every letter is fitted by itself, so one pixel always parts them.
+        room=24-(len(row)-1)
+        unit=min(high/100,room/sum(PAUSE_WIDTH.get(ch,85) for ch in row))
+        letters=[pause_letter(ch,max(2,round(PAUSE_WIDTH.get(ch,85)*unit)),high) for ch in row]
+        x=(26-sum(m.width for m in letters)-len(row)+1)//2
+        y=(26-high-step*(len(rows)-1)+1)//2+n*step
+        for m in letters:
+            mask.paste(m,(x,y))
+            x+=m.width+1
+    label=[row[3:29] for row in grid[3:29]]
+    stamp(label,mask,1)
+    paste(grid,3,3,label)
+    return grid
+
 def controls(files,base,labels):
     import guides
     d=files[983]
@@ -511,16 +557,7 @@ def writes(files):
         else:
             grid=[[colors[style][2]]*w for _ in range(h)]
         if style=="pause":
-            # Same small face as the item cards, lines kept close together.
-            n=8*len(text.split("|"))+1
-            paste(grid,0,(h-n)//2,bitmap(text,w,n,*colors[style],font=CARD_FONT,size=8))
-        if style=="pause":
-            for j in range(h):
-                for i in range(w):
-                    edge=min(i,j,h-1-j,w-1-i)
-                    if edge==0: grid[j][i]=1
-                    elif edge==1: grid[j][i]=14
-                    elif grid[j][i]==2: grid[j][i]=6+(h-j)//7
+            grid=pause_button(text,files[bank],pieces[0][0])
         covered=set()
         for t,x,y,pw,ph in pieces:
             part=[[0]*pw for _ in range(ph)]

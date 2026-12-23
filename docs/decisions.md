@@ -14,7 +14,7 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 
 ## Menus and item cards
 
-- The pause buttons read そうさ/アイテム/ちず/セーブ/タイトル. In the original ROM the first opens the controls and the fourth asks to save, so they are CONTROLS, ITEMS, MAP, SAVE and TITLE (were SAVE/ITEMS/MAP/HELP/TITLE).
+- The pause buttons read そうさ/アイテム/ちず/セーブ/タイトル. In the original ROM the first opens the controls and the fourth asks to save, so they are CONTROLS, ITEM, MAP, SAVE and TITLE (were SAVE/ITEMS/MAP/HELP/TITLE).
 - 武器チェンジ/アイテムチェンジ are SWAP WEAPON and SWAP ITEM.
 - Item cards follow the Japanese and the dialogue: おでん ODEN (was FAN), 人魚 MERMAID (was TAIL), 武者の兜 HELMET (was SCROLL), 信者のツボ JAR (was RELIC), 勾玉 JEWEL (was ORB, which clashed with the Seven Lucky Orbs), 小判 KOBAN and SUPER KOBAN (was COIN), バズーカ BAZOOKA and HOMING BAZOOKA (was GUN), 風船 BALLOON (was BALL), 鮭おにぎり SALMON RICE (was FISH RICE).
 - Item cards keep the original picture whole: `translation/gear.tsv` holds a traced outline for each one. Only the Japanese name is removed. Keeping the kanji under outlined English was tried, but the text covered the art.
@@ -47,7 +47,14 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - STEREO is red and MONO blue-grey, as in the original.
 - The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five guides and the controls screen, which share it, because each one covers a different part with text; what none of them shows is blended in.
 - Location and town signs use the brush letters, fitted into the part of the sign that stays visible above the dialogue box. Long place names split into two columns where the Japanese name divides (SHINA|GAWA); names that would still be too small use a plain pixel alphabet. The Tengu Cult signs read TENGU BRANCH and TENGU HOME, because the full name does not fit.
-- Pause icons and small text keep the 16 px or smaller faces: their boxes have no room for more.
+- The pause buttons use black brush letters on the coloured wave pattern, as in the original. ITEM is singular because five letters filled the button too tightly.
+- Other small text keeps the 16 px or smaller faces: its boxes have no room for more.
+
+## Goemon Impact battles
+
+- The controller is a mobile phone, so its labels use a small phone-style alphabet: 左/右パンチ L/R PUNCH, 鼻小判 KOBAN, 左/右移動 MOVE L/R, ガード GUARD, 必殺 SPECIAL, つかみ GRAB. The mails call the buttons by the same names.
+- マナー (manner mode, a phone's silent setting) is VIB, 圏外 is NO SIGNAL, 命 is HP, and the 金 mark is a drawn koban.
+- 連撃 is HITS. The life bar reads B. KATO for Bakataru Kato, whose name does not fit.
 
 ## Chapter cards, banner and credits
 

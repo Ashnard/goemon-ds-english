@@ -1,0 +1,86 @@
+kind	key	text
+button	left	L PUNCH
+button	koban	KOBAN
+button	right	R PUNCH
+button	moveleft	MOVE L
+button	moveright	MOVE R
+button	guard	GUARD
+button	special	SPECIAL
+button	grab	GRAB
+button	throw	THROW
+button	absorb	ABSORB
+sign	battle	BATTLE
+sign	mute	VIB
+sign	outside	NO|SIGNAL
+sign	newmail	NEW MAIL!
+sign	health	HP
+sign	inbox	INBOX
+versus	4b10	GOEMON|IMPACT/TENGU|ROCK
+versus	4f48	GOEMON|IMPACT/HOTPOT MASTER:|DAI-CHANKO
+versus	5388	GOEMON|IMPACT/TOUCH ROBOT:|TAISANBA|DS
+versus	581c	GOEMON|IMPACT/FINAL ROBOT:|TENGURI|KING
+versus	5ca0	BAKATARU|KATO/HOTPOT MASTER:|DAI-CHANKO
+versus	60b4	BAKATARU|KATO/FINAL ROBOT:|TENGURI|KING
+call	6514	FIGHT!
+call	6e38	VICTORY
+call	71b8	DEFEAT
+call	6898	NO|SIGNAL
+warning	6bec	The bomb is armed! Mash L and R to disarm it within 24 seconds!
+card	2c64	Final Robot (headless)|TENGURI KING
+card	2a24	Final Robot (broken nose)|TENGURI KING|* For production reasons, he is wearing joke glasses.
+card	2868	Final Robot (complete)|TENGURI KING
+card	26d0	Touch Robot|TAISANBA DS
+card	2558	Hotpot Master|DAI-CHANKO
+card	2428	TENGU ROCK
+card	2e28	Final Robot (? version)|TENGURI KING
+name	3be4	IMPACT
+name	370c	B. KATO
+name	3804	TENGU ROCK
+name	38fc	DAI-CHANKO
+name	39f4	TAISANBA DS
+name	3aec	TENGURI KING
+pop	here	HERE
+pop	take	GET!
+pop	hits	HITS
+pop	ouch	OUCH
+pop	health	HP
+pop	money	RYO
+pop	special	SP
+pop	shield	INV
+pop	reading	IN MAIL
+pop	full	SPECIAL
+mail	0	Wise Old Man|Words of Wisdom|Open with R PUNCH to start a combo.|R > L > R  or  R > R > L|will do heavy damage!
+mail	1	Wise Old Man|Words of Wisdom|Watch your signal!|You can't control Impact|when it says NO SIGNAL.
+mail	2	Wise Old Man|Words of Wisdom|Never, ever press the @ button!
+mail	3	Wise Old Man|Words of Wisdom|If you press the @ button by mistake,|hurry! Mash L and R to disarm it!
+mail	4	Wise Old Man|Words of Wisdom|The lower gauge is your special gauge.|Pick up items to fill it and you|can use a special move!
+mail	5	Wise Old Man|Words of Wisdom|When the special gauge is full,|press SPECIAL!
+mail	6	Wise Old Man|Words of Wisdom|Press GUARD to avoid enemy attacks!
+mail	7	Wise Old Man|Words of Wisdom|KOBAN fires coins from your nose.|They can destroy enemy shots.
+mail	8	Wise Old Man|Words of Wisdom|L PUNCH is an uppercut!|Use it to meet attacks from above!
+mail	9	Wise Old Man|Words of Wisdom|Press MOVE away from the enemy twice|to backstep! Use it to escape danger!
+mail	10	Wise Old Man|Words of Wisdom|If you drop the controller,|you can't control Impact.|Hurry and pick it up!
+mail	11	Tipster Old Man|Site of the Day|Diaries, downloads and more fun!|http://www.konami.jp/gs/game/goegoe/
+mail	12	Nature Society|WARNING: Stop this!|Don't destroy Kawasaki's lovely scenery!
+mail	13	Wise Old Man|Words of Wisdom|Press GUARD to ride out strong slaps!
+mail	14	Wise Old Man|Words of Wisdom|Press GRAB to grab the enemy!|Then press other buttons|to hit or throw it.
+mail	15	Wise Old Man|Words of Wisdom|Dai-Chanko does the sumo stomp|and shakes the ground.|Time your jump to avoid it,|or you will drop the controller!
+mail	16	Cranky Old Man|HEY!!|Eyes on the fight!!
+mail	17	Maa-kun|Um...|I want a robot like that too...
+mail	18	Wise Old Man|Words of Wisdom|PUNCH can stop the whirlpool attack.|Press it when he is in front of you!
+mail	19	Wise Old Man|Words of Wisdom|In the synchro attack, one is a fake!|Fire KOBAN before they get close|to find out which.
+mail	20	Wise Old Man|Words of Wisdom|When Taisanba throws something,|hit it back with an uppercut (L PUNCH).|If he can't return it,|it will do heavy damage!
+mail	21	Tipster Old Man|Try this game too!|Goemon Collection:|Yuki-hime and McGuinness
+mail	22	Hot-Blooded Old Man|HOT BLOOD!!|Take your burning love of robots|and hit the Touch Screen with it!
+mail	23	Wise Old Man|Words of Wisdom|You can guard in the middle of|an enemy combo.|Don't give up! Press GUARD!
+mail	24	Wise Old Man|Words of Wisdom|When he drills down from the sky,|backstep to escape danger!
+mail	25	Wise Old Man|Words of Wisdom|He will guard against a special move|if you just use it.|Use it to counter his attack!
+mail	26	Wise Old Man|Words of Wisdom|When he jumps at you with open legs,|he will do the Tenguri Throw.|You can't guard against it!|Hit him out of the sky|with an uppercut (L PUNCH)!
+mail	27	Tengu Monthly|In our next issue|Feature: Tenguri King|His childhood, and his wild dream|of transformation
+mail	28	Wise Old Man|To Omitsu|What lovely fireworks.|But you are lovelier still.
+advert	title	GANBARE GOEMON|TENGU TROUBLE|ON THE TOKAIDO
+advert	sale	Release date|June 23, 2005|Price|4,980 yen (5,229 with tax)
+advert	best	BEST TIME
+advert	time	TIME
+advert	start	GAME START
+advert	name	DAI|CHANKO

@@ -7,6 +7,7 @@ import lettering
 import cardlayout
 import credits
 import hudart
+import impact
 import pottery
 import storyart
 import storybook
@@ -138,6 +139,41 @@ def check_menus(original, built, base, items, allowed):
                 assert oval == bval
 
 
+def check_impact(original, built, fat, start, allowed):
+    """The battle files follow the font, unpack to the edited contents, and
+    differ from the original only in blocks that hold text."""
+    old = ndspy.rom.NintendoDSRom(original).files
+    end = start
+    for index, expected in impact.files(old).items():
+        entry = fat+8*index
+        at, stop = struct.unpack_from("<II", built, entry)
+        assert at == end+511 & ~511 and stop <= len(built), index
+        assert all(b == 255 for b in built[end:at])
+        end = stop
+        raw = built[at:stop]
+        data, size = impact.unlz(raw)
+        assert data == expected and size == len(raw), index
+        assert len(data) <= struct.unpack_from("<I", old[index])[0] >> 8, index
+        allowed.append((entry, entry+8))
+        before = old[index]
+        before = impact.unlz(before)[0] if before[0] == 0x10 else impact.unhuff(before)
+        # Same load records: only the place and packed size of a block may change.
+        moved = 0
+        for p in range(0, len(before)-15, 4):
+            kind, source, target, count = struct.unpack_from("<4I", before, p)
+            if kind != 0x20 or not 0x80000000 <= source < 0x80000000+len(before) or target >> 24 != 6:
+                continue
+            kind, place, target2, count2 = struct.unpack_from("<4I", data, p)
+            assert (kind, target2, bool(count2)) == (0x20, target, bool(count)), (index, hex(p))
+            block, size = impact.unlz(data, place & 0x7fffffff)
+            was, _ = impact.unlz(before, source & 0x7fffffff)
+            assert not count2 or count2 == size, (index, hex(p))
+            assert len(block) == len(was) or index == impact.MAIL, (index, hex(p))
+            moved += 1
+        assert moved, index
+    return end
+
+
 def verify(path):
     check()
     original = (ROOT/"rom/goemon.nds").read_bytes()
@@ -149,7 +185,9 @@ def verify(path):
     assert struct.unpack_from("<H", built, 0x15e)[0] == _common.crc16(built[:0x15e])
     fs, fe = bounds(built, 1629)
     ms, me = bounds(built, 1630)
-    assert struct.unpack_from("<I", built, 0x80)[0] == fe
+    allowed = []
+    used = check_impact(original, built, fat, fe, allowed)
+    assert struct.unpack_from("<I", built, 0x80)[0] == used
     assert struct.unpack_from("<I", built, ms+4)[0] == 1500+len(CHARS)
     assert me-ms == 220+6*(1500+len(CHARS))
     oldfs, oldfe = bounds(original, 1629)
@@ -169,7 +207,7 @@ def verify(path):
         ink = tile(ch)
         assert (w, h) == (len(ink)//8 | lettering.width(ch) << 8, 16) and at+len(ink) <= fe
         assert built[at:at+len(ink)] == ink
-    allowed = [(0x80, 0x84), (0x15e, 0x160), (fat+8*1629, fat+8*1631),
+    allowed += [(0x80, 0x84), (fe, used), (0x15e, 0x160), (fat+8*1629, fat+8*1631),
                (ms+4, ms+8), (ms+216, me), (fs, fe), (ruby+216, ruby+216+6*94)]
     base, _ = bounds(original, 1458)
     portraits, _ = bounds(original, 985)

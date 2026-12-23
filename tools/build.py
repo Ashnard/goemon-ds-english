@@ -4,6 +4,7 @@ import interface
 import cardlayout
 import credits
 import hudart
+import impact
 import pottery
 import storyart
 import storybook
@@ -196,6 +197,13 @@ def build():
     assert stop <= len(rom) and all(x == 255 for x in rom[used:stop])
     rom[new:stop] = font
     struct.pack_into("<II", rom, fat+8*1629, new, stop)
+    # The battle files are packed again and follow the font.
+    for index, data in impact.files(rom_obj.files).items():
+        data = impact.lz(data)
+        at, stop = stop+511 & ~511, (stop+511 & ~511)+len(data)
+        assert stop <= len(rom) and all(x == 255 for x in rom[at:stop])
+        rom[at:stop] = data
+        struct.pack_into("<II", rom, fat+8*index, at, stop)
     struct.pack_into("<I", rom, 0x80, stop)
     struct.pack_into("<H", rom, 0x15e, _common.crc16(rom[:0x15e]))
     (ROOT/"build").mkdir(exist_ok=True)

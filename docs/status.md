@@ -13,6 +13,7 @@ The current release is release candidate 7 (RC7). Checksums, screenshots and evi
 | Item cards | 40 |
 | Boss cards | 14 |
 | End-credit pages | 24 |
+| Goemon Impact phone mails | 29 |
 
 The dialogue breaks down as follows:
 
@@ -35,13 +36,14 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Checked
 
 - Every translated range is read back by `tools/verify.py`, which also confirms nothing else in the ROM changed.
-- Seen in the emulator: title, file select, pause menu, controls, title submenus, sound options, minigame menu, GAME OVER, opening trial and jail, all storybook pages, all eight chapter cards, the clear banner, a pottery round and the end credits.
+- Seen in the emulator: title, file select, pause menu, controls, title submenus, sound options, minigame menu, GAME OVER, opening trial and jail, all storybook pages, all eight chapter cards, the clear banner, a pottery round, the end credits, and the start of the first Goemon Impact battle (controller, one mail, VS card, hit pop-ups and bomb warning).
 - Every text graphic was compared with its Japanese original.
 
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
 - Graphics seen only as rendered images: pottery rank titles and clay choice, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES, and the Impact controls.
+- Goemon Impact graphics seen only as rendered images: 28 of the 29 mails, the other VS and title cards, VICTORY, DEFEAT, both NO SIGNAL graphics, the item pop-ups, and the release-date and time-trial screen (file 1089), whose place in the game is unknown.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware. A build shortly before RC6 was tried on a DS; the storybook faults found there are fixed in RC6 but have only been rechecked in the emulator.
 
