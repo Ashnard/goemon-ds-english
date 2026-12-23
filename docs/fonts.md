@@ -2,11 +2,15 @@
 
 ## Dialogue
 
-Dialogue uses 76 original glyphs drawn in `tools/lettering.py`; no font file is involved. The five-bit rows form an 8x16 cell with a soft right edge. Each appended English 4bpp glyph is two vertically stacked 8x8 tiles, low nibble first. The original Japanese glyphs are mostly 16x16 four-tile cells (TL, TR, BL, BR), plus 38 narrow 8x16 entries; the metadata width and height select the layout.
+Dialogue uses the brush alphabet of `tools/brushfont.py`, the one on the title screen and chapter cards, drawn at text size by `tools/lettering.py`. No font file is involved. It follows the original's heavy brush letters; the thin 8 px grid used up to RC7 did not.
 
-`ssssf.dat` stores the glyph count (originally 1500) at +4. Its table starts at +216 with six bytes per glyph: little-endian tile index, width, height. Pixels are in `ssfont.dat` at 32 + 32 × tile index. The renderer loads glyphs through file ID 1629. The build keeps that ID, points it to an expanded copy in ROM padding, and expands the metrics into the adjacent alignment space. All Japanese entries stay intact. That space is limited, so check it before adding glyphs.
+There are 78 glyphs: letters, digits, signs, a space and a 24 px blank that keeps storybook lines clear of a speaker's head. Each has its own width, with a blank column before the ink. The original glyphs are mostly 16x16, plus 38 narrow 8x16 entries.
 
-A dialogue box holds three lines of 20, 20 and 18 characters; the advance icon takes the last two cells of the third line.
+**Files.** `ssssf.dat` stores the glyph count (originally 1500) at +4. Its table starts at +216 with six bytes per glyph: little-endian tile index, width, height. Pixels are in `ssfont.dat` at 32 + 32 × tile index: 8x8 4bpp tiles, left to right and top to bottom, low nibble first. The renderer loads glyphs through file ID 1629. The build keeps that ID, points it to an expanded copy in ROM padding, and expands the metrics into the adjacent alignment space, which holds six more glyphs.
+
+**Widths.** The game steps to the next letter by the table's width, to the pixel, but also makes the letter's sprite from it, which must be 8, 16 or 32 wide. The build splits the number: the low byte is the sprite, the high byte the step. Nine instructions in ARM9 (`CODE` in `tools/lettering.py`) read one byte instead of both. The original glyphs and the reading font `rubyssf.dat` (94 glyphs, same format and code) get their old width in both bytes, so Japanese text keeps its spacing.
+
+**Limits.** The lines of a dialogue box are 160, 160 and 144 px; the advance icon takes the end of the third. A page has at most 58 letters and 4,352 bytes of tiles, checked by `tools/fit.py` and the build. The game keeps 5,024 bytes for a page's letters, or 28,672 in the storybook. A letter over 8 px wide takes 128 bytes, others 64.
 
 ## Text graphics
 

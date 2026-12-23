@@ -49,7 +49,7 @@ The tables in `translation/` hold all the text. Vertical bars separate lines or 
 | `locations.tsv`, `towns.tsv`, `stations.tsv` | Signs and route maps |
 
 - Offsets are hexadecimal positions in the game file.
-- A dialogue page has at most three lines, of 20, 20 and 18 characters.
+- A dialogue page has at most three lines, 160, 160 and 144 pixels wide.
 - The storybook wraps its words by itself; a bar starts a new line. `python -X utf8 tools/storybook.py` prints every page as laid out.
 - Keep the padding spaces in quiz options; those records have a fixed length.
 - `python -X utf8 tools/pages.py ss_demo_a1_n1.dat` lists a script's pages with the Japanese.

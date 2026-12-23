@@ -6,9 +6,9 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 
 ## Dialogue
 
-- Text uses the 76-glyph English font and stays inside each page's original byte budget.
-- The third line stops at 18 characters to leave room for the advance icon.
-- Choice blocks keep their original length: Yes is one glyph longer than はい and No one shorter than いいえ. True/false quizzes use T|F where space is short. The ship quiz uses True/False and the walking quiz Yes/No, to keep the option order without shortening names. The yen and poet/artist answers are padded with spaces.
+- Text uses the brush alphabet with natural letter widths, chosen over a bold grid font, GrapeSoda and a lighter brush because it is closest to the Japanese lettering. It stays inside each page's original byte budget.
+- The third line stops at 144 px to leave room for the advance icon.
+- Choice blocks keep their original length: Yes is one glyph longer than はい and No one shorter than いいえ. True/false quizzes use T|F where space is short. The ship quiz uses True/False and the walking quiz Yes/No, to keep the option order without shortening names. The yen and poet/artist answers are padded with spaces at the end.
 - The storybook is horizontal and starts on the left page, unlike the original's vertical text from the right. English set one letter per row was slow to read and left no room for the narration. Lines beside a speaker's head are indented, the right page stops above the narrator, and the text speed follows the length of the original line, so it keeps pace with the voices.
 - Perry's name matches his nameplate throughout, and Ebisu (the god) is kept distinct from Ebisumaru. In the ending, Goemon answers the promised gift with “I won't hold my breath!”
 

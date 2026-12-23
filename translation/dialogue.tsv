@@ -3233,7 +3233,7 @@ ss_npc_town6_n2.dat	0F50	0FB0	What? Copyright|trouble?
 ss_npc_town6_n2.dat	0FB6	0FC8	Aw...
 ss_npc_town6_n2.dat	101E	1030	Oh...
 ss_npc_town6_n2.dat	1044	10D8	How much is an early|Edo ryo in yen|today?
-ss_npc_town6_n2.dat	10E8	1100	 10,000 yen
+ss_npc_town6_n2.dat	10E8	1100	10,000 yen 
 ss_npc_town6_n2.dat	110A	1124	100,000 yen 
 ss_npc_town6_n2.dat	114A	118E	You won 100 ryo!
 ss_npc_town6_n2.dat	11D0	1268	Two ladies tugged on|me. Both said I was|theirs!
@@ -3440,8 +3440,8 @@ ss_npc_town7_n5.dat	1504	156A	I hope we meet again|someday!
 ss_npc_town7_n5.dat	1574	15C0	The last checkpoint!|Well done!
 ss_npc_town7_n5.dat	15C6	1604	Here's the question!
 ss_npc_town7_n5.dat	160A	1672	Who was active in|the Genroku era?
-ss_npc_town7_n5.dat	1682	16A2	  Basho Matsuo 
-ss_npc_town7_n5.dat	16AC	16CE	   Hiroshige    
+ss_npc_town7_n5.dat	1682	16A2	Basho Matsuo   
+ss_npc_town7_n5.dat	16AC	16CE	Hiroshige       
 ss_npc_town7_n5.dat	16E4	1700	Correct!
 ss_npc_town7_n5.dat	1706	176A	Congrats! The|Tokaido quiz...
 ss_npc_town7_n5.dat	1770	17E6	is over! See you|again someday!

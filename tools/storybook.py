@@ -7,7 +7,7 @@ translation/storybook.tsv.  Every command but text, new lines and text speed
 stays, in order; the words saved or spent stay inside the sequence, which keeps its size.
 
 storybook.tsv: start and end of the original text, and the English.  The rows of
-a page run on as one paragraph; '|' starts a new line.  Words wrap at COLUMNS.
+a page run on as one paragraph; '|' starts a new line.  Words wrap at WIDTH.
 The narrator sits at the bottom of the right page, so it holds fewer lines, and
 the two lines beside a speaker's head are indented.
 
@@ -28,13 +28,13 @@ wait for ever if the voice were already over.  A row of several lines has that
 import struct
 
 from check_rom import ROOT
-from lettering import CHARS
+from lettering import CHARS, INDENT, width
 
 BOOK = "ss_stage_demo.dat"
-COLUMNS = 13                     # letters across a page, 8 px each
+WIDTH = 98                       # pixels across a page; wider lines need more letters
 LINES = (8, 6)                   # left page, right page (above the narrator)
 LETTERS = 116                    # on both pages: the game shows 120 and drops the rest
-INDENT, HEAD_LINES = 3, 2        # letters and lines kept free for a head
+HEAD_LINES = 2                   # lines indented beside a head
 SETUP = {                        # init_demo: offset: (command, old, new)
     0x1ba: (103, (144, 8, 240, 173), (12, 8, 116, 173)),
     0x1c8: (132, (1,), (0,)),
@@ -107,7 +107,7 @@ class Page:
         """Indent a line that begins beside a head."""
         k = len(self.lines) - 1
         if self.head is not None and self.head <= k < self.head + HEAD_LINES:
-            return " " * INDENT
+            return INDENT
         return ""
 
     def add(self, text):
@@ -118,7 +118,7 @@ class Page:
             for word in part.split():
                 line = self.lines[-1]
                 blank = not line
-                if not blank and (fresh or len(line) + 1 + len(word) > COLUMNS):
+                if not blank and (fresh or width(line + " " + word) > WIDTH):
                     out.append(None)
                     self.lines.append("")
                     blank = True
@@ -287,7 +287,7 @@ def problems(data):
         if len(lines) > LINES[side]:
             yield f"{at:04X}: {len(lines)} lines, the page holds {LINES[side]}"
         for line in lines:
-            if len(line) > COLUMNS:
+            if width(line) > WIDTH:
                 yield f"{at:04X}: {line!r} is too wide"
 
 

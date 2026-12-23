@@ -3,6 +3,7 @@ from pathlib import Path
 from collections import Counter
 import struct
 import interface
+import lettering
 import cardlayout
 import credits
 import hudart
@@ -154,15 +155,22 @@ def verify(path):
     oldfs, oldfe = bounds(original, 1629)
     oldms, oldme = bounds(original, 1630)
     assert original[oldfs:oldfe-4] == built[fs:fs+oldfe-oldfs-4]
-    assert ms == oldms and original[ms+8:oldme-4] == built[ms+8:oldme-4]
-    assert len(set(tile(ch) for ch in CHARS)) == len(CHARS)
+    assert ms == oldms and original[ms+8:ms+216] == built[ms+8:ms+216]
+    ruby, ruby_end = bounds(original, 1360)
+    for table, count in ((ms+216, 1500), (ruby+216, 94)):
+        for at in range(table, table+6*count, 6):
+            pos, w, h = struct.unpack_from("<HHH", original, at)
+            assert struct.unpack_from("<HHH", built, at) == (pos, w | w << 8, h)
+    letters = [ch for ch in CHARS if ch not in lettering.BLANKS]
+    assert len(set(tile(ch) for ch in letters)) == len(letters)
     for i, ch in enumerate(CHARS, 1500):
         pos, w, h = struct.unpack_from("<HHH", built, ms+216+i*6)
         at = fs+32+pos*32
-        assert (w, h) == (8, 16) and at+64 <= fe
-        assert built[at:at+64] == tile(ch)
+        ink = tile(ch)
+        assert (w, h) == (len(ink)//8 | lettering.width(ch) << 8, 16) and at+len(ink) <= fe
+        assert built[at:at+len(ink)] == ink
     allowed = [(0x80, 0x84), (0x15e, 0x160), (fat+8*1629, fat+8*1631),
-               (ms+4, ms+8), (oldme-4, me), (fs, fe)]
+               (ms+4, ms+8), (ms+216, me), (fs, fe), (ruby+216, ruby+216+6*94)]
     base, _ = bounds(original, 1458)
     portraits, _ = bounds(original, 985)
     rom_obj = ndspy.rom.NintendoDSRom(original)
@@ -192,7 +200,8 @@ def verify(path):
     arm9, = struct.unpack_from("<I", original, 0x20)
     card_writes = ({} if "chapters" in interface.overridden_sections()
                    else cardlayout.writes(files[975]))
-    arm9_overrides = hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()
+    arm9_overrides = (hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()
+                      | lettering.arm9_writes(rom_obj.arm9))
     for offset, data in (card_writes | arm9_overrides).items():
         at = arm9+offset
         assert built[at:at+len(data)] == data

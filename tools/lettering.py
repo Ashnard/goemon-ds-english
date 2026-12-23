@@ -1,41 +1,105 @@
-"""Original 5-bit scanlines for the courtroom font. Row values use base 32."""
-import string
+"""Dialogue letters: the brush alphabet at text size, each with its own width.
 
-CHARS = " " + string.ascii_uppercase + string.ascii_lowercase + "0123456789.,!?'-:;()/+" + '"'
-# Eight rows per capital, six per lowercase body. g,j,p,q,y extend below.
-SHAPES = {
-    " ":"0", "A":"ehhhvhhh", "B":"uhhuhhhu", "C":"ehgggghe",
-    "D":"shhhhhhs", "E":"vggugggv", "F":"vggugggg", "G":"ehggnhhe",
-    "H":"hhhvhhhh", "I":"e444444e", "J":"711111he", "K":"hikokihh",
-    "L":"gggggggv", "M":"hrtllhhh", "N":"hplljjhh", "O":"ehhhhhhe",
-    "P":"uhhhuggg", "Q":"ehhhhlid", "R":"uhhhukih", "S":"ehge11he",
-    "T":"v4444444", "U":"hhhhhhhe", "V":"hhhhhaa4", "W":"hhhlllla",
-    "X":"hha44ahh", "Y":"hha44444", "Z":"v12488gv",
-    "a":"00e1fhjf", "b":"ggmphhhu", "c":"00fggggf", "d":"11djhhhf",
-    "e":"00ehvgge", "f":"689s8888", "g":"00fhhhf1e", "h":"ggmphhhh",
-    "i":"40444446", "j":"20222222c", "k":"gghikokj", "l":"c4444446",
-    "m":"00qlllll", "n":"00mphhhh", "o":"00ehhhhe", "p":"00uhhhugg",
-    "q":"00fhhhf11", "r":"00mphggg", "s":"00fge11u", "t":"88u88896",
-    "u":"00hhhhjf", "v":"00hhhaa4", "w":"00hhllla", "x":"00ha44ah",
-    "y":"00hhhhf1e", "z":"00v248gv",
-    "0":"ehjllphe", "1":"4c44444e", "2":"eh1248gv", "3":"u11e11hu",
-    "4":"26aiiv22", "5":"vggu11he", "6":"egguhhhe", "7":"v1122444",
-    "8":"ehhehhhe", "9":"ehhf111e", ".":"000000cc", ",":"000000cc8",
-    "!":"44444404", "?":"eh124404", "'":"448", "-":"0000e",
-    ":":"00cc00cc", ";":"00cc00cc8", "(":"24888842", ")":"84222248",
-    "/":"1122448g", '"':"aaa", "+":"00044v44",
+A letter is one sprite, 8 or 16 px wide and 16 px high.  The original table has
+a single width for the sprite and for the step to the next letter; here its low
+byte is the sprite and its high byte the step.  CODE makes the game read them so.
+"""
+from functools import lru_cache
+import string
+import struct
+
+import brushfont
+
+INDENT = "\u2003"                # blank, as wide as a speaker's head in the storybook
+CHARS = (" " + string.ascii_uppercase + string.ascii_lowercase + "0123456789.,!?'-:;()/+" + '"'
+         + "&" + INDENT)
+BLANKS = {" ": 4, INDENT: 24}
+HIGH, NARROW, TOP = 11.5, .86, 1.4  # capitals' height, narrowing, top edge
+
+# A dialogue box: pixels in each line (the advance icon sits in the third) and
+# letters on a page, the most that has been seen in the game.
+LINES = (160, 160, 144)
+PAGE = 58
+# Video memory for a page.  The game has 5,024 bytes; the rest is for a Yes/No or a
+# number added to the page.
+MEMORY = 4352
+
+# ARM9 offset: (old, new) instruction.  ldrh rX, [rY, #2] becomes ldrb of the low
+# byte where the sprite is made and of the high byte where the text moves on.
+CODE = {
+    0x916ac: (0xe1da20b2, 0xe5da2002),
+    0x9178c: (0xe1da20b2, 0xe5da2002),
+    0x9188c: (0xe1da30b2, 0xe5da3002),
+    0x91c28: (0xe1d520b2, 0xe5d52003),
+    0x923fc: (0xe1d520b2, 0xe5d52003),
+    0x925cc: (0xe1d520b2, 0xe5d52003),
+    0x92c40: (0xe1d520b2, 0xe5d52003),
+    0x92db0: (0xe1d620b2, 0xe5d62003),
+    0x9355c: (0xe1d420b2, 0xe5d42003),
 }
 
+
+def arm9_writes(arm9):
+    for at, (old, new) in CODE.items():
+        assert struct.unpack_from("<I", arm9, at)[0] == old, hex(at)
+    return {at: struct.pack("<I", new) for at, (old, new) in CODE.items()}
+
+
+@lru_cache(maxsize=None)
+def glyph(ch):
+    """(step to the next letter, 16 rows of ink levels 0-15)."""
+    if ch in BLANKS:
+        return BLANKS[ch], ((0,) * 8,) * 16
+    image = brushfont.draw((24, 16), [(ch, 3, TOP, HIGH, NARROW, 0)], soft=.3)
+    left, _, right, _ = image.point(lambda v: 255 if v > 70 else 0).getbbox()
+    left -= 1                    # a blank column first keeps lines clear of the portraits
+    step = right - left
+    cell = 8 if step <= 8 else 16
+    assert step <= cell, ch
+    # Slightly over-inked, without the faintest edge.
+    rows = tuple(tuple(
+        min(15, round(max(0, image.getpixel((x, y)) / 255 * 1.15 - .06) * 15)) if left < x < right else 0
+        for x in range(left, left + cell)) for y in range(16))
+    return step, rows
+
+
+def width(text):
+    """Pixels a line takes up."""
+    return sum(glyph(ch)[0] for ch in text)
+
+
+def metrics(ch):
+    """The table's width entry."""
+    step, rows = glyph(ch)
+    return len(rows[0]) | step << 8
+
+
+def both_widths(table, start, count):
+    """Give original letters their old width in both bytes."""
+    for at in range(start + 2, start + 2 + 6 * count, 6):
+        wide, = struct.unpack_from("<H", table, at)
+        assert wide in (8, 16)
+        struct.pack_into("<H", table, at, wide | wide << 8)
+
+
 def tile(ch):
-    rows = [int(c,32) for c in SHAPES[ch] if c!=" "]
-    rows += [0]*(9-len(rows))
-    # Stretch stems, retain fine horizontal detail and a soft right edge.
-    pixels = bytearray()
-    for y in (None,None,0,1,1,2,3,4,5,5,6,7,8,8,None,None):
-        bits = rows[y] if y is not None else 0
-        ink = [0]+[15 if bits & (16>>x) else 0 for x in range(5)]+[0,0]
-        for x in range(6,0,-1):
-            if not ink[x] and ink[x-1]:
-                ink[x] = 7
-        pixels.extend(ink[x]+16*ink[x+1] for x in range(0,8,2))
-    return bytes(pixels)
+    """8x8 tiles, left to right and top to bottom, low nibble first."""
+    rows = glyph(ch)[1]
+    return bytes(rows[y][x] | rows[y][x + 1] << 4
+                 for top in (0, 8) for left in range(0, len(rows[0]), 8)
+                 for y in range(top, top + 8) for x in range(left, left + 8, 2))
+
+
+def page_problem(lines):
+    """Why a dialogue page does not fit its box, or None."""
+    if len(lines) > len(LINES):
+        return f"{len(lines)} lines"
+    for line, room in zip(lines, LINES):
+        if any(ch not in CHARS for ch in line):
+            return f"unknown letter in {line!r}"
+        if width(line) > room:
+            return f"{line!r} is {width(line)} px wide, the line holds {room}"
+    if sum(map(len, lines)) > PAGE:
+        return f"{sum(map(len, lines))} letters, the page holds {PAGE}"
+    if sum(len(tile(ch)) for line in lines for ch in line) > MEMORY:
+        return f"too many wide letters: over {MEMORY} bytes"

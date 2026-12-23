@@ -16,10 +16,11 @@ from PIL import Image
 
 import storybook
 from book_preview import sequence
-from frames import mask, trim
+from frames import dark_pixels, mask
+from lettering import BLANKS, glyph
 
 WINDOWS = ((12, 8), (140, 8))    # first letter of the left and the right page
-ROW, CELL = 18, (8, 16)
+ROW = 18
 
 
 def spreads(chapter):
@@ -31,11 +32,11 @@ def spreads(chapter):
             for at, left, right in storybook.spreads(report) if start <= at < end]
 
 
-def printed(cell, ch):
-    """True if cell shows ch; a head may reach into the blank rows below it."""
-    ink = trim(mask(ch))
-    used = ink.rindex(1) // 7 * 7 + 7
-    return trim(cell)[:used] == ink[:used]
+def printed(dark, x, y, ch):
+    """True if ch is at x, y; a head may reach into the blank rows below it."""
+    ink, step = mask(ch), glyph(ch)[0]
+    used = ink.rindex(1) // step + 1
+    return dark.crop((x, y, x + step, y + used)).tobytes() == ink[:used * step]
 
 
 def letters(dark, side, text):
@@ -43,13 +44,13 @@ def letters(dark, side, text):
     x0, y0 = WINDOWS[side]
     seen = 0
     for row, line in enumerate(text.split("\n")):
-        for col, ch in enumerate(line):
-            if ch == " ":
-                continue
-            x, y = x0 + 8 * col, y0 + ROW * row
-            if not printed(dark.crop((x, y, x + CELL[0], y + CELL[1])).tobytes(), ch):
-                return seen
-            seen += 1
+        x = x0
+        for ch in line:
+            if ch not in BLANKS:
+                if not printed(dark, x, y0 + ROW * row, ch):
+                    return seen
+                seen += 1
+            x += glyph(ch)[0]
     return seen
 
 
@@ -58,8 +59,7 @@ def main(chapter, folder):
     complete, early = set(), set()
     for path in sorted(Path(folder).glob("f0*.png")):
         with Image.open(path) as shot:
-            dark = (shot.convert("L").crop((0, 192, 256, 384))
-                    .point([int(i < 45) for i in range(256)]))
+            dark = dark_pixels(shot.crop((0, 192, 256, 384)))
         for k, (left, right, nl, nr) in enumerate(pages):
             a, b = letters(dark, 0, left), letters(dark, 1, right)
             if (a, b) == (nl, nr):

@@ -1,33 +1,50 @@
-"""Check captured English text against the exact black ink of each 8x16 tile."""
+"""Check captured English text against the exact dark ink of each letter."""
 from PIL import Image
 from pathlib import Path
 import sys
-from lettering import tile, CHARS
+from lettering import BLANKS, CHARS, glyph
 from check_rom import ROOT
+
+DARK = 45                        # ink levels 13-15 are darker than this on screen
 
 
 def mask(ch):
-    return bytes(v == 15 for byte in tile(ch) for v in (byte & 15, byte >> 4))
+    """The letter's dark pixels, row by row, with the blank column before it."""
+    step, ink = glyph(ch)
+    return bytes(i < len(row) and row[i] >= 13 for row in ink for i in range(step))
 
 
-def trim(cell):
-    # Portrait outlines sometimes touch the blank leading column.
-    return bytes(v for i, v in enumerate(cell) if i % 8)
+def dark_pixels(image):
+    return image.convert("L").point([int(i < DARK) for i in range(256)])
 
 
-lookup = {trim(mask(ch)): ch for ch in CHARS}
+# Widest first: a narrow letter may match the start of a wide one.
+LETTERS = sorted(((glyph(ch)[0], mask(ch), ch) for ch in CHARS if ch not in BLANKS), reverse=True)
+assert len({(step, ink) for step, ink, ch in LETTERS}) == len(LETTERS)
+
+
+def read_line(dark, x, y, end):
+    text = ""
+    # A portrait's outline may touch the blank column before the first letter.
+    dark.paste(0, (x, y, x+1, y+16))
+    while x < end:
+        for step, ink, ch in LETTERS:
+            if dark.crop((x, y, x+step, y+16)).tobytes() == ink:
+                break
+        else:
+            step = BLANKS[" "]
+            ch = "~" if any(dark.crop((x, y, x+step, y+16)).tobytes()) else " "
+        text += ch
+        x += step
+    return text.rstrip(" ~")
 
 
 def read(path):
     with Image.open(path) as frame:
-        dark = frame.convert("L").point([int(i < 45) for i in range(256)])
+        dark = dark_pixels(frame)
         for x0 in [88, 48]:
-            lines = []
-            for y in [104, 128, 152]:
-                cells = [lookup.get(trim(dark.crop((x, y, x+8, y+16)).tobytes()), "~")
-                         for x in range(x0, x0+160, 8)]
-                lines.append("".join(cells).rstrip(" ~"))
-            yield "|".join(lines).rstrip("|")
+            yield "|".join(read_line(dark, x0, y, x0+160)
+                           for y in [104, 128, 152]).rstrip("|")
 
 
 def rows(files=None):

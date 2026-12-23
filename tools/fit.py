@@ -1,8 +1,8 @@
-"""Check dialogue.tsv line lengths, glyphs, fixed byte budgets and storybook
+"""Check dialogue.tsv line widths, glyphs, fixed byte budgets and storybook
 pages before a build."""
 import ndspy.rom
 from check_rom import ROOT
-from lettering import CHARS
+from lettering import CHARS, page_problem
 import storybook
 
 
@@ -31,17 +31,10 @@ def main():
             bad += 1
             continue
         lines = text.split("|")
-        if len(lines) == 3 and len(lines[2]) > 18:
-            print("ADVANCE ICON", name, a, lines[2])
-            bad += 1
         size = end-start
-        for line in lines:
-            if len(line) > 20 or any(ch not in CHARS for ch in line):
-                print("LINE", name, a, len(line), repr(line),
-                      [ch for ch in line if ch not in CHARS])
-                bad += 1
-        if len(lines) > 3:
-            print("COUNT", name, a, lines)
+        problem = page_problem(lines)
+        if problem:
+            print("PAGE", name, a, problem)
             bad += 1
         extra = (size-speed_len)//2 - sum(map(len, lines)) - 2*len(lines) + 1 + lines.count("")
         if extra < 0:

@@ -10,14 +10,13 @@ import storybook
 import ndspy.rom
 from ndspy import _common
 from check_rom import ROOT, check
+import lettering
 from lettering import CHARS, tile
 from plates import plate_writes
 
 
 def page(lines, size, speed=b""):
-    assert len(lines) <= 3 and max(map(len, lines)) <= 20, lines
-    assert len(lines) < 3 or len(lines[2]) <= 18, lines
-    assert all(ch in CHARS for line in lines for ch in line), lines
+    assert not lettering.page_problem(lines), lettering.page_problem(lines)
     # Keep the run count low. Reuse short pauses for spare words.
     extra = (size-len(speed))//2 - sum(map(len,lines)) - 2*len(lines)+1 + lines.count("")
     assert extra >= 0, (lines, extra)
@@ -164,7 +163,8 @@ def build():
     if "chapters" not in interface.overridden_sections():
         for offset, data in cardlayout.writes(rom_obj.files[975]).items():
             rom[arm9+offset:arm9+offset+len(data)] = data
-    for offset, data in (hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()).items():
+    for offset, data in (hudart.arm9_writes(rom_obj.arm9) | interface.manual_arm9_writes()
+                         | lettering.arm9_writes(rom_obj.arm9)).items():
         rom[arm9+offset:arm9+offset+len(data)] = data
     portraits, _ = bounds(985)
     for offset,part in plate_writes().items():
@@ -177,8 +177,11 @@ def build():
     font = rom[fs:fe-4]
     assert len(meta) == 216+1500*6 and len(font) == 32+1484*128
     assert len(CHARS) == len(set(CHARS)) and not len(CHARS)%2
+    lettering.both_widths(meta, 216, 1500)
+    ruby, _ = bounds(1360)
+    lettering.both_widths(rom, ruby+216, 94)
     for ch in CHARS:
-        meta.extend(struct.pack("<HHH", (len(font)-32)//32, 8, 16))
+        meta.extend(struct.pack("<HHH", (len(font)-32)//32, lettering.metrics(ch), 16))
         font.extend(tile(ch))
     struct.pack_into("<I", meta, 4, 1500+len(CHARS))
     meta.extend(bytes(4))
