@@ -18,7 +18,8 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | McGuinness and the Marble Five, `ss_demo_goe12.dat` (83 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
 | Townspeople of chapters 1–3, `ss_npc_town1`–`town3` (532 pages) | Done |
-| Other dialogue (1,137 pages) | English |
+| Townspeople of chapters 4–7, `ss_npc_town4`–`town7` (496 pages) | Done |
+| Other dialogue (641 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -115,7 +116,7 @@ They stay as each character says them, joined by a hyphen:
 | マッギネス様 | McGuinness-sama |
 | 殿さま | señor |
 | ゆき姫 | la princesa Yuki |
-| エドレンジャイ / ニンジャイ / テングンジャイ | Edorenjai / Ninjai / Tengunjai (puns, kept) |
+| エドレンジャイ / ニンジャイ / テングンジャイ | Edorenjai / Ninjai / Tengunjai (puns, kept); カイレンジャイ is Kairenjai |
 | 大江戸戦隊 | el Gran Escuadrón Edo |
 | やどや / めし屋 | posada / restaurante |
 | 湯屋 | casa de baños |
@@ -124,6 +125,11 @@ They stay as each character says them, joined by a hyphen:
 | ウルトメクイズ | Ultra Quiz |
 | まるかばつか | ¿V o F? (menu `V`, `F`) |
 | 忍法 | ninpo |
+| 財布 | bolsa |
+| 棒鼻 | bobana |
+| なんば歩き | paso Nanba |
+| ぶぶ漬け / お茶漬け | bubuzuke / ochazuke |
+| お年玉 | aguinaldo |
 | バレリーナドリル | Taladro Bailarina |
 | 開国 | abrir el país |
 | 藤川 / 御油 / 赤坂 | Fujikawa / Goyu / Akasaka |

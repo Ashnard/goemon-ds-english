@@ -1623,8 +1623,8 @@ ss_npc_town3_n1.dat	12CE	1300	¡Gracias, Goemon-san!
 ss_npc_town3_n1.dat	130E	139A	¡Me salvaron! ¡Ahora|podré cruzar el puesto|de control!
 ss_npc_town3_n1.dat	13A4	13FA	No puedo agradecerles|como quisiera,
 ss_npc_town3_n1.dat	1408	1454	pero a mí no me hace|falta, tomen.
-ss_npc_town3_n1.dat	1528	1596	¡Obtuvieron un|monedero verde!
-ss_npc_town3_n1.dat	1624	1678	Con él pueden llevar|más dinero.
+ss_npc_town3_n1.dat	1528	1596	¡Obtuvieron la bolsa|verde!
+ss_npc_town3_n1.dat	1624	1678	Con ella pueden llevar|más dinero.
 ss_npc_town3_n1.dat	1682	16E0	Ahora podrán llevar|hasta 300 ryo.
 ss_npc_town3_n1.dat	1714	1748	¡Te lo agradezco!
 ss_npc_town3_n2.dat	0254	0270	Qué hambre...
@@ -2955,307 +2955,307 @@ ss_demo_goe12.dat	44A6	4502	¡Les regalaré uno|cuando lo termine!
 ss_demo_goe12.dat	451A	455C	¡Bien! No me haré|ilusiones.
 ss_npc_town4_in.dat	0130	0142	Man
 ss_npc_town4_in.dat	015C	016E	Child
-ss_npc_town4_in.dat	025C	02CE	I came all this way|for the Hyottoko|dance.
-ss_npc_town4_in.dat	02D4	0300	When will it start?
-ss_npc_town4_in.dat	0318	0386	Got carried away and|drank too much!
-ss_npc_town4_in.dat	038C	03C2	Tea rice should|help.
-ss_npc_town4_in.dat	03DC	03F8	Hic... Hic!
-ss_npc_town4_in.dat	03FE	045C	Goemon's no crook, I|tell ya!
-ss_npc_town4_in.dat	0462	046C	Hic!
-ss_npc_town4_in.dat	0472	04F4	He's a good man!|Works his tail off|for us!
-ss_npc_town4_in.dat	04FA	0504	Hic!
-ss_npc_town4_in.dat	052A	05C6	The Hyottoko boys|are hidden along a|nearby road.
-ss_npc_town4_in.dat	05CC	0622	Please hurry and|save them!
-ss_npc_town4_in.dat	062C	0688	So you saved the|brothers!
-ss_npc_town4_in.dat	068E	06E8	Our town will be|lively again!
+ss_npc_town4_in.dat	025C	02CE	Vine hasta Ejiri para|ver el baile Hyottoko.
+ss_npc_town4_in.dat	02D4	0300	¿Aún no empieza?
+ss_npc_town4_in.dat	0318	0386	Me animé con el|festival y bebí|demasiado sake.
+ss_npc_town4_in.dat	038C	03C2	El ochazuke ayudará.
+ss_npc_town4_in.dat	03DC	03F8	Uf... ¡Ic!
+ss_npc_town4_in.dat	03FE	045C	¡Goemon-san no es|ningún malhechor, digo!
+ss_npc_town4_in.dat	0462	046C	¡Ic!
+ss_npc_town4_in.dat	0472	04F4	¡Es un gran hombre que|se desvive por esta|aldea!
+ss_npc_town4_in.dat	04FA	0504	¡Ic!
+ss_npc_town4_in.dat	052A	05C6	Los hermanos Hyottoko|están ocultos en el|camino cercano.
+ss_npc_town4_in.dat	05CC	0622	Por favor, ¡rescátenlos|pronto!
+ss_npc_town4_in.dat	062C	0688	¡Han rescatado a los|hermanos Hyottoko!
+ss_npc_town4_in.dat	068E	06E8	Volveremos a ser una|aldea alegre.
 ss_npc_town4_n1.dat	01F4	01F8	.
-ss_npc_town4_n1.dat	035C	0390	Good luck in Kyoto!
-ss_npc_town4_n1.dat	0398	03D6	Let's get to the|quiz!
-ss_npc_town4_n1.dat	03EC	0426	But he's real busy!
-ss_npc_town4_n1.dat	0490	04C0	Here for the quiz?
-ss_npc_town4_n1.dat	04F8	0518	Blast! Blast!
-ss_npc_town4_n1.dat	051E	0544	Where's the can?!
-ss_npc_town4_n1.dat	05B4	05D0	Correct!
-ss_npc_town4_n1.dat	05D6	061A	Keep it up next|time!
-ss_npc_town4_n1.dat	06A8	070C	Welcome to Ejiri,|the festival town!
-ss_npc_town4_n1.dat	0724	0754	Listen, with|drums...
-ss_npc_town4_n1.dat	075A	0794	Keep a steady beat!
-ss_npc_town4_n1.dat	07AC	0822	Hard to enjoy a|festival with a baby|in tow!
-ss_npc_town4_n1.dat	0830	08B8	Quiz players must|clear the last|checkpoint first!
-ss_npc_town4_n1.dat	08CC	08EC	Blast! Blast!
-ss_npc_town4_n1.dat	08F2	0948	I'm busy getting|ready here!
-ss_npc_town4_n1.dat	09FC	0A88	Basho Matsuo is the|star of Genroku|culture!
-ss_npc_town4_n1.dat	0ABC	0B20	Did you boys listen|to the boss?
-ss_npc_town4_n1.dat	0B48	0B86	Sorry! Wrong!
-ss_npc_town4_n1.dat	0B8C	0BF4	Better luck at the|next checkpoint!
-ss_npc_town4_n1.dat	0C08	0CAE	Festivals cheer|everyone up, young|and old!
-ss_npc_town4_n1.dat	0CC8	0D3A	A friend in Portugal|sent me this local|fan.
-ss_npc_town4_n1.dat	0D40	0DA6	You can't get them|now. Jealous?
-ss_npc_town4_n1.dat	0DC0	0E0C	I love candy apples!
-ss_npc_town4_n1.dat	0E12	0E98	I once chipped a|tooth on a little|apple!
-ss_npc_town4_n1.dat	0E9E	0EBE	True story!
-ss_npc_town4_n1.dat	0EF4	0F58	Games have a set|order, you know.
-ss_npc_town4_n1.dat	0F96	0FE0	Come back when|you're ready.
-ss_npc_town4_n1.dat	1052	1064	Oh...
-ss_npc_town4_n1.dat	1078	1104	In 1639, Edo banned|Portuguese ships,|not Dutch ships.
-ss_npc_town4_n1.dat	1152	1194	You won 50 ryo!
-ss_npc_town4_n2.dat	011C	014C	I want fireworks...
-ss_npc_town4_n2.dat	0164	019A	Show me your stuff!
-ss_npc_town4_n2.dat	0210	0254	Make it a big one!
-ss_npc_town4_n2.dat	026C	02BE	Tap 3 of one color|for a prize!
-ss_npc_town4_n2.dat	0350	03C6	Tap the fireworks as|they rise to see|them bloom!
-ss_npc_town4_n3.dat	0288	0298	Hiya!!
-ss_npc_town4_n3.dat	03D4	0416	You got 10 ryo!
+ss_npc_town4_n1.dat	035C	0390	¡Ánimo hasta Kyoto!
+ss_npc_town4_n1.dat	0398	03D6	¡Vamos a la pregunta!
+ss_npc_town4_n1.dat	03EC	0426	¡Con lo puro que es él!
+ss_npc_town4_n1.dat	0490	04C0	¿Oh? ¿Concursantes?
+ss_npc_town4_n1.dat	04F8	0518	¡Al diablo!
+ss_npc_town4_n1.dat	051E	0544	¡¿Y el baño?!
+ss_npc_town4_n1.dat	05B4	05D0	¡Correcto!
+ss_npc_town4_n1.dat	05D6	061A	¡Sigan así en la|próxima!
+ss_npc_town4_n1.dat	06A8	070C	¡Esto es Ejiri, el pueblo|de los festivales!
+ss_npc_town4_n1.dat	0724	0754	El tambor, miren...
+ss_npc_town4_n1.dat	075A	0794	se golpea sin titubear.
+ss_npc_town4_n1.dat	07AC	0822	Disfrutar el festival|cuidando a un bebé no|es fácil.
+ss_npc_town4_n1.dat	0830	08B8	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town4_n1.dat	08CC	08EC	¡Al diablo!
+ss_npc_town4_n1.dat	08F2	0948	¡Estoy ocupado con los|preparativos!
+ss_npc_town4_n1.dat	09FC	0A88	La gran figura de la era|Genroku es Matsuo|Basho-sama.
+ss_npc_town4_n1.dat	0ABC	0B20	¿Ya hablaron con quien|manda en la aldea?
+ss_npc_town4_n1.dat	0B48	0B86	¡Lástima! ¡Incorrecto!
+ss_npc_town4_n1.dat	0B8C	0BF4	En el próximo punto|procuren no|equivocarse.
+ss_npc_town4_n1.dat	0C08	0CAE	Los festivales alegran a|todos, jóvenes y viejos.
+ss_npc_town4_n1.dat	0CC8	0D3A	Este abanico típico me|lo dio un amigo de|Portugal.
+ss_npc_town4_n1.dat	0D40	0DA6	Aquí ya no se consigue.|¿No les da envidia?
+ss_npc_town4_n1.dat	0DC0	0E0C	¡Un festival pide|manzana dulce!
+ss_npc_town4_n1.dat	0E12	0E98	De niño me rompí un|diente con una manzana|acaramelada.
+ss_npc_town4_n1.dat	0E9E	0EBE	¡Es verdad!
+ss_npc_town4_n1.dat	0EF4	0F58	Es que los juegos llevan|su orden, ¿saben?
+ss_npc_town4_n1.dat	0F96	0FE0	Vuelvan cuando hayan|terminado.
+ss_npc_town4_n1.dat	1052	1064	Ya veo.
+ss_npc_town4_n1.dat	1078	1104	¿V o F? En 1639, Edo|prohibió los barcos|portugueses.
+ss_npc_town4_n1.dat	1152	1194	¡Ganaron un premio de|50 ryo!
+ss_npc_town4_n2.dat	011C	014C	¡Quiero cohetes!
+ss_npc_town4_n2.dat	0164	019A	¡A ver qué sabes hacer!
+ss_npc_town4_n2.dat	0210	0254	¡Lancen uno bien|grande!
+ss_npc_town4_n2.dat	026C	02BE	¡3 del mismo color y|ganan premio!
+ss_npc_town4_n2.dat	0350	03C6	¡Toquen los fuegos al|subir para verlos|florecer!
+ss_npc_town4_n3.dat	0288	0298	¡Haaa!
+ss_npc_town4_n3.dat	03D4	0416	¡Qué generoso! ¡Son 10|ryo!
 ss_npc_town4_n3.dat	042E	0432	.
-ss_npc_town4_n3.dat	0440	04B8	Liar! You said that|to the last girl!
-ss_npc_town4_n3.dat	04C0	053A	Hmph! At least|pretend I'm pretty!
-ss_npc_town4_n3.dat	0550	05BE	Shaved ice or no|shaved ice? Hmm...
-ss_npc_town4_n3.dat	05D8	0606	Octopus! Octopus!
-ss_npc_town4_n3.dat	060C	064C	Want octopus balls,|kid?
-ss_npc_town4_n3.dat	0658	06E6	Don't I look best in|a yukata here?
-ss_npc_town4_n3.dat	070E	075A	You paid 10 ryo in|damages!
+ss_npc_town4_n3.dat	0440	04B8	¡Mentiroso! ¡Le dijiste|lo mismo a la chica de|antes!
+ss_npc_town4_n3.dat	04C0	053A	¡Bah! ¡A una mujer se le|dice linda aunque sea|mentira!
+ss_npc_town4_n3.dat	0550	05BE	Mmm, ¿comeré o no|comeré raspado? No me|decido...
+ss_npc_town4_n3.dat	05D8	0606	¡Pulpo! ¡Pulpo!
+ss_npc_town4_n3.dat	060C	064C	¿Qué? ¿Quieres|takoyaki?
+ss_npc_town4_n3.dat	0658	06E6	¿No soy la que mejor|luce la yukata en este|pueblo?
+ss_npc_town4_n3.dat	070E	075A	Pagaron 10 ryo por los|daños.
 ss_npc_town4_n3.dat	0772	0776	.
-ss_npc_town4_n3.dat	0830	08BC	Remember that one|kid in every class|who'd slip...
-ss_npc_town4_n3.dat	08C2	092C	and fall in the|goldfish tub?
-ss_npc_town4_n3.dat	099C	09C0	How honest!
-ss_npc_town4_n3.dat	09E8	0A22	I knew I was best!
-ss_npc_town4_n3.dat	0AA0	0AA8	Ha!
-ss_npc_town4_n3.dat	0B20	0B44	How honest!
-ss_npc_town4_n3.dat	0B6C	0BA6	I knew I was best!
-ss_npc_town4_n3.dat	0C24	0C2C	Ha!
-ss_npc_town4_n3.dat	0C4C	0CBE	Nanba walking keeps|your kimono neat.
-ss_npc_town4_n3.dat	0CC4	0D2C	It's perfect for us|Japanese.
-ss_npc_town4_n3.dat	0D32	0DF0	You swing each arm|with the leg on that|side!
-ss_npc_town4_n3.dat	0E16	0E2C	Move it!
-ss_npc_town4_n3.dat	0E52	0E64	Move!
-ss_npc_town4_n3.dat	0E8A	0E98	Move!
-ss_npc_town4_n3.dat	0EBE	0ED2	Beat it!
-ss_npc_town4_n3.dat	0EEA	0F1A	Festival time!
-ss_npc_town4_n3.dat	0F24	0FAE	What now? What? My|family? Oh...
-ss_npc_town4_n3.dat	0FB4	104C	Tell them I'll come|home when I'm|Japan's best!
-ss_npc_town4_n3.dat	1062	1094	Found brother four!
+ss_npc_town4_n3.dat	0830	08BC	¿Se acuerdan del niño|de la clase que siempre
+ss_npc_town4_n3.dat	08C2	092C	resbalaba y caía en el|estanque de los peces?
+ss_npc_town4_n3.dat	099C	09C0	¡Qué sincero!
+ss_npc_town4_n3.dat	09E8	0A22	¡Soy la mejor, lo sabía!
+ss_npc_town4_n3.dat	0AA0	0AA8	Bah
+ss_npc_town4_n3.dat	0B20	0B44	¡Qué sincero!
+ss_npc_town4_n3.dat	0B6C	0BA6	¡Soy la mejor, lo sabía!
+ss_npc_town4_n3.dat	0C24	0C2C	Bah
+ss_npc_town4_n3.dat	0C4C	0CBE	El paso Nanba no|tuerce la cadera ni el|kimono.
+ss_npc_town4_n3.dat	0CC4	0D2C	Es la forma ideal de|andar para los|japoneses.
+ss_npc_town4_n3.dat	0D32	0DF0	Por eso en el baile van|juntos la mano y el pie|derechos.
+ss_npc_town4_n3.dat	0E16	0E2C	¡Quítense!
+ss_npc_town4_n3.dat	0E52	0E64	¡Fuera!
+ss_npc_town4_n3.dat	0E8A	0E98	¡Ya!
+ss_npc_town4_n3.dat	0EBE	0ED2	¡Largo!
+ss_npc_town4_n3.dat	0EEA	0F1A	¡Festival, festival!
+ss_npc_town4_n3.dat	0F24	0FAE	Ay, ¿qué quieren otra|vez? ¿Eh? ¿Mi padre?|Ya veo...
+ss_npc_town4_n3.dat	0FB4	104C	Díganle que volveré a|Edo cuando sea el rey|del festival.
+ss_npc_town4_n3.dat	1062	1094	¡Hallaron al cuarto!
 ss_npc_town4_n3.dat	109A	109E	.
-ss_npc_town4_n4.dat	01B8	01C6	Zowie!
+ss_npc_town4_n4.dat	01B8	01C6	Blazma
 ss_npc_town4_n4.dat	01DC	01E8	Seer2
 ss_npc_town4_n4.dat	0200	020C	Seer3
 ss_npc_town4_n4.dat	0224	0230	Seer4
-ss_npc_town4_n4.dat	0280	02B4	Mmm! Great snacks!
-ss_npc_town4_n4.dat	03A0	040A	What use is a|fortune like that?
-ss_npc_town4_n4.dat	0424	043C	Welcome!
-ss_npc_town4_n4.dat	0442	048E	Sorry, we're out of|sweets.
-ss_npc_town4_n4.dat	0494	04C2	Come again!
-ss_npc_town4_n4.dat	04DC	0548	I asked about my|child's future...
-ss_npc_town4_n4.dat	054E	05BC	and got nothing but|nonsense!
-ss_npc_town4_n4.dat	05D4	066E	Tap the fireworks to|make them bloom!
-ss_npc_town4_n4.dat	0674	06BE	Match three of the|same color!
-ss_npc_town4_n4.dat	06D8	073E	Those sea slaters|make my skin crawl!
-ss_npc_town4_n4.dat	0744	079A	I can't bear to look|at them...
-ss_npc_town4_n4.dat	07A0	07D8	How can I get past?
-ss_npc_town4_n4.dat	07F0	083E	Oh, it's you! Long|trip, eh?
-ss_npc_town4_n4.dat	0844	0890	Me? I work here part|time.
-ss_npc_town4_n4.dat	0896	08F4	Times are tough on|one income.
+ss_npc_town4_n4.dat	0280	02B4	¡Ñam! ¡Qué rico dango!
+ss_npc_town4_n4.dat	03A0	040A	¿De qué sirve una|adivinación así, me|pregunto?
+ss_npc_town4_n4.dat	0424	043C	¡Adelante!
+ss_npc_town4_n4.dat	0442	048E	Es muy tarde; ya no|quedan dulces.
+ss_npc_town4_n4.dat	0494	04C2	Vuelvan otro día.
+ss_npc_town4_n4.dat	04DC	0548	Quería saber el futuro|de mi hijo,
+ss_npc_town4_n4.dat	054E	05BC	¡pero solo dicen cosas|que no se entienden!
+ss_npc_town4_n4.dat	05D4	066E	Los fuegos de Ejiri|florecen si los tocan|con el dedo.
+ss_npc_town4_n4.dat	0674	06BE	Hagan florecer 3 del|mismo color.
+ss_npc_town4_n4.dat	06D8	073E	Esos bichos que pululan|por el barco dan asco.
+ss_npc_town4_n4.dat	0744	079A	No quiero ni pisar algo|tan asqueroso.
+ss_npc_town4_n4.dat	07A0	07D8	¿Cómo paso por ahí?
+ss_npc_town4_n4.dat	07F0	083E	¡Oh, son ustedes! Qué|viaje largo.
+ss_npc_town4_n4.dat	0844	0890	¿Yo? Trabajo en esta|casa de té.
+ss_npc_town4_n4.dat	0896	08F4	Con esta crisis no|alcanza lo de Edo.
 ss_npc_town4_n5.dat	008C	009A	Local0
 ss_npc_town5_in.dat	0288	0294	Stall
 ss_npc_town5_in.dat	02AC	02BE	Child
 ss_npc_town5_in.dat	02D8	02EE	Drunk
-ss_npc_town5_in.dat	0308	032C	Best mochi ever!
-ss_npc_town5_in.dat	0398	03D6	Hey! You found us!
-ss_npc_town5_in.dat	044C	04A4	Susanoo's pranks are|a real pain.
-ss_npc_town5_in.dat	0534	0594	What a delicate|flavor! Delicious!
-ss_npc_town5_in.dat	059A	05B4	The best!
-ss_npc_town5_in.dat	05CC	05E0	I quit!
-ss_npc_town5_in.dat	05E6	0630	I can't cut another|tree!
-ss_npc_town5_in.dat	0636	066A	Boss is too tough!
-ss_npc_town5_in.dat	0684	06CE	Hey! Put your back|into it!
-ss_npc_town5_in.dat	06D4	0730	Kids today are all|useless!
-ss_npc_town5_in.dat	0748	0798	Amaterasu had a|prized treasure.
-ss_npc_town5_in.dat	079E	07FE	Susanoo took it and|lost it!
-ss_npc_town5_in.dat	0818	0850	Saury needs radish!
-ss_npc_town5_in.dat	0856	08B6	Soy sauce and hot|rice to go with it!
-ss_npc_town5_in.dat	08BC	08D6	The best!
-ss_npc_town5_in.dat	08F0	092C	Looking for a monk?
-ss_npc_town5_in.dat	0932	09AE	Try the Horohoro|Monk in Hagure Town.
-ss_npc_town5_in.dat	09C8	0A3E	Amaterasu's treasure|is an ancient|helmet.
-ss_npc_town5_in.dat	0A44	0AAA	It belonged to a|defeated foe.
-ss_npc_town5_in.dat	0AC4	0B2E	Those rolling drums|in Kakegawa are a|pain.
-ss_npc_town5_in.dat	0B34	0BB0	Maybe you could dig|under them.
-ss_npc_town5_in.dat	0BC8	0C40	Arai Gate's been|shut for ages.
-ss_npc_town5_in.dat	0C46	0C78	How to get through?
-ss_npc_town5_in.dat	0C7E	0CDE	There was a hidden|path. Look around!
-ss_npc_town5_in.dat	0CF8	0D72	Heard of the hag in|Fukuroi?
-ss_npc_town5_in.dat	0D78	0DF2	She fattens up|travelers and eats|them!
-ss_npc_town5_in.dat	0DF8	0E1A	Scary, huh?
-ss_npc_town5_in.dat	0E34	0EAA	Know any good|comedians?
-ss_npc_town5_in.dat	0EB0	0EF8	Amaterasu has to|laugh!
-ss_npc_town5_in.dat	0EFE	0F6E	Anyone funny and|full of beans?
-ss_npc_town5_in.dat	0F88	0FE8	I know how to beat|the hag!
-ss_npc_town5_in.dat	0FEE	1040	She's weak to a|monk's charm!
-ss_npc_town5_in.dat	1046	10AA	A great monk could|write a charm...
-ss_npc_town5_in.dat	10B0	10EE	but where is one?
-ss_npc_town5_n1.dat	01C4	01FE	Welcome to Mitsuke!
-ss_npc_town5_n1.dat	0218	0256	Octopus isn't fish!
-ss_npc_town5_n1.dat	0270	02AE	Octopus isn't fish!
-ss_npc_town5_n1.dat	039C	0432	I'll be a pirate and|rule all seven seas!
-ss_npc_town5_n1.dat	0468	04EC	Two folks argued.|Water buffalo or|dairy cow?
-ss_npc_town5_n1.dat	04F2	052A	It's a plow ox.
+ss_npc_town5_in.dat	0308	032C	¡Warabimochi!
+ss_npc_town5_in.dat	0398	03D6	¡Oh! ¡Nos encontraron!
+ss_npc_town5_in.dat	044C	04A4	Las travesuras de|Susanoo-sama cansan.
+ss_npc_town5_in.dat	0534	0594	¡Qué sabor tan|delicado! ¡Es una|delicia!
+ss_npc_town5_in.dat	059A	05B4	¡Lo máximo!
+ss_npc_town5_in.dat	05CC	05E0	¡No más!
+ss_npc_town5_in.dat	05E6	0630	No puedo cortar ni un|árbol más.
+ss_npc_town5_in.dat	0636	066A	El jefe es muy duro.
+ss_npc_town5_in.dat	0684	06CE	¡Oigan! ¡Tiren con más|fuerza!
+ss_npc_town5_in.dat	06D4	0730	¡Los jóvenes de hoy no|sirven para nada!
+ss_npc_town5_in.dat	0748	0798	El tesoro que|Amaterasu-sama amaba
+ss_npc_town5_in.dat	079E	07FE	se lo llevó|Susanoo-sama y lo|perdió.
+ss_npc_town5_in.dat	0818	0850	¡La sanma pide daikon!
+ss_npc_town5_in.dat	0856	08B6	¡Con salsa de soya y|arroz bien caliente!
+ss_npc_town5_in.dat	08BC	08D6	¡Lo máximo!
+ss_npc_town5_in.dat	08F0	092C	¿Buscan a un monje?
+ss_npc_town5_in.dat	0932	09AE	El más famoso es el|abad Horohoro, de|Hagure, en Edo.
+ss_npc_town5_in.dat	09C8	0A3E	El tesoro de|Amaterasu-sama es un|casco muy antiguo.
+ss_npc_town5_in.dat	0A44	0AAA	Dicen que fue de un|general enemigo|vencido.
+ss_npc_town5_in.dat	0AC4	0B2E	Los tambores que|ruedan en Kakegawa|son un lío.
+ss_npc_town5_in.dat	0B34	0BB0	Quizás se pueda pasar|yendo por debajo de la|tierra.
+ss_npc_town5_in.dat	0BC8	0C40	El control de Arai lleva|muchísimo tiempo|cerrado.
+ss_npc_town5_in.dat	0C46	0C78	¿Cómo se cruza?
+ss_npc_town5_in.dat	0C7E	0CDE	Había un pasaje|secreto. Búsquenlo.
+ss_npc_town5_in.dat	0CF8	0D72	¿Sabían? Dicen que en|Fukuroi vive la|Yamanba.
+ss_npc_town5_in.dat	0D78	0DF2	¡Engorda bien a los|viajeros y luego se los|come!
+ss_npc_town5_in.dat	0DF8	0E1A	¡Qué miedo!
+ss_npc_town5_in.dat	0E34	0EAA	¿Conocen a alguien que|sepa hacer reír a la|gente?
+ss_npc_town5_in.dat	0EB0	0EF8	¡Amaterasu-sama tiene|que reír!
+ss_npc_town5_in.dat	0EFE	0F6E	¿No habrá alguien|gracioso y rellenito,|tipo Kansai?
+ss_npc_town5_in.dat	0F88	0FE8	Yo sé cómo vencer a la|Yamanba.
+ss_npc_town5_in.dat	0FEE	1040	¡No soporta los|talismanes de monje!
+ss_npc_town5_in.dat	1046	10AA	Solo hay que pedirle|uno a un gran monje,
+ss_npc_town5_in.dat	10B0	10EE	pero ¿dónde habrá uno?
+ss_npc_town5_n1.dat	01C4	01FE	El puerto de Mitsuke.
+ss_npc_town5_n1.dat	0218	0256	¡El pulpo no es un pez!
+ss_npc_town5_n1.dat	0270	02AE	¡El pulpo no es un pez!
+ss_npc_town5_n1.dat	039C	0432	¡De grande seré pirata y|dominaré los siete|mares!
+ss_npc_town5_n1.dat	0468	04EC	Discutían si esta vaca|es un búfalo o una vaca|lechera.
+ss_npc_town5_n1.dat	04F2	052A	Es un buey de labranza.
 ss_npc_town5_n1.dat	0542	054A	...
 ss_npc_town5_n1.dat	0558	0560	...
-ss_npc_town5_n1.dat	057C	05DE	People used to toss|out fatty tuna.
-ss_npc_town5_n1.dat	05E4	0646	Then a student|begged for a|taste...
-ss_npc_town5_n1.dat	064C	06D6	and suddenly it was|a delicacy!
-ss_npc_town5_n1.dat	06F0	075C	I was once the best|around!
-ss_npc_town5_n1.dat	0762	07CC	Then I learned a|vital truth.
-ss_npc_town5_n1.dat	07D2	081C	Octopus isn't fish.
-ss_npc_town5_n1.dat	0822	0874	Too deep for you,|eh?
-ss_npc_town5_n1.dat	089A	08DE	That clears it up!|Thanks!
-ss_npc_town5_n1.dat	0912	093C	Thanks for the tip!
-ss_npc_town5_n1.dat	0954	097E	I'll apologize.
-ss_npc_town5_n1.dat	098C	09BE	A plow ox?!
-ss_npc_town5_n1.dat	09C4	0A0A	I was mean to Dairo.
-ss_npc_town5_n1.dat	0A10	0A5A	I'll go say sorry.
-ss_npc_town5_n1.dat	0A84	0AE0	What? Leave me|alone!
-ss_npc_town5_n1.dat	0AE6	0B1A	I just had a fight!
-ss_npc_town5_n1.dat	0B32	0B64	That dumb cluck...
-ss_npc_town5_n2.dat	01C0	01F6	No one gets through!
-ss_npc_town5_n2.dat	026C	02CC	Crossing illegally|is a crime.
-ss_npc_town5_n2.dat	035C	03D2	The guards won't let|me through!
-ss_npc_town5_n2.dat	03EC	0466	I'm late with a|delivery and I'm|stuck here!
-ss_npc_town5_n2.dat	0480	051E	Join the famous|Mitsuke Tenjin Naked|Festival!
-ss_npc_town5_n2.dat	0538	056E	What's it say?
-ss_npc_town5_n2.dat	0574	05E8	Closed until I feel|like it. The Lord
-ss_npc_town5_n2.dat	05EE	0602	Really?!
-ss_npc_town5_n2.dat	061C	06DE	I train daily for my|duel on Ganryu|Island.
-ss_npc_town5_n2.dat	06E4	06F8	Go away.
-ss_npc_town5_n2.dat	0710	0798	Whose mansion am I|guarding?|Obviously...
+ss_npc_town5_n1.dat	057C	05DE	Antes la ventresca del|atún se tiraba.
+ss_npc_town5_n1.dat	05E4	0646	Hasta que un|estudiante pobre pidió|probarla
+ss_npc_town5_n1.dat	064C	06D6	y, desde entonces, se|volvió un manjar|carísimo.
+ss_npc_town5_n1.dat	06F0	075C	¡Antes yo era el mejor|pescador de este|puerto!
+ss_npc_town5_n1.dat	0762	07CC	Pero un día descubrí|algo importantísimo:
+ss_npc_town5_n1.dat	07D2	081C	el pulpo no es un pez.
+ss_npc_town5_n1.dat	0822	0874	Muy profundo para|ustedes, ¿no?
+ss_npc_town5_n1.dat	089A	08DE	¡Ya me quedó claro!|Gracias.
+ss_npc_town5_n1.dat	0912	093C	¡Gracias por eso!
+ss_npc_town5_n1.dat	0954	097E	Pediré perdón.
+ss_npc_town5_n1.dat	098C	09BE	¡¿Buey de labranza?!
+ss_npc_town5_n1.dat	09C4	0A0A	Fui mala con Dairo-san.
+ss_npc_town5_n1.dat	0A10	0A5A	Iré a disculparme|sinceramente.
+ss_npc_town5_n1.dat	0A84	0AE0	¿Qué? ¡Si no es nada,|no me hablen!
+ss_npc_town5_n1.dat	0AE6	0B1A	¡Acabo de pelearme!
+ss_npc_town5_n1.dat	0B32	0B64	Ese cabeza hueca...
+ss_npc_town5_n2.dat	01C0	01F6	¡De aquí nadie pasa!
+ss_npc_town5_n2.dat	026C	02CC	Saltarse un control es|un delito grave.
+ss_npc_town5_n2.dat	035C	03D2	Los guardias son tan|estrictos que nadie|puede pasar.
+ss_npc_town5_n2.dat	03EC	0466	¡Qué apuro! Debo|entregar esto y no me|dejan pasar.
+ss_npc_town5_n2.dat	0480	051E	El famoso Festival|Desnudo de Mitsuke.|¿Se animan?
+ss_npc_town5_n2.dat	0538	056E	A ver, ¿qué dice aquí?
+ss_npc_town5_n2.dat	0574	05E8	Cerrado hasta que|tenga ganas. Firma: el|señor.
+ss_npc_town5_n2.dat	05EE	0602	¡¿Qué?!
+ss_npc_town5_n2.dat	061C	06DE	Entreno a diario para mi|duelo en la isla Ganryu.
+ss_npc_town5_n2.dat	06E4	06F8	¡Fuera!
+ss_npc_town5_n2.dat	0710	0798	¿De quién es la mansión|que cuido? Pues|obviamente...
 ss_npc_town5_n2.dat	079E	07A2	.
 ss_npc_town5_n2.dat	07A8	07AE	..
 ss_npc_town5_n2.dat	07B4	07BC	...
-ss_npc_town5_n2.dat	07C2	083A	Wait. Whose mansion|AM I guarding?
-ss_npc_town5_n2.dat	0862	08A2	That clears it up!|Thanks!
-ss_npc_town5_n2.dat	08D6	090C	Thanks for the tip!
-ss_npc_town5_n2.dat	0924	0956	I'll apologize.
-ss_npc_town5_n2.dat	0964	0998	A plow ox?!
-ss_npc_town5_n2.dat	099E	09D0	Poor Tome!
-ss_npc_town5_n2.dat	09D6	0A26	I'd better go say|sorry.
-ss_npc_town5_n2.dat	0A50	0A98	What? I just had a|fight!
-ss_npc_town5_n2.dat	0AB0	0AE2	That dumb cluck...
+ss_npc_town5_n2.dat	07C2	083A	¿De quién será la|mansión que estoy|cuidando?
+ss_npc_town5_n2.dat	0862	08A2	¡Ya me quedó claro!|Gracias.
+ss_npc_town5_n2.dat	08D6	090C	¡Gracias por decirme!
+ss_npc_town5_n2.dat	0924	0956	Iré a disculparme.
+ss_npc_town5_n2.dat	0964	0998	¡¿Buey de labranza?!
+ss_npc_town5_n2.dat	099E	09D0	Fui malo con Tome-san.
+ss_npc_town5_n2.dat	09D6	0A26	Sí, iré a disculparme|sinceramente.
+ss_npc_town5_n2.dat	0A50	0A98	¿Qué quieren? ¡Acabo|de pelear!
+ss_npc_town5_n2.dat	0AB0	0AE2	Ese cabeza hueca...
 ss_npc_town5_n3.dat	01C4	01C8	.
-ss_npc_town5_n3.dat	02F4	0328	Good luck in Kyoto!
-ss_npc_town5_n3.dat	0330	036E	Let's get to the|quiz!
-ss_npc_town5_n3.dat	0428	0458	Here for the quiz?
-ss_npc_town5_n3.dat	0490	04DA	Why am I swaying on|dry land?
-ss_npc_town5_n3.dat	04E8	0504	Correct!
-ss_npc_town5_n3.dat	050A	054E	Keep it up next|time!
-ss_npc_town5_n3.dat	05DC	0652	I'm a captain.|Captains are cool!
-ss_npc_town5_n3.dat	0660	06E8	Quiz players must|clear the last|checkpoint first!
-ss_npc_town5_n3.dat	078C	07CA	Sorry! Wrong!
-ss_npc_town5_n3.dat	07D0	0838	Better luck at the|next checkpoint!
-ss_npc_town5_n3.dat	084C	0876	So many ships!
-ss_npc_town5_n3.dat	087C	08F0	Do they go to Spain|or Portugal to find|land?
-ss_npc_town5_n3.dat	0908	095E	Quit drinking, you|sailors!
-ss_npc_town5_n3.dat	0964	09AE	Help unload the|cargo!
-ss_npc_town5_n3.dat	09C8	0A3C	Saw a weirdo on the|nearest ship.
-ss_npc_town5_n3.dat	0A42	0A7A	Is it a ghost ship?
-ss_npc_town5_n3.dat	0A94	0AEE	Why so many drunks|here?
-ss_npc_town5_n3.dat	0AF4	0B4A	Ask whoever put us|here!
-ss_npc_town5_n3.dat	0B50	0BA6	Can't work sober,|can we?
-ss_npc_town5_n3.dat	0BCE	0C0E	Heroes are so cool!
-ss_npc_town5_n3.dat	0C26	0C62	I'm an Edo Ranger!
-ss_npc_town5_n3.dat	0C6C	0CBC	How about the Sea|Rangers?
-ss_npc_town5_n3.dat	0CC2	0D06	Edo has Edo Rangers?
-ss_npc_town5_n3.dat	0D0C	0D30	Sounds so cool!
-ss_npc_town5_n3.dat	0D46	0D88	A new Edo Ranger|joined!
+ss_npc_town5_n3.dat	02F4	0328	¡Ánimo hasta Kyoto!
+ss_npc_town5_n3.dat	0330	036E	¡Vamos a la pregunta!
+ss_npc_town5_n3.dat	0428	0458	¿Oh? ¿Concursantes?
+ss_npc_town5_n3.dat	0490	04DA	¿Por qué me tambaleo|en tierra?
+ss_npc_town5_n3.dat	04E8	0504	¡Correcto!
+ss_npc_town5_n3.dat	050A	054E	¡Sigan así en la|próxima!
+ss_npc_town5_n3.dat	05DC	0652	El cuarto del capitán.|¡Qué genial es un|capitán!
+ss_npc_town5_n3.dat	0660	06E8	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town5_n3.dat	078C	07CA	¡Lástima! ¡Incorrecto!
+ss_npc_town5_n3.dat	07D0	0838	En el próximo punto|procuren no|equivocarse.
+ss_npc_town5_n3.dat	084C	0876	¡Cuántos barcos!
+ss_npc_town5_n3.dat	087C	08F0	¿Van a España o|Portugal a descubrir|tierras nuevas?
+ss_npc_town5_n3.dat	0908	095E	¡Marineros, menos sake
+ss_npc_town5_n3.dat	0964	09AE	y ayuden a bajar la|carga!
+ss_npc_town5_n3.dat	09C8	0A3C	En el barco más cercano|había alguien muy raro.
+ss_npc_town5_n3.dat	0A42	0A7A	¿Será un barco|fantasma?
+ss_npc_town5_n3.dat	0A94	0AEE	¿Por qué hay tantos|borrachos aquí?
+ss_npc_town5_n3.dat	0AF4	0B4A	Pregúntenle a quien nos|puso aquí.
+ss_npc_town5_n3.dat	0B50	0BA6	Seguro que tampoco|trabaja sin beber.
+ss_npc_town5_n3.dat	0BCE	0C0E	¡Qué genial es ser|marino!
+ss_npc_town5_n3.dat	0C26	0C62	¡Desde hoy soy|Edorenjai!
+ss_npc_town5_n3.dat	0C6C	0CBC	¡Equipo marino|Kairenjai! ¿Qué tal?
+ss_npc_town5_n3.dat	0CC2	0D06	¿Eh? ¿En Edo hay|Edorenjai?
+ss_npc_town5_n3.dat	0D0C	0D30	¡Qué genial!
+ss_npc_town5_n3.dat	0D46	0D88	¡Un nuevo Edorenjai se|une!
 ss_npc_town5_n3.dat	0D8E	0D92	.
-ss_npc_town5_n3.dat	0E02	0E14	Oh...
-ss_npc_town5_n3.dat	0E28	0EF2	Right arm and leg in|sync. Is that Nanba|walking?
-ss_npc_town5_n3.dat	0F38	0F7C	You won 100 ryo!
+ss_npc_town5_n3.dat	0E02	0E14	Ya veo.
+ss_npc_town5_n3.dat	0E28	0EF2	En Edo, brazo y pierna|derechos a la vez. ¿Es|paso Nanba?
+ss_npc_town5_n3.dat	0F38	0F7C	¡Ganaron un premio de|100 ryo!
 ss_npc_town5_n4.dat	01BC	01C6	Guy7
 ss_npc_town5_n4.dat	01E0	01EA	Guy8
 ss_npc_town5_n4.dat	0204	020E	Guy9
 ss_npc_town5_n4.dat	0228	0232	Guy5
 ss_npc_town5_n4.dat	024C	0256	Guy6
 ss_npc_town5_n4.dat	0270	027C	Guy10
-ss_npc_town5_n4.dat	02CC	02FC	Amaterasu lives|here.
-ss_npc_town5_n4.dat	0370	03C0	This is Yamatai.
-ss_npc_town5_n4.dat	0450	04C0	My hair's cooler|than his!
-ss_npc_town5_n4.dat	04D8	0560	Look! It's the|latest hairstyle!
-ss_npc_town5_n4.dat	0578	05A0	A joke, huh?
-ss_npc_town5_n4.dat	05A6	062C	Japan's top pun? The|phone's off the|hook!
-ss_npc_town5_n4.dat	0632	064C	No good...
+ss_npc_town5_n4.dat	02CC	02FC	Aquí vive Amaterasu.
+ss_npc_town5_n4.dat	0370	03C0	Esta es Yamatai, aldea|de Futagawa.
+ss_npc_town5_n4.dat	0450	04C0	¡Mi peinado es mucho|más genial que el de él!
+ss_npc_town5_n4.dat	04D8	0560	¡Miren, miren! Este|peinado es la última|moda del país.
+ss_npc_town5_n4.dat	0578	05A0	¿Algo gracioso?
+ss_npc_town5_n4.dat	05A6	062C	El chiste más usado en|Japón: ¿Quién llama?|¡La llama!
+ss_npc_town5_n4.dat	0632	064C	No sirve...
 ss_npc_town6_in.dat	0110	0120	Man
 ss_npc_town6_in.dat	0138	0148	Woman
 ss_npc_town6_in.dat	0160	0172	Man
-ss_npc_town6_in.dat	0260	02DC	This town gave us|the Seven Lucky|Gods.
-ss_npc_town6_in.dat	02E2	0336	What? You don't know|them?
-ss_npc_town6_in.dat	033C	0376	Neither do I!
+ss_npc_town6_in.dat	0260	02DC	De este pueblo vienen|los Siete Dioses de la|Fortuna.
+ss_npc_town6_in.dat	02E2	0336	¿Eh? ¿No conocen a los|Siete Dioses?
+ss_npc_town6_in.dat	033C	0376	La verdad, yo tampoco.
 ss_npc_town6_in.dat	0390	03E8	Ebisu, Benzaiten,|Jurojin...
 ss_npc_town6_in.dat	03EE	0448	Bishamonten, Hotei,|Fukurokuju...
-ss_npc_town6_in.dat	044E	0498	Daikokuten! Got|them!
-ss_npc_town6_in.dat	049E	0516	Their names are on|the test tomorrow.
-ss_npc_town6_n1.dat	0354	03C6	I feel a bit|sentimental.
-ss_npc_town6_n1.dat	03E0	0452	I feel a bit|sentimental.
-ss_npc_town6_n1.dat	046C	04A2	Believe in fortunes?
-ss_npc_town6_n1.dat	04A8	04EE	I sure don't!
-ss_npc_town6_n1.dat	04F4	0540	My fortune said so.|I trust it!
-ss_npc_town6_n1.dat	0558	05C4	Fujikawa's famous|for its bobana!
-ss_npc_town6_n1.dat	05EA	0620	What's a bobana?
-ss_npc_town6_n1.dat	0626	06BA	A post marking the|ends of a post town!
-ss_npc_town6_n1.dat	06E4	0764	What's that? Long|story. Want to hear|it?
-ss_npc_town6_n1.dat	07A2	083A	An old man went to|gather firewood...
-ss_npc_town6_n1.dat	0840	08B8	His wife went to|wash clothes. A|big...
-ss_npc_town6_n1.dat	08BE	08E6	Had enough?
-ss_npc_town6_n1.dat	08F0	0902	Oh, boo.
+ss_npc_town6_in.dat	044E	0498	¡Daikokuten! ¡Uf, ya me|los sé!
+ss_npc_town6_in.dat	049E	0516	¿Eh? Es que mañana|hay examen sobre los|Siete Dioses.
+ss_npc_town6_n1.dat	0354	03C6	En otoño me pongo un|poco sentimental.
+ss_npc_town6_n1.dat	03E0	0452	En otoño me pongo un|poco sentimental.
+ss_npc_town6_n1.dat	046C	04A2	¿Crees en la fortuna?
+ss_npc_town6_n1.dat	04A8	04EE	¡Yo no creo para nada!
+ss_npc_town6_n1.dat	04F4	0540	Pero me salió que sí, así|que creo.
+ss_npc_town6_n1.dat	0558	05C4	Esto es Fujikawa,|famoso por su bobana,|¿chi?
+ss_npc_town6_n1.dat	05EA	0620	¿Que qué es un|bobana?
+ss_npc_town6_n1.dat	0626	06BA	Un poste que marca la|entrada y salida del|pueblo, ¿chi?
+ss_npc_town6_n1.dat	06E4	0764	¿Que qué es un|bobana? Es largo,|¿quieren oírlo?
+ss_npc_town6_n1.dat	07A2	083A	Había una vez un viejo|que fue al monte por|leña...
+ss_npc_town6_n1.dat	0840	08B8	Su mujer fue al río a|lavar. Y del río vino un|gran...
+ss_npc_town6_n1.dat	08BE	08E6	¿Ya no quieren?
+ss_npc_town6_n1.dat	08F0	0902	Malos...
 ss_npc_town6_n2.dat	0324	0328	.
-ss_npc_town6_n2.dat	039C	03D0	Good luck in Kyoto!
-ss_npc_town6_n2.dat	03D8	0416	Let's get to the|quiz!
-ss_npc_town6_n2.dat	047C	04AC	Here for the quiz?
-ss_npc_town6_n2.dat	04E4	052C	How general is a|general store?
-ss_npc_town6_n2.dat	05A4	05C0	Correct!
-ss_npc_town6_n2.dat	05C6	060A	Keep it up next|time!
-ss_npc_town6_n2.dat	0698	06FE	Masamune sake is the|best! Hic!
-ss_npc_town6_n2.dat	0718	077E	I'm dripping with|charm!
-ss_npc_town6_n2.dat	0798	0802	One ryo is worth|100,000 yen today!
-ss_npc_town6_n2.dat	081C	0860	I close my eyes and|see...
-ss_npc_town6_n2.dat	0866	088A	my eyelids.
-ss_npc_town6_n2.dat	0898	0920	Quiz players must|clear the last|checkpoint first!
-ss_npc_town6_n2.dat	09D0	0A68	Ieyasu was born|nearby at Okazaki|Castle.
-ss_npc_town6_n2.dat	0A80	0B18	Bombs can break|rocks and stone|statues!
-ss_npc_town6_n2.dat	0B30	0BB8	He's my son! Why all|the scolding?
-ss_npc_town6_n2.dat	0BBE	0BC8	Eek!
-ss_npc_town6_n2.dat	0BD4	0C12	Sorry! Wrong!
-ss_npc_town6_n2.dat	0C18	0C80	Better luck at the|next checkpoint!
-ss_npc_town6_n2.dat	0C94	0D4A	Talk to folks a few|times. They change|their tune!
-ss_npc_town6_n2.dat	0D50	0D74	So fickle!
-ss_npc_town6_n2.dat	0D8C	0E10	I once served Lord|Ooka of Echizen.
-ss_npc_town6_n2.dat	0E16	0E7C	His judgments were|brilliant.
-ss_npc_town6_n2.dat	0E94	0F4A	Walking an ox in|autumn makes me want|to sing.
-ss_npc_town6_n2.dat	0F50	0FB0	What? Copyright|trouble?
-ss_npc_town6_n2.dat	0FB6	0FC8	Aw...
-ss_npc_town6_n2.dat	101E	1030	Oh...
-ss_npc_town6_n2.dat	1044	10D8	How much is an early|Edo ryo in yen|today?
+ss_npc_town6_n2.dat	039C	03D0	¡Ánimo hasta Kyoto!
+ss_npc_town6_n2.dat	03D8	0416	¡Vamos a la pregunta!
+ss_npc_town6_n2.dat	047C	04AC	¿Oh? ¿Concursantes?
+ss_npc_town6_n2.dat	04E4	052C	¿General de qué será la|tienda?
+ss_npc_town6_n2.dat	05A4	05C0	¡Correcto!
+ss_npc_town6_n2.dat	05C6	060A	¡Sigan así en la|próxima!
+ss_npc_town6_n2.dat	0698	06FE	¡Qué rico es este sake|Masamune! ¡Ic!
+ss_npc_town6_n2.dat	0718	077E	¡Soy una mujer que|desborda encanto!
+ss_npc_town6_n2.dat	0798	0802	Dicen que 1 ryo vale|unos 100,000 yenes de|hoy.
+ss_npc_town6_n2.dat	081C	0860	Cierro los ojos y veo...
+ss_npc_town6_n2.dat	0866	088A	mis párpados.
+ss_npc_town6_n2.dat	0898	0920	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town6_n2.dat	09D0	0A68	Tokugawa Ieyasu nació|aquí cerca, en el|castillo Okazaki.
+ss_npc_town6_n2.dat	0A80	0B18	Las bombas sirven para|romper rocas y|estatuas de piedra.
+ss_npc_town6_n2.dat	0B30	0BB8	¡Es mi hijo! ¿Por qué me|lo tiene que quitar esa|mujer?
+ss_npc_town6_n2.dat	0BBE	0BC8	¡Ay!
+ss_npc_town6_n2.dat	0BD4	0C12	¡Lástima! ¡Incorrecto!
+ss_npc_town6_n2.dat	0C18	0C80	En el próximo punto|procuren no|equivocarse.
+ss_npc_town6_n2.dat	0C94	0D4A	Si hablan varias veces|con la gente, les dice|otra cosa.
+ss_npc_town6_n2.dat	0D50	0D74	¡Qué volubles!
+ss_npc_town6_n2.dat	0D8C	0E10	Antes fui vasallo de|Ooka Echizen-sama.
+ss_npc_town6_n2.dat	0E16	0E7C	Los juicios de|Echizen-sama eran|magníficos.
+ss_npc_town6_n2.dat	0E94	0F4A	En otoño, tirando de un|buey, quiero cantar esa|canción.
+ss_npc_town6_n2.dat	0F50	0FB0	¿Eh? ¿Que no, por los|derechos de autor?
+ss_npc_town6_n2.dat	0FB6	0FC8	Ay...
+ss_npc_town6_n2.dat	101E	1030	Ya veo.
+ss_npc_town6_n2.dat	1044	10D8	¿Cuánto valdría hoy un|ryo de principios de la|era Edo?
 ss_npc_town6_n2.dat	10E8	1100	10,000 yen 
 ss_npc_town6_n2.dat	110A	1124	100,000 yen 
-ss_npc_town6_n2.dat	114A	118E	You won 100 ryo!
-ss_npc_town6_n2.dat	11D0	1268	Two ladies tugged on|me. Both said I was|theirs!
-ss_npc_town6_n2.dat	126E	12FC	I cried out in pain.|One let go...
-ss_npc_town6_n2.dat	1302	1390	The lord said she|was my real mom!
-ss_npc_town6_n2.dat	1396	1424	He told them to|pull! Grownups are|so weird.
-ss_npc_town6_n2.dat	1458	1496	Hope it works this|time.
-ss_npc_town6_n2.dat	14AE	14DC	You found someone?
-ss_npc_town6_n2.dat	14E2	1536	Tell my little|brother right away!
-ss_npc_town6_n2.dat	1540	155E	I trust you!
-ss_npc_town6_n2.dat	1570	15B0	You came from Edo?
-ss_npc_town6_n2.dat	15B6	1614	Could you do me a|favor there?
-ss_npc_town6_n2.dat	1652	16F4	Find a match for my|little brother in|Edo.
-ss_npc_town6_n2.dat	16FA	177C	He's always yelling|about being single!
-ss_npc_town6_n2.dat	1794	17A2	I see.
-ss_npc_town6_n2.dat	17D2	18A2	Nine years since I|left Edo. How's|Father?
-ss_npc_town6_n2.dat	18BA	1922	Another odd job, eh?
-ss_npc_town6_n2.dat	192C	19FA	Nine years since I|left Edo. How's|Father?
-ss_npc_town6_n2.dat	1A00	1A64	Father sent you to|check on me?
-ss_npc_town6_n2.dat	1A6A	1AF6	I'm a master|swordsman now.|Musashi Miyamoto!
-ss_npc_town6_n2.dat	1AFC	1BA0	Invite him to my|Ganryu Island duel|next week!
-ss_npc_town6_n2.dat	1BB6	1BE8	Found brother three!
+ss_npc_town6_n2.dat	114A	118E	¡Ganaron un premio de|100 ryo!
+ss_npc_town6_n2.dat	11D0	1268	Dos señoras tiraron de|mí diciendo que yo era|su hijo.
+ss_npc_town6_n2.dat	126E	12FC	Cuando grité de dolor,|una me soltó. Y|entonces...
+ss_npc_town6_n2.dat	1302	1390	el señor que miraba dijo|que esa era mi madre|de verdad.
+ss_npc_town6_n2.dat	1396	1424	¡Si él les dijo que|tiraran! Qué raros son|los adultos.
+ss_npc_town6_n2.dat	1458	1496	Ojalá ahora sí funcione.
+ss_npc_town6_n2.dat	14AE	14DC	¡¿La encontraron?!
+ss_npc_town6_n2.dat	14E2	1536	Avísenle pronto a mi|hermano menor.
+ss_npc_town6_n2.dat	1540	155E	¡Por favor!
+ss_npc_town6_n2.dat	1570	15B0	¿Qué? ¿Vienen desde|Edo?
+ss_npc_town6_n2.dat	15B6	1614	¿Me harían un favor la|próxima vez allí?
+ss_npc_town6_n2.dat	1652	16F4	Mi hermano menor vive|en Edo. Búsquenle una|pretendiente.
+ss_npc_town6_n2.dat	16FA	177C	Grita a diario que es un|noble solterón. ¡Se los|encargo!
+ss_npc_town6_n2.dat	1794	17A2	Ya...
+ss_npc_town6_n2.dat	17D2	18A2	Hace 9 años dejé Edo|para entrenar. ¿Estará|bien mi padre?
+ss_npc_town6_n2.dat	18BA	1922	Otra vez aceptaron un|trabajo bien raro, ¿eh?
+ss_npc_town6_n2.dat	192C	19FA	Hace 9 años dejé Edo|para entrenar. ¿Estará|bien mi padre?
+ss_npc_town6_n2.dat	1A00	1A64	¿Eh? ¿Mi padre quiere|saber si estoy bien?
+ss_npc_town6_n2.dat	1A6A	1AF6	Ahora soy un gran|espadachín. ¡Me llamo|Miyamoto Musashi!
+ss_npc_town6_n2.dat	1AFC	1BA0	En una semana es mi|duelo en la isla Ganryu.|¡Que venga!
+ss_npc_town6_n2.dat	1BB6	1BE8	¡Hallaron al tercero!
 ss_npc_town6_n2.dat	1BEE	1BF2	.
 ss_npc_town6_n3.dat	027C	0286	Guy0
 ss_npc_town6_n3.dat	02A0	02AA	Guy2
@@ -3275,117 +3275,117 @@ ss_npc_town6_n3.dat	0474	0480	Guy14
 ss_npc_town6_n3.dat	0498	04A4	Guy15
 ss_npc_town6_n3.dat	04BC	04C8	Guy16
 ss_npc_town7_in.dat	021C	0230	Man
-ss_npc_town7_in.dat	0248	0268	Welcome!
-ss_npc_town7_in.dat	0280	02A4	Great sweets!
-ss_npc_town7_in.dat	0304	033E	Dad... Cold...|Hungry...
-ss_npc_town7_in.dat	042C	0466	Tessa is raw|pufferfish.
-ss_npc_town7_in.dat	046C	04A6	I love that texture!
-ss_npc_town7_in.dat	04C0	0514	Nice clothes you've|got!
-ss_npc_town7_in.dat	051A	0546	Shop here!
-ss_npc_town7_in.dat	0560	05F8	If they offer tea|rice, it's time to|leave.
-ss_npc_town7_in.dat	0610	0688	All the way from|Edo? How far!
-ss_npc_town7_in.dat	068E	06CE	Have some tea rice.
-ss_npc_town7_in.dat	06E8	0790	The magistrate and|Tengu workers moved|here.
-ss_npc_town7_in.dat	0796	07CC	It's lively now!
-ss_npc_town7_in.dat	07E4	0860	Empty houses can|hide secrets.
-ss_npc_town7_in.dat	0866	08E6	Try inserting the|Goemon GBA|collection!
-ss_npc_town7_in.dat	0900	0978	A famous artist|lives here.
-ss_npc_town7_in.dat	097E	0A0C	Near the Tengu|workers' building.
-ss_npc_town7_in.dat	0A24	0A9E	Tap certain spots on|the road...
-ss_npc_town7_in.dat	0AA4	0B10	and out pops an|elephant in an ice|cream hat!
-ss_npc_town7_in.dat	0B16	0B6A	Find it for a|surprise!
-ss_npc_town7_in.dat	0B84	0C10	Someone built an|eyesore in Kyoto!
-ss_npc_town7_in.dat	0C16	0C7C	Workers in Tengu|masks did it.
-ss_npc_town7_in.dat	0C82	0CE8	They need a lesson|in Kyoto style!
-ss_npc_town7_in.dat	0D00	0DB6	I'm Toyohiro of the|Utagawa print|school.
-ss_npc_town7_in.dat	0DBC	0E36	Where's that|would-be apprentice?
-ss_npc_town7_in.dat	0E3C	0ECE	I even picked a name|for him. Hiroshige!
-ss_npc_town7_in.dat	0EE8	0F3A	The west end of the|Tokaido!
-ss_npc_town7_in.dat	0F40	0FCC	From Edo it's 126|ri. Two weeks on|foot.
-ss_npc_town7_in.dat	0FD2	105C	Couriers run relays|from Edo in four|days!
-ss_npc_town7_in.dat	1062	10C4	Amazing! The first|marathon!
-ss_npc_town7_n1.dat	0188	01C0	This is Sakanoshita.
-ss_npc_town7_n1.dat	0234	027C	I hate getting|sunburned!
-ss_npc_town7_n1.dat	0294	02E0	Don't tell anyone!|Heh heh...
-ss_npc_town7_n1.dat	0370	03EE	Walking barefoot on|snow is freezing!
-ss_npc_town7_n1.dat	0408	045A	Snow falls, hail|falls...
-ss_npc_town7_n1.dat	045E	04C0	Wait, that's not how|the song goes!
-ss_npc_town7_n1.dat	04D8	0594	My wife's so lovely!|Last year I got lost|in snow.
-ss_npc_town7_n1.dat	059A	061E	I'm scared I'll tell|her what I saw|there.
-ss_npc_town7_n1.dat	0638	06BA	I only made a snow|hut once.
-ss_npc_town7_n1.dat	06C0	0758	Snow huts were|shrines to the water|god!
-ss_npc_town7_n1.dat	075E	07A0	So it's no game!
-ss_npc_town7_n1.dat	07B8	083C	Just 500 people and|150 houses...
-ss_npc_town7_n1.dat	0842	08B8	but nearly 50 inns!|A great place...
-ss_npc_town7_n1.dat	08BE	0988	to swap horses|before Suzuka Pass.
+ss_npc_town7_in.dat	0248	0268	¡Bienvenidos!
+ss_npc_town7_in.dat	0280	02A4	¡Rico dulce!
+ss_npc_town7_in.dat	0304	033E	Papá... Frío... Hambre...
+ss_npc_town7_in.dat	042C	0466	Tessa es fugu crudo.
+ss_npc_town7_in.dat	046C	04A6	¡Qué textura tan firme!
+ss_npc_town7_in.dat	04C0	0514	¡Pero qué ropa tan|elegante llevan!
+ss_npc_town7_in.dat	051A	0546	¡Compren aquí!
+ss_npc_town7_in.dat	0560	05F8	Si les ofrecen|bubuzuke, quieren decir|que ya se vayan.
+ss_npc_town7_in.dat	0610	0688	¡¿Vienen desde Edo?!|¡Pues sí que vienen de|lejos!
+ss_npc_town7_in.dat	068E	06CE	Coman un poco de|bubuzuke.
+ss_npc_town7_in.dat	06E8	0790	Como los obreros|tengu, el magistrado|también se mudó acá.
+ss_npc_town7_in.dat	0796	07CC	¡Cuánta animación!
+ss_npc_town7_in.dat	07E4	0860	A veces las casas que|parecen vacías guardan|secretos.
+ss_npc_town7_in.dat	0866	08E6	Inserten el juego de|Goemon de GBA: quizás|sea la clave.
+ss_npc_town7_in.dat	0900	0978	En este pueblo vive un|pintor de ukiyo-e muy|famoso.
+ss_npc_town7_in.dat	097E	0A0C	Vive cerca del edificio|que hicieron los obreros|tengu.
+ss_npc_town7_in.dat	0A24	0A9E	¿Sabían? Si tocan|ciertos puntos del|camino,
+ss_npc_town7_in.dat	0AA4	0B10	¡sale un elefante con un|helado en la cabeza!
+ss_npc_town7_in.dat	0B16	0B6A	Si los hallan todos,|pasará algo.
+ss_npc_town7_in.dat	0B84	0C10	Alguien levantó en|Kyoto un edificio que|no va con ella.
+ss_npc_town7_in.dat	0C16	0C7C	Fueron los obreros con|máscaras de tengu.
+ss_npc_town7_in.dat	0C82	0CE8	Tendrían que aprender|el estilo de Kyoto.
+ss_npc_town7_in.dat	0D00	0DB6	Soy Utagawa Toyohiro,|de la gran escuela|Utagawa.
+ss_npc_town7_in.dat	0DBC	0E36	Alguien quiere ser mi|aprendiz, pero no llega...
+ss_npc_town7_in.dat	0E3C	0ECE	Hasta le elegí nombre:|Hiroshige. ¿Qué estará|haciendo?
+ss_npc_town7_in.dat	0EE8	0F3A	Es el extremo oeste del|Tokaido.
+ss_npc_town7_in.dat	0F40	0FCC	Desde Edo hay 126 ri. A|pie son unas dos|semanas.
+ss_npc_town7_in.dat	0FD2	105C	Los mensajeros, por|relevos, van de Edo a|Kyoto en 4 días.
+ss_npc_town7_in.dat	1062	10C4	¿No es increíble? ¡Es el|primer maratón!
+ss_npc_town7_n1.dat	0188	01C0	Esto es Sakanoshita.
+ss_npc_town7_n1.dat	0234	027C	Odio la nieve, uno se|quema.
+ss_npc_town7_n1.dat	0294	02E0	No se lo digan a nadie.|Jejeje...
+ss_npc_town7_n1.dat	0370	03EE	Andar descalza por la|nieve... ¡qué frío más|horrible!
+ss_npc_town7_n1.dat	0408	045A	Cae la nieve, cae el|granizo...
+ss_npc_town7_n1.dat	045E	04C0	¡Pero la letra original no|es así!
+ss_npc_town7_n1.dat	04D8	0594	Mi esposa es hermosa.|Hace un año, perdido en|la nieve,
+ss_npc_town7_n1.dat	059A	061E	vi a una mujer|misteriosa. Temo que un|día se me escape.
+ss_npc_town7_n1.dat	0638	06BA	Solo una vez en la vida|hice un kamakura, casa|de nieve.
+ss_npc_town7_n1.dat	06C0	0758	Pero el kamakura nació|para honrar al dios del|agua.
+ss_npc_town7_n1.dat	075E	07A0	Así que no es un juego.
+ss_npc_town7_n1.dat	07B8	083C	Somos solo 500|personas y 150 casas en|este pueblo,
+ss_npc_town7_n1.dat	0842	08B8	pero hay casi 50|posadas. Porque es el|lugar ideal
+ss_npc_town7_n1.dat	08BE	0988	para cambiar de caballo|antes de cruzar el paso|Suzuka.
 ss_npc_town7_n2.dat	01BC	01C6	Guy8
 ss_npc_town7_n2.dat	01E0	01EC	Guy10
 ss_npc_town7_n2.dat	0204	0214	Guy9
-ss_npc_town7_n2.dat	0264	02A0	My whole life is a|walk.
-ss_npc_town7_n2.dat	0314	035A	Why is snow so|white?
-ss_npc_town7_n2.dat	0374	03BC	Stay left of this|cane!
-ss_npc_town7_n2.dat	03D4	041E	Grandpa's rambling|again.
-ss_npc_town7_n2.dat	04B0	0540	Just an apron in|this snow? I'll|freeze!
-ss_npc_town7_n2.dat	0566	05AE	Why is snow so|white?
-ss_npc_town7_n2.dat	05B4	05CE	No idea...
-ss_npc_town7_n2.dat	05D8	05E8	Mm...
-ss_npc_town7_n2.dat	0604	066A	I made that snowman!|Cool, huh?
-ss_npc_town7_n2.dat	0670	0722	Snowmen in Japan|have two parts.
-ss_npc_town7_n2.dat	0728	07B4	Western ones have|three. Mine's|worldly!
-ss_npc_town7_n2.dat	07DA	07FA	Listen!
-ss_npc_town7_n2.dat	0800	0826	You listening?
-ss_npc_town7_n2.dat	084C	085C	Hey!
-ss_npc_town7_n2.dat	0882	08A8	You listening?
-ss_npc_town7_n2.dat	08C0	0910	What are the Edo|Rangers?
-ss_npc_town7_n2.dat	091A	0966	Want me to join|them?
-ss_npc_town7_n2.dat	096C	09BA	No idea why, but|sure!
-ss_npc_town7_n2.dat	09D0	0A00	She sort of joined!
+ss_npc_town7_n2.dat	0264	02A0	Mi vida es puro caminar.
+ss_npc_town7_n2.dat	0314	035A	¿Por qué es blanca la|nieve?
+ss_npc_town7_n2.dat	0374	03BC	¡No pasen a la derecha|del palo!
+ss_npc_town7_n2.dat	03D4	041E	El abuelo ya está|delirando.
+ss_npc_town7_n2.dat	04B0	0540	Con esta nieve y solo|un delantal, ¡me voy a|morir!
+ss_npc_town7_n2.dat	0566	05AE	¿Por qué es blanca la|nieve?
+ss_npc_town7_n2.dat	05B4	05CE	Ni idea...
+ss_npc_town7_n2.dat	05D8	05E8	Mmm...
+ss_npc_town7_n2.dat	0604	066A	Yo hice ese muñeco de|nieve. ¿Genial, no?
+ss_npc_town7_n2.dat	0670	0722	En Japón el muñeco de|nieve se hace con dos|bolas,
+ss_npc_town7_n2.dat	0728	07B4	y en Occidente con tres.|¡El mío es internacional!
+ss_npc_town7_n2.dat	07DA	07FA	¡Escúchenme!
+ss_npc_town7_n2.dat	0800	0826	¿Me escuchan?
+ss_npc_town7_n2.dat	084C	085C	¡Eh!
+ss_npc_town7_n2.dat	0882	08A8	¿Me escuchan?
+ss_npc_town7_n2.dat	08C0	0910	¿Qué es eso de los|Edorenjai?
+ss_npc_town7_n2.dat	091A	0966	¿Eh? ¿Que si me|interesan?
+ss_npc_town7_n2.dat	096C	09BA	No entiendo bien, pero|me uno.
+ss_npc_town7_n2.dat	09D0	0A00	¡Se unió porque sí!
 ss_npc_town7_n2.dat	0A06	0A0A	.
 ss_npc_town7_n3.dat	01DC	01E6	Guy9
 ss_npc_town7_n3.dat	0200	020C	Guy10
 ss_npc_town7_n3.dat	0224	0230	Guy11
-ss_npc_town7_n3.dat	0248	025A	Tootle!
-ss_npc_town7_n3.dat	02B0	02BE	You...
-ss_npc_town7_n3.dat	02C4	02D8	Stink!
-ss_npc_town7_n3.dat	03C4	0424	Off to deliver a|parcel to Edo!
-ss_npc_town7_n3.dat	043C	04A4	My Nanba run cuts|through the wind!
-ss_npc_town7_n3.dat	04BC	0508	Kyoto today? Kyo|bet!
+ss_npc_town7_n3.dat	0248	025A	¡Firulí!
+ss_npc_town7_n3.dat	02B0	02BE	Tú...
+ss_npc_town7_n3.dat	02C4	02D8	¡Qué mal!
+ss_npc_town7_n3.dat	03C4	0424	¡Voy a llevar esta carga|hasta Edo!
+ss_npc_town7_n3.dat	043C	04A4	¡Hoy también corto el|viento con mi paso|Nanba!
+ss_npc_town7_n3.dat	04BC	0508	¿Quién va a Kyoto?|¡Kyo!
 ss_npc_town7_n3.dat	050E	0512	.
 ss_npc_town7_n3.dat	0518	051E	..
 ss_npc_town7_n3.dat	0524	052C	...
-ss_npc_town7_n3.dat	0532	054A	No laughs?
-ss_npc_town7_n3.dat	0564	0602	Sanjo Bridge, the|end of the Tokaido!
-ss_npc_town7_n3.dat	061C	0646	At last! Kyoto!
-ss_npc_town7_n3.dat	064C	06C0	Time to find a maiko|to study under!
-ss_npc_town7_n3.dat	06D8	0788	I'll make history|playing flute all|the way to Edo!
-ss_npc_town7_n3.dat	078E	07B0	Quiet!
-ss_npc_town7_n3.dat	07B6	07C8	Tootle!
-ss_npc_town7_n3.dat	07E0	0870	Look down at the|Kamo from Sanjo|Bridge.
-ss_npc_town7_n3.dat	0876	090E	The couples sit at|perfect intervals!
+ss_npc_town7_n3.dat	0532	054A	¿Nadie ríe?
+ss_npc_town7_n3.dat	0564	0602	El puente Sanjo Ohashi,|el final oeste del|Tokaido.
+ss_npc_town7_n3.dat	061C	0646	¡Al fin, Kyoto!
+ss_npc_town7_n3.dat	064C	06C0	Uf, ahora busco una|maiko-san que me|enseñe.
+ss_npc_town7_n3.dat	06D8	0788	Tocaré la flauta hasta|Edo y pasaré a la|historia.
+ss_npc_town7_n3.dat	078E	07B0	¡Silencio!
+ss_npc_town7_n3.dat	07B6	07C8	¡Firulí!
+ss_npc_town7_n3.dat	07E0	0870	¿Han visto el río Kamo|desde el puente? Las|parejas
+ss_npc_town7_n3.dat	0876	090E	se sientan a distancias|iguales. ¡Es todo un|espectáculo!
 ss_npc_town7_n4.dat	027C	0288	Guy15
 ss_npc_town7_n4.dat	02A0	02AC	Guy16
-ss_npc_town7_n4.dat	02C4	02DE	Bean soup?
-ss_npc_town7_n4.dat	02F8	0322	Kintaro and his ax!
-ss_npc_town7_n4.dat	033C	0368	New Year's cash!
-ss_npc_town7_n4.dat	0380	03B4	Dawn for Japan!
-ss_npc_town7_n4.dat	0478	04BC	Move! We're skipping|town!
-ss_npc_town7_n4.dat	04D4	0526	Kyoto's own wind|blows...
-ss_npc_town7_n4.dat	0540	059A	My fist fits in my|mouth! Neat?
-ss_npc_town7_n4.dat	062C	069C	At my age a year|flies by!
-ss_npc_town7_n4.dat	06B4	0716	Our silks are|famously expensive!
-ss_npc_town7_n4.dat	071C	0746	Please buy some!
-ss_npc_town7_n4.dat	0760	07F8	Kyoto folk hate to|leave Kyoto!
-ss_npc_town7_n4.dat	0810	0848	You idiot! What now?
-ss_npc_town7_n4.dat	084E	08C0	My teacher used to|say that a lot.
-ss_npc_town7_n4.dat	08D8	0958	When I got home, my|stuff was all gone.
-ss_npc_town7_n4.dat	095E	09A2	Mom too. Where did|they go?
-ss_npc_town7_n4.dat	09BC	0A2A	Nice kimono? I got|it at that shop.
-ss_npc_town7_n4.dat	0A30	0A8C	It cost a lot. It|must be good!
-ss_npc_town7_n4.dat	0AA4	0B1E	My life is a dark,|screaming void...
-ss_npc_town7_n4.dat	0B24	0B7A	and a fleeting|grilled beef meal.
-ss_npc_town7_n4.dat	0B94	0C30	I'm a maiko. I'll|sing for you.
-ss_npc_town7_n4.dat	0C36	0C66	Ho! Woo! Yow!
-ss_npc_town7_n4.dat	0C6C	0CB8	Great, huh? Don't be|speechless!
+ss_npc_town7_n4.dat	02C4	02DE	¿Un zenzai?
+ss_npc_town7_n4.dat	02F8	0322	Con hacha, Kintaro
+ss_npc_town7_n4.dat	033C	0368	¡Mi aguinaldo!
+ss_npc_town7_n4.dat	0380	03B4	¡Amanecer de Japón!
+ss_npc_town7_n4.dat	0478	04BC	¡A un lado! ¡Huimos de|noche!
+ss_npc_town7_n4.dat	04D4	0526	En Kyoto sopla el|viento de Kyoto.
+ss_npc_town7_n4.dat	0540	059A	Me cabe el puño en la|boca. ¿Qué tal?
+ss_npc_town7_n4.dat	062C	069C	A mi edad, un año se|pasa en un abrir de|ojos.
+ss_npc_town7_n4.dat	06B4	0716	¡Adelante! Telas|famosas y caras, ¿chi?
+ss_npc_town7_n4.dat	071C	0746	¡Compren algo!
+ss_npc_town7_n4.dat	0760	07F8	¿Sabían? Nadie odia|tanto viajar como los de|Kyoto.
+ss_npc_town7_n4.dat	0810	0848	¡Idiotas! ¡¿Qué hacen?!
+ss_npc_town7_n4.dat	084E	08C0	Así hablaba siempre mi|profesor de la|secundaria.
+ss_npc_town7_n4.dat	08D8	0958	Volví a casa y habían|desaparecido todas las|cosas.
+ss_npc_town7_n4.dat	095E	09A2	Papá tampoco. ¿Adónde|fueron?
+ss_npc_town7_n4.dat	09BC	0A2A	¿No es lindo mi kimono?|Lo compré en esa|tienda.
+ss_npc_town7_n4.dat	0A30	0A8C	Costó mucho, así que|tiene que ser bueno.
+ss_npc_town7_n4.dat	0AA4	0B1E	Mi vida es andar a|ciegas entre gritos de|agonía...
+ss_npc_town7_n4.dat	0B24	0B7A	y un efímero plato de|carne asada.
+ss_npc_town7_n4.dat	0B94	0C30	Soy maiko-san, ¿saben?|Les cantaré una|canción.
+ss_npc_town7_n4.dat	0C36	0C66	¡Ho! ¡Uh! ¡Iaaa!
+ss_npc_town7_n4.dat	0C6C	0CB8	¿Qué tal? ¿Los dejé sin|palabras?
 ss_npc_town7_n5.dat	02C4	02C8	.
 ss_npc_town7_n5.dat	03E8	03F4	Guy12
 ss_npc_town7_n5.dat	040C	0418	Guy14
@@ -3393,62 +3393,62 @@ ss_npc_town7_n5.dat	0430	043C	Guy15
 ss_npc_town7_n5.dat	0454	0460	Guy16
 ss_npc_town7_n5.dat	0478	0484	Guy11
 ss_npc_town7_n5.dat	049C	04AA	Guy130
-ss_npc_town7_n5.dat	04B8	04EC	Good luck in Kyoto!
-ss_npc_town7_n5.dat	04F4	0532	Let's get to the|quiz!
-ss_npc_town7_n5.dat	0548	0576	Fly a kite?
-ss_npc_town7_n5.dat	05E0	0610	Here for the quiz?
-ss_npc_town7_n5.dat	063C	0658	Correct!
-ss_npc_town7_n5.dat	065E	06A2	Keep it up next|time!
-ss_npc_town7_n5.dat	07A4	0814	Hey! Don't rush past|me!
-ss_npc_town7_n5.dat	082C	08A2	All the way from|Edo? What a trip!
-ss_npc_town7_n5.dat	08B0	0938	Quiz players must|clear the last|checkpoint first!
-ss_npc_town7_n5.dat	094C	09CC	Aliens order beer|with their antennae!
-ss_npc_town7_n5.dat	0A80	0B0A	New Year's soup|varies by region.
-ss_npc_town7_n5.dat	0B18	0B56	Sorry! Wrong!
-ss_npc_town7_n5.dat	0B5C	0BC4	Better luck at the|next checkpoint!
-ss_npc_town7_n5.dat	0BD8	0C24	Hmm? What's it say?
-ss_npc_town7_n5.dat	0C2A	0C6E	Do not read this|sign.
+ss_npc_town7_n5.dat	04B8	04EC	¡Ánimo hasta Kyoto!
+ss_npc_town7_n5.dat	04F4	0532	¡Vamos a la pregunta!
+ss_npc_town7_n5.dat	0548	0576	¿Volamos cometas?
+ss_npc_town7_n5.dat	05E0	0610	¿Oh? ¿Concursantes?
+ss_npc_town7_n5.dat	063C	0658	¡Correcto!
+ss_npc_town7_n5.dat	065E	06A2	¡Sigan así en la|próxima!
+ss_npc_town7_n5.dat	07A4	0814	Oigan, no caminen|frente a mí vestidos de|rojo.
+ss_npc_town7_n5.dat	082C	08A2	¡¿Vienen desde Edo?!|Qué viaje tan largo,|¿no?
+ss_npc_town7_n5.dat	08B0	0938	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town7_n5.dat	094C	09CC	Dicen que los|extraterrestres piden|cerveza por antenas.
+ss_npc_town7_n5.dat	0A80	0B0A	El ozoni sabe distinto|en cada región. Qué|interesante.
+ss_npc_town7_n5.dat	0B18	0B56	¡Lástima! ¡Incorrecto!
+ss_npc_town7_n5.dat	0B5C	0BC4	En el próximo punto|procuren no|equivocarse.
+ss_npc_town7_n5.dat	0BD8	0C24	¿Eh? A ver, ¿qué dice|aquí?
+ss_npc_town7_n5.dat	0C2A	0C6E	No lean este letrero.
 ss_npc_town7_n5.dat	0C74	0C7C	...
-ss_npc_town7_n5.dat	0C82	0C90	Oops!
-ss_npc_town7_n5.dat	0CB6	0CFC	Dentures are great!
-ss_npc_town7_n5.dat	0D14	0D30	My teef?
-ss_npc_town7_n5.dat	0D48	0D64	My teef!
-ss_npc_town7_n5.dat	0D6A	0DAC	I can talk now!|Thanks!
-ss_npc_town7_n5.dat	0DDC	0E40	I put shampoo under|my nose...
-ss_npc_town7_n5.dat	0E46	0EC8	for a mustache and|sniffed it up!
-ss_npc_town7_n5.dat	0ECE	0F22	Just me in the bath,|in agony!
-ss_npc_town7_n5.dat	0F4A	0F5C	Eh?
-ss_npc_town7_n5.dat	0F7E	0FA6	Can't hear you!
-ss_npc_town7_n5.dat	0FC8	0FE0	What?
-ss_npc_town7_n5.dat	1002	102C	Speak up!
-ss_npc_town7_n5.dat	105C	108E	New Year's cash? OK!
-ss_npc_town7_n5.dat	10A4	10D4	You got 200 ryo!
+ss_npc_town7_n5.dat	0C82	0C90	¡Uy!
+ss_npc_town7_n5.dat	0CB6	0CFC	¡Qué buena es la|dentadura!
+ss_npc_town7_n5.dat	0D14	0D30	¿Mif dienfes?
+ss_npc_town7_n5.dat	0D48	0D64	¡Mif dienfes!
+ss_npc_town7_n5.dat	0D6A	0DAC	¡Ya puedo hablar!|Gracias.
+ss_npc_town7_n5.dat	0DDC	0E40	Una vez me puse|champú alrededor de la|boca
+ss_npc_town7_n5.dat	0E46	0EC8	para hacerme un bigote,|y sin querer lo aspiré.
+ss_npc_town7_n5.dat	0ECE	0F22	Sufrí a solas en la|bañera.
+ss_npc_town7_n5.dat	0F4A	0F5C	¿Cómo?
+ss_npc_town7_n5.dat	0F7E	0FA6	¡No oigo bien!
+ss_npc_town7_n5.dat	0FC8	0FE0	¿Eh? ¿Qué?
+ss_npc_town7_n5.dat	1002	102C	¡Hablen claro!
+ss_npc_town7_n5.dat	105C	108E	¿Aguinaldo? Ah, tomen.
+ss_npc_town7_n5.dat	10A4	10D4	¡Eran 200 ryo!
 ss_npc_town7_n5.dat	10EC	10F0	.
-ss_npc_town7_n5.dat	1112	1124	No more!
-ss_npc_town7_n5.dat	1162	11C0	New Year's is so|expensive!
-ss_npc_town7_n5.dat	11D8	1218	Whose dentures are|these?
-ss_npc_town7_n5.dat	122E	125A	Found dentures!
+ss_npc_town7_n5.dat	1112	1124	¡No hay!
+ss_npc_town7_n5.dat	1162	11C0	En Año Nuevo los|aguinaldos me arruinan.
+ss_npc_town7_n5.dat	11D8	1218	¿De quién es la|dentadura?
+ss_npc_town7_n5.dat	122E	125A	¡Una dentadura!
 ss_npc_town7_n5.dat	1260	1264	.
-ss_npc_town7_n5.dat	129C	12CA	I love New Year's!
-ss_npc_town7_n5.dat	12E2	132C	Come see lovely|Kyoto!
-ss_npc_town7_n5.dat	1336	1388	Dad sent you?|Thanks!
-ss_npc_town7_n5.dat	138E	1414	Tell Dad Kyoto's|great! He should|come!
-ss_npc_town7_n5.dat	142A	145E	Found brother one!
+ss_npc_town7_n5.dat	129C	12CA	¡Lindo Año Nuevo!
+ss_npc_town7_n5.dat	12E2	132C	Vengan a conocer la|bella Kyoto.
+ss_npc_town7_n5.dat	1336	1388	¿Qué? ¿Papá los|mandó? ¡Gracias!
+ss_npc_town7_n5.dat	138E	1414	Papá debería venir.|Díganle que Kyoto es lo|máximo.
+ss_npc_town7_n5.dat	142A	145E	¡Hallaron al mayor!
 ss_npc_town7_n5.dat	1464	1468	.
-ss_npc_town7_n5.dat	148C	14BA	I love New Year's!
-ss_npc_town7_n5.dat	1504	156A	I hope we meet again|someday!
-ss_npc_town7_n5.dat	1574	15C0	The last checkpoint!|Well done!
-ss_npc_town7_n5.dat	15C6	1604	Here's the question!
-ss_npc_town7_n5.dat	160A	1672	Who was active in|the Genroku era?
-ss_npc_town7_n5.dat	1682	16A2	Basho Matsuo   
+ss_npc_town7_n5.dat	148C	14BA	¡Lindo Año Nuevo!
+ss_npc_town7_n5.dat	1504	156A	Espero volver a verlos|algún día.
+ss_npc_town7_n5.dat	1574	15C0	¡Felicidades! Este es el|último.
+ss_npc_town7_n5.dat	15C6	1604	¡La última pregunta!
+ss_npc_town7_n5.dat	160A	1672	¿Quién destacó en la|era Genroku?
+ss_npc_town7_n5.dat	1682	16A2	Matsuo Basho   
 ss_npc_town7_n5.dat	16AC	16CE	Hiroshige       
-ss_npc_town7_n5.dat	16E4	1700	Correct!
-ss_npc_town7_n5.dat	1706	176A	Congrats! The|Tokaido quiz...
-ss_npc_town7_n5.dat	1770	17E6	is over! See you|again someday!
-ss_npc_town7_n5.dat	17F0	1834	You won 400 ryo!
-ss_npc_town7_n5.dat	185C	18F4	Wrong! So close to|the finish!
-ss_npc_town7_n5.dat	18FA	195A	Still, the Tokaido|quiz...
-ss_npc_town7_n5.dat	1960	19D6	is over! See you|again someday!
+ss_npc_town7_n5.dat	16E4	1700	¡Correcto!
+ss_npc_town7_n5.dat	1706	176A	¡Felicidades! El Ultra|Quiz del Tokaido
+ss_npc_town7_n5.dat	1770	17E6	termina aquí. ¡Espero|que nos veamos otro|día!
+ss_npc_town7_n5.dat	17F0	1834	¡Ganaron un premio de|400 ryo!
+ss_npc_town7_n5.dat	185C	18F4	¡Incorrecto! ¡Lástima,|justo en la última|pregunta!
+ss_npc_town7_n5.dat	18FA	195A	De todos modos, el|Ultra Quiz del Tokaido
+ss_npc_town7_n5.dat	1960	19D6	termina aquí. ¡Espero|que nos veamos otro|día!
 ss_dojo.dat	020C	0216	End.
 ss_dojo.dat	0254	025E	End.
 ss_dojo.dat	029C	02A6	End.

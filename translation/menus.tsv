@@ -56,7 +56,7 @@ ss_demo_a6_n14.dat	0308	0332	Sí |No
 ss_demo_a6_n15.dat	143A	1468	Sí |No
 ss_demo_a8_n4.dat	08DC	090A	Sí |No
 ss_npc_town4_n1.dat	04CA	04E2	Sí |No
-ss_npc_town4_n1.dat	1114	1134	True|False
+ss_npc_town4_n1.dat	1114	1134	V    |F   
 ss_npc_town4_n3.dat	096E	0986	Sí |No
 ss_npc_town4_n3.dat	0A4C	0A64	Sí |No
 ss_npc_town4_n3.dat	0AF2	0B0A	Sí |No
