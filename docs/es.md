@@ -13,8 +13,9 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 4 story (289 pages) | Done |
 | Chapter 5 story (209 pages) | Done |
 | Chapter 6 story (294 pages) | Done |
+| Chapter 7 story (242 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
-| Other dialogue (2,100 pages) | English |
+| Other dialogue (1,858 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -100,6 +101,13 @@ They stay as each character says them, joined by a hyphen:
 | オナラの術 | técnica del Pedo |
 | 反射手裏剣 | shuriken de rebote |
 | 大天狗 | Daitengu |
+| おたふく姉妹 | las hermanas Otafuku |
+| 大福さん | Daifuku-san |
+| ヤサカニノマガタマ | la joya Yasakani |
+| 福笑い | el juego de la sala (the face puzzle) |
+| 伊勢 / 水口 / 大津 | Ise / Minakuchi / Otsu |
+| 桜さん | Sakura-san |
+| 一件落着 | caso cerrado |
 | 藤川 / 御油 / 赤坂 | Fujikawa / Goyu / Akasaka |
 | 由比の里 | aldea de Yui |
 | 金谷の里 | aldea Kanaya |
