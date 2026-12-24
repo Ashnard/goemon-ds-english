@@ -12,7 +12,7 @@ import brushfont
 
 INDENT = "\u2003"                # blank, as wide as a speaker's head in the storybook
 CHARS = (" " + string.ascii_uppercase + string.ascii_lowercase + "0123456789.,!?'-:;()/+" + '"'
-         + "&" + INDENT)
+         + "&" + INDENT + "áéíóúüñ¿¡ÁÉÍÓÚÜÑ")
 BLANKS = {" ": 4, INDENT: 24}
 HIGH, NARROW, TOP = 11.5, .86, 1.4  # capitals' height, narrowing, top edge
 

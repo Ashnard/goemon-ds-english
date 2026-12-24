@@ -187,9 +187,6 @@ def build():
     struct.pack_into("<I", meta, 4, 1500+len(CHARS))
     meta.extend(bytes(4))
     font.extend(bytes(4))
-    assert len(meta) <= ((me+511) & ~511)-ms
-    rom[ms:ms+len(meta)] = meta
-    struct.pack_into("<I", rom, fat+8*1630+4, ms+len(meta))
     # The engine streams glyphs by FAT ID. Relocate the enlarged file to free space.
     used, = struct.unpack_from("<I", rom, 0x80)
     new = (used+511) & ~511
@@ -204,6 +201,11 @@ def build():
         assert stop <= len(rom) and all(x == 255 for x in rom[at:stop])
         rom[at:stop] = data
         struct.pack_into("<II", rom, fat+8*index, at, stop)
+    # The letters' table has no room to grow where it was, so it goes last.
+    ms, stop = stop+511 & ~511, (stop+511 & ~511)+len(meta)
+    assert stop <= len(rom) and all(x == 255 for x in rom[ms:stop])
+    rom[ms:stop] = meta
+    struct.pack_into("<II", rom, fat+8*1630, ms, stop)
     struct.pack_into("<I", rom, 0x80, stop)
     struct.pack_into("<H", rom, 0x15e, _common.crc16(rom[:0x15e]))
     (ROOT/"build").mkdir(exist_ok=True)

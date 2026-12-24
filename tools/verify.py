@@ -187,18 +187,20 @@ def verify(path):
     ms, me = bounds(built, 1630)
     allowed = []
     used = check_impact(original, built, fat, fe, allowed)
+    assert ms == used+511 & ~511 and all(b == 255 for b in built[used:ms])
+    used = me
     assert struct.unpack_from("<I", built, 0x80)[0] == used
     assert struct.unpack_from("<I", built, ms+4)[0] == 1500+len(CHARS)
     assert me-ms == 220+6*(1500+len(CHARS))
     oldfs, oldfe = bounds(original, 1629)
     oldms, oldme = bounds(original, 1630)
     assert original[oldfs:oldfe-4] == built[fs:fs+oldfe-oldfs-4]
-    assert ms == oldms and original[ms+8:ms+216] == built[ms+8:ms+216]
+    assert original[oldms+8:oldms+216] == built[ms+8:ms+216]
     ruby, ruby_end = bounds(original, 1360)
-    for table, count in ((ms+216, 1500), (ruby+216, 94)):
-        for at in range(table, table+6*count, 6):
-            pos, w, h = struct.unpack_from("<HHH", original, at)
-            assert struct.unpack_from("<HHH", built, at) == (pos, w | w << 8, h)
+    for before, after, count in ((oldms+216, ms+216, 1500), (ruby+216, ruby+216, 94)):
+        for at in range(0, 6*count, 6):
+            pos, w, h = struct.unpack_from("<HHH", original, before+at)
+            assert struct.unpack_from("<HHH", built, after+at) == (pos, w | w << 8, h)
     letters = [ch for ch in CHARS if ch not in lettering.BLANKS]
     assert len(set(tile(ch) for ch in letters)) == len(letters)
     for i, ch in enumerate(CHARS, 1500):
@@ -208,7 +210,7 @@ def verify(path):
         assert (w, h) == (len(ink)//8 | lettering.width(ch) << 8, 16) and at+len(ink) <= fe
         assert built[at:at+len(ink)] == ink
     allowed += [(0x80, 0x84), (fe, used), (0x15e, 0x160), (fat+8*1629, fat+8*1631),
-               (ms+4, ms+8), (ms+216, me), (fs, fe), (ruby+216, ruby+216+6*94)]
+               (fs, fe), (ruby+216, ruby+216+6*94)]
     base, _ = bounds(original, 1458)
     portraits, _ = bounds(original, 985)
     rom_obj = ndspy.rom.NintendoDSRom(original)

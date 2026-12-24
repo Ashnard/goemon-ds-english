@@ -31,7 +31,7 @@ from check_rom import ROOT
 from lettering import CHARS, INDENT, width
 
 BOOK = "ss_stage_demo.dat"
-WIDTH = 98                       # pixels across a page; wider lines need more letters
+WIDTH = 103                      # pixels across a page; wider lines need more letters
 LINES = (8, 6)                   # left page, right page (above the narrator)
 LETTERS = 116                    # on both pages: the game shows 120 and drops the rest
 HEAD_LINES = 2                   # lines indented beside a head

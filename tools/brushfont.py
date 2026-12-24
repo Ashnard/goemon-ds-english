@@ -112,6 +112,42 @@ LOGO = {
                 "94,10,18 98,50,17 106,95,27"]),
     "N": (100, ["23,14,16 20,50,16 13,95,25", "11,13,28 44,47,25 82,90,17", "87,4,26 85,48,16 82,92,16"]),
 }
+
+
+def _accented():
+    """Spanish letters and signs, made from the plain ones."""
+    def moved(strokes, change):
+        return [" ".join("{:g},{:g},{:g}".format(*change(*map(float, p.split(",")))) for p in s.split())
+                for s in strokes]
+
+    def acute(x, y):
+        return f"{x + 14},{y},25 {x - 7},{y + 17},18"
+
+    out = {}
+    for plain, new, x in zip("aeiou", "áéíóú", (38, 36, 17, 36, 37)):
+        width, strokes = GLYPHS[plain]
+        out[new] = width, (strokes[:1] if plain == "i" else strokes) + [acute(x, 8)]
+    # Capitals keep their feet and lose some height to the accent.
+    for plain, new, x in zip("AEIOU", "ÁÉÍÓÚ", (48, 44, 21, 46, 47)):
+        width, strokes = GLYPHS[plain]
+        out[new] = width, moved(strokes, lambda a, b, w: (a, 28 + b * .7, w * .9)) + [acute(x, -7)]
+    tilde = "10,22,14 24,13,17 40,20,17 56,11,14"
+    dots = ["15,18,25 21,17,25", "47,17,25 53,16,25"]
+    out["ñ"] = GLYPHS["n"][0], GLYPHS["n"][1] + [tilde]
+    out["ü"] = GLYPHS["u"][0], GLYPHS["u"][1] + dots
+    for plain, new, x, y in (("N", "Ñ", 12, -14), ("U", "Ü", 11, -18)):
+        width, strokes = GLYPHS[plain]
+        mark = [tilde] if plain == "N" else dots
+        out[new] = width, (moved(strokes, lambda a, b, w: (a, 28 + b * .7, w * .9))
+                           + moved(mark, lambda a, b, w: (a + x, b + y, w)))
+    # The opening signs are turned upside down and hang a little below the line.
+    for plain, new in ("?¿", "!¡"):
+        width, strokes = GLYPHS[plain]
+        out[new] = width, moved(strokes, lambda a, b, w: (width - a, 116 - b, w))
+    return out
+
+
+GLYPHS.update(_accented())
 SPACE = 40
 
 

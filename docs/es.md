@@ -1,0 +1,97 @@
+# Traducción al español latinoamericano
+
+Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Rows that are not translated yet are still in English, so the branch always builds.
+
+## Progress
+
+| Part | State |
+| --- | --- |
+| Storybook, recaps and epilogue narration (157 rows) | Done |
+| Chapter 1 story and both hearings (204 pages) | Done |
+| Chapter 2 story (198 pages) | Done |
+| Chapter 3 story (314 pages) | Done |
+| Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
+| Other dialogue (2,892 pages) | English |
+| Text graphics, nameplates, signs, Impact battles | English |
+
+## Style
+
+- Translate from the Japanese, not from the English. `python -X utf8 tools/worklist.py FILE` lists each page with its Japanese and the letters it can hold.
+- Neutral Latin American Spanish: `ustedes`, never `vosotros` or `vos`. No slang that belongs to one country.
+- Goemon speaks bluntly and uses `tú` with everyone, but `usted` with the abbot. In court he is rude to the magistrate and mixes both.
+- Ebisumaru has an Osaka accent in Japanese. In Spanish his voice comes from `-han` and a lighter tone, not from misspelled words.
+- Kin'emon is formal and old-fashioned. Kensuke is exaggeratedly polite and uses `usted`.
+- Sasuke speaks like an old samurai: `Goemon-dono`, `permítanme`, `comprendo`. He uses `usted`.
+- The wise old man is chatty; the heroes call him `abuelo` and use `usted`.
+- A more colloquial version, close to a Mexican anime dub, was tried on chapter 1 and rejected on 2026-12-24. Keep the plain tone.
+- Both opening signs are always written: `¡...!`, `¿...?`.
+
+## Honorifics
+
+They stay as each character says them, joined by a hyphen:
+
+| Japanese | Spanish | Example |
+| --- | --- | --- |
+| さん | -san | Goemon-san |
+| はん (Osaka) | -han | Goemon-han, Yae-han, Kin-han |
+| ちゃん | -chan | Yae-chan |
+| 様, さま | -sama | Kin'emon-sama |
+| 殿, どの | -dono | Goemon-dono, Yae-dono (Sasuke) |
+| 君, くん | -kun | |
+
+- おみっちゃん is Omi-chan.
+- With a full name the honorific goes last, so the Japanese order is kept: Toyama Kin'emon-sama.
+- Titles without a name are translated: 和尚さん is `abad`, and `maestro` when Suzu speaks to him; お奉行さま is `el magistrado`; お頭 is `jefe`.
+- Where the page has no room, the honorific goes before the meaning does. Chapter 1 loses four: court 1166 (Kin-han), `ss_demo_a1_n4.dat` 0386 (Goemon-san) and 0924 (Omi-chan), and `ss_demo_a1_n5.dat` 0B94 (Goemon-san).
+
+## Glossary
+
+| Japanese | Spanish |
+| --- | --- |
+| ほろほろ寺 | templo Horohoro |
+| 和尚 | abad |
+| 奉行所 | tribunal |
+| 奉行 | magistrado |
+| 役人 | guardias |
+| 天狗面 | máscara de tengu |
+| パワーグローブ | Superguante |
+| スーパー小判 | Super Koban |
+| 御札 | talismán |
+| 妖怪 | monstruo |
+| 宝物殿 | sala del tesoro |
+| 偽五右衛門 | el falso Goemon |
+| 三種の神器 | Tres Tesoros Sagrados |
+| 七福珠 | Siete Orbes |
+| 宝船 | Barco del Tesoro |
+| 物知りじいさん | viejo sabio |
+| 天岩戸 | Cueva Celestial |
+| ホニィー | ¡Honyi! |
+| 京 | Kyoto |
+| 大江戸 | Gran Edo |
+| 天狗岩 | Roca Tengu |
+| 天狗教 | culto Tengu (`sucursal`, `sede`) |
+| 天狗の壺 | vasija de tengu |
+| 信者のツボ | Vasija del Creyente |
+| 通行手形 | pase de viaje |
+| インパクトコントローラー | control de Impact |
+| サスケ気球 | Globo Sasuke |
+| 五右衛門団 | la banda del falso Goemon |
+| お団子 | dango |
+| 由比の里 | aldea de Yui |
+| 金谷の里 | aldea Kanaya |
+| 忍びの刀 | Espada Shinobi |
+| 三種の神器 | Tres Tesoros Sagrados: joya Yasakani, espada Kusanagi, espejo Yata |
+| 薬売り | boticario |
+| 若長 | joven líder |
+| ばばさま | Abue (Yae to the elder) |
+| 厳戒態勢 | alerta máxima |
+| 両 | ryo |
+
+Names of people and bosses are the same as in the English [glossary](../glossary.md).
+
+## Technical
+
+- Sixteen letters and signs were added: `á é í ó ú ü ñ ¿ ¡` and the accented capitals. `tools/brushfont.py` makes them from the plain letters.
+- The glyph table `ssssf.dat` (file 1630) had room for 84 new letters and now needs 94. The build moves it to the ROM padding after the Impact files.
+- `python -X utf8 tools/settext.py FILE` wraps new text to the box, checks each page's room and writes the tables. It saves nothing if a page does not fit.
+- `python -X utf8 tools/readscript.py 1 2` writes chapters as pages to read: `work/guion-capitulo-N.md`.
