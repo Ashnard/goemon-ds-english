@@ -25,7 +25,8 @@ NAMES = {0: "Goemon", 1: "Ebisumaru", 2: "Yae", 3: "Sasuke", 15: "Local", 4: "To
          39: "Kamohei", 49: "Porter", 59: "Imaemon", 44: "Old Man", 60: "Kamao", 69: "Mean Old Man",
          80: "Mean Old Lady", 94: "Elder", 95: "Hitoe", 187: "Ninja", 188: "Ninja", 203: "Perry", 210: "Lantern Genie", 216: "???",
          100: "Hyottoko 1", 101: "Hyottoko 2", 104: "Hyottoko 5", 105: "Hyottoko 6",
-         106: "Hyottoko Baby", 107: "Trainee",
+         106: "Hyottoko Baby", 107: "Trainee", 108: "Granny", 109: "Yamanba",
+         111: "Masakado", 112: "Susanoo", 113: "Amaterasu", 129: "Local", 131: "Local",
          127: "Kin'emon",
          128: "Kin'emon (tattoo)", 215: "Guard", 223: "Prisoner", 239: "Kensuke"}
 
