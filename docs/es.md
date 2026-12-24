@@ -10,8 +10,9 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 1 story and both hearings (204 pages) | Done |
 | Chapter 2 story (198 pages) | Done |
 | Chapter 3 story (314 pages) | Done |
+| Chapter 4 story (289 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
-| Other dialogue (2,892 pages) | English |
+| Other dialogue (2,603 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -77,6 +78,13 @@ They stay as each character says them, joined by a hyphen:
 | サスケ気球 | Globo Sasuke |
 | 五右衛門団 | la banda del falso Goemon |
 | お団子 | dango |
+| 江尻の里 | aldea de Ejiri |
+| 府中 | Fuchu |
+| 舞阪 | Maisaka |
+| 京 | Kyoto |
+| ひょっとこ | Hyottoko (the brothers and the dance) |
+| ヤグラ | la torre |
+| ちょうちん大人 | Genio Farol |
 | 由比の里 | aldea de Yui |
 | 金谷の里 | aldea Kanaya |
 | 忍びの刀 | Espada Shinobi |

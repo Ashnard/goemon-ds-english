@@ -21,9 +21,12 @@ from lettering import PAGE
 COURT = "ss_demo_a1_n0.dat"
 SPEAKER, NOBODY = 167, 173       # commands: show a portrait, take it away
 NAMES = {0: "Goemon", 1: "Ebisumaru", 2: "Yae", 3: "Sasuke", 15: "Local", 4: "Tokutaro", 5: "Omitsu", 7: "Suzu",
-         8: "Abbot", 9: "Mr. Goemon", 10: "Hirukomaru", 12: "Monster", 24: "Wise Old Man",
-         39: "Kamohei", 49: "Porter", 59: "Imaemon", 60: "Kamao", 69: "Mean Old Man",
-         80: "Mean Old Lady", 94: "Elder", 95: "Hitoe", 187: "Ninja", 188: "Ninja", 203: "Perry", 127: "Kin'emon",
+         8: "Abbot", 9: "Mr. Goemon", 10: "Hirukomaru", 11: "Sasuke (gang)", 12: "Monster", 24: "Wise Old Man",
+         39: "Kamohei", 49: "Porter", 59: "Imaemon", 44: "Old Man", 60: "Kamao", 69: "Mean Old Man",
+         80: "Mean Old Lady", 94: "Elder", 95: "Hitoe", 187: "Ninja", 188: "Ninja", 203: "Perry", 210: "Lantern Genie", 216: "???",
+         100: "Hyottoko 1", 101: "Hyottoko 2", 104: "Hyottoko 5", 105: "Hyottoko 6",
+         106: "Hyottoko Baby", 107: "Trainee",
+         127: "Kin'emon",
          128: "Kin'emon (tattoo)", 215: "Guard", 223: "Prisoner", 239: "Kensuke"}
 
 
