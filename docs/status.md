@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 9 (RC9). Checksums, corrections and evidence are in [rc9.md](rc9.md).
+The current release is release candidate 10 (RC10). Checksums, corrections and evidence are in [rc10.md](rc10.md).
 
 ## Translated
 
