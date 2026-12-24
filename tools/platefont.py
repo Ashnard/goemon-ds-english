@@ -26,6 +26,7 @@ P ###.  #..#  #..#  #..#  ###.  #...  #...  #...  #...
 R ###.  #..#  #..#  #..#  ###.  #.#.  #.#.  #..#  #..#
 S .##.  #..#  #...  #...  .##.  ...#  ...#  #..#  .##.
 T ###  .#.  .#.  .#.  .#.  .#.  .#.  .#.  .#.
+V #...#  #...#  #...#  #...#  .#.#.  .#.#.  .#.#.  ..#..  ..#..
 W #...#  #...#  #...#  #...#  #.#.#  #.#.#  ##.##  ##.##  #...#
 Y #...#  #...#  .#.#.  .#.#.  ..#..  ..#..  ..#..  ..#..  ..#..
 1 .#  ##  .#  .#  .#  .#  .#  .#  .#
@@ -44,6 +45,7 @@ l #  #  #  #  #  #  #  #  #
 t .#.  .#.  .#.  ###  .#.  .#.  .#.  .#.  .##
 ' #  #  #  .  .  .  .  .  .
 . .  .  .  .  .  .  .  .  #
+- ..  ..  ..  ..  ..  ##  ..  ..  ..
 """
 SMALL = """
 a .##.  ...#  .###  #..#  #..#  .###
@@ -93,6 +95,11 @@ def _parse(text, top):
 REGULAR = _parse(CAPS, 0) | _parse(SMALL, 3)
 # The dot of the j sits level with the i's.
 REGULAR["j"] = (2, REGULAR["j"][1] + [(1, 0)])
+# Spanish marks take the two rows above a small letter, with one row between.
+for _mark, _plain in zip("áéóú", "aeou"):
+    REGULAR[_mark] = (4, REGULAR[_plain][1] + [(2, 0), (1, 1)])
+REGULAR["í"] = (2, [(0, y) for y in range(3, 9)] + [(1, 0), (0, 1)])
+REGULAR["ñ"] = (4, REGULAR["n"][1] + [(1, 0), (3, 0), (0, 1), (2, 1)])
 CONDENSED = REGULAR | _parse(NARROW, 0) | _parse(NARROW_SMALL, 3)
 # Boatman only needs these two to be narrower.
 TIGHT = REGULAR | {"B": CONDENSED["B"],

@@ -5,20 +5,20 @@ from platefont import lettering
 
 OVERRIDES = ROOT / "translation/plate_overrides.json"
 
-# offset: (English name, target width in pixels).  Widths 48/64 write the right
+# offset: (name, target width in pixels).  Widths 48/64 write the right
 # sprite first and the left 32x16 sprite second, matching the original layout.
 PLATES = {
     0x23c8: ("Goemon", 48),
     0x73d0: ("Ebisumaru", 48),
     0x14984: ("Suzu", 16),
     0x76e50: ("Kin'emon", 64),
-    0xb698c: ("Officer", 48),
+    0xb698c: ("Oficial", 48),
     0xa760: ("Yae", 32),
     0xcb518: ("Yae", 32),
     0x11004: ("Tokutaro", 48),
     0x129dc: ("Omitsu", 48),
-    0x14518: ("Omitsu's Father", 64),
-    0x1705c: ("Horohoro Monk", 64),
+    0x14518: ("Papá de Omitsu", 64),
+    0x1705c: ("Abad Horohoro", 64),
     0x17ff0: ("Mr. Goemon", 64),
 }
 

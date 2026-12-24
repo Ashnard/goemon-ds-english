@@ -21,7 +21,8 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Townspeople of chapters 4–7, `ss_npc_town4`–`town7` (496 pages) | Done |
 | Shops, inns and baths, `ss_shop_area*` (368 pages) | Done |
 | System text, dojo, Plasma, travel, help and other townspeople (272 pages) | Done |
-| Text graphics, nameplates, signs, Impact battles | English |
+| Nameplates (130) | Done |
+| Other text graphics, signs, Impact battles | English |
 
 ## Style
 
@@ -36,6 +37,7 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 - Fukurokuju writes with emoticons (`:D`, `:/`), as in the English.
 - A more colloquial version, close to a Mexican anime dub, was tried on chapter 1 and rejected on 2026-12-24. Keep the plain tone.
 - System text, help and controls address the player as `tú`. Characters speak to the heroes as `ustedes`.
+- Nameplates: 町男 and 村男 are `Vecino`, 町娘 and 村娘 `Vecina`. 客 has a 16 px plate, so diners are `Sr.` or `Sra.` by portrait. The two 弟子 are `Alumno`, 長老 (Hitoe's village) is `Anciana`. `tools/platefont.py` has á é í ó ú and ñ.
 - Both opening signs are always written: `¡...!`, `¿...?`.
 
 ## Honorifics
