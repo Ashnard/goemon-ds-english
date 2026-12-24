@@ -932,7 +932,7 @@ ss_demo_a3_n2.dat	0C0E	0C52	Come back anytime|you need.
 ss_demo_a3_n2.dat	0C68	0C78	......
 ss_demo_a3_n5.dat	02D2	02FC	Whoa!|Ebisumaru!
 ss_demo_a3_n5.dat	0322	0356	Goemon, help me!
-ss_demo_a3_n5.dat	036E	03BC	Yo, old man!|That's not food!
+ss_demo_a3_n5.dat	036E	03BC	Good elders!|That's not food!
 ss_demo_a3_n5.dat	044C	046A	Kiki! Huh?
 ss_demo_a3_n5.dat	0474	04EA	I thought a tasty|pig was drifting|by!
 ss_demo_a3_n5.dat	05A0	05EA	Keke! It's just|a weird pig!
@@ -1380,8 +1380,8 @@ ss_demo_a3_n4.dat	046A	0494	Smells delicious!
 ss_demo_a3_n4.dat	04AC	0506	True, Ebisumaru|is quite the|glutton.
 ss_demo_a3_n4.dat	05B8	0608	Look, this way!|Smells good here!
 ss_demo_a3_n4.dat	07AA	07D8	Hey, hey!|Oh, well...
-ss_demo_a3_n4.dat	07F0	0822	You must be hungry.
-ss_demo_a3_n4.dat	0860	0898	We can't leave|you behind.
+ss_demo_a3_n4.dat	07F0	0822	He must be hungry.
+ss_demo_a3_n4.dat	0860	0898	We can't leave|him behind.
 ss_demo_a3_n4.dat	08B0	08FA	Honyii!!|Help me out here,|Goemon!
 ss_demo_a3_n4.dat	095C	098E	What's up,|Ebisumaru?
 ss_demo_a3_n4.dat	0B38	0B52	Ebisumaru!
@@ -2230,15 +2230,15 @@ ss_demo_a5_n8.dat	140C	1470	Hurry! We can still|catch him!
 ss_demo_a5_n8.dat	1638	1660	Through there I go!
 ss_demo_a6_n1.dat	0460	048C	Phew.|We beat 'em!
 ss_demo_a6_n1.dat	049E	04F6	Perry said he was|heading to Kyoto!
-ss_demo_a6_n1.dat	050E	05A4	The last relic's in|Kyoto! Let's hurry|back!
+ss_demo_a6_n1.dat	050E	05A4	The last relic's in|Kyoto! Let's hurry|there!
 ss_demo_a6_n1.dat	05E6	0632	Goemon, I'm|starvin'!
 ss_demo_a6_n1.dat	0638	0668	Haven't eaten|all day!
 ss_demo_a6_n1.dat	0702	0760	Shut up!|This is a national|emergency now!
 ss_demo_a6_n1.dat	0764	07AA	Hang on till Kyoto!
 ss_demo_a6_n1.dat	0844	08CC	So cruel! Once we|get to Kyoto, feed|me something!
-ss_demo_a6_n1.dat	0C44	0C8C	Oh!|You chased me|all this way!
+ss_demo_a6_n1.dat	0C44	0C8C	Oh! You can't follow|me anymore!
 ss_demo_a6_n1.dat	0CD2	0CE8	Bridge!
-ss_demo_a6_n1.dat	0D04	0D22	That's good!
+ss_demo_a6_n1.dat	0D04	0D22	Goodbye!
 ss_demo_a6_n1.dat	0E4E	0E82	Wait!|You bastard!
 ss_demo_a6_n1.dat	0EC8	0F1E	Now we can't cross!
 ss_demo_a6_n1.dat	0F64	0FBC	Even my skills can't|jump across that!
@@ -2289,7 +2289,7 @@ ss_demo_a6_n3.dat	02AE	033E	That Imagawa guy|next door has no|manners at all!
 ss_demo_a6_n3.dat	0344	03BA	Don't you know that|knocking twice is a|toilet knock?!
 ss_demo_a6_n3.dat	03C0	0444	Tell him four knocks|is polite!
 ss_demo_a6_n4.dat	0206	0282	Got the Seven Lucky|Orbs? Bring them|here, quick!
-ss_demo_a6_n4.dat	0346	0364	I'm coming in!
+ss_demo_a6_n4.dat	0346	0364	Occupied!
 ss_demo_a6_n4.dat	0626	0662	What's this?|Who are you?
 ss_demo_a6_n4.dat	06A4	06EE	Something came out!|Who are you?
 ss_demo_a6_n4.dat	070A	07A4	Rude little fellow.|I'm Ebisu of the|Seven Lucky Gods.
@@ -2353,7 +2353,7 @@ ss_demo_a6_n7.dat	0E48	0EB6	Sorry about that.|There's something|I wanted to ask.
 ss_demo_a6_n7.dat	0EFC	0F3A	Know the Seven|Lucky Gods?
 ss_demo_a6_n7.dat	0F3E	0FCC	I need to ask the|Seven Lucky Gods for|their orbs.
 ss_demo_a6_n7.dat	1034	109A	I'm Jurojin, one|of the Seven Lucky|Gods!
-ss_demo_a6_n7.dat	10EA	1136	He's huge, huh?|Just some old|guy!
+ss_demo_a6_n7.dat	10EA	1136	For real? He's just|some old guy!
 ss_demo_a6_n7.dat	114E	11D4	Please give us the|Seven Lucky Orb you|hold, Jurojin.
 ss_demo_a6_n7.dat	11DA	127C	It'll restore Lord|Ebisu's power.
 ss_demo_a6_n7.dat	12BE	1336	That rascal Perry|wrecked Goyu Bridge!
@@ -2436,7 +2436,7 @@ ss_demo_a6_n10.dat	19DE	1A36	Bye-bye! :D|Do your best!
 ss_demo_a6_n10.dat	1AFC	1B36	Great! That's all of|them!
 ss_demo_a6_n10.dat	1B3C	1BB8	Time to head back to|Ebisu in Fujikawa|Town.
 ss_demo_a6_n11.dat	047A	04BC	Oh, thank goodness!|I'm saved!
-ss_demo_a6_n11.dat	04C2	0528	You were trapped|there for a really|long time.
+ss_demo_a6_n11.dat	04C2	0528	I was trapped|there for a really|long time.
 ss_demo_a6_n11.dat	052E	0540	Thanks!
 ss_demo_a6_n11.dat	0558	05AC	Ain't you one of the|Seven Lucky Gods?
 ss_demo_a6_n11.dat	05C4	0658	I'm one of the Seven|Lucky Gods. Yes, I'm|Daikokuten.
@@ -2452,7 +2452,7 @@ ss_demo_a6_n11.dat	0C5A	0C94	Good! Now we have|them all!
 ss_demo_a6_n11.dat	0C9A	0D16	Let's head back to|Ebisu in Fujikawa.
 ss_demo_a6_n13.dat	01E4	024E	Head to the broken|bridge in Goyu.
 ss_demo_a6_n13.dat	0252	02A4	I'll fix the bridge|so you can cross!
-ss_demo_a6_n13.dat	033E	0350	I'm in!
+ss_demo_a6_n13.dat	033E	0350	In use!
 ss_demo_a6_n13.dat	0604	0644	Oh, you collected|them all!
 ss_demo_a6_n13.dat	0686	06BA	Got 'em all!|Here!
 ss_demo_a6_n13.dat	06D6	06F0	N-n-n...
@@ -2523,7 +2523,7 @@ ss_demo_a6_n16.dat	0FEE	1050	Let's take this to|Lord Tengu.
 ss_demo_a6_n16.dat	1068	1074	Okay.
 ss_demo_a6_n16.dat	108C	10EE	We should probably|go apologize...
 ss_demo_a7_n0.dat	02CA	0336	No entry! This is|the Ise road.
-ss_demo_a7_n0.dat	0356	03EC	I hear rich Daifuku|kept his daughter's|face locked away.
+ss_demo_a7_n0.dat	0356	03EC	I hear rich Daifuku|used his daughter's|face as a key.
 ss_demo_a7_n0.dat	040A	04B8	A kidnapping in|Otafuku Village!|Scary times.
 ss_demo_a7_n0.dat	04D6	0528	Y'all travelin' the|Tokaido, aren't ya?
 ss_demo_a7_n0.dat	052C	058E	This road leads to|Ise instead.
@@ -2596,7 +2596,7 @@ ss_demo_a7_n8.dat	0BA0	0BFE	Yep! Lord Tengu|goes by Perry.
 ss_demo_a7_n8.dat	0C04	0C34	He's a foreigner,|huh?
 ss_demo_a7_n8.dat	0C96	0CA6	What?!
 ss_demo_a7_n8.dat	0CEC	0D6E	Now that you mention|it, he did say he'd|finish the weapon.
-ss_demo_a7_n8.dat	0DB4	0E20	We were carrying the|head of that weapon!
+ss_demo_a7_n8.dat	0DB4	0E20	They were carrying|the head of that|weapon!
 ss_demo_a7_n8.dat	0E66	0EA4	It's in here.|Let's hurry!
 ss_demo_a7_n9.dat	047C	04F4	Ohh! You guys!|You came at just|the right time.
 ss_demo_a7_n9.dat	04FA	0538	Got something|to show you.
@@ -2618,7 +2618,7 @@ ss_demo_a7_n9.dat	0BE0	0C4C	From the Otafuku|sisters in the|next room.
 ss_demo_a7_n9.dat	0C52	0CA0	They're sleeping|peacefully now.
 ss_demo_a7_n9.dat	0CB8	0CFA	You can't get them|that easily!
 ss_demo_a7_n9.dat	0D12	0D4E	Now Perry must go!
-ss_demo_a7_n9.dat	0D6E	0DCA	Oh! Your nose is|short! Did it break?
+ss_demo_a7_n9.dat	0D6E	0DCA	Oh! The nose is|short! Did it break?
 ss_demo_a7_n9.dat	0DCE	0E20	What a shame for|such a lovely face!
 ss_demo_a7_n9.dat	0E38	0E84	Is this the giant|weapon you meant?
 ss_demo_a7_n9.dat	0E9C	0EFC	Now I can tell you.|Yes, it is!
