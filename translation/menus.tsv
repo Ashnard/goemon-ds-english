@@ -45,10 +45,10 @@ ss_npc_town1_n1.dat	19F2	1A1C	Sí |No
 ss_npc_town1_n3.dat	04CC	04F6	Sí |No
 ss_npc_town1_n4.dat	0DDE	0E08	Sí |No
 ss_npc_town2_n0.dat	05B0	05DA	Sí |No
-ss_npc_town2_n0.dat	152C	1550	T|F
+ss_npc_town2_n0.dat	152C	1550	V|F
 ss_demo_a3_n13.dat	0C26	0C54	Sí |No
 ss_npc_town3_n3.dat	0368	0392	Sí |No
-ss_npc_town3_n3.dat	095C	0980	T|F
+ss_npc_town3_n3.dat	095C	0980	V|F
 ss_demo_a6_n10.dat	0546	0570	Sí |No
 ss_demo_a6_n10.dat	09E2	0A0C	Sí |No
 ss_demo_a6_n14.dat	0264	028E	Sí |No

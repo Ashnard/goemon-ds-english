@@ -2,7 +2,8 @@
 
     python -X utf8 tools/readscript.py CHAPTER...    # work/guion-capitulo-N.md
 
-CHAPTER is 1 to 8, or the name of another scene: ending, goe12 (work/guion-NAME.md).
+CHAPTER is 1 to 8, or the name of another scene: ending, goe12, or town1 to town7
+for the townspeople (work/guion-NAME.md).
 """
 import re
 import sys
@@ -18,7 +19,7 @@ def main(chapters):
     table = (ROOT / "translation/dialogue.tsv").read_text(encoding="utf8").splitlines()[1:]
     names = list(dict.fromkeys(row.split("\t")[0] for row in table))
     for chapter in chapters:
-        found = [n for n in names if re.fullmatch(rf"ss_demo_(a{chapter}_n\d+|{chapter})\.dat", n)]
+        found = [n for n in names if re.fullmatch(rf"ss_(demo_(a{chapter}_n\d+|{chapter})|npc_{chapter}_(n\d+|in))\.dat", n)]
         found.sort(key=lambda n: int((re.search(r"_n(\d+)", n) or [0, 0])[1]))
         title = f"capitulo-{chapter}" if chapter.isdigit() else chapter
         out = [f"# {title.capitalize().replace('-', ' ').replace('Capitulo', 'Capítulo')}", "", "〇 is a character that has not been identified. "

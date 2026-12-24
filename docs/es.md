@@ -17,7 +17,8 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 8 story and the ending (106 pages) | Done |
 | McGuinness and the Marble Five, `ss_demo_goe12.dat` (83 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
-| Other dialogue (1,669 pages) | English |
+| Townspeople of chapters 1–3, `ss_npc_town1`–`town3` (532 pages) | Done |
+| Other dialogue (1,137 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -114,6 +115,16 @@ They stay as each character says them, joined by a hyphen:
 | マッギネス様 | McGuinness-sama |
 | 殿さま | señor |
 | ゆき姫 | la princesa Yuki |
+| エドレンジャイ / ニンジャイ / テングンジャイ | Edorenjai / Ninjai / Tengunjai (puns, kept) |
+| 大江戸戦隊 | el Gran Escuadrón Edo |
+| やどや / めし屋 | posada / restaurante |
+| 湯屋 | casa de baños |
+| よろず屋 | tienda general |
+| かご屋 | palanquín |
+| ウルトメクイズ | Ultra Quiz |
+| まるかばつか | ¿V o F? (menu `V`, `F`) |
+| 忍法 | ninpo |
+| バレリーナドリル | Taladro Bailarina |
 | 開国 | abrir el país |
 | 藤川 / 御油 / 赤坂 | Fujikawa / Goyu / Akasaka |
 | 由比の里 | aldea de Yui |

@@ -781,28 +781,28 @@ ss_npc_tabe1_n0.dat	038C	03D0	Goemon! Someone's|in your house.
 ss_npc_tabe1_n0.dat	03D6	0444	A burglar, maybe?|You'd better go|check on it.
 ss_npc_tabe1_n0.dat	0494	051E	I hear Hagure Town|just got a new|magistrate.
 ss_npc_tabe1_n0.dat	0524	057C	I liked the old|magistrate better.
-ss_npc_town1_n0.dat	02C0	02D4	So busy!
-ss_npc_town1_n0.dat	039C	03D6	I'm starving!|Time to eat?
-ss_npc_town1_n0.dat	04AA	04FE	Goemon! So this is|how commoners live.
-ss_npc_town1_n0.dat	0508	0568	I've never seen such|a tiny room before!
-ss_npc_town1_n0.dat	05A0	05EA	Hop on that tub to|reach the roof.
-ss_npc_town1_n0.dat	0628	0646	But don't!
-ss_npc_town1_n0.dat	0698	0702	Heal up at an inn|or a restaurant.
-ss_npc_town1_n0.dat	0708	074A	Bring enough money!
-ss_npc_town1_n0.dat	079C	07F4	The general store|sells handy items.
-ss_npc_town1_n0.dat	07FA	0856	Buy some armor and|put it on.
-ss_npc_town1_n0.dat	08A4	0914	I find all sorts of|things when I pack|for a trip.
-ss_npc_town1_n0.dat	0952	096E	Here you go!
-ss_npc_town1_n0.dat	09A2	09C6	Got a Straw Cape!
-ss_npc_town1_n0.dat	0A2C	0AB8	I hear your neighbor|Tokutaro is setting|off on a trip.
-ss_npc_town1_n0.dat	0ABE	0B08	He wants to be|a painter.
-ss_npc_town1_n0.dat	0B0E	0B78	If only my son had|half his ambition!
-ss_npc_town1_n0.dat	0BBA	0BE6	Seen Goemon around?
-ss_npc_town1_n0.dat	0C04	0C30	Seen Goemon around?
-ss_npc_town1_n0.dat	0C4E	0C7A	Seen Goemon around?
-ss_npc_town1_n0.dat	0CA0	0D12	Goemon! Pay this|month's rent soon,|pwease!
-ss_npc_town1_n0.dat	0D28	0D6E	You paid 1 ryo|in rent!
-ss_npc_town1_n0.dat	0D94	0DC8	Gimme my allowance!
+ss_npc_town1_n0.dat	02C0	02D4	¡Qué lío!
+ss_npc_town1_n0.dat	039C	03D6	¡Qué hambre! ¿Ya|comemos?
+ss_npc_town1_n0.dat	04AA	04FE	¡Goemon-san! Así vive|la gente común.
+ss_npc_town1_n0.dat	0508	0568	Jamás había visto un|cuarto tan pequeño.
+ss_npc_town1_n0.dat	05A0	05EA	Por esa tina se sube al|techo.
+ss_npc_town1_n0.dat	0628	0646	¡No lo hagan!
+ss_npc_town1_n0.dat	0698	0702	Recuperen salud en la|posada o el|restaurante.
+ss_npc_town1_n0.dat	0708	074A	¡Lleven suficiente|dinero!
+ss_npc_town1_n0.dat	079C	07F4	La tienda general vende|cosas útiles.
+ss_npc_town1_n0.dat	07FA	0856	Compren objetos de|defensa y equípenlos.
+ss_npc_town1_n0.dat	08A4	0914	Al hacer mi equipaje|aparecen cosas de todo|tipo.
+ss_npc_town1_n0.dat	0952	096E	¡Tengan!
+ss_npc_town1_n0.dat	09A2	09C6	¡Capa de paja!
+ss_npc_town1_n0.dat	0A2C	0AB8	Supe que Tokutaro, el|de tu vecindario, se va|de viaje.
+ss_npc_town1_n0.dat	0ABE	0B08	Dicen que quiere ser|pintor.
+ss_npc_town1_n0.dat	0B0E	0B78	¡Ojalá mi hijo tuviera la|mitad de sus ganas!
+ss_npc_town1_n0.dat	0BBA	0BE6	¿Y Goemon-san?
+ss_npc_town1_n0.dat	0C04	0C30	¿Y Goemon-san?
+ss_npc_town1_n0.dat	0C4E	0C7A	¿Y Goemon-san?
+ss_npc_town1_n0.dat	0CA0	0D12	¡Goemon-san! Pague ya|la renta de este mes,|¿chi?
+ss_npc_town1_n0.dat	0D28	0D6E	¡Pagaron 1 ryo de renta!
+ss_npc_town1_n0.dat	0D94	0DC8	¡Dame mi mesada!
 ss_create_font.dat	0AA0	0AB6	Copy to?
 ss_create_font.dat	0AC8	0ADC	No data.
 ss_create_font.dat	0AF0	0B06	Copied!
@@ -991,388 +991,388 @@ ss_demo_a3_n12.dat	0AD6	0B4A	Busquen un punto|blando entre las rocas y|caven ah�
 ss_demo_a3_n12.dat	0B54	0B88	Por ahí podrán entrar.
 ss_demo_a3_n12.dat	0BC2	0BEE	¡Qué buen regalo!
 ss_demo_a3_n12.dat	0C98	0CFA	¡Bien! ¡A colarnos en el|fuerte enemigo!
-ss_npc_town1_n1.dat	028C	02C6	Hey, hey! Is he a|bad guy?
+ss_npc_town1_n1.dat	028C	02C6	Oye, ¿este es malo?
 ss_npc_town1_n1.dat	02CC	02D0	 
-ss_npc_town1_n1.dat	0340	039A	When I grow up, I'll|beat that bad guy!!
+ss_npc_town1_n1.dat	0340	039A	¡De grande castigaré a|este malvado!
 ss_npc_town1_n1.dat	0424	0428	 
-ss_npc_town1_n1.dat	0430	04AE	I hear someone broke|the soy shop|barrel's bottom!
-ss_npc_town1_n1.dat	0564	0602	That guy up ahead|with the bundle|looks shady, huh?
-ss_npc_town1_n1.dat	061C	0634	So slow...
-ss_npc_town1_n1.dat	063A	06C6	I ordered dango an|hour ago! Where is|it?!
-ss_npc_town1_n1.dat	06E0	0728	Hagure's idol,|Omicchan? As if!
-ss_npc_town1_n1.dat	072E	077E	I'm way cuter|than her, right!?
-ss_npc_town1_n1.dat	0784	07AE	Don't you think so?
-ss_npc_town1_n1.dat	07C8	0840	Want a hint? Then|talk to the folks|inside the house.
-ss_npc_town1_n1.dat	0846	089C	Outsiders are all|no-good layabouts!
-ss_npc_town1_n1.dat	08B4	08D0	Dona dona do!
-ss_npc_town1_n1.dat	08D6	0912	Huh? Why the|song? Well...
-ss_npc_town1_n1.dat	0918	09A4	Ask whoever put me|here! Bet they'd|love that!
-ss_npc_town1_n1.dat	09BC	0A2E	I wish to speak with|Omitsu, but what|should I say...?
-ss_npc_town1_n1.dat	0A34	0A90	This blade has a|super sharp edge!!
-ss_npc_town1_n1.dat	0A96	0AB4	Hmm.|No good.
-ss_npc_town1_n1.dat	0AE8	0B1C	Off to Horohoro|Temple?
-ss_npc_town1_n1.dat	0B8E	0BB0	Horohoro Temple!
-ss_npc_town1_n1.dat	0C08	0C28	Come back soon!
-ss_npc_town1_n1.dat	0C8A	0CBE	Off to Horohoro|Temple?
-ss_npc_town1_n1.dat	0D30	0D52	Horohoro Temple!
-ss_npc_town1_n1.dat	0DAA	0DCA	Come back soon!
-ss_npc_town1_n1.dat	0DF8	0E42	......|No criminals aboard!
-ss_npc_town1_n1.dat	0E6E	0E98	Thanks! Found me!
-ss_npc_town1_n1.dat	0EB0	0EE0	Waaah, waaah,|Mommy!!
-ss_npc_town1_n1.dat	0EEA	0F3E	Hey, know where my|mommy went?
+ss_npc_town1_n1.dat	0430	04AE	Alguien rompió el fondo|del barril en la tienda|de soya.
+ss_npc_town1_n1.dat	0564	0602	¿No es sospechoso ese|del bulto de ahí|enfrente?
+ss_npc_town1_n1.dat	061C	0634	¡Qué lento!
+ss_npc_town1_n1.dat	063A	06C6	Pedí dango hace más de|una hora ¡y todavía no|llega!
+ss_npc_town1_n1.dat	06E0	0728	¿Omi-chan, ídolo de|Hagure?
+ss_npc_town1_n1.dat	072E	077E	¡Yo soy mucho más|linda que ella!
+ss_npc_town1_n1.dat	0784	07AE	¿No crees?
+ss_npc_town1_n1.dat	07C8	0840	¿Quieren una pista?|Hablen con quienes|están en casa.
+ss_npc_town1_n1.dat	0846	089C	¡Los forasteros son|todos unos vagos!
+ss_npc_town1_n1.dat	08B4	08D0	Dona dona...
+ss_npc_town1_n1.dat	08D6	0912	¿Que por qué canto?|Pues...
+ss_npc_town1_n1.dat	0918	09A4	Pregúntale a quien me|puso aquí. Habrá sido|un antojo.
+ss_npc_town1_n1.dat	09BC	0A2E	Quiero hablar con|Omitsu-dono, pero ¿qué|le digo?
+ss_npc_town1_n1.dat	0A34	0A90	¡Esta espada tiene un|filo excelente!
+ss_npc_town1_n1.dat	0A96	0AB4	Mmm... No.
+ss_npc_town1_n1.dat	0AE8	0B1C	¿Van a Horohoro?
+ss_npc_town1_n1.dat	0B8E	0BB0	¡A Horohoro!
+ss_npc_town1_n1.dat	0C08	0C28	Vuelvan luego.
+ss_npc_town1_n1.dat	0C8A	0CBE	¿Van a Horohoro?
+ss_npc_town1_n1.dat	0D30	0D52	¡A Horohoro!
+ss_npc_town1_n1.dat	0DAA	0DCA	Vuelvan luego.
+ss_npc_town1_n1.dat	0DF8	0E42	... ¡Aquí no llevo|criminales!
+ss_npc_town1_n1.dat	0E6E	0E98	¡Me encontraron!
+ss_npc_town1_n1.dat	0EB0	0EE0	¡Buaaa! ¡Mamáaa!
+ss_npc_town1_n1.dat	0EEA	0F3E	Oigan, ¿saben dónde|está mi mamá?
 ss_npc_town1_n1.dat	0F44	0F48	.
 ss_npc_town1_n1.dat	0F4E	0F54	..
 ss_npc_town1_n1.dat	0F5A	0F62	...
-ss_npc_town1_n1.dat	0F68	0F9C	Waaah!! I got lost!!
-ss_npc_town1_n1.dat	0FA2	0FF0	Hey, can you find my|mommy for me?
-ss_npc_town1_n1.dat	102E	104A	Yay! Thanks!!
-ss_npc_town1_n1.dat	1062	1070	Miser!
-ss_npc_town1_n1.dat	10A2	10E0	Dad's too lazy to|be any use.
-ss_npc_town1_n1.dat	10F8	1160	You've taken on|another weird job|again, huh?
-ss_npc_town1_n1.dat	116A	11D0	Your dad asked you|to check on his|sons' safety?
-ss_npc_town1_n1.dat	11D6	1230	Yeah, that old man's|youngest son, but...
-ss_npc_town1_n1.dat	1236	12C8	I'm right here! He|can check on me|himself!
-ss_npc_town1_n1.dat	12DE	131A	Found the youngest|son!!
+ss_npc_town1_n1.dat	0F68	0F9C	¡Buaaa! ¡Me perdí!
+ss_npc_town1_n1.dat	0FA2	0FF0	¿Me ayudan a buscar a|mi mamá?
+ss_npc_town1_n1.dat	102E	104A	¡Gracias!
+ss_npc_town1_n1.dat	1062	1070	¡Malo!
+ss_npc_town1_n1.dat	10A2	10E0	Papá es demasiado|flojo.
+ss_npc_town1_n1.dat	10F8	1160	Otra vez aceptaron un|trabajo bien raro, ¿eh?
+ss_npc_town1_n1.dat	116A	11D0	¿Papá les pidió ver si|sus hijos están bien?
+ss_npc_town1_n1.dat	11D6	1230	Sí, yo soy su hijo|menor, pero...
+ss_npc_town1_n1.dat	1236	12C8	Si vivo enfrente, ¡que|venga él mismo a|verme! Qué cosa...
+ss_npc_town1_n1.dat	12DE	131A	¡Hallaron al hijo menor!
 ss_npc_town1_n1.dat	1320	1324	 
-ss_npc_town1_n1.dat	1366	13A6	Thanks.|That's all I need.
-ss_npc_town1_n1.dat	13CC	140E	The ones you've|found so far...
-ss_npc_town1_n1.dat	1422	145A	The youngest son|in Edo.
-ss_npc_town1_n1.dat	1480	14B8	Second son, now|a ninja.
-ss_npc_town1_n1.dat	14DE	1510	Fourth son,|party nut.
-ss_npc_town1_n1.dat	1536	1566	Third son,|a samurai.
-ss_npc_town1_n1.dat	158C	15CA	Eldest son, now a|Kyoto man.
-ss_npc_town1_n1.dat	15F0	1624	Nobody here!|No good...
-ss_npc_town1_n1.dat	163C	168C	Oh! You found all|of them for me!
-ss_npc_town1_n1.dat	1692	16E4	What a diverse|bunch of sons...
-ss_npc_town1_n1.dat	16EA	177C	Thanks for the long|trip. Take this for|your trouble!
-ss_npc_town1_n1.dat	1792	17D0	Got 500 ryo for|your trouble!
+ss_npc_town1_n1.dat	1366	13A6	Gracias. Ya no los|necesito.
+ss_npc_town1_n1.dat	13CC	140E	Hasta ahora hallaron a...
+ss_npc_town1_n1.dat	1422	145A	El menor, en Edo.
+ss_npc_town1_n1.dat	1480	14B8	El segundo, un ninja.
+ss_npc_town1_n1.dat	14DE	1510	El cuarto, fiestero.
+ss_npc_town1_n1.dat	1536	1566	El tercero, samurái.
+ss_npc_town1_n1.dat	158C	15CA	El mayor, ahora de|Kyoto.
+ss_npc_town1_n1.dat	15F0	1624	¡Si no hay nadie! Ay...
+ss_npc_town1_n1.dat	163C	168C	¡Oh! ¡Los encontraron a|todos!
+ss_npc_town1_n1.dat	1692	16E4	Pero qué hijos tan|distintos tengo...
+ss_npc_town1_n1.dat	16EA	177C	Gracias por un viaje tan|largo. Tomen, por la|molestia.
+ss_npc_town1_n1.dat	1792	17D0	¡500 ryo por la|molestia!
 ss_npc_town1_n1.dat	17E8	17EC	 
-ss_npc_town1_n1.dat	1816	182A	One
-ss_npc_town1_n1.dat	183C	1850	Two
-ss_npc_town1_n1.dat	1862	1878	Three
-ss_npc_town1_n1.dat	187C	1890	Four
-ss_npc_town1_n1.dat	189C	1904	I see. Hurry and|find the other|brothers too!
-ss_npc_town1_n1.dat	1916	1958	Are my sons|doing well, eh?
-ss_npc_town1_n1.dat	195E	19EC	Would you go in my|place to check on|my sons for me?
-ss_npc_town1_n1.dat	1A2A	1AC2	Thanks! All five|brothers are in|different places.
-ss_npc_town1_n1.dat	1AC8	1B38	Please check on how|everyone's doing for|me, okay?
-ss_npc_town1_n1.dat	1B4E	1BAA	Is there no kindness|left in this|world...?
-ss_npc_town1_n2.dat	02BC	02E0	Where's my house?
-ss_npc_town1_n2.dat	02F8	0334	Travel diary? Go to|the inn.
-ss_npc_town1_n2.dat	040E	043E	Hmm,|that's a problem.
-ss_npc_town1_n2.dat	0448	045A	Huh?
-ss_npc_town1_n2.dat	04F0	056C	I hear prices climb|little by little the|further you go.
-ss_npc_town1_n2.dat	0584	05EC	Don't walk in front|of a cow in red.
-ss_npc_town1_n2.dat	05F0	0602	Gored!!
-ss_npc_town1_n2.dat	06B8	073C	That creep on the|bathhouse bridge is|peeping!
-ss_npc_town1_n2.dat	0754	07AA	Look at me anytime:|these round eyes and
-ss_npc_town1_n2.dat	07B0	07F0	Campy blue beard|is my charm!
-ss_npc_town1_n2.dat	0808	08A8	Did 8 in 10 Edo kids|really grow old|alone, unwed?
-ss_npc_town1_n2.dat	08C0	0920	This is Toshimaya,|a famous restaurant.
-ss_npc_town1_n2.dat	0926	0960	No restaurant|is cheaper!
-ss_npc_town1_n2.dat	0978	0998	Did you know?
-ss_npc_town1_n2.dat	099E	0A1E	In Edo times, theft|of 10 ryo or more|meant death.
-ss_npc_town1_n2.dat	0A38	0ABE	On a school trip,|a friend of mine got|caught peeping!
-ss_npc_town1_n2.dat	0AC4	0ADE	Wasn't me!!
-ss_npc_town1_n2.dat	0AF8	0B5C	Takuan is named|for monk Takuan|who made it up.
-ss_npc_town1_n2.dat	0B62	0BB8	If Perry made it,|we'd call it Perry!
-ss_npc_town1_n2.dat	0BBE	0BDE	That's weird...
-ss_npc_town1_n2.dat	0C06	0C2C	Right, I'll pass.
-ss_npc_town1_n2.dat	0C44	0C96	I'm telling you, I'm|gonna cut Grandpa!
-ss_npc_town1_n2.dat	0CBC	0CEA	I'll cut you down!
-ss_npc_town1_n2.dat	0D02	0D2E	Cut you down! Sorry!
-ss_npc_town1_n2.dat	0D60	0DD6	Edo bathhouses had|mixed bathing, but|this one's odd.
-ss_npc_town1_n2.dat	0DDC	0E26	Why's this bathhouse|so different?
-ss_npc_town1_n2.dat	0E2C	0EB2	Pick the wrong side|to enter and you|won't heal much.
-ss_npc_town1_n2.dat	0ECC	0F52	The bathhouse fully|restores both your|skills and health.
-ss_npc_town1_n2.dat	0F58	0FDA	The bathhouse is at|the end of this|road.
-ss_npc_town1_n2.dat	0FE0	1036	Go refresh your mind|and body in a bath?
-ss_npc_town1_n2.dat	1050	10D4	At the inn, your|room decides how|much you heal.
-ss_npc_town1_n2.dat	10DA	114C	So when I grow up,|I'll get rich for|sure, and...
-ss_npc_town1_n2.dat	1152	11C8	Then I'll heal tons|of health in a super|expensive room!
-ss_npc_town1_n2.dat	11EE	1222	Thanks for the info.
-ss_npc_town1_n2.dat	123A	1282	Huh? My son is|down by the river?
-ss_npc_town1_n2.dat	1288	12CC	Thanks! Take this|little token.
-ss_npc_town1_n2.dat	12DE	131A	Got 10 ryo|as a tip!!
+ss_npc_town1_n1.dat	1816	182A	Uno
+ss_npc_town1_n1.dat	183C	1850	Dos
+ss_npc_town1_n1.dat	1862	1878	Tres
+ss_npc_town1_n1.dat	187C	1890	Cuatro
+ss_npc_town1_n1.dat	189C	1904	Ya veo. Encuentren|pronto a los demás|hermanos.
+ss_npc_town1_n1.dat	1916	1958	¿Estarán bien mis|hijos?
+ss_npc_town1_n1.dat	195E	19EC	¿Irían en mi lugar a ver|cómo están mis hijos?
+ss_npc_town1_n1.dat	1A2A	1AC2	¡Gracias! Son cinco|hermanos, y viven por|todo el país.
+ss_npc_town1_n1.dat	1AC8	1B38	Les encargo que vean si|todos están bien.
+ss_npc_town1_n1.dat	1B4E	1BAA	¿Ya no queda gente|bondadosa en el|mundo?
+ss_npc_town1_n2.dat	02BC	02E0	¿Y mi casa?
+ss_npc_town1_n2.dat	02F8	0334	¿Un diario? A la posada.
+ss_npc_town1_n2.dat	040E	043E	Mmm, qué problema.
+ss_npc_town1_n2.dat	0448	045A	¿Eh?
+ss_npc_town1_n2.dat	04F0	056C	Dicen que los precios|suben cuanto más lejos|se llega.
+ss_npc_town1_n2.dat	0584	05EC	No pasen frente a una|vaca vestidos de rojo.
+ss_npc_town1_n2.dat	05F0	0602	¡Zas!
+ss_npc_town1_n2.dat	06B8	073C	Ese borracho del|puente de los baños|espía, seguro.
+ss_npc_town1_n2.dat	0754	07AA	Siempre que me veo,|mis ojos redondos
+ss_npc_town1_n2.dat	07B0	07F0	y mi barba azul|encantan.
+ss_npc_town1_n2.dat	0808	08A8	¿Sabían? 8 de cada 10|en Edo envejecen sin|casarse.
+ss_npc_town1_n2.dat	08C0	0920	Este es Toshimaya, un|restaurante famoso.
+ss_npc_town1_n2.dat	0926	0960	¡No hay otro más|barato!
+ss_npc_town1_n2.dat	0978	0998	¿Lo sabías?
+ss_npc_town1_n2.dat	099E	0A1E	En la era Edo, robar 10|ryo o más se pagaba|con la muerte.
+ss_npc_town1_n2.dat	0A38	0ABE	En un viaje escolar|pillaron a un amigo|espiando.
+ss_npc_town1_n2.dat	0AC4	0ADE	¡Yo no fui!
+ss_npc_town1_n2.dat	0AF8	0B5C	El takuan se llama así|por el monje Takuan.
+ss_npc_town1_n2.dat	0B62	0BB8	Si lo creara Perry, se|llamaría perry.
+ss_npc_town1_n2.dat	0BBE	0BDE	Qué raro...
+ss_npc_town1_n2.dat	0C06	0C2C	Mejor no, paso.
+ss_npc_town1_n2.dat	0C44	0C96	¡Digo que lo voy a|cortar, abuelo!
+ss_npc_town1_n2.dat	0CBC	0CEA	¡Voy a cortarte!
+ss_npc_town1_n2.dat	0D02	0D2E	¡Tajo y perdón!
+ss_npc_town1_n2.dat	0D60	0DD6	En Edo lo normal era|bañarse hombres y|mujeres juntos,
+ss_npc_town1_n2.dat	0DDC	0E26	pero aquí, no sé por|qué, no.
+ss_npc_town1_n2.dat	0E2C	0EB2	Si entran por el lado|equivocado, casi no|recuperan salud.
+ss_npc_town1_n2.dat	0ECC	0F52	El baño recupera por|completo la salud y las|técnicas.
+ss_npc_town1_n2.dat	0F58	0FDA	La casa de baños está|al fondo, todo a la|derecha.
+ss_npc_town1_n2.dat	0FE0	1036	¿Y si se dan un baño|para refrescarse?
+ss_npc_town1_n2.dat	1050	10D4	En la posada, la salud|que recuperas depende|del cuarto.
+ss_npc_town1_n2.dat	10DA	114C	Por eso, cuando sea|grande me haré muy|rico
+ss_npc_town1_n2.dat	1152	11C8	¡y me recuperaré|muchísimo en un cuarto|carísimo!
+ss_npc_town1_n2.dat	11EE	1222	Gracias por avisarme.
+ss_npc_town1_n2.dat	123A	1282	¿Eh? ¿Mi hijo está en el|río?
+ss_npc_town1_n2.dat	1288	12CC	¡Gracias! Tomen, un|detalle.
+ss_npc_town1_n2.dat	12DE	131A	¡10 ryo de propina!
 ss_npc_town1_n2.dat	1340	1344	 
-ss_npc_town1_n2.dat	1352	13B4	My son is missing.|Have you seen him?
-ss_npc_town1_n2.dat	13E2	1428	It's not money,|just sincerity!
-ss_npc_town1_n2.dat	1440	14C2	You found him?! I'm|broke, but a warm|heart's
-ss_npc_town1_n2.dat	14C8	1552	worth more! With it|I'll win her over.|Thanks! A token.
-ss_npc_town1_n2.dat	1568	15A6	Got 300 ryo|for the wedding!
+ss_npc_town1_n2.dat	1352	13B4	No encuentro a mi hijo.|¿No lo han visto?
+ss_npc_town1_n2.dat	13E2	1428	¡No es dinero, es|sinceridad!
+ss_npc_town1_n2.dat	1440	14C2	¡¿La hallaron?! No|tengo dinero, pero sí|algo mejor:
+ss_npc_town1_n2.dat	14C8	1552	mi cálido corazón la|conquistará. ¡Gracias!|Tomen esto.
+ss_npc_town1_n2.dat	1568	15A6	¡300 ryo por la boda!
 ss_npc_town1_n2.dat	15BC	15C0	 
-ss_npc_town1_n2.dat	15EA	1650	At least find her|before I die, okay?
-ss_npc_town1_n2.dat	165A	16C4	Oh, will I spend my|life a bachelor?|Woe is me...
-ss_npc_town1_n2.dat	16D8	1758	What? You'll go and|look for my next|match for me?
-ss_npc_town1_n2.dat	175E	17DE	I've lost 10 matches|in a row! Anyone|will do, please!
+ss_npc_town1_n2.dat	15EA	1650	Al menos encuéntrenla|antes de que me|muera...
+ss_npc_town1_n2.dat	165A	16C4	Ay, ¿seré toda mi vida|un noble solterón?
+ss_npc_town1_n2.dat	16D8	1758	¿Qué? ¿Buscarán por|mí a mi próxima|pretendiente?
+ss_npc_town1_n2.dat	175E	17DE	Ya me rechazaron 10|seguidas. ¡Quien sea|está bien!
 ss_npc_town1_n3.dat	0168	016C	.
-ss_npc_town1_n3.dat	030C	0340	Kyoto bound!|Good luck!
-ss_npc_town1_n3.dat	0348	0386	Right away!|Here's the quiz!
-ss_npc_town1_n3.dat	039C	03DC	Jaw's gotten|longer, dammit...
-ss_npc_town1_n3.dat	049C	04CC	Oh? A quiz|contestant?
-ss_npc_town1_n3.dat	04F8	0514	Correct!!
-ss_npc_town1_n3.dat	051A	055E	Keep it up at|the next one!
+ss_npc_town1_n3.dat	030C	0340	¡Ánimo hasta Kyoto!
+ss_npc_town1_n3.dat	0348	0386	¡Vamos a la pregunta!
+ss_npc_town1_n3.dat	039C	03DC	Cómo me ha crecido el|mentón.
+ss_npc_town1_n3.dat	049C	04CC	¿Oh? ¿Concursantes?
+ss_npc_town1_n3.dat	04F8	0514	¡Correcto!
+ss_npc_town1_n3.dat	051A	055E	¡Sigan así en la|próxima!
 ss_npc_town1_n3.dat	056C	0570	.
-ss_npc_town1_n3.dat	0594	05B4	You can't pass!
-ss_npc_town1_n3.dat	0660	06C8	Edo Castle's gate,|but they just won't|let me in.
-ss_npc_town1_n3.dat	06FC	072E	No way!|Go back!!
-ss_npc_town1_n3.dat	0758	07E0	Contestants need to|pass the previous|checkpoint first!
-ss_npc_town1_n3.dat	0884	08C2	Too bad!!|Incorrect!!
-ss_npc_town1_n3.dat	08C8	0930	Don't mess up at the|next checkpoint, OK?
-ss_npc_town1_n3.dat	0944	097A	This big mansion,|see...
+ss_npc_town1_n3.dat	0594	05B4	¡Nadie pasa!
+ss_npc_town1_n3.dat	0660	06C8	La puerta del castillo de|Edo. ¡No me dejan!
+ss_npc_town1_n3.dat	06FC	072E	¡Imposible! ¡Fuera!
+ss_npc_town1_n3.dat	0758	07E0	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town1_n3.dat	0884	08C2	¡Lástima! ¡Incorrecto!
+ss_npc_town1_n3.dat	08C8	0930	En el próximo punto|procuren no|equivocarse.
+ss_npc_town1_n3.dat	0944	097A	Esta gran mansión es...
 ss_npc_town1_n3.dat	0980	0984	.
 ss_npc_town1_n3.dat	098A	0990	..
 ss_npc_town1_n3.dat	0996	099E	...
-ss_npc_town1_n3.dat	09A4	09FA	Whose mansion was|it I wonder?|I forgot.
-ss_npc_town1_n3.dat	0A30	0A7E	Don't attack the|townsfolk, okay?
-ss_npc_town1_n3.dat	0A84	0AE8	Scary officials will|chase after you.
-ss_npc_town1_n3.dat	0B8E	0BA4	Oww, oww!
-ss_npc_town1_n3.dat	0BE2	0C1E	Rogue in the castle!
-ss_npc_town1_n3.dat	0C88	0CE0	Set and equip|Straw Cape or|armor with R!
-ss_npc_town1_n3.dat	0CE6	0D68	Then it'll block|enemy attacks for|you automatically!
-ss_npc_town1_n3.dat	0D6E	0D9E	There's a limit, eh?
-ss_npc_town1_n3.dat	0E46	0E98	Oh! The magistrate|started a rebellion!
-ss_npc_town1_n3.dat	0ED6	0F10	Crisis at Edo|Castle, sir!
-ss_npc_town1_n3.dat	0F84	0F96	I see...
-ss_npc_town1_n3.dat	0FA6	1020	You're new here,|right? I'll briefly|explain the rules.
-ss_npc_town1_n3.dat	1026	10A6	First, seek out the|quizmasters along|the road.
-ss_npc_town1_n3.dat	10AC	111A	Answer right and|earn prize money|in each area.
-ss_npc_town1_n3.dat	1120	11A6	But you get one|chance per area,|so be careful!
-ss_npc_town1_n3.dat	11AC	123A	Tokaido 53 Stations|Ultra Quiz! First|question!
-ss_npc_town1_n3.dat	1240	1302	Tokugawa Tsunayoshi|decreed kindness to|what?
-ss_npc_town1_n3.dat	1312	1328	Animals
-ss_npc_town1_n3.dat	1332	1352	Food
+ss_npc_town1_n3.dat	09A4	09FA	¿De quién era la|mansión? Lo olvidé.
+ss_npc_town1_n3.dat	0A30	0A7E	¡No ataquen a la gente|del pueblo!
+ss_npc_town1_n3.dat	0A84	0AE8	Los perseguirán unos|guardias temibles.
+ss_npc_town1_n3.dat	0B8E	0BA4	¡Ayayay!
+ss_npc_town1_n3.dat	0BE2	0C1E	Intruso en el castillo...
+ss_npc_town1_n3.dat	0C88	0CE0	Equipen capa de paja o|armadura con R.
+ss_npc_town1_n3.dat	0CE6	0D68	Así bloquearán los|ataques enemigos|automáticamente.
+ss_npc_town1_n3.dat	0D6E	0D9E	Pero tiene límite.
+ss_npc_town1_n3.dat	0E46	0E98	¡Oh! ¡El magistrado se|ha rebelado!
+ss_npc_town1_n3.dat	0ED6	0F10	¡El castillo peligra!
+ss_npc_town1_n3.dat	0F84	0F96	Ya veo.
+ss_npc_town1_n3.dat	0FA6	1020	Son nuevos, ¿no? Les|explico brevemente las|reglas.
+ss_npc_town1_n3.dat	1026	10A6	Primero busquen a los|que hacen preguntas en|cada lugar.
+ss_npc_town1_n3.dat	10AC	111A	Si aciertan, ganarán un|premio en cada lugar.
+ss_npc_town1_n3.dat	1120	11A6	Pero solo hay una|oportunidad por lugar.|¡Cuidado!
+ss_npc_town1_n3.dat	11AC	123A	¡Ultra Quiz de las 53|estaciones del Tokaido!|Ahí va:
+ss_npc_town1_n3.dat	1240	1302	La ley de compasión de|Tokugawa Tsunayoshi,|¿qué protegía?
+ss_npc_town1_n3.dat	1312	1328	Animales
+ss_npc_town1_n3.dat	1332	1352	Comida
 ss_npc_town1_n3.dat	135A	135E	 
-ss_npc_town1_n3.dat	1374	13B6	You got 50 ryo|as a reward!
-ss_npc_town1_n4.dat	02D4	0330	Huh? I'm off to|date Kiku in the|next town!
-ss_npc_town1_n4.dat	0336	0378	I'm busy, so|don't bother me!!
-ss_npc_town1_n4.dat	0390	0414	Palanquins take you|back to places|you've been.
-ss_npc_town1_n4.dat	041A	043E	It's so handy!
-ss_npc_town1_n4.dat	04BC	04F0	Rub the stalactite!
-ss_npc_town1_n4.dat	04F6	050C	That's it!
-ss_npc_town1_n4.dat	0544	05C4	I got to thinking:|Edo's a city east|of Kyoto, so...
-ss_npc_town1_n4.dat	05CA	0626	How about calling|Edo 'Tokyo'?
-ss_npc_town1_n4.dat	0640	06C6	The compassion law|says we can't even|kill dogs or cats,
-ss_npc_town1_n4.dat	06CC	076C	In peacetime, even|swordplay is a|useless skill.
-ss_npc_town1_n4.dat	0792	07EC	Great Edo Squad|"Edo Rangers"|We're here!!
-ss_npc_town1_n4.dat	0804	083C	So how many new|allies?
-ss_npc_town1_n4.dat	08DE	094E	Hey, hey, no one has|joined yet! I'm|counting on you.
-ss_npc_town1_n4.dat	0974	09C4	So you got 4 allies|nationwide?
-ss_npc_town1_n4.dat	09CA	0A10	All Edo Rangers|finally unite!?
-ss_npc_town1_n4.dat	0A16	0A98	A dream ten years in|the making! You|saved me!
-ss_npc_town1_n4.dat	0A9E	0AC0	Here's your pay.
-ss_npc_town1_n4.dat	0AD6	0B12	300 ryo for|part-time job!
+ss_npc_town1_n3.dat	1374	13B6	¡Ganaron un premio de|50 ryo!
+ss_npc_town1_n4.dat	02D4	0330	¿Qué? Voy a una cita|con Okiku-san.
+ss_npc_town1_n4.dat	0336	0378	¡Voy de prisa, no|molesten!
+ss_npc_town1_n4.dat	0390	0414	El palanquín los lleva a|cualquier lugar donde|ya fueron.
+ss_npc_town1_n4.dat	041A	043E	¡Es muy útil!
+ss_npc_town1_n4.dat	04BC	04F0	¡Froten la estalactita!
+ss_npc_town1_n4.dat	04F6	050C	¡Eso es!
+ss_npc_town1_n4.dat	0544	05C4	Estuve pensando: Edo|está al este de Kyoto,|así que...
+ss_npc_town1_n4.dat	05CA	0626	¿y si a Edo la llamamos|Tokyo?
+ss_npc_town1_n4.dat	0640	06C6	La ley de compasión no|permite matar ni perros|ni gatos.
+ss_npc_town1_n4.dat	06CC	076C	En esta época de paz,|ser hábil con la espada|no sirve.
+ss_npc_town1_n4.dat	0792	07EC	¡Somos el Gran|Escuadrón Edo:|Edorenjai!
+ss_npc_town1_n4.dat	0804	083C	¿Cuántos compañeros|van?
+ss_npc_town1_n4.dat	08DE	094E	¡Oigan, si no hay|ninguno! Cuento con|ustedes.
+ss_npc_town1_n4.dat	0974	09C4	¿Ya son 4 compañeros|por el país?
+ss_npc_town1_n4.dat	09CA	0A10	¡¿Edorenjai completo?!
+ss_npc_town1_n4.dat	0A16	0A98	¡Mi sueño de 10 años se|hizo realidad! Me|salvaron.
+ss_npc_town1_n4.dat	0A9E	0AC0	Aquí su paga.
+ss_npc_town1_n4.dat	0AD6	0B12	¡300 ryo por el trabajo!
 ss_npc_town1_n4.dat	0B2A	0B2E	.
-ss_npc_town1_n4.dat	0B58	0B6C	1 person
-ss_npc_town1_n4.dat	0B7E	0B92	2 people
-ss_npc_town1_n4.dat	0B96	0BAC	3 people
-ss_npc_town1_n4.dat	0BB4	0BBC	Hm.
-ss_npc_town1_n4.dat	0BC2	0C42	We need at least 4|people, or we can't|form a squad!
-ss_npc_town1_n4.dat	0C54	0CB4	We'll protect the|peace of Edo!!
-ss_npc_town1_n4.dat	0CBA	0D08	Great Edo Squad:|"Edo Rangers"!
-ss_npc_town1_n4.dat	0D0E	0D76	How's this? Cool,|huh? But we're|so unpopular...
-ss_npc_town1_n4.dat	0D7C	0DD8	Will you gather|Edo Rangers all over|Japan?
-ss_npc_town1_n4.dat	0E16	0E82	Wow! What a rare|gem! I'll wait with|high hopes!
-ss_npc_town1_n4.dat	0E96	0EA4	I see.
+ss_npc_town1_n4.dat	0B58	0B6C	Uno
+ss_npc_town1_n4.dat	0B7E	0B92	Dos
+ss_npc_town1_n4.dat	0B96	0BAC	Tres
+ss_npc_town1_n4.dat	0BB4	0BBC	Mm.
+ss_npc_town1_n4.dat	0BC2	0C42	Necesitamos al menos|4, o no podremos|formar el escuadrón.
+ss_npc_town1_n4.dat	0C54	0CB4	¡Nosotros protegeremos|la paz de Edo!
+ss_npc_town1_n4.dat	0CBA	0D08	¡El Gran Escuadrón Edo:|Edorenjai!
+ss_npc_town1_n4.dat	0D0E	0D76	¿Genial, no? Pero no|somos nada populares...
+ss_npc_town1_n4.dat	0D7C	0DD8	¿Reunirían Edorenjai|por todo el país?
+ss_npc_town1_n4.dat	0E16	0E82	¡Qué buena gente! ¡Los|espero con ilusión!
+ss_npc_town1_n4.dat	0E96	0EA4	Ya...
 ss_npc_town2_n0.dat	0310	0314	 
-ss_npc_town2_n0.dat	03EC	03FA	Tengu!
-ss_npc_town2_n0.dat	0404	0416	Tengu?!
+ss_npc_town2_n0.dat	03EC	03FA	Tengu.
+ss_npc_town2_n0.dat	0404	0416	¿Tengu?
 ss_npc_town2_n0.dat	0420	0436	Te-ten-ten
-ss_npc_town2_n0.dat	0440	0456	T-Tengu!
-ss_npc_town2_n0.dat	0460	0494	For Kyoto!|Do your best!
-ss_npc_town2_n0.dat	04A8	04CC	Lord Tengu rules!
-ss_npc_town2_n0.dat	04DC	051A	Now then, here's|a question!
-ss_npc_town2_n0.dat	0580	05B0	Oh? A quiz|contestant?
-ss_npc_town2_n0.dat	05DC	05F8	Correct!!
-ss_npc_town2_n0.dat	05FE	0642	Keep it up on the|next one too!
-ss_npc_town2_n0.dat	0738	07C0	Contestants must|clear the previous|checkpoint first.
-ss_npc_town2_n0.dat	0864	08A2	Too bad!!|Wrong answer!!
-ss_npc_town2_n0.dat	08A8	0910	At the next|checkpoint, don't|make any mistakes!
-ss_npc_town2_n0.dat	0932	096E	Huh? What was|I doing again?
-ss_npc_town2_n0.dat	098E	09DA	This is Kanagawa,|the Tengu town.
-ss_npc_town2_n0.dat	0A12	0A66	I'd like to try|'Oshikura Manju'|once!
-ss_npc_town2_n0.dat	0A86	0AC6	Urp... Too many|Tengu manju...
-ss_npc_town2_n0.dat	0AF0	0B7C	Oh, the Believer's|Jar! That proves|your faith. Go in.
-ss_npc_town2_n0.dat	0C0A	0C4C	Old age makes|breathing hard...
-ss_npc_town2_n0.dat	0C52	0C82	Huh? I can|breathe OK?
-ss_npc_town2_n0.dat	0CA2	0CF8	Old age...|I can't breathe...|Hah! Hah!
-ss_npc_town2_n0.dat	0D2E	0D74	Hey, Oiwa just got|beaten up by a
-ss_npc_town2_n0.dat	0D7A	0DC0	weird robot! What|was that thing?
-ss_npc_town2_n0.dat	0DE0	0E2A	I only wore this|mask recently, but
-ss_npc_town2_n0.dat	0E30	0E60	Oddly I wanna|wear it!
-ss_npc_town2_n0.dat	0E96	0EF8	Someone destroyed|Tengu Rock just now,|I hear.
-ss_npc_town2_n0.dat	0EFE	0F46	It was a World|Heritage Site, too!
-ss_npc_town2_n0.dat	0F66	0FB8	Pant, pant...|Why do I keep going
-ss_npc_town2_n0.dat	0FBE	101E	up and down this|hill for no reason?
-ss_npc_town2_n0.dat	1056	10C6	Don't you think|shrimp tempura rice|balls would sell?
-ss_npc_town2_n0.dat	10CC	1120	Short for 'tenmusu'!|Ooh! It'll sell!
-ss_npc_town2_n0.dat	1140	11AA	Don't you think|Tengu rice balls|would sell?
-ss_npc_town2_n0.dat	11B0	1204	Short for 'tenmusu'!|Ooh! It'll sell!
-ss_npc_town2_n0.dat	123A	127A	Are Goemon and pals|the best?!
-ss_npc_town2_n0.dat	1280	12C0	Are Goemon and pals|gods?!
-ss_npc_town2_n0.dat	12C6	1308	Are Goemon and pals|Buddhas?!
-ss_npc_town2_n0.dat	130E	131C	Yay!!
-ss_npc_town2_n0.dat	133C	1374	Is Tengu the best?!
-ss_npc_town2_n0.dat	137A	13B2	Is Tengu a god?!
-ss_npc_town2_n0.dat	13B8	13F2	Is Tengu a Buddha?!
-ss_npc_town2_n0.dat	13F8	1406	Yay!!
-ss_npc_town2_n0.dat	147C	148E	I see...
-ss_npc_town2_n0.dat	14A2	1526	Edo: steal 10 ryo or|more and die. True|or false?
-ss_npc_town2_n0.dat	1566	15A8	Got 50 ryo in|prize money!
-ss_npc_town2_n0.dat	1608	1654	Drinking with this|mask on is rough.
-ss_npc_town2_n0.dat	168A	16E8	Hey, do you know|how Momotaro was|born?
-ss_npc_town2_n0.dat	16EE	174C	You see, he was|born from a shining|bamboo!!
-ss_npc_town2_n0.dat	177A	17DE	Hey, do you know|why Tengu's nose|is so long?
-ss_npc_town2_n0.dat	17E4	1844	Well, from the|river, bobbing on|a peach...
-ss_npc_town2_n0.dat	184A	1894	Because Momotaro|floated down...
-ss_npc_town2_n0.dat	18E8	1942	In this world, cash|beats heart after|all.
-ss_npc_town2_n0.dat	194C	19A6	Ah, won't a rich,|handsome man|show up?
-ss_npc_town2_n0.dat	19BA	1A32	Huh? Looking for a|marriage partner?|And a noble, too?!
-ss_npc_town2_n0.dat	1A38	1AC8	All right! I'll meet|him! In this world,|money beats heart.
-ss_npc_town2_n0.dat	1ADE	1B1E	The match is set!
+ss_npc_town2_n0.dat	0440	0456	¡T-Tengu!
+ss_npc_town2_n0.dat	0460	0494	¡Ánimo hasta Kyoto!
+ss_npc_town2_n0.dat	04A8	04CC	¡Viva Tengu!
+ss_npc_town2_n0.dat	04DC	051A	¡Vamos a la pregunta!
+ss_npc_town2_n0.dat	0580	05B0	¿Oh? ¿Concursantes?
+ss_npc_town2_n0.dat	05DC	05F8	¡Correcto!
+ss_npc_town2_n0.dat	05FE	0642	¡Sigan así en la|próxima!
+ss_npc_town2_n0.dat	0738	07C0	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town2_n0.dat	0864	08A2	¡Lástima! ¡Incorrecto!
+ss_npc_town2_n0.dat	08A8	0910	En el próximo punto|procuren no|equivocarse.
+ss_npc_town2_n0.dat	0932	096E	¿Eh? ¿Qué estaba|haciendo?
+ss_npc_town2_n0.dat	098E	09DA	Kanagawa, el pueblo de|los tengu.
+ss_npc_town2_n0.dat	0A12	0A66	Quiero probar el|oshikura manju.
+ss_npc_town2_n0.dat	0A86	0AC6	Uf... Comí muchos|manju...
+ss_npc_town2_n0.dat	0AF0	0B7C	¡Oh, la Vasija del|Creyente! Con esa|prueba, pasen.
+ss_npc_town2_n0.dat	0C0A	0C4C	Con la edad falta el|aire...
+ss_npc_town2_n0.dat	0C52	0C82	¿Eh? ¡Respiro bien!
+ss_npc_town2_n0.dat	0CA2	0CF8	Con la edad falta el|aire... Uf, uf...
+ss_npc_town2_n0.dat	0D2E	0D74	Oye, un robot raro le|dio una
+ss_npc_town2_n0.dat	0D7A	0DC0	paliza a la roca. ¿Qué|era eso?
+ss_npc_town2_n0.dat	0DE0	0E2A	Hace poco que uso esta|máscara,
+ss_npc_town2_n0.dat	0E30	0E60	pero me dan ganas.
+ss_npc_town2_n0.dat	0E96	0EF8	Dicen que alguien|destruyó la Roca Tengu.
+ss_npc_town2_n0.dat	0EFE	0F46	¡Y era Patrimonio|Mundial!
+ss_npc_town2_n0.dat	0F66	0FB8	Uf, uf... ¿Por qué subo y|bajo
+ss_npc_town2_n0.dat	0FBE	101E	esta cuesta una y otra|vez sin motivo?
+ss_npc_town2_n0.dat	1056	10C6	¿No se vendería bien el|onigiri de camarón|frito?
+ss_npc_town2_n0.dat	10CC	1120	Se llamaría tenmusu.|¡Se venderá!
+ss_npc_town2_n0.dat	1140	11AA	¿No se vendería bien un|onigiri de tengu?
+ss_npc_town2_n0.dat	11B0	1204	Se llamaría tenmusu.|¡Se venderá!
+ss_npc_town2_n0.dat	123A	127A	¿Goemon-san es lo|máximo?
+ss_npc_town2_n0.dat	1280	12C0	¿Goemon-san es un|dios?
+ss_npc_town2_n0.dat	12C6	1308	¿Goemon-san es un|buda?
+ss_npc_town2_n0.dat	130E	131C	¡Sí!
+ss_npc_town2_n0.dat	133C	1374	¿Tengu es lo máximo?
+ss_npc_town2_n0.dat	137A	13B2	¿Tengu es un dios?
+ss_npc_town2_n0.dat	13B8	13F2	¿Tengu es un buda?
+ss_npc_town2_n0.dat	13F8	1406	¡Sí!
+ss_npc_town2_n0.dat	147C	148E	Ya veo.
+ss_npc_town2_n0.dat	14A2	1526	¿V o F? En Edo, robar|10 ryo o más costaba la|vida.
+ss_npc_town2_n0.dat	1566	15A8	¡Ganaron un premio de|50 ryo!
+ss_npc_town2_n0.dat	1608	1654	Cuesta beber con la|máscara...
+ss_npc_town2_n0.dat	168A	16E8	Oye, ¿sabes cómo nació|Momotaro?
+ss_npc_town2_n0.dat	16EE	174C	¡Nació de un bambú|resplandeciente!
+ss_npc_town2_n0.dat	177A	17DE	¿Sabes por qué el tengu|tiene nariz larga?
+ss_npc_town2_n0.dat	17E4	1844	Porque por el río,|flotando en un durazno,
+ss_npc_town2_n0.dat	184A	1894	¡Momotaro lo trajo|consigo!
+ss_npc_town2_n0.dat	18E8	1942	Vale más el dinero que|el corazón.
+ss_npc_town2_n0.dat	194C	19A6	¿No habrá un hombre|guapo y rico?
+ss_npc_town2_n0.dat	19BA	1A32	¿Eh? ¿Alguien busca|esposa? ¡¿Y encima es|un noble?!
+ss_npc_town2_n0.dat	1A38	1AC8	Bien, lo conoceré. Vale|más el dinero que el|corazón.
+ss_npc_town2_n0.dat	1ADE	1B1E	¡Cita acordada!
 ss_npc_town2_n0.dat	1B24	1B28	 
-ss_npc_town2_n0.dat	1B62	1BBE	Ah, won't a rich,|handsome Tengu|show up?
-ss_npc_town2_n0.dat	1C18	1CE6	Tengu cult branch!|Got your Tengu jar?
-ss_npc_town2_n0.dat	1D0A	1D4E	A jar? Ain't|got one of those.
-ss_npc_town2_n0.dat	1D60	1DA6	A jar? I ain't|got one o' those.
-ss_npc_town2_n0.dat	1DC0	1E50	No jar?! Tengu cult|members only!
-ss_npc_town2_n0.dat	1E56	1E82	Get lost, get lost.
-ss_npc_town2_n0.dat	1EA6	1F0C	Hmm...|This place looks|pretty suspicious,
-ss_npc_town2_n0.dat	1F12	1F72	Maybe Goemon Gang|guys are hiding in|there?
-ss_npc_town2_n0.dat	1F84	1FD2	Hoh-heh?|This building|looks fishy.
-ss_npc_town2_n0.dat	1FD8	203E	Maybe Goemon Gang|folks are hidin'|there, huh?
-ss_npc_town2_n1.dat	0298	02A6	Tengu!
-ss_npc_town2_n1.dat	02B0	02C2	Tengu?!
+ss_npc_town2_n0.dat	1B62	1BBE	¿No habrá un tengu|guapo y rico?
+ss_npc_town2_n0.dat	1C18	1CE6	¡Alto! Sucursal del culto|Tengu. ¿Traen la|vasija?
+ss_npc_town2_n0.dat	1D0A	1D4E	¿Vasija? No tengo|ninguna.
+ss_npc_town2_n0.dat	1D60	1DA6	¿Una vasija? No|traemos, no.
+ss_npc_town2_n0.dat	1DC0	1E50	¡¿No traen?! Aquí solo|entran miembros del|culto.
+ss_npc_town2_n0.dat	1E56	1E82	¡Largo, largo!
+ss_npc_town2_n0.dat	1EA6	1F0C	Mmm... Este edificio se|ve sospechoso.
+ss_npc_town2_n0.dat	1F12	1F72	¿Estará aquí la banda|del falso Goemon?
+ss_npc_town2_n0.dat	1F84	1FD2	¿Oh? Qué edificio tan|sospechoso.
+ss_npc_town2_n0.dat	1FD8	203E	¿No estará aquí la|banda del falso|Goemon?
+ss_npc_town2_n1.dat	0298	02A6	Tengu.
+ss_npc_town2_n1.dat	02B0	02C2	¿Tengu?
 ss_npc_town2_n1.dat	02CC	02E2	Te-ten-ten
-ss_npc_town2_n1.dat	02EC	0302	T-Tengu!!
+ss_npc_town2_n1.dat	02EC	0302	¡T-Tengu!
 ss_npc_town2_n1.dat	04A6	04B4	Townie
 ss_npc_town2_n1.dat	04D4	04E2	Townie
-ss_npc_town2_n1.dat	0538	0592	Do ya sell Tengu|masks for cows, eh?
-ss_npc_town2_n1.dat	05CA	05FA	Mister, what's this?
-ss_npc_town2_n1.dat	061A	064A	Mister, what's this?
-ss_npc_town2_n1.dat	0682	06A6	Goemon Impact?
-ss_npc_town2_n1.dat	06AC	06EA	The one that|smashed a rock!
-ss_npc_town2_n1.dat	070A	0742	Oh, Dragon Palace?
-ss_npc_town2_n1.dat	077A	07EA	I wanna be a potter,|but I can't make|them right...
-ss_npc_town2_n1.dat	080A	0866	Oh no! I broke the|Tengu jar! Now what?
-ss_npc_town2_n1.dat	089E	08D6	I can't find my|pass...
-ss_npc_town2_n1.dat	08DC	0908	Did someone take it?
-ss_npc_town2_n1.dat	0928	096E	I lost my pass...
-ss_npc_town2_n1.dat	0974	099E	Where did I drop it?
-ss_npc_town2_n1.dat	09D6	0A50	They say this place|has clues about key|people.
-ss_npc_town2_n1.dat	0A70	0AEA	They say this place|has clues about key|people.
-ss_npc_town2_n1.dat	0B22	0B56	Have you got a pass?
-ss_npc_town2_n1.dat	0B5C	0B8E	No pass, no entry!
-ss_npc_town2_n1.dat	0BA6	0BF2	You've got a pass.|Go on through!
-ss_npc_town2_n1.dat	0C54	0C74	You may pass.
-ss_npc_town2_n1.dat	0CA2	0CFC	The giant robot|that smashed Tengu|Rock...
-ss_npc_town2_n1.dat	0D02	0D52	Where did it come|from? Where'd it go?
-ss_npc_town2_n1.dat	0D58	0D86	Secret base, maybe?
-ss_npc_town2_n1.dat	0DA6	0E0E	Tengu masks on,|I can't tell who's|who. No good!
-ss_npc_town2_n1.dat	0E46	0E6A	Hail Lord Tengu!
-ss_npc_town2_n1.dat	0E8A	0EE4	Tengu cult believer.|Go on through.
-ss_npc_town2_n1.dat	0F58	0FC2	Hey, hey!|You lot aren't Tengu|cult believers!
-ss_npc_town2_n1.dat	0FC8	1022	The pottery workshop|ahead is off limits.
-ss_npc_town2_n1.dat	1052	10AE	Hey, did you know?|In a far-off world,
-ss_npc_town2_n1.dat	10B4	112A	I hear a giant robot|can smash boulders!
-ss_npc_town2_n1.dat	114A	11A6	Hey, did you know?|In a far-off world,
-ss_npc_town2_n1.dat	11AC	1230	There's a bar where|you can sip sake|with girls!
-ss_npc_town2_n1.dat	1266	12AC	Why's no one wearing|Tengu masks?
-ss_npc_town2_n1.dat	12B2	12F4	I'd only wear one|at festivals.
-ss_npc_town2_n1.dat	12FA	1328	You're a weirdo.
-ss_npc_town2_n1.dat	1348	138E	Why is everyone|in Tengu masks?
-ss_npc_town2_n1.dat	1394	1418	It's just like how|nobody walks outside|without a kimono.
-ss_npc_town2_n1.dat	141E	144C	You're a weirdo.
-ss_npc_town2_n1.dat	149E	14DA	Today I'm also|Edorenjai!
-ss_npc_town2_n1.dat	14E4	1516	I'm a hero of|justice!
-ss_npc_town2_n1.dat	151C	1572	But without a mask,|I don't look cool...
-ss_npc_town2_n1.dat	1576	15BA	Huh? Edo has an|Edorenjai?
-ss_npc_town2_n1.dat	15C0	15E4	Wow!|So cool!
-ss_npc_town2_n1.dat	15FA	163C	Edorenjai's got a|new member!!
+ss_npc_town2_n1.dat	0538	0592	¿No venden máscaras|de tengu para vacas?
+ss_npc_town2_n1.dat	05CA	05FA	Señor, ¿qué es esto?
+ss_npc_town2_n1.dat	061A	064A	Señor, ¿qué es esto?
+ss_npc_town2_n1.dat	0682	06A6	¿Goemon Impact?
+ss_npc_town2_n1.dat	06AC	06EA	El que destruyó una|roca.
+ss_npc_town2_n1.dat	070A	0742	¿El palacio Ryugu?
+ss_npc_town2_n1.dat	077A	07EA	Quiero ser alfarero,|pero no me salen bien...
+ss_npc_town2_n1.dat	080A	0866	¡Ay! ¡Rompí la vasija de|tengu! ¿Y ahora?
+ss_npc_town2_n1.dat	089E	08D6	No encuentro mi pase...
+ss_npc_town2_n1.dat	08DC	0908	¿Me lo robaron?
+ss_npc_town2_n1.dat	0928	096E	Perdí mi pase de viaje...
+ss_npc_town2_n1.dat	0974	099E	¿Dónde se cayó?
+ss_npc_town2_n1.dat	09D6	0A50	Dicen que aquí dan|pistas sobre personajes|importantes.
+ss_npc_town2_n1.dat	0A70	0AEA	Dicen que aquí dan|pistas sobre personajes|importantes.
+ss_npc_town2_n1.dat	0B22	0B56	¿Traen un pase?
+ss_npc_town2_n1.dat	0B5C	0B8E	Sin pase no pasan.
+ss_npc_town2_n1.dat	0BA6	0BF2	Traen pase. ¡Bien!|Adelante.
+ss_npc_town2_n1.dat	0C54	0C74	Pueden pasar.
+ss_npc_town2_n1.dat	0CA2	0CFC	Ese robot gigante que|rompió la roca,
+ss_npc_town2_n1.dat	0D02	0D52	¿de dónde vino y|adónde se fue?
+ss_npc_town2_n1.dat	0D58	0D86	¿Una base secreta?
+ss_npc_town2_n1.dat	0DA6	0E0E	Con las máscaras no se|sabe quién es quién.
+ss_npc_town2_n1.dat	0E46	0E6A	¡Viva Tengu!
+ss_npc_town2_n1.dat	0E8A	0EE4	Son creyentes del culto|Tengu. Pasen.
+ss_npc_town2_n1.dat	0F58	0FC2	¡Alto! ¡Ustedes no son|creyentes del culto!
+ss_npc_town2_n1.dat	0FC8	1022	No pasarán al taller de|alfarería.
+ss_npc_town2_n1.dat	1052	10AE	¿Sabías? En un mundo|muy lejano,
+ss_npc_town2_n1.dat	10B4	112A	¡hay un robot gigante|capaz de destruir rocas!
+ss_npc_town2_n1.dat	114A	11A6	¿Sabías? En un mundo|muy lejano,
+ss_npc_town2_n1.dat	11AC	1230	hay un bar donde se|bebe sake rodeado de|chicas.
+ss_npc_town2_n1.dat	1266	12AC	¿Por qué nadie usa|máscara?
+ss_npc_town2_n1.dat	12B2	12F4	Solo se usan en|festivales.
+ss_npc_town2_n1.dat	12FA	1328	Qué persona rara.
+ss_npc_town2_n1.dat	1348	138E	¿Por qué todos usan|máscara?
+ss_npc_town2_n1.dat	1394	1418	Porque nadie sale a la|calle sin kimono. Es lo|mismo.
+ss_npc_town2_n1.dat	141E	144C	Qué persona rara.
+ss_npc_town2_n1.dat	149E	14DA	¡Desde hoy soy|Edorenjai!
+ss_npc_town2_n1.dat	14E4	1516	¡Héroe de la justicia!
+ss_npc_town2_n1.dat	151C	1572	Pero sin máscara no me|veo genial...
+ss_npc_town2_n1.dat	1576	15BA	¿Eh? ¿En Edo hay|Edorenjai?
+ss_npc_town2_n1.dat	15C0	15E4	¡Qué genial!
+ss_npc_town2_n1.dat	15FA	163C	¡Un nuevo Edorenjai se|une!
 ss_npc_town2_n1.dat	1642	1646	 
-ss_npc_town2_n1.dat	1666	1698	I'm a hero of|justice!
-ss_npc_town2_n1.dat	169E	16F4	But without a mask,|I don't look cool...
-ss_npc_town2_n1.dat	1716	1732	Henshin!! Ha!
-ss_npc_town2_n1.dat	1738	176E	Justice Hero!|Tengunjai!!
-ss_npc_town2_n1.dat	1774	1790	Pretty cool?!
-ss_npc_town2_n2.dat	019C	01AA	Tengu!
-ss_npc_town2_n2.dat	01B4	01C6	Tengu?!!
-ss_npc_town2_n2.dat	01D0	01E6	T-Tengu!!
-ss_npc_town2_n2.dat	01F0	0206	Ten, ten!!
-ss_npc_town2_n2.dat	040A	0482	Today's meal was so|fancy, and even the|rice was white!
-ss_npc_town2_n2.dat	0488	04B0	Huh? No side dish?
-ss_npc_town2_n2.dat	04B6	04CE	Side dish?
-ss_npc_town2_n2.dat	04EE	0518	Why're we so poor?
-ss_npc_town2_n2.dat	054E	058A	Where do boogers go?
-ss_npc_town2_n2.dat	05AA	05F2	Tengu masks sure|are handy, huh?
-ss_npc_town2_n2.dat	05F8	067E	You can hoard your|boogers in the long|Tengu nose tube!
-ss_npc_town2_n2.dat	06B6	072E	Since I quit giving|offerings, life got|strangely better!
-ss_npc_town2_n2.dat	0734	078A	Strange things sure|happen, don't they?
-ss_npc_town2_n2.dat	07AA	085E	We're so poor we|barely eat. We tithe|to the cult daily.
-ss_npc_town2_n2.dat	0864	08AC	Now we'll be rich|by tomorrow!!
-ss_npc_town2_n2.dat	08F0	0964	Kaguya-hime was born|from a peach, so her|nose is long.
-ss_npc_town2_n2.dat	096E	09E2	Hmm, just what was|Kaguya-hime born|from, I wonder?
-ss_npc_town2_n2.dat	09F6	0A46	What? Born from a|peach? Ah, I see!
-ss_npc_town2_n2.dat	0A4C	0A84	Here's some pocket|money!
-ss_npc_town2_n2.dat	0A9A	0AD6	Got 10 ryo as|pocket money!
+ss_npc_town2_n1.dat	1666	1698	¡Héroe de la justicia!
+ss_npc_town2_n1.dat	169E	16F4	Pero sin máscara no me|veo genial...
+ss_npc_town2_n1.dat	1716	1732	¡Henshin!
+ss_npc_town2_n1.dat	1738	176E	¡El héroe Tengunjai!
+ss_npc_town2_n1.dat	1774	1790	¡¿Genial?!
+ss_npc_town2_n2.dat	019C	01AA	Tengu.
+ss_npc_town2_n2.dat	01B4	01C6	¿Tengu?
+ss_npc_town2_n2.dat	01D0	01E6	¡T-Tengu!
+ss_npc_town2_n2.dat	01F0	0206	Te-ten-ten
+ss_npc_town2_n2.dat	040A	0482	Hoy la comida fue un|lujo, ¡y encima con|arroz blanco!
+ss_npc_town2_n2.dat	0488	04B0	¿Guarnición?
+ss_npc_town2_n2.dat	04B6	04CE	¿Qué es?
+ss_npc_town2_n2.dat	04EE	0518	¿Por qué tan pobres?
+ss_npc_town2_n2.dat	054E	058A	¿Dónde se tiran los|mocos?
+ss_npc_town2_n2.dat	05AA	05F2	Qué útil es la máscara|de tengu.
+ss_npc_town2_n2.dat	05F8	067E	¡En esa nariz tan larga|puedes guardar todos|tus mocos!
+ss_npc_town2_n2.dat	06B6	072E	Dejé de dar ofrendas y,|qué curioso, mi vida|mejoró.
+ss_npc_town2_n2.dat	0734	078A	En este mundo pasan|cosas extrañas.
+ss_npc_town2_n2.dat	07AA	085E	Somos tan pobres que|por eso donamos al|culto a diario.
+ss_npc_town2_n2.dat	0864	08AC	¡Mañana seremos ricos,|por fin!
+ss_npc_town2_n2.dat	08F0	0964	Kaguya-hime nació de|un durazno, por eso es|narigona.
+ss_npc_town2_n2.dat	096E	09E2	Mmm, ¿de qué habrá|nacido Kaguya-hime?
+ss_npc_town2_n2.dat	09F6	0A46	¿De un durazno? ¡Ah, ya|entiendo!
+ss_npc_town2_n2.dat	0A4C	0A84	Tomen, una propina.
+ss_npc_town2_n2.dat	0A9A	0AD6	¡10 ryo de propina!
 ss_npc_town2_n2.dat	0ADC	0AE0	!
-ss_npc_town2_n2.dat	0B3A	0BC2	Know why? A Tengu's|nose is long: it was|born from a peach!
-ss_npc_town2_n2.dat	0BCC	0C1C	Why do Tengu have|such long noses?
-ss_npc_town2_n2.dat	0C30	0C82	Huh? 'Cause a peach|bore it? Ah, I see!
-ss_npc_town2_n2.dat	0C88	0CC0	Here's some pocket|money!
-ss_npc_town2_n2.dat	0CD6	0D12	Got 10 ryo as|pocket money!
+ss_npc_town2_n2.dat	0B3A	0BC2	¿Sabían? El tengu es|narigón porque nació de|un durazno.
+ss_npc_town2_n2.dat	0BCC	0C1C	¿Por qué el tengu tiene|nariz larga?
+ss_npc_town2_n2.dat	0C30	0C82	¿De un durazno? ¡Ah, ya|entiendo!
+ss_npc_town2_n2.dat	0C88	0CC0	Tomen, una propina.
+ss_npc_town2_n2.dat	0CD6	0D12	¡10 ryo de propina!
 ss_npc_town2_n2.dat	0D18	0D1C	!
-ss_npc_town2_n3.dat	0192	01F6	They tell fortunes|here? What's inside?
-ss_npc_town2_n3.dat	0216	027A	They tell fortunes|here? What's inside?
-ss_npc_town2_n3.dat	0284	0292	Tengu!
-ss_npc_town2_n3.dat	02C2	0350	40 years here and I|still can't solve|that riddle!
-ss_npc_town2_n3.dat	0370	03FE	40 years here and I|still can't solve|that riddle!
-ss_npc_town2_n3.dat	0408	041E	T-Tengu!!
+ss_npc_town2_n3.dat	0192	01F6	Aquí leen la fortuna.|¿Qué habrá adentro?
+ss_npc_town2_n3.dat	0216	027A	Aquí leen la fortuna.|¿Qué habrá adentro?
+ss_npc_town2_n3.dat	0284	0292	Tengu.
+ss_npc_town2_n3.dat	02C2	0350	Vengo desde hace 40|años y aún no resuelvo|el acertijo.
+ss_npc_town2_n3.dat	0370	03FE	Vengo desde hace 40|años y aún no resuelvo|el acertijo.
+ss_npc_town2_n3.dat	0408	041E	¡T-Tengu!
 ss_npc_town2_n4.dat	0118	0126	Blazma
-ss_npc_town2_n4.dat	0160	0176	Welcome!
-ss_npc_town2_n4.dat	01EC	0246	Did that kid outside|find their friends?
-ss_npc_town2_n4.dat	02D8	034A	That cave entrance|up ahead is pretty|creepy, huh?
-ss_npc_town2_n4.dat	0364	03E2	There was a weird|machine at Tengu|Rock. What was it?
-ss_npc_town2_n4.dat	03FC	041E	Busted, huh!
-ss_npc_town2_n4.dat	0424	046E	Part-time job here.|Embarrassing!
-ss_npc_town2_n4.dat	0474	049A	Don't tell Omitsu!
-ss_npc_town2_in.dat	02A2	02BE	Tengu!!
-ss_npc_town2_in.dat	02C8	0306	They say it's|Chinese chow!
-ss_npc_town2_in.dat	030C	034C	Rich and tasty!|Not bad, huh?
-ss_npc_town2_in.dat	0376	0392	Tengu!!
-ss_npc_town2_in.dat	03A4	03B2	Umm...
-ss_npc_town2_in.dat	03B8	042A	My head hurts!|Feels like I slept|for a long time.
-ss_npc_town2_in.dat	0456	047E	Tengu cult banzai!
-ss_npc_town2_in.dat	0490	04CA	Tengu cult banzai!|......
-ss_npc_town2_in.dat	04D0	0510	Oh? What on earth|was I doing?
-ss_npc_town2_in.dat	053A	0556	Tengu!!
+ss_npc_town2_n4.dat	0160	0176	¡Adelante!
+ss_npc_town2_n4.dat	01EC	0246	¿El niño de afuera halló|a sus amigos?
+ss_npc_town2_n4.dat	02D8	034A	La entrada de esa|cueva de ahí da|escalofríos, ¿no?
+ss_npc_town2_n4.dat	0364	03E2	En la Roca Tengu había|una máquina rara. ¿Qué|sería?
+ss_npc_town2_n4.dat	03FC	041E	¡Me vieron!
+ss_npc_town2_n4.dat	0424	046E	¡Qué pena! Trabajo aquí|a veces.
+ss_npc_town2_n4.dat	0474	049A	¡Omitsu no sabe!
+ss_npc_town2_in.dat	02A2	02BE	¡¡Tengu!!
+ss_npc_town2_in.dat	02C8	0306	Dicen que esto es chino.
+ss_npc_town2_in.dat	030C	034C	Es sabrosa. ¡Nada mal!
+ss_npc_town2_in.dat	0376	0392	¡¡Tengu!!
+ss_npc_town2_in.dat	03A4	03B2	Mmm...
+ss_npc_town2_in.dat	03B8	042A	Me duele la cabeza.|Siento que dormí|muchísimo.
+ss_npc_town2_in.dat	0456	047E	¡Viva Tengu!
+ss_npc_town2_in.dat	0490	04CA	¡Viva Tengu!|......
+ss_npc_town2_in.dat	04D0	0510	¿Eh? ¿Qué estoy|haciendo?
+ss_npc_town2_in.dat	053A	0556	¡¡Tengu!!
 ss_npc_town2_in.dat	0560	056C	Slurp
-ss_npc_town2_in.dat	0572	05E4	This ramen is so|good! I'd better eat|up and heal up!
+ss_npc_town2_in.dat	0572	05E4	¡Qué rico ramen! Hay|que comer para|recuperar salud.
 ss_npc_town2_in.dat	05EA	05F6	Slurp
-ss_npc_town2_in.dat	0622	063E	Tengu!!
-ss_npc_town2_in.dat	0648	065A	Munch...
-ss_npc_town2_in.dat	0660	06CE	Long trip ahead, so|be sure to heal up|when you can!
-ss_npc_town2_in.dat	06D4	06E6	Munch...
-ss_npc_town2_in.dat	0712	073A	Tengu cult banzai!
-ss_npc_town2_in.dat	074C	07D4	Since I got a mask|from a great Tengu,|I have no memory!
-ss_npc_town2_in.dat	07DA	0806	What was I doing?
-ss_npc_town2_in.dat	0832	083E	Hoho!
-ss_npc_town2_in.dat	0844	08BE	Wear your mask when|you talk to the|cult!
-ss_npc_town2_in.dat	08C4	0906	Or they'll ignore|you! Hoho!
-ss_npc_town2_in.dat	0918	092C	Hoho...?
-ss_npc_town2_in.dat	0932	098E	What happened? I|don't remember a|thing!
-ss_npc_town2_in.dat	09BA	0A4A	A potter outside|town makes the Tengu|cult jars.
-ss_npc_town2_in.dat	0A50	0ADA	Got a grudge against|the Tengu cult, so|no jars for you!
-ss_npc_town2_in.dat	0AEC	0B32	Oh! I feel like I|was dreaming.
-ss_npc_town2_in.dat	0B5E	0BDE	In the Tengu cult,|there's a giant face|of Lord Tengu!
-ss_npc_town2_in.dat	0BE4	0C56	Everyone goes to|the back room, but|how do you get in?
-ss_npc_town2_in.dat	0C68	0C8C	What's going on?
-ss_npc_town2_in.dat	0C92	0D02	Since I put on the|Tengu mask, I've|lost my memory!
-ss_npc_town2_in.dat	0D2E	0D94	Lately, this town's|full of weirdos,|you know.
-ss_npc_town2_in.dat	0D9A	0DF2	A weird old man was|prowling round town.
-ss_npc_town2_in.dat	0DF8	0E5A	But the Tengu cult|already caught me!
-ss_npc_town2_in.dat	0E6C	0EAE	I feel like I|was dreaming.
-ss_npc_town2_in.dat	0EB4	0F12	Whatever became of|the old man Tengu|caught?
+ss_npc_town2_in.dat	0622	063E	¡¡Tengu!!
+ss_npc_town2_in.dat	0648	065A	Ñam...
+ss_npc_town2_in.dat	0660	06CE	El viaje es largo:|recuperen salud|seguido.
+ss_npc_town2_in.dat	06D4	06E6	Ñam...
+ss_npc_town2_in.dat	0712	073A	¡Viva Tengu!
+ss_npc_town2_in.dat	074C	07D4	Desde que un tengu me|dio la máscara, no|recuerdo nada.
+ss_npc_town2_in.dat	07DA	0806	¿Qué hacía yo?
+ss_npc_town2_in.dat	0832	083E	¡Jo!
+ss_npc_town2_in.dat	0844	08BE	Con los del culto hay|que hablar con la|máscara puesta.
+ss_npc_town2_in.dat	08C4	0906	Si no, no harán caso.|¡Jo!
+ss_npc_town2_in.dat	0918	092C	¿Jojo...?
+ss_npc_town2_in.dat	0932	098E	¿Qué habrá pasado? No|recuerdo nada.
+ss_npc_town2_in.dat	09BA	0A4A	Las vasijas del culto las|hace un alfarero de las|afueras.
+ss_npc_town2_in.dat	0A50	0ADA	Le guarda rencor al|culto, así que no les|hará ninguna.
+ss_npc_town2_in.dat	0AEC	0B32	¡Oh! Fue como un sueño.
+ss_npc_town2_in.dat	0B5E	0BDE	¡Dentro del culto hay|una cara gigante de|Tengu-sama!
+ss_npc_town2_in.dat	0BE4	0C56	Todos van al cuarto del|fondo. ¿Por dónde|entran?
+ss_npc_town2_in.dat	0C68	0C8C	¿Qué me pasó?
+ss_npc_town2_in.dat	0C92	0D02	Desde que me puse la|máscara, no recuerdo|nada.
+ss_npc_town2_in.dat	0D2E	0D94	Últimamente hay mucha|gente rara en el pueblo.
+ss_npc_town2_in.dat	0D9A	0DF2	Un viejo raro rondaba|el pueblo.
+ss_npc_town2_in.dat	0DF8	0E5A	Aunque los del culto|Tengu ya lo atraparon.
+ss_npc_town2_in.dat	0E6C	0EAE	Siento que estaba|soñando.
+ss_npc_town2_in.dat	0EB4	0F12	¿Qué habrá sido del|viejo que atraparon?
 ss_demo_a3_n4.dat	0250	029E	¡Mmm...! ¡Algo huele|delicioso!
 ss_demo_a3_n4.dat	0338	0380	¿Eh? Yo no huelo nada.
 ss_demo_a3_n4.dat	0432	0464	¡Hacen un estofado!
@@ -1601,103 +1601,103 @@ ss_demo_a3_n13.dat	1936	1986	¡Oh! ¡Por eso odio a los|japoneses!
 ss_demo_a3_n13.dat	1990	19F6	Siempre sonríen, pero|nunca son sinceros.
 ss_demo_a3_n13.dat	1A00	1A34	¡Perry está enojado!
 ss_demo_a3_n13.dat	1A3E	1A92	¡Gabriel, acaba con|estos del moño!
-ss_npc_town3_n1.dat	02A2	02FA	No pass, no passage!
-ss_npc_town3_n1.dat	034E	036E	You may pass.
-ss_npc_town3_n1.dat	03DC	042E	Got a pass, good!|Go on through.
-ss_npc_town3_n1.dat	049A	04B4	Oh, Goemon!
-ss_npc_town3_n1.dat	069C	06FE	Oh crap!|I forgot my pass|at home...
-ss_npc_town3_n1.dat	0704	077A	That jerk in Mishima|won't sell one to|a guy like me.
-ss_npc_town3_n1.dat	077E	07BE	I'll go fetch it.|Boo hoo...
-ss_npc_town3_n1.dat	0958	09E6	A travel pass?|They sell them at a|house in Mishima.
-ss_npc_town3_n1.dat	0A24	0A8A	They only sell to|Tengu cult members,|I hear.
-ss_npc_town3_n1.dat	0A8E	0AC4	Stubborn jerk,|really...
-ss_npc_town3_n1.dat	0CCC	0D1A	Hey, Tokutaro!|What's wrong?
-ss_npc_town3_n1.dat	0D74	0DE0	So the checkpoint|needs a travel pass,|huh?
-ss_npc_town3_n1.dat	0DEA	0E7A	Poor old me doesn't|have the money to|buy a pass...
-ss_npc_town3_n1.dat	0E92	0EB4	Why so cold?
-ss_npc_town3_n1.dat	0EB8	0F08	Leave stuff like|that to us!
-ss_npc_town3_n1.dat	0F20	0F62	We're allies of|justice!
-ss_npc_town3_n1.dat	0F6C	0FAC	Sit back and relax!
-ss_npc_town3_n1.dat	120C	1266	Here you go!|I got you a pass.
-ss_npc_town3_n1.dat	12CE	1300	Thanks, Goemon!
-ss_npc_town3_n1.dat	130E	139A	You saved me!|Now I can cross the|checkpoint!
-ss_npc_town3_n1.dat	13A4	13FA	I can't give you|much thanks,|though.
-ss_npc_town3_n1.dat	1408	1454	I don't really need|it, take this.
-ss_npc_town3_n1.dat	1528	1596	Goemon and pals got|a green purse.
-ss_npc_town3_n1.dat	1624	1678	A purse that boosts|your money.
-ss_npc_town3_n1.dat	1682	16E0	You can carry up to|300 ryo now.
-ss_npc_town3_n1.dat	1714	1748	Sorry!|Thanks a lot!
-ss_npc_town3_n2.dat	0254	0270	I'm hungry!
-ss_npc_town3_n2.dat	032C	036E	Okay! Human|Cannonball coming!
-ss_npc_town3_n2.dat	0388	03D2	The Elder's house|is up ahead.
-ss_npc_town3_n2.dat	0464	0506	Iga ninja leader|Hattori Hanzo's men|deserted him.
-ss_npc_town3_n2.dat	050C	0548	I hear they struck!
-ss_npc_town3_n2.dat	0560	05CE	Whoa, a crook!?|No, I was wrong.|My apologies.
-ss_npc_town3_n2.dat	05D4	064A	Looked like that|target, so I almost|threw a shuriken!
-ss_npc_town3_n2.dat	0664	06D6	I may look old,|but once I crept|around like a spy!
-ss_npc_town3_n2.dat	06DC	0750	Nowadays, sneaking|along the roadside|is all I can do.
-ss_npc_town3_n2.dat	0768	07BA	The red ninja I|admired, but...
-ss_npc_town3_n2.dat	07C0	0842	Chased by cows,|spotted by foes,|always failing...
-ss_npc_town3_n2.dat	0848	0878	What's wrong|with me?
-ss_npc_town3_n2.dat	0890	0922	A ninja must heed|the three teachings.
-ss_npc_town3_n2.dat	0926	096A	Push not, lose not,|speak not.
-ss_npc_town3_n2.dat	0970	09CA	Follow these and|evac drills are a|breeze!
-ss_npc_town3_n2.dat	09E4	0A68	The old man over|there told me ninja|have three rules.
-ss_npc_town3_n2.dat	0A6E	0AB8	See no, hear no,|speak no evil.
-ss_npc_town3_n2.dat	0ABE	0B36	Keep these and you|can even beat Nikko|Toshogu, I hear.
-ss_npc_town3_n2.dat	0B50	0BDC	What? I'm training|in ninpo 'Baby Hand'|right now!
-ss_npc_town3_n2.dat	0BE2	0CA4	Need someone to|twist? Just say so!|I'll lend a hand!
-ss_npc_town3_n2.dat	0CBC	0D64	Down this way are|ordinary ninjas in|ordinary homes.
-ss_npc_town3_n2.dat	0D6A	0E1A	Down in back, elite|ninja live in fancy|homes.
-ss_npc_town3_n2.dat	0E34	0EBE	This is Yui, ninja|village. We're on|high alert.
-ss_npc_town3_n2.dat	0EC4	0F3A	Everyone's required|to carry shuriken,|so...
-ss_npc_town3_n2.dat	0F40	0F96	Careful, don't be|mistaken for a|target!
-ss_npc_town3_n2.dat	0FBE	1024	Ninja Squadron|Ninjai is here!|Pretty cool, huh?
-ss_npc_town3_n2.dat	103C	1078	Me? Edorenjai|from today on!
-ss_npc_town3_n2.dat	1082	10E8	Ninja Squadron|Ninjai is here!|Pretty cool, huh?
-ss_npc_town3_n2.dat	10EE	1132	Edo has an|'Edorenjai',|huh?
-ss_npc_town3_n2.dat	1138	115C	Man, that's cool!
-ss_npc_town3_n2.dat	1172	11B4	Edorenjai has|a new member!!
+ss_npc_town3_n1.dat	02A2	02FA	¡Sin pase nadie pasa!
+ss_npc_town3_n1.dat	034E	036E	Pueden pasar.
+ss_npc_town3_n1.dat	03DC	042E	Traen pase. ¡Bien!|Adelante.
+ss_npc_town3_n1.dat	049A	04B4	¡Goemon-san!
+ss_npc_town3_n1.dat	069C	06FE	¡Ay, no! ¡Olvidé mi pase|en casa!
+ss_npc_town3_n1.dat	0704	077A	El tipo de Mishima no le|vende uno a alguien|como yo.
+ss_npc_town3_n1.dat	077E	07BE	Volveré por él. Buaaa...
+ss_npc_town3_n1.dat	0958	09E6	¿Un pase de viaje? Los|venden en una casa de|Mishima.
+ss_npc_town3_n1.dat	0A24	0A8A	Pero solo se los venden|a los del culto Tengu.
+ss_npc_town3_n1.dat	0A8E	0AC4	Qué tipo tan terco.
+ss_npc_town3_n1.dat	0CCC	0D1A	¡Oh, Tokutaro! ¿Qué te|pasa?
+ss_npc_town3_n1.dat	0D74	0DE0	No sabía que el control|pedía un pase de viaje.
+ss_npc_town3_n1.dat	0DEA	0E7A	Y yo soy pobre, no|tengo dinero para|comprar un pase...
+ss_npc_town3_n1.dat	0E92	0EB4	¡Haber dicho!
+ss_npc_town3_n1.dat	0EB8	0F08	¡Eso déjanoslo a|nosotros!
+ss_npc_town3_n1.dat	0F20	0F62	¡Defendemos la justicia!
+ss_npc_town3_n1.dat	0F6C	0FAC	¡Quédate bien|tranquilo!
+ss_npc_town3_n1.dat	120C	1266	¡Toma! Te conseguimos|el pase.
+ss_npc_town3_n1.dat	12CE	1300	¡Gracias, Goemon-san!
+ss_npc_town3_n1.dat	130E	139A	¡Me salvaron! ¡Ahora|podré cruzar el puesto|de control!
+ss_npc_town3_n1.dat	13A4	13FA	No puedo agradecerles|como quisiera,
+ss_npc_town3_n1.dat	1408	1454	pero a mí no me hace|falta, tomen.
+ss_npc_town3_n1.dat	1528	1596	¡Obtuvieron un|monedero verde!
+ss_npc_town3_n1.dat	1624	1678	Con él pueden llevar|más dinero.
+ss_npc_town3_n1.dat	1682	16E0	Ahora podrán llevar|hasta 300 ryo.
+ss_npc_town3_n1.dat	1714	1748	¡Te lo agradezco!
+ss_npc_town3_n2.dat	0254	0270	Qué hambre...
+ss_npc_town3_n2.dat	032C	036E	¡Ahora, el hombre bala!
+ss_npc_town3_n2.dat	0388	03D2	Allí está la casa de la|anciana.
+ss_npc_town3_n2.dat	0464	0506	Al jefe ninja de Iga,|Hattori Hanzo, sus|ninjas
+ss_npc_town3_n2.dat	050C	0548	le hicieron una huelga.
+ss_npc_town3_n2.dat	0560	05CE	¡¿Un intruso?! No, me|equivoqué. Discúlpenme.
+ss_npc_town3_n2.dat	05D4	064A	Se parecían al blanco y|casi les lanzo un|shuriken.
+ss_npc_town3_n2.dat	0664	06D6	Aunque no parezca, de|joven fui un espía|sigiloso.
+ss_npc_town3_n2.dat	06DC	0750	Ahora apenas puedo|esconderme a la orilla|del camino.
+ss_npc_town3_n2.dat	0768	07BA	Soy ninja rojo, como|soñaba, pero...
+ss_npc_town3_n2.dat	07C0	0842	las vacas me persiguen,|me descubren... Todo me|sale mal.
+ss_npc_town3_n2.dat	0848	0878	¿Qué hago mal?
+ss_npc_town3_n2.dat	0890	0922	Un ninja debe cumplir|siempre las tres|enseñanzas.
+ss_npc_town3_n2.dat	0926	096A	No empujes, corras ni|hables.
+ss_npc_town3_n2.dat	0970	09CA	¡Así los simulacros|salen perfectos!
+ss_npc_town3_n2.dat	09E4	0A68	Ese anciano me dijo que|los ninjas tienen tres|reglas.
+ss_npc_town3_n2.dat	0A6E	0AB8	No ver, no oír, no decir.
+ss_npc_town3_n2.dat	0ABE	0B36	Con eso se supera|hasta al santuario|Nikko Toshogu.
+ss_npc_town3_n2.dat	0B50	0BDC	¿Qué? Estoy|entrenando mi ninpo:|Mano de Bebé, ¿chi?
+ss_npc_town3_n2.dat	0BE2	0CA4	Si quieren torcer a|alguien, avisen. ¡Les|doy una mano!
+ss_npc_town3_n2.dat	0CBC	0D64	Abajo, por aquí, viven|ninjas comunes en|casas comunes.
+ss_npc_town3_n2.dat	0D6A	0E1A	Abajo, al fondo, viven|ninjas de élite en casas|de lujo.
+ss_npc_town3_n2.dat	0E34	0EBE	Esta es Yui, aldea ninja.|Estamos en alerta|máxima
+ss_npc_town3_n2.dat	0EC4	0F3A	y todos tenemos la|obligación de practicar|shuriken.
+ss_npc_town3_n2.dat	0F40	0F96	Cuidado, no los|confundan con blancos.
+ss_npc_town3_n2.dat	0FBE	1024	¡Llegó el escuadrón|ninja Ninjai! ¿Genial,|no?
+ss_npc_town3_n2.dat	103C	1078	¡Desde hoy soy|Edorenjai!
+ss_npc_town3_n2.dat	1082	10E8	¡Llegó el escuadrón|ninja Ninjai! ¿Genial,|no?
+ss_npc_town3_n2.dat	10EE	1132	¿Eh? ¿En Edo hay|Edorenjai?
+ss_npc_town3_n2.dat	1138	115C	¡Qué genial!
+ss_npc_town3_n2.dat	1172	11B4	¡Un nuevo Edorenjai se|une!
 ss_npc_town3_n2.dat	11BA	11BE	.
-ss_npc_town3_n2.dat	11FE	1244	Ninpo:|'Filial Piety'!|Hah!!
-ss_npc_town3_n2.dat	124A	128E	No good...|Something's missing.
-ss_npc_town3_n2.dat	12A6	12EC	Ninpo:|'Filial Piety'!|Hah!!
-ss_npc_town3_n2.dat	12F2	1336	No good...|Something's missing.
-ss_npc_town3_n2.dat	1340	13D8	Huh? Father wants me|to prove I'm safe?|I'm fine, see!
-ss_npc_town3_n2.dat	13DE	1478	Master Ninpo 'Filial|Piety', then I'll go|back to Edo. Wait!
-ss_npc_town3_n2.dat	148E	14BE	Found the second|son!!
+ss_npc_town3_n2.dat	11FE	1244	¡Ninpo: Amor Filial! ¡Ja!
+ss_npc_town3_n2.dat	124A	128E	Mmm, no. Aún le falta|algo...
+ss_npc_town3_n2.dat	12A6	12EC	¡Ninpo: Amor Filial! ¡Ja!
+ss_npc_town3_n2.dat	12F2	1336	Mmm, no. Aún le falta|algo...
+ss_npc_town3_n2.dat	1340	13D8	¿Mi padre quiere saber|si estoy bien? Estoy a|salvo.
+ss_npc_town3_n2.dat	13DE	1478	Cuando domine el ninpo|Amor Filial, volveré a|Edo.
+ss_npc_town3_n2.dat	148E	14BE	¡Hallaron al segundo!
 ss_npc_town3_n2.dat	14C4	14C8	.
 ss_npc_town3_n3.dat	017C	0180	.
-ss_npc_town3_n3.dat	021C	0250	Kyoto bound!|Good luck!!
-ss_npc_town3_n3.dat	0294	02D2	Well then, here's|a question!
-ss_npc_town3_n3.dat	0338	0368	Oh? A quiz|contestant?
-ss_npc_town3_n3.dat	0394	03B0	Correct!!
-ss_npc_town3_n3.dat	03B6	03FA	Keep it up on|the next one too!
-ss_npc_town3_n3.dat	047C	0504	Quiz contestants:|pass the previous|checkpoint first!
-ss_npc_town3_n3.dat	05A8	05E6	Too bad!!|Incorrect!!
-ss_npc_town3_n3.dat	05EC	0654	At the next|checkpoint, don't|make any mistakes!
-ss_npc_town3_n3.dat	0668	0716	Only elite ninja who|mastered ninjutsu|may live here.
-ss_npc_town3_n3.dat	0730	07B4	My best ninja art? I|call it 'False|Advertising'!
-ss_npc_town3_n3.dat	07BA	0806	Showdown with the|Consumer Center!!
-ss_npc_town3_n3.dat	080C	0860	A historic fierce|battle, that was...
-ss_npc_town3_n3.dat	08B6	08C8	I see...
-ss_npc_town3_n3.dat	08DC	0956	Mixed baths were|common in Edo times.|True or false?
-ss_npc_town3_n3.dat	0996	09D8	Got 50 ryo as|prize money!
-ss_npc_town3_n4.dat	0218	0254	Buy this cow|for 100 won?
-ss_npc_town3_n4.dat	02C8	0312	I hear a ninja|village is ahead.
-ss_npc_town3_n4.dat	032C	0376	Suke, where'd ya|put that inro?
-ss_npc_town3_n4.dat	0390	03E0	Outta my way!|Courier coming|through!
-ss_npc_town3_n4.dat	03F8	0454	Like heck I'll lose|to the guy in front!
-ss_npc_town3_n4.dat	04E4	054E	I saw a hen in|front of me holding|it in its beak!
-ss_npc_town3_n4.dat	0568	057E	Do-Re-Mi!
-ss_npc_town3_n4.dat	0584	05E4	Hmm, I'll travel|once I'm older.
-ss_npc_town3_n4.dat	05FC	0682	Folks in the Edo era|walked nearly 40 km|a day, I hear.
-ss_npc_town3_n4.dat	069C	06E8	Flower hues|have faded|all in vain
-ss_npc_town3_n4.dat	06EE	0730	Hmm, a fine|haiku is coming on!
-ss_npc_town3_n4.dat	0748	07EA	Two weeks from|Kyoto! Past this|gate lies Edo, eh?
-ss_npc_town3_n4.dat	0804	08BC	The famed Hakone|Barrier! Bring a|travel pass.
-ss_npc_town3_n4.dat	08D4	0930	Folks in this house|are quite eccentric!
-ss_npc_town3_n4.dat	0936	09A0	All of you, best be|careful, I must say!
+ss_npc_town3_n3.dat	021C	0250	¡Ánimo hasta Kyoto!
+ss_npc_town3_n3.dat	0294	02D2	¡Vamos a la pregunta!
+ss_npc_town3_n3.dat	0338	0368	¿Oh? ¿Concursantes?
+ss_npc_town3_n3.dat	0394	03B0	¡Correcto!
+ss_npc_town3_n3.dat	03B6	03FA	¡Sigan así en la|próxima!
+ss_npc_town3_n3.dat	047C	0504	Concursantes, primero|pasen el punto de|control anterior.
+ss_npc_town3_n3.dat	05A8	05E6	¡Lástima! ¡Incorrecto!
+ss_npc_town3_n3.dat	05EC	0654	En el próximo punto|procuren no|equivocarse.
+ss_npc_town3_n3.dat	0668	0716	Solo viven aquí los|ninjas de élite que|dominan su arte.
+ss_npc_town3_n3.dat	0730	07B4	Mi ninpo es tremendo.|Lo llamo: ¡Publicidad|Engañosa!
+ss_npc_town3_n3.dat	07BA	0806	¡Duelo con la oficina de|quejas!
+ss_npc_town3_n3.dat	080C	0860	Fue una batalla para la|historia...
+ss_npc_town3_n3.dat	08B6	08C8	Ya veo.
+ss_npc_town3_n3.dat	08DC	0956	¿V o F? En la era Edo lo|común eran los baños|mixtos.
+ss_npc_town3_n3.dat	0996	09D8	¡Ganaron un premio de|50 ryo!
+ss_npc_town3_n4.dat	0218	0254	¿Una vaca por 100|wones?
+ss_npc_town3_n4.dat	02C8	0312	Dicen que hay una aldea|ninja.
+ss_npc_town3_n4.dat	032C	0376	Suke-san, ¿dónde|dejaste el inro?
+ss_npc_town3_n4.dat	0390	03E0	¡A un lado! ¡Abran paso|al mensajero!
+ss_npc_town3_n4.dat	03F8	0454	¡No pienso perder|contra el de adelante!
+ss_npc_town3_n4.dat	04E4	054E	La gallina de adelante|lo llevaba en el pico.
+ss_npc_town3_n4.dat	0568	057E	Do-re-mi
+ss_npc_town3_n4.dat	0584	05E4	Viajaré cuando sepa|tocar un poco mejor.
+ss_npc_town3_n4.dat	05FC	0682	En la era Edo la gente|caminaba casi 40 km|por día.
+ss_npc_town3_n4.dat	069C	06E8	Las flores|se marchitan|en vano...
+ss_npc_town3_n4.dat	06EE	0730	Mmm, ¡saldrá un gran|haiku!
+ss_npc_town3_n4.dat	0748	07EA	Dos semanas desde|Kyoto. Tras este|puesto, ¡por fin Edo!
+ss_npc_town3_n4.dat	0804	08BC	El famoso puesto de|control de Hakone.|Exige un pase.
+ss_npc_town3_n4.dat	08D4	0930	El dueño de esta casa|es muy excéntrico.
+ss_npc_town3_n4.dat	0936	09A0	Señores, más les vale|andar con cuidado.
 ss_npc_town3_n5.dat	01BC	01C6	Wlk7
 ss_npc_town3_n5.dat	01E0	01EA	Wlk8
 ss_npc_town3_n5.dat	0204	020E	Wlk9
@@ -1709,26 +1709,26 @@ ss_npc_town3_n5.dat	02B8	02C2	Wlk4
 ss_npc_town3_n5.dat	02DC	02E6	Wlk5
 ss_npc_town3_n5.dat	0300	030A	Wlk6
 ss_npc_town3_n5.dat	0324	0330	Wlk10
-ss_npc_town3_in.dat	0254	02A0	This eel bowl's|sauce is perfect!
-ss_npc_town3_in.dat	02A6	02E6	Hot eel beef|bowl! So yummy!
-ss_npc_town3_in.dat	0300	038A	The folks hauling|that huge Tengu face|were in Yoshiwara!
-ss_npc_town3_in.dat	0390	03BA	You seen it yet?
-ss_npc_town3_in.dat	03D4	0440	When a boss beats|you, pick 'Continue'|and...
-ss_npc_town3_in.dat	0446	04B2	Retry that boss|from the start!|Health is only 3.
-ss_npc_town3_in.dat	04CC	0550	The enemy hideout's|front is under heavy|fire. No way in!
-ss_npc_town3_in.dat	0556	05AA	We'll just have to|go around it, huh...
-ss_npc_town3_in.dat	05C4	061E	You can't save in an|enemy castle, see?
-ss_npc_town3_in.dat	0624	06B4	Save before entering|an enemy castle.|Don't forget, now!
-ss_npc_town3_in.dat	06CC	0716	Hitoe in kanji|means one layer.
-ss_npc_town3_in.dat	071C	0762	Yae in kanji|means eight layers.
-ss_npc_town3_in.dat	0768	07C8	Could Hitoe and Yae|have 6 more sisters?
-ss_npc_town3_in.dat	07CE	07E2	I wonder?
-ss_npc_town3_in.dat	080A	0880	Hitoe, who was|kidnapped, is Yae's|eldest sister.
-ss_npc_town3_in.dat	0886	08C4	We're all|worried about you.
-ss_npc_town3_in.dat	08CE	0944	Hitoe was rescued|safely. I'm so glad!
-ss_npc_town3_in.dat	0960	09DA	Ballerina Drill can|do more than dig,|sir!
-ss_npc_town3_in.dat	09E0	0A6A	If rocks block the|road, dig under|them, sir!
-ss_npc_town3_in.dat	0A70	0AC4	Then you can pass|with no damage, sir!
+ss_npc_town3_in.dat	0254	02A0	¡La salsa de este|unadon es ideal!
+ss_npc_town3_in.dat	02A6	02E6	¡Va perfecto con la|anguila!
+ss_npc_town3_in.dat	0300	038A	¡Los que cargaban la|cara de tengu estaban|en Yoshiwara!
+ss_npc_town3_in.dat	0390	03BA	¿Ya la vieron?
+ss_npc_town3_in.dat	03D4	0440	Si un jefe los vence,|elijan Continuar y
+ss_npc_town3_in.dat	0446	04B2	reintentarán desde el|inicio. Pero con salud 3.
+ss_npc_town3_in.dat	04CC	0550	El frente de la guarida|tiene mucho fuego.|¡Imposible!
+ss_npc_town3_in.dat	0556	05AA	Habrá que dar un rodeo,|entonces...
+ss_npc_town3_in.dat	05C4	061E	No se puede grabar en|castillo enemigo.
+ss_npc_town3_in.dat	0624	06B4	¡Graben siempre antes|de entrar a un castillo|enemigo!
+ss_npc_town3_in.dat	06CC	0716	Hitoe en kanji es una|capa.
+ss_npc_town3_in.dat	071C	0762	Yae en kanji es ocho|capas.
+ss_npc_town3_in.dat	0768	07C8	¿Tendrán Hitoe-dono y|Yae-dono seis
+ss_npc_town3_in.dat	07CE	07E2	hermanas?
+ss_npc_town3_in.dat	080A	0880	Secuestraron a|Hitoe-sama, hermana|mayor de Yae-sama.
+ss_npc_town3_in.dat	0886	08C4	Estamos preocupados.
+ss_npc_town3_in.dat	08CE	0944	Rescataron a|Hitoe-sama sana y|salva. ¡Qué alegría!
+ss_npc_town3_in.dat	0960	09DA	¡El Taladro Bailarina|sirve para más que|excavar!
+ss_npc_town3_in.dat	09E0	0A6A	Si las rocas llenan el|camino, métanse bajo|tierra.
+ss_npc_town3_in.dat	0A70	0AC4	Así pasarán sin recibir|ningún daño.
 ss_demo_a4_n1.dat	0216	0222	¡Eso!
 ss_demo_a4_n1.dat	029C	0320	Por lo de hoy, le|pediremos perdón a|Tengu-sama.
 ss_demo_a4_n1.dat	0328	0376	No se preocupen. Sigan|adelante.
