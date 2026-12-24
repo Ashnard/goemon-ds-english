@@ -716,71 +716,71 @@ ss_shop_area7b.dat	1C66	1C86	 ryo, gracias.
 ss_shop_area7b.dat	1CBA	1CD8	Ya lo tienen.
 ss_shop_area7b.dat	1CE2	1CFE	Tienen mejor
 ss_shop_area7b.dat	1D08	1D1A	Ya veo.
-ss_gim_help_p10400_o00.dat	00B8	00F4	Tap the bell|to ring it.
-ss_gim_help_p10502_o00.dat	00B8	0136	Step on the button.|Tap the Tengu mask|as it comes down.
-ss_gim_help_p10504_o00.dat	00B8	0110	Push the stalactite|down.
-ss_gim_help_p20100_o00.dat	00B8	013C	Power Glove: Hold Y|to grab. Push or|pull with D-pad.
-ss_gim_help_p20100_r00.dat	00B8	0196	Power Glove: Hold Y|to grab. Push or|pull with D-pad.
-ss_gim_help_p20301_o00.dat	00B8	011E	Tap the Tengu nose|over and over!
-ss_gim_help_p20700_o00.dat	00B8	0110	Toss Sasuke's bomb|at the fuse!
-ss_gim_help_p30000_r00.dat	00B8	0136	Sasuke's bombs|can break the|gray blocks!
-ss_gim_help_p30400_o00.dat	00B8	013E	Use Ebisumaru's|Ballerina Drill to|smash the rock.
-ss_gim_help_p30501_r01.dat	00B8	010A	Get on the swing.|Tap it to swing.
-ss_gim_help_p30501_r02.dat	00B8	0110	Pull the cow's head|down to jump.
-ss_gim_help_p30502_r00.dat	00B8	0132	Spin the plate fast|with your stylus,|then hop on.
-ss_gim_help_pcmn_r00.dat	00F0	016C	Tap the ? above|your head for|a hint!
-ss_gim_help_pcmn_r00.dat	017C	0250	Stand mid-rope.|Pull down, then let|go to jump high!
-ss_gim_help_syouyuya.dat	0168	01BE	Tap the sign|to read it!
-ss_gim_help_syouyuya.dat	01C8	0244	Press Start to|pause. Save often|from the menu.
-ss_gim_help_syouyuya.dat	0250	02E6	B: Jump|X: Use item|Y: Attack
-ss_gim_help_syouyuya.dat	02F4	0394	Press Select to|switch heroes. Each|has unique skills.
-ss_gim_help_syouyuya.dat	03A0	045A	Hold L + R and|press A to toggle|the backlight.
-ss_kagoya.dat	0222	0234	Save?
-ss_kagoya.dat	02BC	02E6	Save failed.
-ss_kagoya.dat	02EC	0316	Game saved.
-ss_kagoya.dat	037E	0390	Save?
-ss_kagoya.dat	0418	0442	Save failed.
-ss_kagoya.dat	0448	0472	Game saved.
-ss_kagoya.dat	04E6	04F8	Save?
-ss_kagoya.dat	0580	05AA	Save failed.
-ss_kagoya.dat	05B0	05DA	Game saved.
-ss_kagoya.dat	064E	0660	Save?
-ss_kagoya.dat	06E8	0712	Save failed.
-ss_kagoya.dat	0718	0742	Game saved.
-ss_kagoya.dat	07A4	07B4	A ride?
-ss_kagoya.dat	07F2	0804	Oh, OK.
-ss_kagoya.dat	080E	0882	Where to?|Press left or right|to choose.
-ss_kagoya.dat	08B6	08CE	No ride?
-ss_kagoya.dat	08DA	08F8	Hold on tight!
-ss_kagoya.dat	09A0	09D8	Hey! We're not|open yet!
-ss_npc_cha1_n0.dat	01A8	01B6	Yum!
-ss_npc_cha1_n0.dat	0208	0216	Tasty!
-ss_npc_cha1_n0.dat	0268	0288	Fine tea, eh?
-ss_npc_cha1_n0.dat	0336	0362	Take it easy, OK?
-ss_npc_cha1_n0.dat	0368	03DC	If you're in danger,|don't forget to heal|right away!
-ss_npc_cha1_n0.dat	0422	0464	Heave-ho! Prep work|is tough!
-ss_npc_cha1_n0.dat	046A	04AC	Goemon! Come in.|Stay awhile.
-ss_npc_horohoro1_n0.dat	0248	0264	Take care.
-ss_npc_horohoro1_n0.dat	026A	02A4	Where could they|be hiding?
-ss_npc_horohoro1_n0.dat	02F8	037E	Equip the talisman.|Face the monster|and press X.
-ss_npc_horohoro1_n0.dat	0398	03BA	Be careful!
-ss_npc_horohoro1_n0.dat	03D4	03F6	Be careful!
-ss_npc_horohoro1_n0.dat	0430	045E	Back to town?
-ss_npc_horohoro1_n0.dat	04D0	04EA	Off we go!
-ss_npc_horohoro1_n0.dat	0564	0584	Come back soon.
-ss_npc_huro1_n1.dat	015C	0166	Ahh!
-ss_npc_huro1_n1.dat	0180	018C	Ahhh!
-ss_npc_huro1_n1.dat	01A4	01B0	Ooh!
-ss_npc_huro1_n1.dat	01EC	01FC	Bliss!
-ss_npc_huro1_n1.dat	0214	0224	Hmm...
-ss_npc_tabe1_n0.dat	0208	021C	Welcome!
-ss_npc_tabe1_n0.dat	025A	026C	So good!
-ss_npc_tabe1_n0.dat	02BC	02FA	Edo's famous for|mori soba.
-ss_npc_tabe1_n0.dat	0300	033C	Dip the noodles|halfway in.
-ss_npc_tabe1_n0.dat	038C	03D0	Goemon! Someone's|in your house.
-ss_npc_tabe1_n0.dat	03D6	0444	A burglar, maybe?|You'd better go|check on it.
-ss_npc_tabe1_n0.dat	0494	051E	I hear Hagure Town|just got a new|magistrate.
-ss_npc_tabe1_n0.dat	0524	057C	I liked the old|magistrate better.
+ss_gim_help_p10400_o00.dat	00B8	00F4	¡Toca la campana!
+ss_gim_help_p10502_o00.dat	00B8	0136	Pisa el botón y toca la|máscara de tengu|cuando baje.
+ss_gim_help_p10504_o00.dat	00B8	0110	Empuja la estalactita|hacia abajo.
+ss_gim_help_p20100_o00.dat	00B8	013C	Superguante: mantén Y|y mueve los bloques con|la cruceta.
+ss_gim_help_p20100_r00.dat	00B8	0196	Superguante: mantén Y|y mueve los bloques con|la cruceta.
+ss_gim_help_p20301_o00.dat	00B8	011E	¡Toca la nariz del tengu|muchas veces!
+ss_gim_help_p20700_o00.dat	00B8	0110	¡Lanza la bomba de|Sasuke a la mecha!
+ss_gim_help_p30000_r00.dat	00B8	0136	¡Las bombas de Sasuke|rompen los bloques|grises!
+ss_gim_help_p30400_o00.dat	00B8	013E	Rompe la roca con el|Taladro Bailarina de|Ebisumaru.
+ss_gim_help_p30501_r01.dat	00B8	010A	Súbete al columpio y|tócalo.
+ss_gim_help_p30501_r02.dat	00B8	0110	Jala la cabeza de la|vaca para saltar.
+ss_gim_help_p30502_r00.dat	00B8	0132	Haz girar rápido el|plato con toques y|podrás subir.
+ss_gim_help_pcmn_r00.dat	00F0	016C	Toca el signo ? sobre tu|cabeza y te daré una|pista.
+ss_gim_help_pcmn_r00.dat	017C	0250	En medio de la cuerda,|jálala y suéltala: ¡gran|salto!
+ss_gim_help_syouyuya.dat	0168	01BE	El letrero dice algo.|¡Tócalo!
+ss_gim_help_syouyuya.dat	01C8	0244	START pone pausa.|Desde ese menú, graba|seguido.
+ss_gim_help_syouyuya.dat	0250	02E6	B: Saltar|X: Usar objeto|Y: Atacar
+ss_gim_help_syouyuya.dat	02F4	0394	Con SELECT cambias|de héroe. Cada uno|tiene su habilidad.
+ss_gim_help_syouyuya.dat	03A0	045A	Mantén L y R y pulsa A|para encender o apagar|la luz.
+ss_kagoya.dat	0222	0234	¿Grabar?
+ss_kagoya.dat	02BC	02E6	No se pudo grabar.
+ss_kagoya.dat	02EC	0316	Partida grabada.
+ss_kagoya.dat	037E	0390	¿Grabar?
+ss_kagoya.dat	0418	0442	No se pudo grabar.
+ss_kagoya.dat	0448	0472	Partida grabada.
+ss_kagoya.dat	04E6	04F8	¿Grabar?
+ss_kagoya.dat	0580	05AA	No se pudo grabar.
+ss_kagoya.dat	05B0	05DA	Partida grabada.
+ss_kagoya.dat	064E	0660	¿Grabar?
+ss_kagoya.dat	06E8	0712	No se pudo grabar.
+ss_kagoya.dat	0718	0742	Partida grabada.
+ss_kagoya.dat	07A4	07B4	¿Suben?
+ss_kagoya.dat	07F2	0804	Ya veo.
+ss_kagoya.dat	080E	0882	¿Adónde van? Elijan|con izquierda o derecha.
+ss_kagoya.dat	08B6	08CE	¿No suben?
+ss_kagoya.dat	08DA	08F8	¡Agárrense!
+ss_kagoya.dat	09A0	09D8	¡Eh! ¡Aún no abrimos!
+ss_npc_cha1_n0.dat	01A8	01B6	¡Rico!
+ss_npc_cha1_n0.dat	0208	0216	¡Rico!
+ss_npc_cha1_n0.dat	0268	0288	Qué buen té...
+ss_npc_cha1_n0.dat	0336	0362	No se excedan, ¿sí?
+ss_npc_cha1_n0.dat	0368	03DC	Si están en peligro, no|olviden recuperar salud.
+ss_npc_cha1_n0.dat	0422	0464	¡Uf! Preparar todo|cansa.
+ss_npc_cha1_n0.dat	046A	04AC	¡Oh, Goemon-san!|Descansen.
+ss_npc_horohoro1_n0.dat	0248	0264	Con cuidado.
+ss_npc_horohoro1_n0.dat	026A	02A4	¿Dónde se esconderá?
+ss_npc_horohoro1_n0.dat	02F8	037E	Equipen el talismán y|úsenlo con X frente al|monstruo.
+ss_npc_horohoro1_n0.dat	0398	03BA	¡Con cuidado!
+ss_npc_horohoro1_n0.dat	03D4	03F6	¡Con cuidado!
+ss_npc_horohoro1_n0.dat	0430	045E	¿Vuelven al pueblo?
+ss_npc_horohoro1_n0.dat	04D0	04EA	¡Al pueblo!
+ss_npc_horohoro1_n0.dat	0564	0584	Vuelvan luego.
+ss_npc_huro1_n1.dat	015C	0166	¡Ah!
+ss_npc_huro1_n1.dat	0180	018C	¡Aah!
+ss_npc_huro1_n1.dat	01A4	01B0	¡Uuf!
+ss_npc_huro1_n1.dat	01EC	01FC	¡Rico!
+ss_npc_huro1_n1.dat	0214	0224	Mmm...
+ss_npc_tabe1_n0.dat	0208	021C	¡Pasen!
+ss_npc_tabe1_n0.dat	025A	026C	¡Rico!
+ss_npc_tabe1_n0.dat	02BC	02FA	Edo es famosa por su|soba.
+ss_npc_tabe1_n0.dat	0300	033C	Moja la soba a medias.
+ss_npc_tabe1_n0.dat	038C	03D0	¡Goemon-san! Hay|gente en casa.
+ss_npc_tabe1_n0.dat	03D6	0444	¿Será un ladrón? Mejor|ve a revisar.
+ss_npc_tabe1_n0.dat	0494	051E	Dicen que cambiaron al|magistrado de Hagure.
+ss_npc_tabe1_n0.dat	0524	057C	A mí me gustaba más el|anterior.
 ss_npc_town1_n0.dat	02C0	02D4	¡Qué lío!
 ss_npc_town1_n0.dat	039C	03D6	¡Qué hambre! ¿Ya|comemos?
 ss_npc_town1_n0.dat	04AA	04FE	¡Goemon-san! Así vive|la gente común.
@@ -803,108 +803,108 @@ ss_npc_town1_n0.dat	0C4E	0C7A	¿Y Goemon-san?
 ss_npc_town1_n0.dat	0CA0	0D12	¡Goemon-san! Pague ya|la renta de este mes,|¿chi?
 ss_npc_town1_n0.dat	0D28	0D6E	¡Pagaron 1 ryo de renta!
 ss_npc_town1_n0.dat	0D94	0DC8	¡Dame mi mesada!
-ss_create_font.dat	0AA0	0AB6	Copy to?
-ss_create_font.dat	0AC8	0ADC	No data.
-ss_create_font.dat	0AF0	0B06	Copied!
-ss_create_font.dat	0B1C	0B38	Copy which?
-ss_create_font.dat	0B80	0BA2	Clear saved!
-ss_create_font.dat	0BB8	0BDC	Save clear data?
-ss_create_font.dat	0BF0	0C18	Choose a file.
-ss_create_font.dat	0C2C	0C54	Game saved.
-ss_create_font.dat	0C68	0C90	An error occurred.
-ss_create_font.dat	0CA4	0CCE	Save your game?
-ss_create_font.dat	0CE4	0D0E	File erased.
-ss_create_font.dat	0D24	0D4E	Game saved.
-ss_create_font.dat	0D64	0D8E	Save failed.
-ss_create_font.dat	0DA4	0DD0	Sending data...
-ss_create_font.dat	0DE4	0E12	Transfer complete.
-ss_create_font.dat	0E28	0E56	Ready to quit?
-ss_create_font.dat	0E6C	0E9C	Which file to erase?
-ss_create_font.dat	0EB0	0EE0	Overwrite this file?
-ss_create_font.dat	0EF4	0F26	Ready to download...
-ss_create_font.dat	0F3C	0F72	Stop sharing|minigames.
-ss_create_font.dat	0F88	0FC0	Retry the boss|battle?
-ss_create_font.dat	0FD4	100C	Transfer failed.
-ss_create_font.dat	1020	105A	Start a new game?
-ss_create_font.dat	1070	10AA	Transfer canceled.
-ss_create_font.dat	10C0	1102	Resume from|your last save?
-ss_create_font.dat	1114	1158	Really erase|this file?
-ss_create_font.dat	116C	11B2	Download canceled.
-ss_create_font.dat	11C8	1210	Hara|31 ri from Edo
-ss_create_font.dat	1224	126C	Miya|89 ri from Edo
-ss_create_font.dat	1280	12CA	DS Wireless is|unavailable.
-ss_create_font.dat	12DC	1326	Goyu|76 ri from Edo
-ss_create_font.dat	133C	1386	Seki|106 ri from Edo
-ss_create_font.dat	139C	13E6	Data lost.|File reset.
-ss_create_font.dat	13FC	1448	Numazu|30 ri from Edo
-ss_create_font.dat	145C	14A8	Okitsu|40 ri from Edo
-ss_create_font.dat	14BC	1508	Okabe|48 ri from Edo
-ss_create_font.dat	151C	1568	Shimada|52 ri from Edo
-ss_create_font.dat	157C	15C8	Kanaya|53 ri from Edo
-ss_create_font.dat	15DC	1628	Mitsuke|60 ri from Edo
-ss_create_font.dat	163C	1688	Arai|68 ri from Edo
-ss_create_font.dat	169C	16E8	Yoshida|73 ri from Edo
-ss_create_font.dat	16FC	1748	Narumi|87 ri from Edo
-ss_create_font.dat	175C	17A8	Kuwana|96 ri from Edo
-ss_create_font.dat	17BC	1808	Mariko|46 ri from Edo
-ss_create_font.dat	181C	1868	Kyoto|126 ri from Edo
-ss_create_font.dat	187C	18C8	Hagure Town|0 ri from Edo
-ss_create_font.dat	18DC	1928	Shinagawa|2 ri from Edo
-ss_create_font.dat	193C	1988	Kawasaki|4 ri from Edo
-ss_create_font.dat	199C	19EA	Fujisawa|12 ri from Edo
-ss_create_font.dat	1A00	1A4E	Kanbara|37 ri from Edo
-ss_create_font.dat	1A64	1AB2	Fujieda|50 ri from Edo
-ss_create_font.dat	1AC8	1B16	Fukuroi|59 ri from Edo
-ss_create_font.dat	1B2C	1B7A	Hamamatsu|64 ri from Edo
-ss_create_font.dat	1B90	1BDE	Maisaka|66 ri from Edo
-ss_create_font.dat	1BF4	1C42	Futagawa|72 ri from Edo
-ss_create_font.dat	1C58	1CA6	Akasaka|77 ri from Edo
-ss_create_font.dat	1CBC	1D0A	Fujikawa|78 ri from Edo
-ss_create_font.dat	1D20	1D6E	Okazaki|81 ri from Edo
-ss_create_font.dat	1D84	1DD2	Ishibe|116 ri from Edo
-ss_create_font.dat	1DE8	1E36	Kanagawa|7 ri from Edo
-ss_create_font.dat	1E4C	1E9C	Shirasuka|70 ri from Edo
-ss_create_font.dat	1EB0	1F00	Chiryu|84 ri from Edo
-ss_create_font.dat	1F14	1F64	Shono|102.5 ri from Edo
-ss_create_font.dat	1F78	1FC8	Kameyama|104 ri from Edo
-ss_create_font.dat	1FDC	202C	Tsuchiyama|110 ri from Edo
-ss_create_font.dat	2040	2090	Minakuchi|113 ri from Edo
-ss_create_font.dat	20A4	20F4	Nihonbashi|0 ri from Edo
-ss_create_font.dat	2108	215A	Yokkaichi|99 ri from Edo
-ss_create_font.dat	2170	21C2	Sakanoshita|108 ri from Edo
-ss_create_font.dat	21D8	222C	Ishiyakushi|102 ri from Edo
-ss_create_font.dat	2240	2298	Yui|38.5 ri from Edo
-ss_create_font.dat	22AC	2304	Error. Please turn|off the power.
-ss_create_font.dat	2318	2372	Totsuka|10.5 ri from Edo
-ss_create_font.dat	2388	23E2	Hakone|24.5 ri from Edo
-ss_create_font.dat	23F8	2452	Mishima|28.5 ri from Edo
-ss_create_font.dat	2468	24C2	Ejiri|41.5 ri from Edo
-ss_create_font.dat	24D8	2534	Hiratsuka|15.5 ri from Edo
-ss_create_font.dat	2548	25A4	Oiso|16.5 ri from Edo
-ss_create_font.dat	25B8	2614	Yoshiwara|34.5 ri from Edo
-ss_create_font.dat	2628	2684	Fuchu|44.5 ri from Edo
-ss_create_font.dat	2698	26F4	Nissaka|54.5 ri from Edo
-ss_create_font.dat	2708	2764	Kakegawa|56.5 ri from Edo
-ss_create_font.dat	2778	27D4	Kusatsu|119.5 ri from Edo
-ss_create_font.dat	27E8	2844	Otsu|123.5 ri from Edo
-ss_create_font.dat	2858	28B6	Hodogaya|8.5 ri from Edo
-ss_create_font.dat	28CC	292A	Odawara|20.5 ri from Edo
-ss_create_font.dat	2940	299E	Sanjo Bridge|126 ri from Edo
-ss_create_font.dat	29C2	29D6	Save now?
-ss_create_font.dat	2A2C	2A9E	Corrupt save data.|Previous save|restored.
-ss_create_font.dat	2AA4	2B26	That's everything!|Time to head back|to Fujikawa.
-ss_create_font.dat	2B4A	2B70	Return to title?
-ss_create_font.dat	2BC4	2C5E	Error. Turn off|the power and|reinsert the card.
-ss_create_font.dat	2C82	2CA0	File 1
-ss_create_font.dat	2CA8	2CC6	File 2
-ss_create_font.dat	2CCE	2CEC	File 3
-ss_create_font.dat	2CF4	2D14	Settings
-ss_create_font.dat	2D18	2D60	 data lost.|File reset.
-ss_create_font.dat	2D82	2DA0	File 1
-ss_create_font.dat	2DA8	2DC6	File 2
-ss_create_font.dat	2DCE	2DEC	File 3
-ss_create_font.dat	2DF4	2E14	Settings
-ss_create_font.dat	2E18	2E8C	 data corrupt.|Backup restored.
+ss_create_font.dat	0AA0	0AB6	¿Copiar a?
+ss_create_font.dat	0AC8	0ADC	Sin datos
+ss_create_font.dat	0AF0	0B06	¡Copiado!
+ss_create_font.dat	0B1C	0B38	¿Cuál copiar?
+ss_create_font.dat	0B80	0BA2	¡Final grabado!
+ss_create_font.dat	0BB8	0BDC	¿Grabar el final?
+ss_create_font.dat	0BF0	0C18	Elige partida.
+ss_create_font.dat	0C2C	0C54	Partida grabada.
+ss_create_font.dat	0C68	0C90	Hubo un error.
+ss_create_font.dat	0CA4	0CCE	¿Grabar?
+ss_create_font.dat	0CE4	0D0E	Partida borrada.
+ss_create_font.dat	0D24	0D4E	Partida grabada.
+ss_create_font.dat	0D64	0D8E	No se pudo grabar.
+ss_create_font.dat	0DA4	0DD0	Enviando datos...
+ss_create_font.dat	0DE4	0E12	Envío completado.
+ss_create_font.dat	0E28	0E56	¿Quieres terminar?
+ss_create_font.dat	0E6C	0E9C	¿Qué partida borrar?
+ss_create_font.dat	0EB0	0EE0	¿Sobrescribirla?
+ss_create_font.dat	0EF4	0F26	Esperando descarga...
+ss_create_font.dat	0F3C	0F72	Dejar de compartir.
+ss_create_font.dat	0F88	0FC0	¿Seguir desde el jefe?
+ss_create_font.dat	0FD4	100C	Falló el envío.
+ss_create_font.dat	1020	105A	¿Empezar juego nuevo?
+ss_create_font.dat	1070	10AA	Envío cancelado.
+ss_create_font.dat	10C0	1102	¿Empezar desde lo|grabado?
+ss_create_font.dat	1114	1158	¿Seguro que quieres|borrarla?
+ss_create_font.dat	116C	11B2	Descarga cancelada.
+ss_create_font.dat	11C8	1210	Hara|a 31 ri de Edo
+ss_create_font.dat	1224	126C	Miya|a 89 ri de Edo
+ss_create_font.dat	1280	12CA	DS Wireless no está|disponible.
+ss_create_font.dat	12DC	1326	Goyu|a 76 ri de Edo
+ss_create_font.dat	133C	1386	Seki|a 106 ri de Edo
+ss_create_font.dat	139C	13E6	Datos perdidos. Se|reiniciaron.
+ss_create_font.dat	13FC	1448	Numazu|a 30 ri de Edo
+ss_create_font.dat	145C	14A8	Okitsu|a 40 ri de Edo
+ss_create_font.dat	14BC	1508	Okabe|a 48 ri de Edo
+ss_create_font.dat	151C	1568	Shimada|a 52 ri de Edo
+ss_create_font.dat	157C	15C8	Kanaya|a 53 ri de Edo
+ss_create_font.dat	15DC	1628	Mitsuke|a 60 ri de Edo
+ss_create_font.dat	163C	1688	Arai|a 68 ri de Edo
+ss_create_font.dat	169C	16E8	Yoshida|a 73 ri de Edo
+ss_create_font.dat	16FC	1748	Narumi|a 87 ri de Edo
+ss_create_font.dat	175C	17A8	Kuwana|a 96 ri de Edo
+ss_create_font.dat	17BC	1808	Mariko|a 46 ri de Edo
+ss_create_font.dat	181C	1868	Kyoto|a 126 ri de Edo
+ss_create_font.dat	187C	18C8	Hagure|a 0 ri de Edo
+ss_create_font.dat	18DC	1928	Shinagawa|a 2 ri de Edo
+ss_create_font.dat	193C	1988	Kawasaki|a 4 ri de Edo
+ss_create_font.dat	199C	19EA	Fujisawa|a 12 ri de Edo
+ss_create_font.dat	1A00	1A4E	Kanbara|a 37 ri de Edo
+ss_create_font.dat	1A64	1AB2	Fujieda|a 50 ri de Edo
+ss_create_font.dat	1AC8	1B16	Fukuroi|a 59 ri de Edo
+ss_create_font.dat	1B2C	1B7A	Hamamatsu|a 64 ri de Edo
+ss_create_font.dat	1B90	1BDE	Maisaka|a 66 ri de Edo
+ss_create_font.dat	1BF4	1C42	Futagawa|a 72 ri de Edo
+ss_create_font.dat	1C58	1CA6	Akasaka|a 77 ri de Edo
+ss_create_font.dat	1CBC	1D0A	Fujikawa|a 78 ri de Edo
+ss_create_font.dat	1D20	1D6E	Okazaki|a 81 ri de Edo
+ss_create_font.dat	1D84	1DD2	Ishibe|a 116 ri de Edo
+ss_create_font.dat	1DE8	1E36	Kanagawa|a 7 ri de Edo
+ss_create_font.dat	1E4C	1E9C	Shirasuka|a 70 ri de Edo
+ss_create_font.dat	1EB0	1F00	Chiryu|a 84 ri de Edo
+ss_create_font.dat	1F14	1F64	Shono|a 102.5 ri de Edo
+ss_create_font.dat	1F78	1FC8	Kameyama|a 104 ri de Edo
+ss_create_font.dat	1FDC	202C	Tsuchiyama|a 110 ri de Edo
+ss_create_font.dat	2040	2090	Minakuchi|a 113 ri de Edo
+ss_create_font.dat	20A4	20F4	Nihonbashi|a 0 ri de Edo
+ss_create_font.dat	2108	215A	Yokkaichi|a 99 ri de Edo
+ss_create_font.dat	2170	21C2	Sakanoshita|a 108 ri de Edo
+ss_create_font.dat	21D8	222C	Ishiyakushi|a 102 ri de Edo
+ss_create_font.dat	2240	2298	Yui|a 38.5 ri de Edo
+ss_create_font.dat	22AC	2304	Error. Apaga la consola.
+ss_create_font.dat	2318	2372	Totsuka|a 10.5 ri de Edo
+ss_create_font.dat	2388	23E2	Hakone|a 24.5 ri de Edo
+ss_create_font.dat	23F8	2452	Mishima|a 28.5 ri de Edo
+ss_create_font.dat	2468	24C2	Ejiri|a 41.5 ri de Edo
+ss_create_font.dat	24D8	2534	Hiratsuka|a 15.5 ri de Edo
+ss_create_font.dat	2548	25A4	Oiso|a 16.5 ri de Edo
+ss_create_font.dat	25B8	2614	Yoshiwara|a 34.5 ri de Edo
+ss_create_font.dat	2628	2684	Fuchu|a 44.5 ri de Edo
+ss_create_font.dat	2698	26F4	Nissaka|a 54.5 ri de Edo
+ss_create_font.dat	2708	2764	Kakegawa|a 56.5 ri de Edo
+ss_create_font.dat	2778	27D4	Kusatsu|a 119.5 ri de Edo
+ss_create_font.dat	27E8	2844	Otsu|a 123.5 ri de Edo
+ss_create_font.dat	2858	28B6	Hodogaya|a 8.5 ri de Edo
+ss_create_font.dat	28CC	292A	Odawara|a 20.5 ri de Edo
+ss_create_font.dat	2940	299E	Puente Sanjo|a 126 ri de Edo
+ss_create_font.dat	29C2	29D6	¿Grabar?
+ss_create_font.dat	2A2C	2A9E	Datos dañados. Se|recuperó la partida|anterior.
+ss_create_font.dat	2AA4	2B26	¡Bien! Ya está todo.|Volvamos a Fujikawa.
+ss_create_font.dat	2B4A	2B70	¿Ir al título?
+ss_create_font.dat	2BC4	2C5E	Error. Apaga la consola|y reinserta la tarjeta.
+ss_create_font.dat	2C82	2CA0	Partida 1
+ss_create_font.dat	2CA8	2CC6	Partida 2
+ss_create_font.dat	2CCE	2CEC	Partida 3
+ss_create_font.dat	2CF4	2D14	Ajustes
+ss_create_font.dat	2D18	2D60	 sin datos. Se reinició.
+ss_create_font.dat	2D82	2DA0	Partida 1
+ss_create_font.dat	2DA8	2DC6	Partida 2
+ss_create_font.dat	2DCE	2DEC	Partida 3
+ss_create_font.dat	2DF4	2E14	Ajustes
+ss_create_font.dat	2E18	2E8C	 con datos dañados. Se|recuperó la copia|anterior.
 ss_demo_a3_n1.dat	00B6	00D4	¡Por favor!
 ss_demo_a3_n2.dat	019A	01DE	Vuelvan cuando lo|necesiten.
 ss_demo_a3_n2.dat	01E4	0242	Ya no quedan pases.|Vuelvan otro día.
@@ -1328,7 +1328,7 @@ ss_npc_town2_n3.dat	0284	0292	Tengu.
 ss_npc_town2_n3.dat	02C2	0350	Vengo desde hace 40|años y aún no resuelvo|el acertijo.
 ss_npc_town2_n3.dat	0370	03FE	Vengo desde hace 40|años y aún no resuelvo|el acertijo.
 ss_npc_town2_n3.dat	0408	041E	¡T-Tengu!
-ss_npc_town2_n4.dat	0118	0126	Blazma
+ss_npc_town2_n4.dat	0118	0126	Plasma
 ss_npc_town2_n4.dat	0160	0176	¡Adelante!
 ss_npc_town2_n4.dat	01EC	0246	¿El niño de afuera halló|a sus amigos?
 ss_npc_town2_n4.dat	02D8	034A	La entrada de esa|cueva de ahí da|escalofríos, ¿no?
@@ -3035,7 +3035,7 @@ ss_npc_town4_n3.dat	0F24	0FAE	Ay, ¿qué quieren otra|vez? ¿Eh? ¿Mi padre?|Ya 
 ss_npc_town4_n3.dat	0FB4	104C	Díganle que volveré a|Edo cuando sea el rey|del festival.
 ss_npc_town4_n3.dat	1062	1094	¡Hallaron al cuarto!
 ss_npc_town4_n3.dat	109A	109E	.
-ss_npc_town4_n4.dat	01B8	01C6	Blazma
+ss_npc_town4_n4.dat	01B8	01C6	Plasma
 ss_npc_town4_n4.dat	01DC	01E8	Seer2
 ss_npc_town4_n4.dat	0200	020C	Seer3
 ss_npc_town4_n4.dat	0224	0230	Seer4
@@ -3449,108 +3449,108 @@ ss_npc_town7_n5.dat	17F0	1834	¡Ganaron un premio de|400 ryo!
 ss_npc_town7_n5.dat	185C	18F4	¡Incorrecto! ¡Lástima,|justo en la última|pregunta!
 ss_npc_town7_n5.dat	18FA	195A	De todos modos, el|Ultra Quiz del Tokaido
 ss_npc_town7_n5.dat	1960	19D6	termina aquí. ¡Espero|que nos veamos otro|día!
-ss_dojo.dat	020C	0216	End.
-ss_dojo.dat	0254	025E	End.
-ss_dojo.dat	029C	02A6	End.
-ss_dojo.dat	02E4	02EE	End.
-ss_dojo.dat	03DA	0404	Now for your lesson!
-ss_dojo.dat	051E	05B4	Hold R and press|Left or Right to|select an art.
-ss_dojo.dat	05BA	05FA	Press X to use it.
-ss_dojo.dat	0600	0692	Fill your Art Meter|to use an art.
-ss_dojo.dat	0736	07A2	Welcome to the Rage|Dojo!
-ss_dojo.dat	07AC	07F0	Sasuke, learn my|secret art!
-ss_dojo.dat	07FA	0824	500 ryo. Deal?
-ss_dojo.dat	087E	0902	You're short on|cash. Come back with|500 ryo.
-ss_dojo.dat	091C	096C	Learned the Giant|Octopus Art!
-ss_dojo.dat	0998	09F2	Only Sasuke may|learn this art.
-ss_dojo.dat	0A04	0A50	I see. Come back|anytime.
-ss_dojo.dat	0A62	0ACE	Welcome to the Chaos|Dojo!
-ss_dojo.dat	0AD8	0B1A	Yae, learn my secret|art!
-ss_dojo.dat	0B24	0B4E	500 ryo. Deal?
-ss_dojo.dat	0BA8	0C2C	You're short on|cash. Come back with|500 ryo.
-ss_dojo.dat	0C46	0C9C	Learned the Wild|Dice Art!
-ss_dojo.dat	0CC8	0D20	Only Yae may learn|this art.
-ss_dojo.dat	0D32	0D7E	I see. Come back|anytime.
-ss_dojo.dat	0D8E	0DFE	Welcome to the|Warring States Dojo!
-ss_dojo.dat	0E08	0E4E	Goemon, learn my|secret art!
-ss_dojo.dat	0E58	0E82	300 ryo. Deal?
-ss_dojo.dat	0EDC	0F60	You're short on|cash. Come back with|300 ryo.
-ss_dojo.dat	0F7A	0FD6	Learned the Sengoku|Impact Art!
-ss_dojo.dat	1002	105E	Only Goemon may|learn this art.
-ss_dojo.dat	1070	10BC	I see. Come back|anytime.
-ss_dojo.dat	10CE	113E	Welcome to the|Celestial Maiden|Dojo!
-ss_dojo.dat	1148	119C	Ebisumaru, learn my|secret art!
-ss_dojo.dat	11A6	11D0	500 ryo. Deal?
-ss_dojo.dat	122A	12AE	You're short on|cash. Come back with|500 ryo.
-ss_dojo.dat	12C8	131A	Learned the|Celestial Maiden|Art!
-ss_dojo.dat	1346	13B0	Only Ebisumaru may|learn this art.
-ss_dojo.dat	13C2	140E	I see. Come back|anytime.
-ss_npc_extra.dat	021E	027C	Hi! I'm Bakataru|Kato, editor of|Famitsu!
-ss_npc_extra.dat	0286	02CE	Read Famitsu every|week?
-ss_npc_extra.dat	030C	0356	Thanks! Here's a|special game!
-ss_npc_extra.dat	03A0	03AC	Bzzz!
-ss_npc_extra.dat	03B2	0410	No Famitsu? No|special game for|you!
-ss_npc_extra.dat	0862	0882	I'm Nostra!
-ss_npc_extra.dat	0888	090A	My brothers are|hiding all along the|road.
-ss_npc_extra.dat	0910	0960	Find them all for a|surprise!
-ss_npc_extra.dat	096A	098A	I'm Nostra!
-ss_npc_extra.dat	0990	09EE	Nice work! You found|15 of my brothers!
-ss_npc_extra.dat	09F4	0A40	Goemon Impact added|to Downloads!
-ss_npc_extra.dat	0A46	0A8E	Share it with your|pals! Bye!
-ss_npc_extra.dat	0A94	0AA4	Go, go!
-ss_npc_extra.dat	0ABC	0ACA	Bravo!
-ss_npc_extra.dat	0AD0	0B38	Wow! You finally|found all my|brothers!
-ss_npc_extra.dat	0B3E	0BAE	Your prize? Now you|can change costumes!
-ss_npc_extra.dat	0BB4	0BE4	Try pressing SELECT!
-ss_npc_extra.dat	0BEA	0C1A	See you around!
-ss_npc_extra.dat	0C2E	0C4E	I'm Nostra!
-ss_npc_extra.dat	0C54	0CB2	How'd you find me|way out here?
-ss_npc_extra.dat	0CB8	0D30	I've got more|brothers out there.|Find them all!
+ss_dojo.dat	020C	0216	Fin.
+ss_dojo.dat	0254	025E	Fin.
+ss_dojo.dat	029C	02A6	Fin.
+ss_dojo.dat	02E4	02EE	Fin.
+ss_dojo.dat	03DA	0404	¡Aquí va la técnica!
+ss_dojo.dat	051E	05B4	Mantén R y usa la|cruceta para elegir una|técnica.
+ss_dojo.dat	05BA	05FA	Pulsa X para usarla.
+ss_dojo.dat	0600	0692	Llena el medidor de|técnica para poder|usarla.
+ss_dojo.dat	0736	07A2	¡Bienvenidos al Dojo de|la Furia!
+ss_dojo.dat	07AC	07F0	Sasuke, te daré una|técnica.
+ss_dojo.dat	07FA	0824	500 ryo. ¿Aceptas?
+ss_dojo.dat	087E	0902	No te alcanza. Vuelve|cuando tengas 500 ryo.
+ss_dojo.dat	091C	096C	¡Obtuvieron la técnica|Gran Pulpo!
+ss_dojo.dat	0998	09F2	Tú no eres Sasuke.|Vuelvan otro día.
+ss_dojo.dat	0A04	0A50	Ya veo. Vuelve si te|animas.
+ss_dojo.dat	0A62	0ACE	¡Bienvenidos al Dojo del|Caos!
+ss_dojo.dat	0AD8	0B1A	Yae, te daré una|técnica.
+ss_dojo.dat	0B24	0B4E	500 ryo. ¿Aceptas?
+ss_dojo.dat	0BA8	0C2C	No te alcanza. Vuelve|cuando tengas 500 ryo.
+ss_dojo.dat	0C46	0C9C	¡Obtuvieron la técnica|Dados Locos!
+ss_dojo.dat	0CC8	0D20	Tú no eres Yae.|Vuelvan otro día.
+ss_dojo.dat	0D32	0D7E	Ya veo. Vuelve si te|animas.
+ss_dojo.dat	0D8E	0DFE	¡Bienvenidos al Dojo|Sengoku!
+ss_dojo.dat	0E08	0E4E	Goemon, te daré una|técnica.
+ss_dojo.dat	0E58	0E82	300 ryo. ¿Aceptas?
+ss_dojo.dat	0EDC	0F60	No te alcanza. Vuelve|cuando tengas 300 ryo.
+ss_dojo.dat	0F7A	0FD6	¡Obtuvieron la técnica|Impact Sengoku!
+ss_dojo.dat	1002	105E	Tú no eres Goemon.|Vuelvan otro día.
+ss_dojo.dat	1070	10BC	Ya veo. Vuelve si te|animas.
+ss_dojo.dat	10CE	113E	¡Bienvenidos al Dojo de|la Doncella Celestial!
+ss_dojo.dat	1148	119C	Ebisumaru, te daré una|técnica.
+ss_dojo.dat	11A6	11D0	500 ryo. ¿Aceptas?
+ss_dojo.dat	122A	12AE	No te alcanza. Vuelve|cuando tengas 500 ryo.
+ss_dojo.dat	12C8	131A	¡Obtuvieron la técnica|Doncella!
+ss_dojo.dat	1346	13B0	Tú no eres Ebisumaru.|Vuelvan otro día.
+ss_dojo.dat	13C2	140E	Ya veo. Vuelve si te|animas.
+ss_npc_extra.dat	021E	027C	¡Hola! Soy Bakataru|Kato, jefe de Famitsu.
+ss_npc_extra.dat	0286	02CE	¿Leen Famitsu cada|semana?
+ss_npc_extra.dat	030C	0356	¡Gracias! ¡Les doy un|juego!
+ss_npc_extra.dat	03A0	03AC	¡Bzz!
+ss_npc_extra.dat	03B2	0410	¿No lo leen? ¡Pues no|hay juego especial!
+ss_npc_extra.dat	0862	0882	¡Soy Nostra!
+ss_npc_extra.dat	0888	090A	Mis hermanos están|escondidos por todo el|camino.
+ss_npc_extra.dat	0910	0960	Si los hallan todos,|¡habrá premio!
+ss_npc_extra.dat	096A	098A	¡Soy Nostra!
+ss_npc_extra.dat	0990	09EE	¡Felicidades! Hallaron a|15 hermanos.
+ss_npc_extra.dat	09F4	0A40	Goemon Impact está en|Descargas.
+ss_npc_extra.dat	0A46	0A8E	Compártanlo con|amigos. ¡Adiós!
+ss_npc_extra.dat	0A94	0AA4	¡Ánimo!
+ss_npc_extra.dat	0ABC	0ACA	¡Bien!
+ss_npc_extra.dat	0AD0	0B38	¡Increíble! Hallaron a|todos mis hermanos.
+ss_npc_extra.dat	0B3E	0BAE	De premio, ahora|pueden cambiar de|vestuario.
+ss_npc_extra.dat	0BB4	0BE4	Pruébenlo: SELECT.
+ss_npc_extra.dat	0BEA	0C1A	¡Nos vemos por ahí!
+ss_npc_extra.dat	0C2E	0C4E	¡Soy Nostra!
+ss_npc_extra.dat	0C54	0CB2	¡Qué bien que me|encontraron aquí!
+ss_npc_extra.dat	0CB8	0D30	Tengo más hermanos|por ahí. ¡Encuéntrenlos|a todos!
 ss_purazuma.dat	0196	01A8	P-p-p...
-ss_purazuma.dat	01C4	01D8	PLASMA!
-ss_purazuma.dat	01F6	020E	Well done!
-ss_purazuma.dat	0218	0262	You found every|Nostra!
-ss_purazuma.dat	026C	02D6	Press SELECT to|change costumes,|plasma!
-ss_purazuma.dat	02E0	0334	Try a new look for a|change, plasma!
-ss_purazuma.dat	033E	03AE	Plasma's parlor is|closed! See you|again, plasma!
-ss_purazuma.dat	03CE	0416	Plasma's Fortune|Parlor!
-ss_purazuma.dat	0420	0484	I'll read your|fortune for 50 ryo,|plasma!
-ss_purazuma.dat	04C2	04F6	No reading, plasma?
+ss_purazuma.dat	01C4	01D8	¡PLASMA!
+ss_purazuma.dat	01F6	020E	¡Bravo!
+ss_purazuma.dat	0218	0262	¡Hallaron a todos los|Nostra!
+ss_purazuma.dat	026C	02D6	Pulsen SELECT para|cambiar de traje,|¡plasma!
+ss_purazuma.dat	02E0	0334	Jueguen con otro aire,|¡plasma!
+ss_purazuma.dat	033E	03AE	¡Plasma cierra su local!|Nos vemos, ¡plasma!
+ss_purazuma.dat	03CE	0416	¡La Adivinación de|Plasma!
+ss_purazuma.dat	0420	0484	Les leo la fortuna por|50 ryo, ¡plasma!
+ss_purazuma.dat	04C2	04F6	¿No quieren, plasma?
 ss_purazuma.dat	0514	0526	P-p-p...
-ss_purazuma.dat	0530	0568	You're short,|plasma!
-ss_purazuma.dat	0572	05B2	Save up and come|back!
+ss_purazuma.dat	0530	0568	¡Falta dinero, plasma!
+ss_purazuma.dat	0572	05B2	Ahorren y vuelvan,|plasma.
 ss_purazuma.dat	05D6	05E8	P-p-p...
-ss_purazuma.dat	0604	0618	PLASMA!
-ss_purazuma.dat	1094	10F8	Tap the red bib at|Horohoro Temple.
-ss_purazuma.dat	1102	1174	Tap the golden body|of Ebisu in Hagure|Town.
-ss_purazuma.dat	117E	11E6	Those beans piled up|at the soy shop look|fishy.
-ss_purazuma.dat	11F0	1294	A rising artist left|a huge brush. It|hides a secret.
-ss_purazuma.dat	129E	132E	On Shinagawa's quiet|shore, seek a|peaceful face.
-ss_purazuma.dat	1338	13B8	The Tengu cult's|target hid a secret|in a pot at home.
-ss_purazuma.dat	13C2	145E	In a dark little|room, strike the|hanging skull.
-ss_purazuma.dat	1468	150C	By the river where|skulls fall, look|for Jizo.
-ss_purazuma.dat	1516	15A8	Three Jizo stand in|Fujisawa. Which|hides a secret?
-ss_purazuma.dat	15B2	1676	Parent and child sit|atop a rock with a|gaping mouth.
-ss_purazuma.dat	1680	170C	Phew! That manure|pit by the rice|field stinks!
-ss_purazuma.dat	1716	179E	Ninja Village: a pot|next to a fancy|house.
-ss_purazuma.dat	17A8	1834	Ninja Village: try|the back pot in the|poor tenement.
-ss_purazuma.dat	183E	189E	The land's biggest|Hyottoko has a|secret.
-ss_purazuma.dat	18A8	1916	Festival elder's|house: Happi! Happi!|Happi coats!
-ss_purazuma.dat	1920	199A	Night falls. A tub|sits by the tea shop|bench.
-ss_purazuma.dat	19A4	1A26	In the poor village,|look for the word|'Dream.'
-ss_purazuma.dat	1A30	1A7E	Find the king sign|on the shelf.
-ss_purazuma.dat	1A88	1B16	Sawdust in port!|Pray at the lumber|shop's altar.
-ss_purazuma.dat	1B20	1BB0	A blade pins a skull|where Masakado's|rage lives on.
-ss_purazuma.dat	1BBA	1C3E	Is that Ebisumaru on|the checkpoint sign?
-ss_purazuma.dat	1C48	1CAA	Try the hearth in a|Yamatai home.
-ss_purazuma.dat	1CB4	1D5C	Past the broken|bridge, tap the|Tengu's nose tip.
-ss_purazuma.dat	1D66	1DF6	Ooka Echizen loves|his little bird and|tiny bonsai.
-ss_purazuma.dat	1E00	1E6E	Find Jizo by a pig's|nose just outside|town.
-ss_purazuma.dat	1E78	1EE4	A Jizo in a hat|waits under the|shrine gate.
-ss_purazuma.dat	1EEE	1F80	At the Ise fork,|look for a giant|snowball.
-ss_purazuma.dat	1F8A	200E	Tap a lantern in the|huge Otafuku|mansion.
-ss_purazuma.dat	2018	208A	Snowmen block your|way. Try the far|right one.
-ss_purazuma.dat	2094	211C	Odd machines in a|row! Try the one on|the right.
-ss_purazuma.dat	2126	2136	Bravo!
+ss_purazuma.dat	0604	0618	¡PLASMA!
+ss_purazuma.dat	1094	10F8	Toquen el babero rojo|del templo Horohoro.
+ss_purazuma.dat	1102	1174	Toquen el cuerpo|dorado de Ebisu en|Hagure.
+ss_purazuma.dat	117E	11E6	Sospechosa, esa soya|apilada en la tienda.
+ss_purazuma.dat	11F0	1294	Un pintor de gran|futuro olvidó un pincel|con un secreto.
+ss_purazuma.dat	129E	132E	En Shinagawa, junto al|mar callado, un rostro|sereno.
+ss_purazuma.dat	1338	13B8	El culto Tengu atacó|esa casa. Miren dentro|de la olla.
+ss_purazuma.dat	13C2	145E	En un cuartito oscuro,|golpeen la calavera|colgante.
+ss_purazuma.dat	1468	150C	Donde corre el río y|caen calaveras,|busquen a Jizo.
+ss_purazuma.dat	1516	15A8	Tres Jizo juntos en|Fujisawa. ¿Cuál tendrá|el secreto?
+ss_purazuma.dat	15B2	1676	Sobre la roca de boca|abierta, padre e hijo|juntos.
+ss_purazuma.dat	1680	170C	¡Qué peste! El pozo de|abono junto al arrozal.
+ss_purazuma.dat	1716	179E	Aldea ninja: una olla al|lado de la casa lujosa.
+ss_purazuma.dat	17A8	1834	Aldea ninja: la tinaja|del fondo en la casa|humilde.
+ss_purazuma.dat	183E	189E	El Hyottoko más grande|del país. ¡Secreto!
+ss_purazuma.dat	18A8	1916	Casa del anciano del|festival: ¡Happi, happi!
+ss_purazuma.dat	1920	199A	De noche, una tina|junto al banco de la|casa de té.
+ss_purazuma.dat	19A4	1A26	En la aldea pobre, la|palabra Sueño guarda|un secreto.
+ss_purazuma.dat	1A30	1A7E	En el estante, el letrero|del rey.
+ss_purazuma.dat	1A88	1B16	Puerto con aserrín:|recen en el altar de la|maderería.
+ss_purazuma.dat	1B20	1BB0	Donde vaga la ira de|Masakado, un cráneo|con una espada.
+ss_purazuma.dat	1BBA	1C3E	¿Ebisumaru en el cartel|de bandidos del|control?
+ss_purazuma.dat	1C48	1CAA	Un hogar de leña en una|casa de Yamatai.
+ss_purazuma.dat	1CB4	1D5C	Tras el puente roto,|toquen la nariz del|tengu.
+ss_purazuma.dat	1D66	1DF6	Ooka Echizen ama a su|pajarito y su pequeño|bonsái.
+ss_purazuma.dat	1E00	1E6E	Jizo junto a un hocico|de cerdo, fuera del|pueblo.
+ss_purazuma.dat	1E78	1EE4	Jizo con sombrero, bajo|el torii.
+ss_purazuma.dat	1EEE	1F80	En el desvío a Ise hay|una gran bola de nieve.
+ss_purazuma.dat	1F8A	200E	En la gran mansión|Otafuku, toquen un|farol.
+ss_purazuma.dat	2018	208A	Muñecos de nieve|bloquean. Vean el de la|derecha.
+ss_purazuma.dat	2094	211C	Máquinas raras en fila.|¡La de la derecha!
+ss_purazuma.dat	2126	2136	¡Bravo!
 ss_purazuma.dat	2144	2156	P-p-p...
-ss_purazuma.dat	2172	2186	PLASMA!
+ss_purazuma.dat	2172	2186	¡PLASMA!

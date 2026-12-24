@@ -16,11 +16,11 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 7 story (242 pages) | Done |
 | Chapter 8 story and the ending (106 pages) | Done |
 | McGuinness and the Marble Five, `ss_demo_goe12.dat` (83 pages) | Done |
-| Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
+| Choice menus (74) | Done; true/false quizzes answer `V` and `F` |
 | Townspeople of chapters 1–3, `ss_npc_town1`–`town3` (532 pages) | Done |
 | Townspeople of chapters 4–7, `ss_npc_town4`–`town7` (496 pages) | Done |
 | Shops, inns and baths, `ss_shop_area*` (368 pages) | Done |
-| Other dialogue (273 pages) | English |
+| System text, dojo, Plasma, travel, help and other townspeople (272 pages) | Done |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -35,6 +35,7 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 - Masakado speaks in short, broken phrases.
 - Fukurokuju writes with emoticons (`:D`, `:/`), as in the English.
 - A more colloquial version, close to a Mexican anime dub, was tried on chapter 1 and rejected on 2026-12-24. Keep the plain tone.
+- System text, help and controls address the player as `tú`. Characters speak to the heroes as `ustedes`.
 - Both opening signs are always written: `¡...!`, `¿...?`.
 
 ## Honorifics
@@ -131,6 +132,11 @@ They stay as each character says them, joined by a hyphen:
 | みの / 鎧 | capa de paja / armadura (cobre, hierro, plata, oro) |
 | 梅・竹・松の部屋 | Cuarto Ciruelo / Bambú / Pino |
 | 残機 | vida |
+| 技 | técnica (Gran Pulpo, Dados Locos, Impact Sengoku, Doncella) |
+| 怒り / 乱れ / 戦国 / 天女の修行道場 | Dojo de la Furia / del Caos / Sengoku / de la Doncella Celestial |
+| 旅日記 1 | Partida 1 |
+| 江戸より31里 | a 31 ri de Edo |
+| ぷらずま (Plasma's catchphrase) | plasma |
 | Regional dishes | Japanese name kept: Unaju, Dengaku, Kishimen, Tessa |
 | 棒鼻 | bobana |
 | なんば歩き | paso Nanba |
