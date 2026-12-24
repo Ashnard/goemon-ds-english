@@ -19,7 +19,8 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
 | Townspeople of chapters 1–3, `ss_npc_town1`–`town3` (532 pages) | Done |
 | Townspeople of chapters 4–7, `ss_npc_town4`–`town7` (496 pages) | Done |
-| Other dialogue (641 pages) | English |
+| Shops, inns and baths, `ss_shop_area*` (368 pages) | Done |
+| Other dialogue (273 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -126,6 +127,11 @@ They stay as each character says them, joined by a hyphen:
 | まるかばつか | ¿V o F? (menu `V`, `F`) |
 | 忍法 | ninpo |
 | 財布 | bolsa |
+| 決定 / やめる (shops) | Comprar / No |
+| みの / 鎧 | capa de paja / armadura (cobre, hierro, plata, oro) |
+| 梅・竹・松の部屋 | Cuarto Ciruelo / Bambú / Pino |
+| 残機 | vida |
+| Regional dishes | Japanese name kept: Unaju, Dengaku, Kishimen, Tessa |
 | 棒鼻 | bobana |
 | なんば歩き | paso Nanba |
 | ぶぶ漬け / お茶漬け | bubuzuke / ochazuke |
