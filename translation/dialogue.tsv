@@ -1006,7 +1006,7 @@ ss_npc_town1_n1.dat	07C8	0840	Want a hint? Then|talk to the folks|inside the hou
 ss_npc_town1_n1.dat	0846	089C	Outsiders are all|no-good layabouts!
 ss_npc_town1_n1.dat	08B4	08D0	Dona dona do!
 ss_npc_town1_n1.dat	08D6	0912	Huh? Why the|song? Well...
-ss_npc_town1_n1.dat	0918	09A4	Ask whoever put me|here! Bet they'd|love that!
+ss_npc_town1_n1.dat	0918	09A4	Ask whoever put me|here! They were just|in that mood!
 ss_npc_town1_n1.dat	09BC	0A2E	I wish to speak with|Omitsu, but what|should I say...?
 ss_npc_town1_n1.dat	0A34	0A90	This blade has a|super sharp edge!!
 ss_npc_town1_n1.dat	0A96	0AB4	Hmm.|No good.
@@ -1283,12 +1283,12 @@ ss_npc_town2_n1.dat	12FA	1328	You're a weirdo.
 ss_npc_town2_n1.dat	1348	138E	Why is everyone|in Tengu masks?
 ss_npc_town2_n1.dat	1394	1418	It's just like how|nobody walks outside|without a kimono.
 ss_npc_town2_n1.dat	141E	144C	You're a weirdo.
-ss_npc_town2_n1.dat	149E	14DA	Today I'm also|Edorenjai!
+ss_npc_town2_n1.dat	149E	14DA	I'm an Edo Ranger!
 ss_npc_town2_n1.dat	14E4	1516	I'm a hero of|justice!
 ss_npc_town2_n1.dat	151C	1572	But without a mask,|I don't look cool...
-ss_npc_town2_n1.dat	1576	15BA	Huh? Edo has an|Edorenjai?
+ss_npc_town2_n1.dat	1576	15BA	Huh? Edo has|Edo Rangers?
 ss_npc_town2_n1.dat	15C0	15E4	Wow!|So cool!
-ss_npc_town2_n1.dat	15FA	163C	Edorenjai's got a|new member!!
+ss_npc_town2_n1.dat	15FA	163C	A new Edo Ranger|joined!
 ss_npc_town2_n1.dat	1642	1646	 
 ss_npc_town2_n1.dat	1666	1698	I'm a hero of|justice!
 ss_npc_town2_n1.dat	169E	16F4	But without a mask,|I don't look cool...
@@ -1370,7 +1370,7 @@ ss_npc_town2_in.dat	0C68	0C8C	What's going on?
 ss_npc_town2_in.dat	0C92	0D02	Since I put on the|Tengu mask, I've|lost my memory!
 ss_npc_town2_in.dat	0D2E	0D94	Lately, this town's|full of weirdos,|you know.
 ss_npc_town2_in.dat	0D9A	0DF2	A weird old man was|prowling round town.
-ss_npc_town2_in.dat	0DF8	0E5A	But the Tengu cult|already caught me!
+ss_npc_town2_in.dat	0DF8	0E5A	But the Tengu cult|already caught him!
 ss_npc_town2_in.dat	0E6C	0EAE	I feel like I|was dreaming.
 ss_npc_town2_in.dat	0EB4	0F12	Whatever became of|the old man Tengu|caught?
 ss_demo_a3_n4.dat	0250	029E	Whoa... something|smells amazing!
@@ -1640,7 +1640,7 @@ ss_npc_town3_n2.dat	0768	07BA	The red ninja I|admired, but...
 ss_npc_town3_n2.dat	07C0	0842	Chased by cows,|spotted by foes,|always failing...
 ss_npc_town3_n2.dat	0848	0878	What's wrong|with me?
 ss_npc_town3_n2.dat	0890	0922	A ninja must heed|the three teachings.
-ss_npc_town3_n2.dat	0926	096A	Push not, lose not,|speak not.
+ss_npc_town3_n2.dat	0926	096A	Push not, run not,|speak not.
 ss_npc_town3_n2.dat	0970	09CA	Follow these and|evac drills are a|breeze!
 ss_npc_town3_n2.dat	09E4	0A68	The old man over|there told me ninja|have three rules.
 ss_npc_town3_n2.dat	0A6E	0AB8	See no, hear no,|speak no evil.
@@ -1653,11 +1653,11 @@ ss_npc_town3_n2.dat	0E34	0EBE	This is Yui, ninja|village. We're on|high alert.
 ss_npc_town3_n2.dat	0EC4	0F3A	Everyone's required|to carry shuriken,|so...
 ss_npc_town3_n2.dat	0F40	0F96	Careful, don't be|mistaken for a|target!
 ss_npc_town3_n2.dat	0FBE	1024	Ninja Squadron|Ninjai is here!|Pretty cool, huh?
-ss_npc_town3_n2.dat	103C	1078	Me? Edorenjai|from today on!
+ss_npc_town3_n2.dat	103C	1078	I'm an Edo Ranger!
 ss_npc_town3_n2.dat	1082	10E8	Ninja Squadron|Ninjai is here!|Pretty cool, huh?
-ss_npc_town3_n2.dat	10EE	1132	Edo has an|'Edorenjai',|huh?
+ss_npc_town3_n2.dat	10EE	1132	Huh? Edo has|Edo Rangers?
 ss_npc_town3_n2.dat	1138	115C	Man, that's cool!
-ss_npc_town3_n2.dat	1172	11B4	Edorenjai has|a new member!!
+ss_npc_town3_n2.dat	1172	11B4	A new Edo Ranger|joined!
 ss_npc_town3_n2.dat	11BA	11BE	.
 ss_npc_town3_n2.dat	11FE	1244	Ninpo:|'Filial Piety'!|Hah!!
 ss_npc_town3_n2.dat	124A	128E	No good...|Something's missing.
@@ -1690,7 +1690,7 @@ ss_npc_town3_n4.dat	0390	03E0	Outta my way!|Courier coming|through!
 ss_npc_town3_n4.dat	03F8	0454	Like heck I'll lose|to the guy in front!
 ss_npc_town3_n4.dat	04E4	054E	I saw a hen in|front of me holding|it in its beak!
 ss_npc_town3_n4.dat	0568	057E	Do-Re-Mi!
-ss_npc_town3_n4.dat	0584	05E4	Hmm, I'll travel|once I'm older.
+ss_npc_town3_n4.dat	0584	05E4	I'll travel once I|can play better.
 ss_npc_town3_n4.dat	05FC	0682	Folks in the Edo era|walked nearly 40 km|a day, I hear.
 ss_npc_town3_n4.dat	069C	06E8	Flower hues|have faded|all in vain
 ss_npc_town3_n4.dat	06EE	0730	Hmm, a fine|haiku is coming on!
@@ -1710,7 +1710,7 @@ ss_npc_town3_n5.dat	02DC	02E6	Wlk5
 ss_npc_town3_n5.dat	0300	030A	Wlk6
 ss_npc_town3_n5.dat	0324	0330	Wlk10
 ss_npc_town3_in.dat	0254	02A0	This eel bowl's|sauce is perfect!
-ss_npc_town3_in.dat	02A6	02E6	Hot eel beef|bowl! So yummy!
+ss_npc_town3_in.dat	02A6	02E6	Great with hot eel!|Yummy!
 ss_npc_town3_in.dat	0300	038A	The folks hauling|that huge Tengu face|were in Yoshiwara!
 ss_npc_town3_in.dat	0390	03BA	You seen it yet?
 ss_npc_town3_in.dat	03D4	0440	When a boss beats|you, pick 'Continue'|and...
@@ -1724,7 +1724,7 @@ ss_npc_town3_in.dat	071C	0762	Yae in kanji|means eight layers.
 ss_npc_town3_in.dat	0768	07C8	Could Hitoe and Yae|have 6 more sisters?
 ss_npc_town3_in.dat	07CE	07E2	I wonder?
 ss_npc_town3_in.dat	080A	0880	Hitoe, who was|kidnapped, is Yae's|eldest sister.
-ss_npc_town3_in.dat	0886	08C4	We're all|worried about you.
+ss_npc_town3_in.dat	0886	08C4	We're all|worried about her.
 ss_npc_town3_in.dat	08CE	0944	Hitoe was rescued|safely. I'm so glad!
 ss_npc_town3_in.dat	0960	09DA	Ballerina Drill can|do more than dig,|sir!
 ss_npc_town3_in.dat	09E0	0A6A	If rocks block the|road, dig under|them, sir!
