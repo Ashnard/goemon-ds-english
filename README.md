@@ -1,6 +1,6 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 8 (RC8)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 9 (RC9)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
 | Title screen | Storybook | Storybook dialogue | Chapter card |
 | :---: | :---: | :---: | :---: |
@@ -10,16 +10,16 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 | **Impact controls** | **Goemon Impact** | **Impact battle** | **Impact phone mail** |
 | ![Tengu Rock title card above the Impact controls](docs/screenshots/impact-intro.png) | ![VS card: Goemon Impact, west, against Tengu Rock, east](docs/screenshots/impact-versus.png) | ![Impact punches Tengu Rock: 3 hits, above the phone controller](docs/screenshots/impact-battle.png) | ![Mail from Wise Old Man: Open with R PUNCH to start a combo.](docs/screenshots/impact-mail.png) |
 
-- [RC8 notes](docs/rc8.md): checksums, screenshots and test coverage
+- [RC9 notes](docs/rc9.md): checksums, corrections and test coverage
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
 - [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [Impact battle files](docs/re/impact.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
-- Earlier releases: [RC7](docs/rc7.md), [RC6](docs/rc6.md), [RC5](docs/rc5.md), [RC4](docs/rc4.md), [RC3](docs/rc3.md), [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
+- Earlier releases: [RC8](docs/rc8.md), [RC7](docs/rc7.md), [RC6](docs/rc6.md), [RC5](docs/rc5.md), [RC4](docs/rc4.md), [RC3](docs/rc3.md), [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
 
 ## Play
 
-Apply `goemon-ds-english-rc8.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc9.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 

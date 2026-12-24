@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 8 (RC8). Checksums, screenshots and evidence are in [rc8.md](rc8.md).
+The current release is release candidate 9 (RC9). Checksums, corrections and evidence are in [rc9.md](rc9.md).
 
 ## Translated
 

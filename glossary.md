@@ -47,4 +47,5 @@ Use natural English, full names and few honorifics. Preserve jokes through adapt
 | タイサンバ | Taisanba |
 | 天狗りキング | Tenguri King |
 | ゴエモンインパクト | Goemon Impact |
+| マッギネス | McGuinness |
 | バカタル加藤 | Bakataru Kato |
