@@ -3049,7 +3049,7 @@ ss_npc_town4_n4.dat	054E	05BC	and got nothing but|nonsense!
 ss_npc_town4_n4.dat	05D4	066E	Tap the fireworks to|make them bloom!
 ss_npc_town4_n4.dat	0674	06BE	Match three of the|same color!
 ss_npc_town4_n4.dat	06D8	073E	Those sea slaters|make my skin crawl!
-ss_npc_town4_n4.dat	0744	079A	I can't bear to look|at them...
+ss_npc_town4_n4.dat	0744	079A	I don't want to step|on them...
 ss_npc_town4_n4.dat	07A0	07D8	How can I get past?
 ss_npc_town4_n4.dat	07F0	083E	Oh, it's you! Long|trip, eh?
 ss_npc_town4_n4.dat	0844	0890	Me? I work here part|time.
@@ -3087,7 +3087,7 @@ ss_npc_town5_in.dat	0D78	0DF2	She fattens up|travelers and eats|them!
 ss_npc_town5_in.dat	0DF8	0E1A	Scary, huh?
 ss_npc_town5_in.dat	0E34	0EAA	Know any good|comedians?
 ss_npc_town5_in.dat	0EB0	0EF8	Amaterasu has to|laugh!
-ss_npc_town5_in.dat	0EFE	0F6E	Anyone funny and|full of beans?
+ss_npc_town5_in.dat	0EFE	0F6E	Anyone funny and|chubby, Kansai style?
 ss_npc_town5_in.dat	0F88	0FE8	I know how to beat|the hag!
 ss_npc_town5_in.dat	0FEE	1040	She's weak to a|monk's charm!
 ss_npc_town5_in.dat	1046	10AA	A great monk could|write a charm...
@@ -3146,7 +3146,7 @@ ss_npc_town5_n3.dat	0428	0458	Here for the quiz?
 ss_npc_town5_n3.dat	0490	04DA	Why am I swaying on|dry land?
 ss_npc_town5_n3.dat	04E8	0504	Correct!
 ss_npc_town5_n3.dat	050A	054E	Keep it up next|time!
-ss_npc_town5_n3.dat	05DC	0652	I'm a captain.|Captains are cool!
+ss_npc_town5_n3.dat	05DC	0652	It's the captain's|cabin. Captains are|so cool!
 ss_npc_town5_n3.dat	0660	06E8	Quiz players must|clear the last|checkpoint first!
 ss_npc_town5_n3.dat	078C	07CA	Sorry! Wrong!
 ss_npc_town5_n3.dat	07D0	0838	Better luck at the|next checkpoint!
@@ -3159,7 +3159,7 @@ ss_npc_town5_n3.dat	0A42	0A7A	Is it a ghost ship?
 ss_npc_town5_n3.dat	0A94	0AEE	Why so many drunks|here?
 ss_npc_town5_n3.dat	0AF4	0B4A	Ask whoever put us|here!
 ss_npc_town5_n3.dat	0B50	0BA6	Can't work sober,|can we?
-ss_npc_town5_n3.dat	0BCE	0C0E	Heroes are so cool!
+ss_npc_town5_n3.dat	0BCE	0C0E	Sailors are so cool!
 ss_npc_town5_n3.dat	0C26	0C62	I'm an Edo Ranger!
 ss_npc_town5_n3.dat	0C6C	0CBC	How about the Sea|Rangers?
 ss_npc_town5_n3.dat	0CC2	0D06	Edo has Edo Rangers?
@@ -3220,7 +3220,7 @@ ss_npc_town6_n2.dat	0866	088A	my eyelids.
 ss_npc_town6_n2.dat	0898	0920	Quiz players must|clear the last|checkpoint first!
 ss_npc_town6_n2.dat	09D0	0A68	Ieyasu was born|nearby at Okazaki|Castle.
 ss_npc_town6_n2.dat	0A80	0B18	Bombs can break|rocks and stone|statues!
-ss_npc_town6_n2.dat	0B30	0BB8	He's my son! Why all|the scolding?
+ss_npc_town6_n2.dat	0B30	0BB8	He's my son! Why must|that woman take him?
 ss_npc_town6_n2.dat	0BBE	0BC8	Eek!
 ss_npc_town6_n2.dat	0BD4	0C12	Sorry! Wrong!
 ss_npc_town6_n2.dat	0C18	0C80	Better luck at the|next checkpoint!
@@ -3378,7 +3378,7 @@ ss_npc_town7_n4.dat	0760	07F8	Kyoto folk hate to|leave Kyoto!
 ss_npc_town7_n4.dat	0810	0848	You idiot! What now?
 ss_npc_town7_n4.dat	084E	08C0	My teacher used to|say that a lot.
 ss_npc_town7_n4.dat	08D8	0958	When I got home, my|stuff was all gone.
-ss_npc_town7_n4.dat	095E	09A2	Mom too. Where did|they go?
+ss_npc_town7_n4.dat	095E	09A2	Dad too. Where did|they go?
 ss_npc_town7_n4.dat	09BC	0A2A	Nice kimono? I got|it at that shop.
 ss_npc_town7_n4.dat	0A30	0A8C	It cost a lot. It|must be good!
 ss_npc_town7_n4.dat	0AA4	0B1E	My life is a dark,|screaming void...
@@ -3399,7 +3399,7 @@ ss_npc_town7_n5.dat	0548	0576	Fly a kite?
 ss_npc_town7_n5.dat	05E0	0610	Here for the quiz?
 ss_npc_town7_n5.dat	063C	0658	Correct!
 ss_npc_town7_n5.dat	065E	06A2	Keep it up next|time!
-ss_npc_town7_n5.dat	07A4	0814	Hey! Don't rush past|me!
+ss_npc_town7_n5.dat	07A4	0814	Hey! Don't walk past|me in red clothes!
 ss_npc_town7_n5.dat	082C	08A2	All the way from|Edo? What a trip!
 ss_npc_town7_n5.dat	08B0	0938	Quiz players must|clear the last|checkpoint first!
 ss_npc_town7_n5.dat	094C	09CC	Aliens order beer|with their antennae!
