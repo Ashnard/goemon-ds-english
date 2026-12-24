@@ -14,8 +14,10 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 5 story (209 pages) | Done |
 | Chapter 6 story (294 pages) | Done |
 | Chapter 7 story (242 pages) | Done |
+| Chapter 8 story and the ending (106 pages) | Done |
+| McGuinness and the Marble Five, `ss_demo_goe12.dat` (83 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
-| Other dialogue (1,858 pages) | English |
+| Other dialogue (1,669 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -108,6 +110,11 @@ They stay as each character says them, joined by a hyphen:
 | 伊勢 / 水口 / 大津 | Ise / Minakuchi / Otsu |
 | 桜さん | Sakura-san |
 | 一件落着 | caso cerrado |
+| マーブル五人衆 | los Cinco Marble (Marble Red, Blue, Green, Black, Yellow) |
+| マッギネス様 | McGuinness-sama |
+| 殿さま | señor |
+| ゆき姫 | la princesa Yuki |
+| 開国 | abrir el país |
 | 藤川 / 御油 / 赤坂 | Fujikawa / Goyu / Akasaka |
 | 由比の里 | aldea de Yui |
 | 金谷の里 | aldea Kanaya |

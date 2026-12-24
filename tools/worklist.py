@@ -24,6 +24,8 @@ NAMES = {0: "Goemon", 1: "Ebisumaru", 2: "Yae", 3: "Sasuke", 15: "Local", 4: "To
          8: "Abbot", 9: "Mr. Goemon", 10: "Hirukomaru", 11: "Sasuke (gang)", 12: "Monster", 24: "Wise Old Man",
          39: "Kamohei", 49: "Porter", 59: "Imaemon", 44: "Old Man", 60: "Kamao", 69: "Mean Old Man",
          80: "Mean Old Lady", 94: "Elder", 95: "Hitoe", 187: "Ninja", 188: "Ninja", 203: "Perry", 210: "Lantern Genie", 216: "???",
+         204: "Lord", 228: "McGuinness", 229: "Kurobee", 230: "Marble Red", 231: "Marble Blue",
+         232: "Marble Yellow", 233: "Marble Green", 234: "Marble Black",
          100: "Hyottoko 1", 101: "Hyottoko 2", 104: "Hyottoko 5", 105: "Hyottoko 6",
          106: "Hyottoko Baby", 107: "Trainee", 108: "Granny", 109: "Yamanba",
          111: "Masakado", 112: "Susanoo", 113: "Amaterasu", 114: "Ooka Echizen", 115: "Ebisu",
