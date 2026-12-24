@@ -12,8 +12,9 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Chapter 3 story (314 pages) | Done |
 | Chapter 4 story (289 pages) | Done |
 | Chapter 5 story (209 pages) | Done |
+| Chapter 6 story (294 pages) | Done |
 | Yes/No menus (71 of 74) | Done; the three quiz menus wait for their questions |
-| Other dialogue (2,394 pages) | English |
+| Other dialogue (2,100 pages) | English |
 | Text graphics, nameplates, signs, Impact battles | English |
 
 ## Style
@@ -26,6 +27,7 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 - Sasuke speaks like an old samurai: `Goemon-dono`, `permítanme`, `comprendo`. He uses `usted`.
 - The wise old man is chatty; the heroes call him `abuelo` and use `usted`.
 - Masakado speaks in short, broken phrases.
+- Fukurokuju writes with emoticons (`:D`, `:/`), as in the English.
 - A more colloquial version, close to a Mexican anime dub, was tried on chapter 1 and rejected on 2026-12-24. Keep the plain tone.
 - Both opening signs are always written: `¡...!`, `¿...?`.
 
@@ -94,6 +96,11 @@ They stay as each character says them, joined by a hyphen:
 | 二川の村 | aldea de Futagawa |
 | 関所 | puesto de control |
 | ホーミングバズーカ | Bazuca Guiada |
+| 七福神 | los Siete Dioses |
+| オナラの術 | técnica del Pedo |
+| 反射手裏剣 | shuriken de rebote |
+| 大天狗 | Daitengu |
+| 藤川 / 御油 / 赤坂 | Fujikawa / Goyu / Akasaka |
 | 由比の里 | aldea de Yui |
 | 金谷の里 | aldea Kanaya |
 | 忍びの刀 | Espada Shinobi |
