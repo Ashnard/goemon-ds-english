@@ -8,7 +8,7 @@ from stations import strips
 from PIL import Image, ImageDraw
 import brushfont
 from cardstyle import brush_mask, fit, palette, soften, stamp
-from fontrender import bitmap
+from fontrender import bitmap, line_mask
 from pottery import ROW, fill
 
 GRAPHIC_OVERRIDES = ROOT / "translation/graphic_overrides.json"
@@ -48,6 +48,8 @@ def paste(grid,x,y,label):
 
 # Small faces used only at their native sizes.
 CARD_FONT="04B_03__.TTF"
+MARKS="ÁÉÍÓÚÑ"
+MARKS_OFF=str.maketrans(MARKS,"AEIOUN")
 GUIDE_FONT="ImpactfulBits.ttf"
 # Title logo: palette indices of the original black ink and white border.
 INK,WHITE=65,253
@@ -141,12 +143,21 @@ def picture(points,grid,paper):
 def card_label(grid,text,top):
     """White lettering with a dark edge, readable on every paper colour."""
     ink=[]
-    for n,row in enumerate(text.split("|")):
-        # The small face is drawn at its native size.
-        label=bitmap(row,42,11,1,0,0,font=CARD_FONT,size=8)
+    rows=text.split("|")
+    pitch=8 if any(ch in MARKS for ch in rows[-1]) and len(rows)>1 else 7
+    for n,row in enumerate(rows):
+        # The small face is drawn at its native size.  It has no accents, so
+        # they are added two rows above the plain letter.
+        plain=row.translate(MARKS_OFF)
+        label=bitmap(plain,42,11,1,0,0,font=CARD_FONT,size=8)
         dots=[(x,y) for y in range(11) for x in range(42) if label[y][x]==1]
         first=min(y for x,y in dots)
-        ink+=[(11+x,top+7*n+y-first) for x,y in dots]
+        ink+=[(11+x,top+pitch*n+y-first) for x,y in dots]
+        left=min(x for x,y in dots)
+        for k,ch in enumerate(row):
+            if ch in MARKS:
+                x=11+left+(line_mask(plain[:k]+"I",8,CARD_FONT)[1]-2 if k else 0)
+                ink+=[(x+1,top+pitch*n-2),(x+2,top+pitch*n-2)]
     for x,y in ink:
         for j in range(y-1,y+2): grid[j][x-1:x+2]=[1]*3
     for x,y in ink: grid[y][x]=15
@@ -176,7 +187,7 @@ def gear(files):
         card_label(grid,text,26 if outline=="-" else 14)
         yield bank,off,b"".join(pack(grid,x,y) for y in range(0,64,8) for x in range(0,64,8))
     # Small seal and scroll emblem are drawn directly on the item artwork.
-    for n,x,y,w,h,fg,bg,text in [(29,25,10,26,14,0,5,"LUCK"),(42,11,14,21,25,1,12,"ART")]:
+    for n,x,y,w,h,fg,bg,text in [(29,25,10,26,14,0,5,"SUERTE"),(42,11,14,21,25,1,12,"ARTE")]:
         off=0x480+(n-20)*2048
         grid=unpack(files[996],off,64,64)
         if n==29:
