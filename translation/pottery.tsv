@@ -1,35 +1,35 @@
 id	japanese	english
-model	お手本	MODEL
-choose	土を選んでください	CHOOSE YOUR CLAY
-tilt	傾き	TILT
-speed	速さ	SPEED
-rules_title	つぼ作りの心得	THE POTTER'S RULES
-rule1	一、お手本通りに作るべし	Make it just like the model.
-rule2	二、ろくろを右へこすってスピードを上げるべし（左へこするとスピードダウン）	Rub the wheel right to|speed it up.|(Rub left to slow down.)
-rule3	三、少しずつ形をかえて傾かぬようにすべし	Shape it bit by bit so|it doesn't tilt.
-rule4	四、完成したら「完成」失敗したら「やり直し」のボタンを押すべし	Finished? Press DONE.|Messed up? Press REDO.
-red	あか土	RED|CLAY
-black	くろ土	BLACK|CLAY
-super	すごい土	SUPER|CLAY
-done	完成	DONE
-redo	やり直し	REDO
+model	お手本	MODELO
+choose	土を選んでください	ELIGE TU ARCILLA
+tilt	傾き	LADEO
+speed	速さ	VELOC.
+rules_title	つぼ作りの心得	REGLAS DEL ALFARERO
+rule1	一、お手本通りに作るべし	Hazlo igual al modelo.
+rule2	二、ろくろを右へこすってスピードを上げるべし（左へこするとスピードダウン）	Frota a la derecha para|acelerar el torno.|(A la izquierda, frena.)
+rule3	三、少しずつ形をかえて傾かぬようにすべし	Dale forma poco a poco|para que no se ladee.
+rule4	四、完成したら「完成」失敗したら「やり直し」のボタンを押すべし	¿Terminaste? Pulsa FIN.|¿Salió mal? Pulsa OTRA.
+red	あか土	ARCILLA|ROJA
+black	くろ土	ARCILLA|NEGRA
+super	すごい土	SÚPER|ARCILLA
+done	完成	FIN
+redo	やり直し	OTRA
 ok	決定	OK
-time	じかん	TIME
+time	じかん	TIEMPO
 grade_great	優	A
 grade_good	良	B
 grade_fail	不	F
 imaemon	今右衛門	IMAEMON
-pottery	陶芸工房	POTTERY
+pottery	陶芸工房	ALFARERÍA
 kyu	級	KYU
 dan	段	DAN
 danger	危	!
-stamp_great	優	GREAT
-stamp_good	良	GOOD
-stamp_fail	不	FAIL
-rank1	見習い	NOVICE
-rank2	師範	EXPERT
-rank3	名人	MASTER
-rank4	人間国宝	NATIONAL|TREASURE
-begin	開始	BEGIN
-start	スタート	START
-rub	コスレ！	RUB!
+stamp_great	優	GENIAL
+stamp_good	良	BIEN
+stamp_fail	不	MAL
+rank1	見習い	NOVATO
+rank2	師範	EXPERTO
+rank3	名人	MAESTRO
+rank4	人間国宝	TESORO|NACIONAL
+begin	開始	EMPEZAR
+start	スタート	¡YA!
+rub	コスレ！	¡FROTA!

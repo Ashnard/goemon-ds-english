@@ -292,9 +292,10 @@ def letter(grid, text, box, fg, rim=None, font=FONT, size=16, pitch=None, align=
         draw(grid, pts, ox, base + n * pitch, fg, rim)
 
 
-def stack(grid, text, box, fg, pitch=12):
+def stack(grid, text, box, fg, pitch=None):
     """Letter a word vertically, one centred brush capital per row (tall buttons)."""
     x, y, w, h = box
+    pitch = pitch or min(12, h // len(text))
     top = y + (h - pitch * len(text)) // 2
     for n, ch in enumerate(text):
         stamp(grid, brush_mask(ch, w, pitch, 1.1, 0), fg, (), x, top + n * pitch)
