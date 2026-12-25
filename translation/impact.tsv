@@ -49,6 +49,7 @@ pop	special	ESP
 pop	shield	INV
 pop	reading	LEYENDO
 pop	full	ESPEC.
+pop	stunned	GROGUI
 mail	0	Viejo sabio|Palabras sabias|Pulsa PUÑO DER para iniciar un combo.|¡R > L > R  o  R > R > L|hace mucho daño!
 mail	1	Viejo sabio|Palabras sabias|¡Vigila la señal!|No puedes controlar a Impact|cuando dice SIN RED.
 mail	2	Viejo sabio|Palabras sabias|¡Nunca jamás pulses el botón @ !
