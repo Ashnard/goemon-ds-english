@@ -23,7 +23,7 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | System text, dojo, Plasma, travel, help and other townspeople (272 pages) | Done |
 | Nameplates (130) | Done |
 | Menus, buttons, controls, guide screens and title logo | Done |
-| Signs, cards, Impact battles, other text graphics | English |
+| Signs, cards, Impact battles, pottery, credits | Done |
 
 ## Style
 
@@ -166,3 +166,8 @@ Names of people and bosses are the same as in the English [glossary](../glossary
 - The glyph table `ssssf.dat` (file 1630) had room for 84 new letters and now needs 94. The build moves it to the ROM padding after the Impact files.
 - `python -X utf8 tools/settext.py FILE` wraps new text to the box, checks each page's room and writes the tables. It saves nothing if a page does not fit.
 - `python -X utf8 tools/readscript.py 1 2` writes chapters as pages to read: `work/guion-capitulo-N.md`.
+
+## Open problems
+
+- **White flash.** On a real DS a white flash sometimes shows between dialogue lines. In the scene at the elder's house in Yui (`ss_demo_a3_n11.dat`) no flash showed in the part compared frame by frame in the emulator (about 500 frames in Spanish, 700 in Japanese). The cause is unknown, and so is whether the Japanese game does it too.
+- **Portrait at the Yui gate** (`ss_demo_a3_n8.dat`). On a real DS the guard's portrait stayed on screen for Goemon's line. The command that changes the portrait is present and the same as in the Japanese file. The scene was not replayed.
