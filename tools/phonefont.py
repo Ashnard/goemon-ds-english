@@ -89,6 +89,23 @@ for _row in _GLYPHS.strip().splitlines():
     _ch, *_art = _row.split(" ")
     assert len(_art) in (7, 8) and len({len(r) for r in _art}) == 1, _row
     GLYPHS[_ch] = _art + ["." * len(_art[0])] * (ROWS - len(_art))
+
+
+def _spanish():
+    """Accents sit in the free top row of a small letter, one row above it."""
+    for new, plain in zip("áéóúñ", "aeoun"):
+        rows = GLYPHS[plain]
+        GLYPHS[new] = ["####" if new == "ñ" else "..##", *rows[1:]]
+    GLYPHS["í"] = [".#", "#.", ".."] + ["#."] * 4 + [".."]
+    # Accented capitals are two rows shorter to make room for the mark.
+    GLYPHS["Ñ"] = "#### .... #..# ##.# #.## #..# #..# ....".split()
+    GLYPHS["Ó"] = "..#. .#.. .##. #..# #..# #..# .##. ....".split()
+    GLYPHS["Ú"] = "..#. .#.. #..# #..# #..# #..# .##. ....".split()
+    GLYPHS["¡"] = GLYPHS["!"][6::-1] + ["."]
+    GLYPHS["¿"] = [row[::-1] for row in GLYPHS["?"][6::-1]] + ["...."]
+
+
+_spanish()
 SPACE = 3
 SKULL = "@"                  # drawn by the caller, 14 pixels wide
 SKULL_WIDTH = 14

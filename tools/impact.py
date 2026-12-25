@@ -8,6 +8,7 @@ a longer file crashes the game.  docs/re/impact.md describes the formats.
 """
 from collections import Counter, defaultdict
 from functools import lru_cache
+import random
 import struct
 
 import brushfont
@@ -107,6 +108,10 @@ def lz(data):
     return bytes(out)
 
 
+class NoRoom(AssertionError):
+    """A new block does not fit in the file."""
+
+
 class Packed:
     """A decompressed file whose LZ blocks can be replaced."""
     def __init__(self, raw):
@@ -142,7 +147,7 @@ class Packed:
                     slot[0], slot[1] = to + used, slot[1] - used
                     break
             else:
-                raise AssertionError(("no room", hex(at), len(block), self.free))
+                raise NoRoom(("no room", hex(at), len(block), self.free))
             self.data[to:to + len(block)] = block
             self.moved(at, to, len(block))
         assert len(self.data) == limit
@@ -321,23 +326,33 @@ def panel(raw):
     out = Packed(raw)
     tiles = out.block(0x108c)
     at = {0x73c + 8 * n: group for n, group in cells(out.data, 0x73c, 0x108c).items()}
-    for start, key in BUTTONS.items():
+    # Pressed frames share tiles with the plain ones, so the stripes are read
+    # from all of them before any is lettered.
+    strips = {}
+    for start in BUTTONS:
         group = [(x, y, t & 1023, a) for x, y, t, a in at[start]]
         view = Sprites(tiles, group)
         # The strip's bottom edge is the fixed point: the upper parts of some
         # frames are a pixel or two aside.
         low = max(y for x, y, t, a in group)
         left = min(x for x, y, t, a in group if y == low) - view.left
-        for y in LABEL:
-            shade = Counter(view[x, y] for x in range(left + 2, left + 60)).most_common(1)[0][0]
+        strips[start] = view, left, [
+            Counter(view[x, y] for x in range(left + 2, left + 60)).most_common(1)[0][0]
+            for y in LABEL]
+    for start, key in BUTTONS.items():
+        view, left, shades = strips[start]
+        for y, shade in zip(LABEL, shades):
             for x in range(left + 2, left + 60):
                 if view[x, y]:
                     view[x, y] = shade
-        points, w, h = small(texts()["button"][key])
+        name = texts()["button"][key]
+        points, w, h = small(name)
+        lift = h - small(name.replace("Ñ", "N"))[2]      # the tilde goes above the line
         assert w <= 57, (key, w)
         for x, y in points:
-            x, y = left + 1 + (60 - w + 1) // 2 + x, LABEL[0] + 4 + y
-            view[x, y] = view[x, y] - 2          # ink is two shades below the stripe
+            x, y = left + 1 + (60 - w + 1) // 2 + x, LABEL[0] + 4 - lift + y
+            # Ink is two shades below the stripe; the tilde lies on its shaded edge.
+            view[x, y] = view[x, y] - 2 if y >= LABEL[0] + 4 else 2
             assert view[x, y] in (2, 3), (key, x, y)
     sign = texts()["sign"]
     # In battle: dark on light; the frame's rows are flat, so its last column
@@ -367,7 +382,8 @@ def stamp_sign(view, text, columns, rows, value, font=None, size=None):
         for x in columns:
             view[x, y] = shade
     lines = text.split("|")
-    pitch = len(rows) // len(lines)
+    # Two lines have one clear row between them.
+    pitch = (len(rows) + len(lines) - 1) // len(lines)
     for n, words in enumerate(lines):
         if font:
             points, w, h = small(words, font, size)
@@ -376,7 +392,7 @@ def stamp_sign(view, text, columns, rows, value, font=None, size=None):
         assert w <= len(columns) and h <= pitch, (text, w, h)
         for x, y in points:
             view[columns[0] + (len(columns) - w) // 2 + x,
-                 rows[0] + n * pitch + (pitch - h + 1) // 2 + y] = value
+                 rows[0] + n * pitch + (pitch - h + 1) // 2 * (len(lines) == 1) + y] = value
 
 
 # ----------------------------------------------------------------------- mail
@@ -420,6 +436,17 @@ def chunks(messages):
 
 
 def mail(raw):
+    """The order of the words in the tiles changes the compressed size by a few
+    dozen bytes, so other orders are tried until the file fits."""
+    for seed in range(60):
+        try:
+            return mail_in_order(raw, seed)
+        except NoRoom as error:
+            last = error
+    raise last
+
+
+def mail_in_order(raw, seed):
     out = Packed(raw)
     old = out.block(0x44)
     groups = cells(out.data, SPRITES, len(out.data) - 7)
@@ -441,7 +468,10 @@ def mail(raw):
     icon = place(4)
     tiles[32 * icon:32 * icon + 128] = old[32 * skull:32 * skull + 128]
     where = {}
-    for words in sorted({w for row in lines for w in row}, key=lambda w: (-tiles_for(w), w)):
+    names = sorted({w for row in lines for w in row})
+    if seed:
+        random.Random(seed).shuffle(names)
+    for words in sorted(names, key=lambda w: -tiles_for(w)):
         if words == phonefont.SKULL:
             continue
         where[words] = place(tiles_for(words))
@@ -506,8 +536,8 @@ VERSUS = ramp(2, 3, 4, 5, 6, 7, 7, 6, 5, 4, 3, 2)
 def versus(text):
     grid = picture()
     across = lambda colours: lambda u, v: colours(u)
-    lettering(grid, "WEST", (4, 24, 64, 16), 13, across(WEST), BLACK)
-    lettering(grid, "EAST", (188, 24, 64, 16), 13, across(EAST), BLACK)
+    lettering(grid, "OESTE", (4, 24, 64, 16), 13, across(WEST), BLACK)
+    lettering(grid, "ESTE", (188, 24, 64, 16), 13, across(EAST), BLACK)
     lettering(grid, "VS", (92, 40, 76, 48), 38, across(VERSUS), BLACK, 2)
     for side, colours, x in zip(text.split("/"), (WEST, EAST), (2, 130)):
         lines = side.split("|")

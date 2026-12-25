@@ -1,86 +1,86 @@
 kind	key	text
-button	left	L PUNCH
+button	left	PUÑO IZQ
 button	koban	KOBAN
-button	right	R PUNCH
-button	moveleft	MOVE L
-button	moveright	MOVE R
-button	guard	GUARD
-button	special	SPECIAL
-button	grab	GRAB
-button	throw	THROW
-button	absorb	ABSORB
-sign	battle	BATTLE
+button	right	PUÑO DER
+button	moveleft	IR A IZQ
+button	moveright	IR A DER
+button	guard	GUARDIA
+button	special	ESPECIAL
+button	grab	AGARRE
+button	throw	LANZAR
+button	absorb	ABSORBER
+sign	battle	LUCHA
 sign	mute	VIB
-sign	outside	NO|SIGNAL
-sign	newmail	NEW MAIL!
+sign	outside	SIN|RED
+sign	newmail	¡CORREO!
 sign	health	HP
-sign	inbox	INBOX
-versus	4b10	GOEMON|IMPACT/TENGU|ROCK
-versus	4f48	GOEMON|IMPACT/HOTPOT MASTER:|DAI-CHANKO
-versus	5388	GOEMON|IMPACT/TOUCH ROBOT:|TAISANBA|DS
-versus	581c	GOEMON|IMPACT/FINAL ROBOT:|TENGURI|KING
-versus	5ca0	BAKATARU|KATO/HOTPOT MASTER:|DAI-CHANKO
-versus	60b4	BAKATARU|KATO/FINAL ROBOT:|TENGURI|KING
-call	6514	FIGHT!
-call	6e38	VICTORY
-call	71b8	DEFEAT
-call	6898	NO|SIGNAL
-warning	6bec	The bomb is armed! Mash L and R to disarm it within 24 seconds!
-card	2c64	Final Robot (headless)|TENGURI KING
-card	2a24	Final Robot (broken nose)|TENGURI KING|* For production reasons, he is wearing joke glasses.
-card	2868	Final Robot (complete)|TENGURI KING
-card	26d0	Touch Robot|TAISANBA DS
-card	2558	Hotpot Master|DAI-CHANKO
-card	2428	TENGU ROCK
-card	2e28	Final Robot (? version)|TENGURI KING
+sign	inbox	CORREO
+versus	4b10	GOEMON|IMPACT/ROCA|TENGU
+versus	4f48	GOEMON|IMPACT/MAESTRO NABE:|DAI-CHANKO
+versus	5388	GOEMON|IMPACT/ROBOT TÁCTIL:|TAISANBA|DS
+versus	581c	GOEMON|IMPACT/ROBOT FINAL:|TENGURI|KING
+versus	5ca0	BAKATARU|KATO/MAESTRO NABE:|DAI-CHANKO
+versus	60b4	BAKATARU|KATO/ROBOT FINAL:|TENGURI|KING
+call	6514	¡PELEA!
+call	6e38	VICTORIA
+call	71b8	DERROTA
+call	6898	SIN|RED
+warning	6bec	¡La bomba está activada! ¡Pulsa L y R sin parar para desarmarla en 24 segundos!
+card	2c64	Robot Final (sin cabeza)|TENGURI KING
+card	2a24	Robot Final (nariz rota)|TENGURI KING|* Por motivos de producción, lleva lentes de broma.
+card	2868	Robot Final (completo)|TENGURI KING
+card	26d0	Robot Táctil|TAISANBA DS
+card	2558	Maestro del Nabe|DAI-CHANKO
+card	2428	ROCA TENGU
+card	2e28	Robot Final (versión ?)|TENGURI KING
 name	3be4	IMPACT
 name	370c	B. KATO
-name	3804	TENGU ROCK
+name	3804	ROCA TENGU
 name	38fc	DAI-CHANKO
 name	39f4	TAISANBA DS
 name	3aec	TENGURI KING
-pop	here	HERE
-pop	take	GET!
-pop	hits	HITS
-pop	ouch	OUCH
+pop	here	AQUÍ
+pop	take	TOMA
+pop	hits	COMBO
+pop	ouch	¡AY!
 pop	health	HP
 pop	money	RYO
-pop	special	SP
+pop	special	ESP
 pop	shield	INV
-pop	reading	IN MAIL
-pop	full	SPECIAL
-mail	0	Wise Old Man|Words of Wisdom|Open with R PUNCH to start a combo.|R > L > R  or  R > R > L|will do heavy damage!
-mail	1	Wise Old Man|Words of Wisdom|Watch your signal!|You can't control Impact|when it says NO SIGNAL.
-mail	2	Wise Old Man|Words of Wisdom|Never, ever press the @ button!
-mail	3	Wise Old Man|Words of Wisdom|If you press the @ button by mistake,|hurry! Mash L and R to disarm it!
-mail	4	Wise Old Man|Words of Wisdom|The lower gauge is your special gauge.|Pick up items to fill it and you|can use a special move!
-mail	5	Wise Old Man|Words of Wisdom|When the special gauge is full,|press SPECIAL!
-mail	6	Wise Old Man|Words of Wisdom|Press GUARD to avoid enemy attacks!
-mail	7	Wise Old Man|Words of Wisdom|KOBAN fires coins from your nose.|They can destroy enemy shots.
-mail	8	Wise Old Man|Words of Wisdom|L PUNCH is an uppercut!|Use it to meet attacks from above!
-mail	9	Wise Old Man|Words of Wisdom|Press MOVE away from the enemy twice|to backstep! Use it to escape danger!
-mail	10	Wise Old Man|Words of Wisdom|If you drop the controller,|you can't control Impact.|Hurry and pick it up!
-mail	11	Tipster Old Man|Site of the Day|Diaries, downloads and more fun!|http://www.konami.jp/gs/game/goegoe/
-mail	12	Nature Society|WARNING: Stop this!|Don't destroy Kawasaki's lovely scenery!
-mail	13	Wise Old Man|Words of Wisdom|Press GUARD to ride out strong slaps!
-mail	14	Wise Old Man|Words of Wisdom|Press GRAB to grab the enemy!|Then press other buttons|to hit or throw it.
-mail	15	Wise Old Man|Words of Wisdom|Dai-Chanko does the sumo stomp|and shakes the ground.|Time your jump to avoid it,|or you will drop the controller!
-mail	16	Cranky Old Man|HEY!!|Eyes on the fight!!
-mail	17	Maa-kun|Um...|I want a robot like that too...
-mail	18	Wise Old Man|Words of Wisdom|PUNCH can stop the whirlpool attack.|Press it when he is in front of you!
-mail	19	Wise Old Man|Words of Wisdom|In the synchro attack, one is a fake!|Fire KOBAN before they get close|to find out which.
-mail	20	Wise Old Man|Words of Wisdom|When Taisanba throws something,|hit it back with an uppercut (L PUNCH).|If he can't return it,|it will do heavy damage!
-mail	21	Tipster Old Man|Try this game too!|Goemon Collection:|Yuki-hime and McGuinness
-mail	22	Hot-Blooded Old Man|HOT BLOOD!!|Take your burning love of robots|and hit the Touch Screen with it!
-mail	23	Wise Old Man|Words of Wisdom|You can guard in the middle of|an enemy combo.|Don't give up! Press GUARD!
-mail	24	Wise Old Man|Words of Wisdom|When he drills down from the sky,|backstep to escape danger!
-mail	25	Wise Old Man|Words of Wisdom|He will guard against a special move|if you just use it.|Use it to counter his attack!
-mail	26	Wise Old Man|Words of Wisdom|When he jumps at you with open legs,|he will do the Tenguri Throw.|You can't guard against it!|Hit him out of the sky|with an uppercut (L PUNCH)!
-mail	27	Tengu Monthly|In our next issue|Feature: Tenguri King|His childhood, and his wild dream|of transformation
-mail	28	Wise Old Man|To Omitsu|What lovely fireworks.|But you are lovelier still.
-advert	title	GANBARE GOEMON|TENGU TROUBLE|ON THE TOKAIDO
-advert	sale	Release date|June 23, 2005|Price|4,980 yen (5,229 with tax)
-advert	best	BEST TIME
-advert	time	TIME
-advert	start	GAME START
+pop	reading	LEYENDO
+pop	full	ESPEC.
+mail	0	Viejo sabio|Palabras sabias|Pulsa PUÑO DER para iniciar un combo.|¡R > L > R  o  R > R > L|hace mucho daño!
+mail	1	Viejo sabio|Palabras sabias|¡Vigila la señal!|No puedes controlar a Impact|cuando dice SIN RED.
+mail	2	Viejo sabio|Palabras sabias|¡Nunca jamás pulses el botón @ !
+mail	3	Viejo sabio|Palabras sabias|Si pulsas el botón @ por error,|¡pulsa L y R sin parar!
+mail	4	Viejo sabio|Palabras sabias|La barra de abajo es la especial.|¡Junta objetos para llenarla|y usa el especial!
+mail	5	Viejo sabio|Palabras sabias|Cuando la barra especial se llene,|¡pulsa ESPECIAL!
+mail	6	Viejo sabio|Palabras sabias|¡Pulsa GUARDIA para evitar ataques!
+mail	7	Viejo sabio|Palabras sabias|KOBAN lanza monedas por la nariz.|Destruyen disparos enemigos.
+mail	8	Viejo sabio|Palabras sabias|¡PUÑO IZQ es un gancho!|¡Úsalo contra ataques de arriba!
+mail	9	Viejo sabio|Palabras sabias|¡Pulsa dos veces IR hacia atrás|para retroceder!
+mail	10	Viejo sabio|Palabras sabias|Si sueltas el control,|no puedes controlar a Impact.|¡Recógelo rápido!
+mail	11	Viejo informado|Sitio del día|¡Diarios, descargas y más!|http://www.konami.jp/gs/game/goegoe/
+mail	12	Club Natural|AVISO: ¡Basta!|¡No destruyas Kawasaki!
+mail	13	Viejo sabio|Palabras sabias|¡Pulsa GUARDIA contra las palmadas!
+mail	14	Viejo sabio|Palabras sabias|¡Pulsa AGARRE y luego otro botón|para golpearlo o lanzarlo!
+mail	15	Viejo sabio|Palabras sabias|Dai-Chanko hace temblar el suelo.|¡Salta o soltarás el control!
+mail	16	Viejo malo|¡¡OYE!!|¡¡Mira la pelea!!
+mail	17	Maa-kun|Este...|Yo también quiero un robot así...
+mail	18	Viejo sabio|Palabras sabias|Un PUÑO detiene el remolino.|¡Pulsa cuando esté frente a ti!
+mail	19	Viejo sabio|Palabras sabias|En el ataque doble, ¡uno es falso!|¡Lanza KOBAN para saber cuál!
+mail	20	Viejo sabio|Palabras sabias|Cuando Taisanba lance algo,|devuélvelo con PUÑO IZQ.|Si él falla, ¡hace mucho daño!
+mail	21	Viejo informado|¡Prueba este juego!|Goemon Collection:|Yuki-hime y McGuinness
+mail	22	Viejo ardiente|¡¡PASIÓN!!|¡Pon tu amor por los robots|en la pantalla táctil!
+mail	23	Viejo sabio|Palabras sabias|Usa GUARDIA en pleno|combo enemigo.|¡No te rindas!
+mail	24	Viejo sabio|Palabras sabias|Cuando baje del cielo girando,|¡pulsa dos veces IR hacia atrás!
+mail	25	Viejo sabio|Palabras sabias|Si solo usas el especial,|él lo bloquea.|¡Úsalo cuando ataque!
+mail	26	Viejo sabio|Palabras sabias|Si salta con las piernas abiertas,|hará el Lanzamiento Tenguri.|¡No puedes usar GUARDIA!|¡Derríbalo con PUÑO IZQ!
+mail	27	Tengu Mensual|Próximo número|Especial: Tenguri King|Su infancia y su sueño|de transformarse
+mail	28	Viejo sabio|Para Omitsu|Qué lindos fuegos artificiales.|Pero tú eres más linda.
+advert	title	GANBARE GOEMON|ENREDO TENGU|EN EL TOKAIDO
+advert	sale	Fecha de venta|23 de junio de 2005|Precio|4,980 yenes (con IVA 5,229)
+advert	best	MEJOR
+advert	time	TIEMPO
+advert	start	INICIAR
 advert	name	DAI|CHANKO
