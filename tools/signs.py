@@ -35,7 +35,8 @@ FRAME_TILES = (0x48, 0x68)      # board frame tiles, never reused
 TOWN_COUNT = 7
 PITCH = 7, 14                   # smallest and largest distance between rows
 GAP = 1.5                       # space between two letters
-SHORT = {"'": 0, " ": .6}       # rows taken; an apostrophe sits beside its letter
+MARKED = 1.3                    # rows taken by a capital with an accent
+SHORT = {"'": 0, " ": .6} | dict.fromkeys("ÁÉÍÓÚÑ", MARKED)   # an apostrophe sits beside its letter
 COLUMN = 13                     # distance between the two column centres
 SMALL = 9                       # rows closer than this use the pixel capitals
 # 5x6 capitals for the long names: brush letters blur together at this size.
@@ -52,6 +53,9 @@ PIXELS = {ch: rows.split("/") for ch, rows in (
     ("S", ".####/#..../.###./....#/....#/####."), ("T", "#####/..#../..#../..#../..#../..#.."),
     ("U", "#...#/#...#/#...#/#...#/#...#/.###."), ("V", "#...#/#...#/#...#/#...#/.#.#./..#.."),
     ("Y", "#...#/#...#/.#.#./..#../..#../..#.."), ("'", "#/#"))}
+for _new, _plain in zip("ÁÉÍÓÚÑ", "AEIOUN"):
+    PIXELS[_new] = [".##.#", "#..#."] + PIXELS[_plain] if _new == "Ñ" else [
+        "...#."[-len(PIXELS[_plain][0]):], "..#.."[-len(PIXELS[_plain][0]):]] + PIXELS[_plain]
 VISIBLE = 61                    # part of a location sign above the dialogue box
 INK, PAPER = 15, 1              # white lettering on the black board
 
@@ -92,6 +96,7 @@ def brush(ch, cap, wide):
         if mask.width <= wide:
             break
         scale *= .96
+    cap *= max(1, SHORT.get(ch, 1))
     if ch != "'" and mask.height > cap:
         mask = mask.resize((mask.width, round(cap)))
     px = mask.load()
