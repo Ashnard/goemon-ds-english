@@ -193,7 +193,7 @@ LOGO_LETTERS=[(46,48,.665,-4),(54,40,.67,3),(47,44,.645,-2),(51,46,.655,2),(46,4
 LOGO_FIRE=[(255,222,74),(255,173,49),(239,82,41),(181,24,24)]
 LOGO_SHINE=(255,247,198)
 # Small lines: (x, y, height, narrowing).
-SUBTITLE=[(38,103,12,.76),(44,119,12,.76),(38,34,11,.92)]
+SUBTITLE=[(38,103,12,.76),(40,119,12,.76),(38,34,11,.92)]
 
 def logo(d):
     """Rebuild the logo screen: the emblem without its Japanese lettering
@@ -261,7 +261,7 @@ def logo(d):
         yield at,struct.pack("<H",slots[tile])
 
 # Title plaques: cream lettering on a dark edge; the others are the reverse.
-PALE_TITLES={"MINIGAMES","OPTIONS","BOSS","IMPACT"}
+PALE_TITLES={"MINIJUEGOS","OPCIONES","JEFES","IMPACT"}
 
 def title_label(text,art):
     """One wooden plaque of the title screen, over the empty plank."""
@@ -314,16 +314,16 @@ def ramped(ramp,mask):
     return lambda y:ramp[max(0,min(len(ramp)-1,(y-top)*len(ramp)//(bottom-top)))]
 
 # Minigame plaques: the part of each that is lettering, not artwork.
-GAME_TEXT={"IMPACT":(46,155),"QUARTH":(42,130),"EXIT":(5,75),"SPACE|MANBOW":(25,155)}
+GAME_TEXT={"IMPACT":(46,155),"QUARTH":(42,130),"SALIR":(5,75),"SPACE|MANBOW":(25,155)}
 # The coloured rays around the white burst of light behind the lettering.
 RAYS={"IMPACT":(6,9,6,6,9),"QUARTH":(5,7,10,7,5,10),"SPACE|MANBOW":(7,5,7,10,7)}
 # Palettes (file, offset) of the soft-edged labels.
-COLOURS={"game":(1637,0x176b8),"EXIT":(1637,0x176d8),"tab":(1289,0x7440),
-         "RESTORE DEFAULTS":(1289,0x7460),"BACK":(1289,0x7480),
-         "title":(1289,0xe670),"heading":(1289,0x7420),"STEREO":(1289,0xe690),"MONO":(1289,0xe690)}
-SPEAKER={"STEREO":6,"MONO":4}
+COLOURS={"game":(1637,0x176b8),"SALIR":(1637,0x176d8),"tab":(1289,0x7440),
+         "RESTABLECER":(1289,0x7460),"VOLVER":(1289,0x7480),
+         "title":(1289,0xe670),"heading":(1289,0x7420),"ESTÉREO":(1289,0xe690),"MONO":(1289,0xe690)}
+SPEAKER={"ESTÉREO":6,"MONO":4}
 # Row on which the original centres each label of the small option plank.
-OPTION_ROW={"RESTORE DEFAULTS":23,"RETURN TO TITLE":12,"DONE":11}
+OPTION_ROW={"RESTABLECER":23,"VOLVER AL TÍTULO":12,"LISTO":11}
 
 def burst(art,x0,x1,y0,y1,rays,wide=.34):
     """Rays of colour around a ragged white glow, as behind the original titles."""
@@ -471,6 +471,10 @@ def writes(files):
                         if left+i+8>at-2 and left+i<at+24:
                             put(1289,0x7670+t*32+32*(j%64//8*(w//8)+i//8),pack(grid,left+i,j))
                 left+=w
+        # The original's 音量設定 follows the name; that sprite is empty now, so the
+        # names (music, effects, voices) move to the middle of the plank.
+        for at,x in ((0x7508,-32),(0x7558,16),(0x7560,-48),(0x75a8,-32)):
+            put(1289,at,struct.pack("<h",x))
     # Center the new single-word labels on the animated title plaques:
     # PLAY, SEND, SOUND, TEST, BOSS, IMPACT.
     PLAQUE_SHIFT={0x26c:(-29,6),0x2bc:(-27,1),0x33c:(-7,-12),0x334:(-7,-12),
@@ -501,7 +505,7 @@ def writes(files):
           return num,style,h,w>=120
       def game_scale(text):
           x0,x1=GAME_TEXT[text]
-          return fit([(text,x1-x0,{"EXIT":22,"SPACE|MANBOW":35}.get(text,38))],limit=3,squeeze=.62)
+          return fit([(text,x1-x0,{"SALIR":22,"SPACE|MANBOW":35}.get(text,38))],limit=3,squeeze=.62)
       BRUSH={"title","option","choice","tab","heading","file"}
       # Labels shown together also share one brush scale.
       inner={"tab":(28,4),"heading":(10,0),"choice":(8,3)}

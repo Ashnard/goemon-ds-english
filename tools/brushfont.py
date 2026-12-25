@@ -148,6 +148,12 @@ def _accented():
 
 
 GLYPHS.update(_accented())
+# Dialogue has no room above its capitals, so the ones above are squashed.  Menus and
+# signs have: here the capitals keep their size and the mark stands on top.
+ACCENT = 34                  # height of the mark in glyph units
+TALL = {new: (GLYPHS[plain][0], GLYPHS[plain][1] + [f"{x + 15},-24,20 {x - 8},-8,15"])
+        for plain, new, x in zip("AEIOU", "ÁÉÍÓÚ", (48, 44, 21, 46, 47))}
+TALL["Ñ"] = GLYPHS["N"][0], GLYPHS["N"][1] + ["22,-8,13 36,-17,16 52,-10,16 68,-19,13"]
 SPACE = 40
 
 

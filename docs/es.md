@@ -22,7 +22,8 @@ Branch `es-latam`. It uses the tools of `master` with Spanish text in `translati
 | Shops, inns and baths, `ss_shop_area*` (368 pages) | Done |
 | System text, dojo, Plasma, travel, help and other townspeople (272 pages) | Done |
 | Nameplates (130) | Done |
-| Other text graphics, signs, Impact battles | English |
+| Menus, buttons, controls, guide screens and title logo | Done |
+| Signs, cards, Impact battles, other text graphics | English |
 
 ## Style
 

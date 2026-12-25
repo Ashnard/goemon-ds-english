@@ -18,7 +18,13 @@ RED = (2, 3, 4, 5, 6, 7)     # labels
 PURPLE = (5, 5, 3, 2)        # first title line
 GREEN = (4, 6, 8, 10)        # second title line
 CAP = 10                     # height of a capital at scale 1
+MARK = 3.5                   # room for an accent above the first line, at scale 1
 UNITS = 96                   # the same height in brushfont's units
+
+
+def accented(text):
+    """True if the line's capitals carry marks above them."""
+    return not brushfont.TALL.keys().isdisjoint(text)
 
 
 @lru_cache(maxsize=512)
@@ -29,12 +35,14 @@ def line(text, sx, sy, weight=None, soft=False):
     if weight is None:
         # Narrowed and small lines need lighter strokes to stay open.
         weight = max(.85, min(1.2, .55 + .65 * narrow)) * (1 if high > 15 else .96)
-    size = round(brushfont.natural_width(text) * narrow * high / 100) + 8, round(high * 1.3) + 4
-    mask = brushfont.draw(size, brushfont.row(text, 4, 2, high, narrow), weight, .3)
+    top = 2 + (round(high * brushfont.ACCENT / 100) if accented(text) else 0)
+    size = round(brushfont.natural_width(text) * narrow * high / 100) + 8, round(high * 1.3) + 2 + top
+    mask = brushfont.draw(size, brushfont.row(text, 4, top, high, narrow), weight, .3,
+                          brushfont.GLYPHS | brushfont.TALL)
     if not soft:
         mask = mask.point(lambda v: 255 if v >= 120 else 0)
     left, _, right, _ = mask.getbbox()
-    return mask.crop((left, 0, right, mask.height)), round(2 + high * .96)
+    return mask.crop((left, 0, right, mask.height)), round(top + high * .96)
 
 
 def lettering(text, scale=2.0, narrow=.9):
@@ -72,7 +80,7 @@ def fit(labels, halo=2, limit=2.0, squeeze=0.75):
         rows = text.split("|")
         widest = max(native_width(r) for r in rows)
         scale = min(scale, (width - 2 * halo) / widest / squeeze,
-                    (height - 2 * halo) / (len(rows) * (CAP + 3) - 3))
+                    (height - 2 * halo) / (len(rows) * (CAP + 3) - 3 + MARK * accented(rows[0])))
     return scale
 
 
@@ -80,8 +88,13 @@ def brush_mask(text, width, height, scale, halo=2, soft=False, weight=None):
     """Centre a label ('|' = new line) in a width x height mask."""
     out = Image.new("L", (width, height))
     rows = text.split("|")
+    mark = MARK * accented(rows[0])
+    if mark:
+        scale = min(scale, height / (len(rows) * (CAP + 3) - 3 + mark))
     cap, pitch = round(CAP * scale), round((CAP + 3) * scale)
     base = (height - cap - pitch * (len(rows) - 1)) // 2 + cap
+    if mark:                 # lower the text only as far as its accent needs
+        base = max(base, min(cap + round(mark * scale) + halo, height - pitch * (len(rows) - 1) - halo))
     for n, row in enumerate(rows):
         sx = min(scale, (width - 2 * halo) / native_width(row))
         mask, at = line(row, sx, scale, weight, soft)
