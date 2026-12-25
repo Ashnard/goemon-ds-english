@@ -367,7 +367,8 @@ def stamp_sign(view, text, columns, rows, value, font=None, size=None):
         for x in columns:
             view[x, y] = shade
     lines = text.split("|")
-    pitch = len(rows) // len(lines)
+    # Two lines have one clear row between them.
+    pitch = (len(rows) + len(lines) - 1) // len(lines)
     for n, words in enumerate(lines):
         if font:
             points, w, h = small(words, font, size)
@@ -376,7 +377,7 @@ def stamp_sign(view, text, columns, rows, value, font=None, size=None):
         assert w <= len(columns) and h <= pitch, (text, w, h)
         for x, y in points:
             view[columns[0] + (len(columns) - w) // 2 + x,
-                 rows[0] + n * pitch + (pitch - h + 1) // 2 + y] = value
+                 rows[0] + n * pitch + (pitch - h + 1) // 2 * (len(lines) == 1) + y] = value
 
 
 # ----------------------------------------------------------------------- mail
