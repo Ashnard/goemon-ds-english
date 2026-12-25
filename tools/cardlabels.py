@@ -1,11 +1,10 @@
-"""Shared chapter-card ordinal labels: 1st Chapter ... 7th Chapter, Final Chapter.
+"""Shared chapter-card labels: Capítulo 1 ... Capítulo 7, Capítulo final.
 
 The game draws three 64x64 label sprites per card, but the lettering is under
 32 pixels tall.  The label sprites are reshaped to 64x32, which frees half of
-their tiles for the title lines (see cardlayout.py).  Each card uses its own
-prefix ("1st".."7th", "Final") in the left window and the shared "Chapter"
-split across the two right windows.  "Final" is 2 pixels too wide for its
-window, so it reaches into a middle sprite of its own.
+their tiles for the title lines (see cardlayout.py).  All cards share "Capítulo",
+split across the two left windows, and have their own ending ("1".."7", "final")
+in the right one.
 """
 from functools import lru_cache
 import struct
@@ -14,13 +13,13 @@ from PIL import Image
 
 from cardstyle import HALO, RED, lettering, shade
 
-PREFIXES = ("1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "Final")
-SUFFIX = "Chapter"
+ENDINGS = ("1", "2", "3", "4", "5", "6", "7", "final")
+WORD = "Capítulo"
 WINDOW, HEIGHT = 64, 32
-SUFFIX_LEFT_SLOT, SUFFIX_RIGHT_SLOT, FINAL_MIDDLE_SLOT = 8, 9, 10
+WORD_LEFT_SLOT, WORD_RIGHT_SLOT, SPARE_SLOT = 8, 9, 10
 SLOTS = 11
-PREFIX_RIGHT = WINDOW - HALO     # the halo ends at the window edge
-SUFFIX_X = PREFIX_RIGHT + 12     # a normal word space
+WORD_RIGHT = 2 * WINDOW - HALO - 6   # the word ends here
+ENDING_X = 2 * WINDOW + HALO         # the halo starts at the window edge
 
 TILES = 0x120e0                  # first label tile
 SLOT_BYTES = WINDOW * HEIGHT // 2
@@ -38,7 +37,7 @@ LABEL_ENTRIES = {
 @lru_cache(maxsize=1)
 def _layout():
     """Return the masks, their y and the rows where the shading starts and ends."""
-    masks = [lettering(t, 1.9) for t in (*PREFIXES, SUFFIX)]
+    masks = [lettering(t, 1.9, .78 if t == "final" else .9) for t in (*ENDINGS, WORD)]
     boxes = [m.getbbox() for m in masks]
     top, bottom = min(b[1] for b in boxes), max(b[3] for b in boxes)
     ink = bottom - top
@@ -51,24 +50,23 @@ def _layout():
 def _strip(index):
     masks, y, top, baseline = _layout()
     strip = Image.new("L", (WINDOW * 3, HEIGHT))
-    prefix, suffix = masks[index], masks[-1]
-    right = max(PREFIX_RIGHT, prefix.width + HALO)
-    assert SUFFIX_X - right >= 2 * HALO
-    assert SUFFIX_X + suffix.width + HALO <= WINDOW * 3
-    strip.paste(prefix, (right - prefix.width, y))
-    strip.paste(suffix, (SUFFIX_X, y))
+    ending, word = masks[index], masks[-1]
+    assert word.width + HALO <= WORD_RIGHT, word.width
+    assert ENDING_X + ending.width + HALO <= WINDOW * 3, ending.width
+    strip.paste(word, (WORD_RIGHT - word.width, y))
+    strip.paste(ending, (ENDING_X, y))
     return shade(strip, RED, top, baseline)
 
 
 @lru_cache(maxsize=1)
 def sprites():
     """Return the eleven 64x32 label grids."""
-    strips = [_strip(i) for i in range(len(PREFIXES))]
+    strips = [_strip(i) for i in range(len(ENDINGS))]
     left, middle, right = ([[row[x:x + WINDOW] for row in s] for s in strips]
                            for x in range(0, WINDOW * 3, WINDOW))
-    assert all(m == middle[0] for m in middle[:-1]), "shared sprites differ"
-    assert all(r == right[0] for r in right), "shared sprites differ"
-    result = [*left, middle[0], right[0], middle[-1]]
+    assert all(m == middle[0] for m in middle), "shared sprites differ"
+    assert all(m == left[0] for m in left), "shared sprites differ"
+    result = [*right, left[0], middle[0], [[0] * WINDOW for _ in range(HEIGHT)]]
     assert len(result) == SLOTS
     return result
 
@@ -76,18 +74,16 @@ def sprites():
 def start_instruction():
     """mov r8, #x: the sprite origin that centres the average label."""
     masks = _layout()[0]
-    lefts = [PREFIX_RIGHT - m.width for m in masks[:-1]]
-    centre = (sum(lefts) / len(lefts) + SUFFIX_X + masks[-1].width) / 2
+    average = sum(m.width for m in masks[:-1]) / len(ENDINGS)
+    centre = (WORD_RIGHT - masks[-1].width + ENDING_X + average) / 2
     imm = round(128 - centre) + WINDOW // 2
     assert 0 <= imm <= 255
     return 0xe3a08000 | imm
 
 
 def row_slots():
-    """Return the (prefix, suffix_left, suffix_right) slots per chapter row."""
-    last = len(PREFIXES) - 1
-    return [(i, FINAL_MIDDLE_SLOT if i == last else SUFFIX_LEFT_SLOT,
-             SUFFIX_RIGHT_SLOT) for i in range(len(PREFIXES))]
+    """Return the (word_left, word_right, ending) slots per chapter row."""
+    return [(WORD_LEFT_SLOT, WORD_RIGHT_SLOT, i) for i in range(len(ENDINGS))]
 
 
 def writes(env):

@@ -20,6 +20,7 @@ import sys
 
 from cardstyle import line, native_width
 from check_rom import ROOT
+from platefont import lettering as plate_letters
 from pottery import blank, decode_sprite, encode_sprite, letter
 
 CLEAR, GAUGE, SEALS = 979, 982, 1002
@@ -32,11 +33,12 @@ NUMBER = {n: 0x1198 + 0x200 * n for n in range(1, 8)}
 SLOTS = ["dai", "ri", "wa", "ku", None, "a", "bar", "bang"]
 NUMBER_SLOT = 4
 CENTRE = 125                    # row x of the visible screen's centre
+BEFORE, AFTER = "CAPÍTULO", "¡LISTO!"
 LETTER, GAP, SPACE = 13, 3, 9   # widest letter, gaps between letters and words
 
 FIRST_X = 0x7b1e0                # ARM9 offset: mov r8, #0x18 (slot 0 centre x)
 BRANCH_TABLE = 0x7b24c          # ARM9 offset: `b` per slot, slots 0-7
-SEAL_TEXT = {0: "IN", 16: "OUT", 57: "IN|OUT"}
+SEAL_TEXT = {0: "ENTRA", 16: "SALE", 57: "ENTRA|SALE"}
 
 
 def tall(ch):
@@ -48,8 +50,9 @@ def tall(ch):
         if mask.width <= LETTER:
             break
         wide -= .5            # broad stroke ends reach past the letter's width
-    if mask.height > 22:
-        mask = mask.resize((mask.width, 22))
+    limit = 26 if ch in "ÁÉÍÓÚ" else 22
+    if mask.height > limit:
+        mask = mask.resize((mask.width, limit))
     px = mask.load()
     return {(x, y) for y in range(mask.height) for x in range(mask.width) if px[x, y]}
 
@@ -64,7 +67,7 @@ def grow(points):
 
 
 def banner(number):
-    """The 256x32 row for one chapter: gradient ink, white ring, dark edge.
+    """The 256x32 row for one chapter, BEFORE N AFTER: gradient ink, white ring, dark edge.
     Only slot NUMBER_SLOT depends on the number."""
     def size(ch):
         return max(x for x, y in tall(ch)) + 1
@@ -72,9 +75,9 @@ def banner(number):
     def width(word):
         return sum(map(size, word)) + GAP * (len(word) - 1)
 
-    total = width("CHAPTER") + width("CLEAR!") + 2 * SPACE + LETTER
+    total = width(BEFORE) + width(AFTER) + 2 * SPACE + LETTER
     x = CENTRE - total // 2
-    middle = x + width("CHAPTER") + SPACE + LETTER / 2
+    middle = x + width(BEFORE) + SPACE + LETTER / 2
     ink = set()
 
     def put(ch, x):
@@ -83,10 +86,10 @@ def banner(number):
         ink.update((x + i, 27 - high + j) for i, j in points)
         return x + size(ch) + GAP
 
-    for ch in "CHAPTER":
+    for ch in BEFORE:
         x = put(ch, x)
     x += 2 * SPACE + LETTER - GAP
-    for ch in "CLEAR!":
+    for ch in AFTER:
         x = put(ch, x)
     left = round(middle - size(number) / 2)
     assert 32 * NUMBER_SLOT + 2 <= left <= 32 * NUMBER_SLOT + 30 - size(number), left
@@ -115,7 +118,12 @@ def seal(text):
             edge = min(edge, x, 31 - x, y, 31 - y) if not (dx and dy) else edge
             if 0 <= edge < 2:
                 grid[y][x] = 3
-    letter(grid, text, (3, 3, 26, 26), 3, pitch=12)
+    words = text.split("|")
+    for n, word in enumerate(words):
+        ink, wide = plate_letters(word, 26)
+        left, top = 3 + (26 - wide) // 2, (32 - 9 - 12 * (len(words) - 1)) // 2 + 12 * n
+        for x, y in ink:
+            grid[top + y][left + x] = 3
     return grid
 
 
@@ -128,7 +136,7 @@ def writes(files):
     for n, off in NUMBER.items():
         out[(CLEAR, off)] = encode_sprite(banner_cell(str(n), NUMBER_SLOT))
     label = blank(32, 16)
-    letter(label, "BOSS", (0, 0, 32, 15), 2, 9, "Comicoro.ttf", 16)
+    letter(label, "JEFE", (0, 0, 32, 15), 2, 9, "Comicoro.ttf", 16)
     out[(GAUGE, 0x8e8)] = encode_sprite(label)
     for tile, text in SEAL_TEXT.items():
         out[(SEALS, 32 * tile)] = encode_sprite(seal(text))

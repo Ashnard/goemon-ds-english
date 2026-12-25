@@ -16,14 +16,14 @@ import cardlabels
 from cardstyle import GREEN, HALO, PURPLE, lettering, shade
 
 TITLES = [
-    ("GOEMON", "RETURNS?"),
-    ("RAID", "TENGU CULT"),
-    ("CAPTIVE", "SISTER"),
-    ("FESTIVAL", "MYSTERY"),
-    ("YAMATAI", "MASAKADO"),
-    ("LUCKY GODS", "HIDE AND SEEK"),
-    ("GREAT TENGU", "ADMIRAL PERRY"),
-    ("DUEL", "EDO CASTLE"),
+    ("GOEMON", "¿HA VUELTO?"),
+    ("INFILTRADOS", "CULTO TENGU"),
+    ("LA HERMANA", "CAUTIVA"),
+    ("MISTERIO", "DEL FESTIVAL"),
+    ("YAMATAI Y", "MASAKADO"),
+    ("ESCONDITE", "DE DIOSES"),
+    ("DAITENGU", "PERRY"),
+    ("¡DUELO FINAL!", "CASTILLO EDO"),
 ]
 # Sprites per line that an edited PNG in graphics/chapters may use.
 MANUAL_CELLS = [(4, 5), (3, 3), (4, 3), (4, 4), (5, 5), (5, 4), (3, 4), (3, 5)]
