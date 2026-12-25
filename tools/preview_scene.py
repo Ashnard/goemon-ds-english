@@ -1,8 +1,8 @@
 """QA-only montage: show selected real script spans in the opening courtroom."""
 import struct
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
-rom=bytearray((ROOT/"build/goemon-court.nds").read_bytes())
+rom=bytearray(BUILT.read_bytes())
 fat=struct.unpack_from("<I",rom,72)[0]
 def at(index):
     return struct.unpack_from("<I",rom,fat+8*index)[0]

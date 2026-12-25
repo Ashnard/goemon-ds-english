@@ -14,10 +14,9 @@ import sys
 import zipfile
 import zlib
 
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
 CLEAN = ROOT / "rom/goemon.nds"
-BUILT = ROOT / "build/goemon-court.nds"
 
 README = """Goemon DS - English translation, {version}
 
@@ -33,7 +32,7 @@ original file and this patch:
 
 Or, on the command line:
 
-    xdelta3 -d -B 67108864 -s clean.nds {patch} goemon-english.nds
+    xdelta3 -d -B 67108864 -s clean.nds {patch} "{rom}"
 
 Clean dump: {clean_size:,} bytes
     CRC32 {clean_crc}
@@ -44,16 +43,19 @@ Patched game:
     CRC32 {built_crc}
     SHA-1 {built_sha}
 
-Start a fresh game from a cold boot; do not load an old savestate.
+Start a fresh game from a cold boot; do not load an old savestate. To keep a
+normal save from an earlier version, give it the same name as the game file.
 
 TRANSLATED
 Story, towns, shops, storybook, menus, item and boss cards, signs, minigame and
 Goemon Impact graphics, chapter cards and end credits.
 
 KNOWN ISSUES
-- Tested in the DeSmuME emulator. An earlier build was tried on a real DS.
+- Tested in the DeSmuME emulator. Earlier builds were tried on a real DS, where
+  a white flash sometimes shows between dialogue lines. The cause is unknown.
 - Most later story and town scenes were checked as data, not played through.
 - A few signs in the scenery and an officer's handheld prop are in Japanese.
+- The two minigames sent to a second DS are still in Japanese.
 - On the title's Minigames and Options submenus, a sliver of the plaque behind
   shows between the two buttons. The original has the same flaw.
 
@@ -91,7 +93,7 @@ def main(version):
         run(sys.executable, "-X", "utf8", ROOT / "tools" / tool)
     out.mkdir(parents=True)
     stem = f"goemon-ds-english-{version}"
-    patch, rom, again = out / f"{stem}.xdelta", out / f"{stem}.nds", out / "reapplied.tmp"
+    patch, rom, again = out / f"{stem}.xdelta", out / BUILT.name, out / "reapplied.tmp"
     built = BUILT.read_bytes()
     # -N keeps the relocated font referenced from the clean dump; -A drops file names.
     run(xdelta, "-e", "-f", "-N", "-9", "-A", "-B", 67108864, "-s", CLEAN, BUILT, patch)
@@ -104,7 +106,7 @@ def main(version):
     clean = CLEAN.read_bytes()
     clean_crc, clean_md5, clean_sha = digests(clean)
     built_crc, _, built_sha = digests(built)
-    readme = README.format(version=version.upper(), patch=patch.name, clean_size=len(clean),
+    readme = README.format(version=version.upper(), patch=patch.name, rom=rom.name, clean_size=len(clean),
                            clean_crc=clean_crc, clean_md5=clean_md5, clean_sha=clean_sha,
                            built_crc=built_crc, built_sha=built_sha)
     (out / "README.txt").write_text(readme, encoding="utf8", newline="\r\n")

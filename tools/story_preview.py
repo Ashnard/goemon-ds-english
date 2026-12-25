@@ -2,7 +2,7 @@
 import struct
 import sys
 import ndspy.rom
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 from frames import read
 
 
@@ -33,7 +33,7 @@ def main():
             print(*key, found.get(text, "MISSING"), text)
             missing += text not in found
         raise SystemExit(int(bool(missing)))
-    image = bytearray((ROOT/"build/goemon-court.nds").read_bytes())
+    image = bytearray(BUILT.read_bytes())
     rom = ndspy.rom.NintendoDSRom(image)
     show = bytearray()
     expected = []

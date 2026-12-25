@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+BUILT = ROOT / "build/Ganbare Goemon - Tengu Trouble on the Tokaido.nds"
 
 
 def check(listing=ROOT / "rom.sha1"):

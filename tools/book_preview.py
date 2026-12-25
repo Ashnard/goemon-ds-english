@@ -1,7 +1,7 @@
 """QA only. Run a storybook sequence on New Game: chapters 1-8, or 9 for the ending."""
 import argparse
 import struct
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
 
 def sequence(chapter):
@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chapter", type=int, choices=range(1, 10))
     chapter = parser.parse_args().chapter
-    image = bytearray((ROOT/"build/goemon-court.nds").read_bytes())
+    image = bytearray(BUILT.read_bytes())
     fat, = struct.unpack_from("<I", image, 72)
     base, end = struct.unpack_from("<II", image, fat + 8*1624)
     entries = {}

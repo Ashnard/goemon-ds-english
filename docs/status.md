@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 10 (RC10). Checksums, corrections and evidence are in [rc10.md](rc10.md).
+The current release is release candidate 11 (RC11). Checksums, corrections and evidence are in [rc11.md](rc11.md).
 
 ## Translated
 
@@ -43,12 +43,14 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
 - Graphics seen only as rendered images: pottery rank titles and clay choice, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES.
-- Goemon Impact graphics seen only as rendered images: 28 of the 29 mails, the other VS and title cards, VICTORY, DEFEAT, both NO SIGNAL graphics, the item pop-ups, and the release-date and time-trial screen (file 1089), whose place in the game is unknown.
+- Goemon Impact graphics seen only as rendered images: 28 of the 29 mails, the VICTORY and DEFEAT cards, some item pop-ups, and the release-date and time-trial screen (file 1089), whose place in the game is unknown.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware. A build shortly before RC6 was tried on a DS; the storybook faults found there are fixed in RC6 but have only been rechecked in the emulator.
 
 ## Known gaps
 
+- The two games sent to a second DS by SEND MINIGAMES (`mb/impact_sgn.srl`, `mb/quarth_sgn.srl`) are separate programs and are still in Japanese.
+- On a real DS a white flash sometimes shows between dialogue lines. The cause is unknown. In the guard scene at the Yui gate the portrait once stayed the same when the speaker changed; the scene has not been replayed.
 - Architectural signs in the scenery and the officer's handheld prop are still in Japanese.
 - On the title's Minigames and Options submenus, a sliver of the plaque behind shows between the two sub-plaques. The original has the same flaw.
 - Some rare glyph readings, names and short job titles are provisional.

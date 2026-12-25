@@ -7,7 +7,7 @@ importing them preserves palette indices.  Identical repeated graphics share
 one file and manifest.tsv lists every occurrence.  Export defaults to the
 clean original ROM.  Import ignores PNGs that still match that ROM, writes the
 edited ones to translation/graphic_overrides.json and rebuilds
-build/goemon-court.nds.  tools/interface.py honours the overrides.
+the built ROM.  tools/interface.py honours the overrides.
 
 Usage (project root, Pillow installed):
     python -X utf8 tools/textgraphics.py export [--dir graphics] [--rom rom/goemon.nds]

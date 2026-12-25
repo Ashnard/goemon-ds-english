@@ -2,7 +2,7 @@
 from PIL import Image,ImageDraw
 import struct
 from plates import plate_specs
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
 def bank(path):
     with path.open("rb") as f:
@@ -27,7 +27,7 @@ def decode(data,width,widths,offsets):
 
 if __name__=="__main__":
     jp=bank(ROOT/"rom/goemon.nds")
-    en=bank(ROOT/"build/goemon-court.nds")
+    en=bank(BUILT)
     specs=list(plate_specs())
     for page in range(0,len(specs),36):
         group=specs[page:page+36]
