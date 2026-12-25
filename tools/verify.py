@@ -15,7 +15,7 @@ import sys
 import ndspy.rom
 from ndspy import _common
 import check as script_check
-from check_rom import ROOT, check
+from check_rom import BUILT, ROOT, check
 from lettering import CHARS, tile
 from plates import plate_specs, plate_writes
 
@@ -322,4 +322,4 @@ def verify(path):
 
 
 if __name__ == "__main__":
-    verify(Path(sys.argv[1]) if sys.argv[1:] else ROOT/"build/goemon-court.nds")
+    verify(Path(sys.argv[1]) if sys.argv[1:] else BUILT)

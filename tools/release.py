@@ -1,7 +1,7 @@
 """Build, check and package a release into <repo>-releases/<version>/,
 a folder beside the repository.
 
-    python -X utf8 tools/release.py rc1
+    python -X utf8 tools/release.py es-rc1
 
 Runs check, fit, build and verify, makes the xdelta patch, re-applies it to the
 clean dump and compares, then writes a zip holding only the patch and a readme.
@@ -14,56 +14,57 @@ import sys
 import zipfile
 import zlib
 
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
 CLEAN = ROOT / "rom/goemon.nds"
-BUILT = ROOT / "build/goemon-court.nds"
 
-README = """Goemon DS - English translation, {version}
+README = """Goemon DS - Traducción al español latinoamericano, {version}
 
-An unofficial fan translation of "Ganbare Goemon: Tokaidochu Oedo
-Tengurigaeshi no Maki" for the Nintendo DS (A5EJ). This download is a patch.
-It contains no game; you need your own dump.
+Traducción no oficial, hecha por fans, de "Ganbare Goemon: Tokaidochu Oedo
+Tengurigaeshi no Maki" para Nintendo DS (A5EJ). Esta descarga es un parche.
+No contiene el juego; necesitas tu propia copia.
 
-HOW TO APPLY
-Use an xdelta3 patcher, such as Delta Patcher, with your clean dump as the
-original file and this patch:
+CÓMO APLICARLO
+Usa un programa compatible con xdelta3, como Delta Patcher, con tu copia
+limpia como archivo original y este parche:
 
     {patch}
 
-Or, on the command line:
+O desde la línea de comandos:
 
-    xdelta3 -d -B 67108864 -s clean.nds {patch} goemon-english.nds
+    xdelta3 -d -B 67108864 -s clean.nds {patch} "{rom}"
 
-Clean dump: {clean_size:,} bytes
+Copia limpia: {clean_size:,} bytes
     CRC32 {clean_crc}
     MD5   {clean_md5}
     SHA-1 {clean_sha}
 
-Patched game:
+Juego con el parche:
     CRC32 {built_crc}
     SHA-1 {built_sha}
 
-Start a fresh game from a cold boot; do not load an old savestate.
+Empieza una partida nueva; no cargues un savestate antiguo.
 
-TRANSLATED
-Story, towns, shops, storybook, menus, item and boss cards, signs, minigame and
-Goemon Impact graphics, chapter cards and end credits.
+QUÉ ESTÁ TRADUCIDO
+La historia, los pueblos, las tiendas, el libro ilustrado, los menús, las
+tarjetas de objetos y jefes, los letreros, los minijuegos, las batallas de
+Goemon Impact, las tarjetas de capítulo y los créditos. Se conservan los
+honoríficos (-san, -dono, -han).
 
-KNOWN ISSUES
-- Tested in the DeSmuME emulator. An earlier build was tried on a real DS.
-- Most later story and town scenes were checked as data, not played through.
-- A few signs in the scenery and an officer's handheld prop are in Japanese.
-- On the title's Minigames and Options submenus, a sliver of the plaque behind
-  shows between the two buttons. The original has the same flaw.
+PROBLEMAS CONOCIDOS
+- Se probó en el emulador DeSmuME, no en una DS real. En una DS real, versiones
+  anteriores en inglés mostraban a veces un destello blanco entre diálogos.
+- La mayoría de las escenas se revisó como texto, sin jugarlas.
+- Algunos letreros del escenario siguen en japonés.
+- Los dos minijuegos que se envían a otra DS siguen en japonés.
 
-CREDITS
-Fonts: GrapeSoda, Microserif and Comicoro by jeti (fontenddev.com), CC BY 4.0,
-https://creativecommons.org/licenses/by/4.0/, drawn into the game's graphics;
-04B_03 by Yuji Oshimoto, freeware; Impactful Bits and Nano Bits by SpicyGame
-Studios, CC0. This patch is free and may not be sold.
+CRÉDITOS
+Fuentes: GrapeSoda, Microserif y Comicoro de jeti (fontenddev.com), CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/, dibujadas en los gráficos del
+juego; 04B_03 de Yuji Oshimoto, freeware; Impactful Bits y Nano Bits de
+SpicyGame Studios, CC0. Este parche es gratuito y no se puede vender.
 
-This translation was made largely with AI agents, under human direction.
+Esta traducción se hizo en gran parte con agentes de IA, bajo dirección humana.
 """
 
 
@@ -90,8 +91,8 @@ def main(version):
     for tool in ("check.py", "fit.py", "build.py", "verify.py"):
         run(sys.executable, "-X", "utf8", ROOT / "tools" / tool)
     out.mkdir(parents=True)
-    stem = f"goemon-ds-english-{version}"
-    patch, rom, again = out / f"{stem}.xdelta", out / f"{stem}.nds", out / "reapplied.tmp"
+    stem = f"goemon-ds-spanish-{version.removeprefix('es-')}"
+    patch, rom, again = out / f"{stem}.xdelta", out / BUILT.name, out / "reapplied.tmp"
     built = BUILT.read_bytes()
     # -N keeps the relocated font referenced from the clean dump; -A drops file names.
     run(xdelta, "-e", "-f", "-N", "-9", "-A", "-B", 67108864, "-s", CLEAN, BUILT, patch)
@@ -104,7 +105,7 @@ def main(version):
     clean = CLEAN.read_bytes()
     clean_crc, clean_md5, clean_sha = digests(clean)
     built_crc, _, built_sha = digests(built)
-    readme = README.format(version=version.upper(), patch=patch.name, clean_size=len(clean),
+    readme = README.format(version=version.removeprefix("es-").upper(), patch=patch.name, rom=rom.name, clean_size=len(clean),
                            clean_crc=clean_crc, clean_md5=clean_md5, clean_sha=clean_sha,
                            built_crc=built_crc, built_sha=built_sha)
     (out / "README.txt").write_text(readme, encoding="utf8", newline="\r\n")

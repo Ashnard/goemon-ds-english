@@ -1,6 +1,6 @@
 # Traducción al español latinoamericano
 
-Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Rows that are not translated yet are still in English, so the branch always builds.
+Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Everything is translated. The current release is [RC1](es-rc1.md), tag `es-rc1`.
 
 ## Progress
 
@@ -171,3 +171,4 @@ Names of people and bosses are the same as in the English [glossary](../glossary
 
 - **White flash.** On a real DS a white flash sometimes shows between dialogue lines. In the scene at the elder's house in Yui (`ss_demo_a3_n11.dat`) no flash showed in the part compared frame by frame in the emulator (about 500 frames in Spanish, 700 in Japanese). The cause is unknown, and so is whether the Japanese game does it too.
 - **Portrait at the Yui gate** (`ss_demo_a3_n8.dat`). On a real DS the guard's portrait stayed on screen for Goemon's line. The command that changes the portrait is present and the same as in the Japanese file. The scene was not replayed.
+- **Games for a second DS.** `mb/impact_sgn.srl` and `mb/quarth_sgn.srl` are separate programs sent by SEND MINIGAMES. They are still in Japanese, in both translations.

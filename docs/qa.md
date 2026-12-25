@@ -7,7 +7,7 @@ These tools make scratch ROMs or replay button presses to reach a scene quickly.
 `emu.py` is the headless DeSmuME runner from the [translate-retro-game](https://github.com/mtlgames/translate-retro-game) toolkit. Set `$emu` to your copy. It plays a route file in DeSmuME and saves screenshots:
 
 ```powershell
-python -X utf8 $emu build/goemon-court.nds --out work/qa/title --route tools/routes/title.txt --frames 2000 --shot-every 100
+python -X utf8 $emu "build/Ganbare Goemon - Enredo Tengu en el Tokaido.nds" --out work/qa/title --route tools/routes/title.txt --frames 2000 --shot-every 100
 ```
 
 Add `--smoke` with `--frames 900` and no route for a cold-boot check.

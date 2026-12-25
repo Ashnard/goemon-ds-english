@@ -1,6 +1,6 @@
 # Status
 
-The current release is release candidate 8 (RC8). Checksums, screenshots and evidence are in [rc8.md](rc8.md).
+This page describes the English release. For Spanish, see [es.md](es.md) and [es-rc1.md](es-rc1.md).
 
 ## Translated
 

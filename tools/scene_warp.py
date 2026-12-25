@@ -11,12 +11,12 @@ import struct
 import sys
 
 import ndspy.rom
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 
 SCRIPT, OFFSET, SPAN = "ss_demo_a1_n1.dat", 0x17e, 0x3a
 
 
-def main(scene, out, source=ROOT / "build/goemon-court.nds"):
+def main(scene, out, source=BUILT):
     image = bytearray(open(source, "rb").read())
     index = ndspy.rom.NintendoDSRom(bytes(image)).filenames.idOf(SCRIPT)
     fat, = struct.unpack_from("<I", image, 0x48)

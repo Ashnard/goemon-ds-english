@@ -9,11 +9,11 @@ tools/build.py and tools/verify.py keep honoring the manual edits.
 
 Usage (from the project root, with Pillow installed):
     python -X utf8 tools/nameplates.py export [--out nameplates] [--rom rom/goemon.nds]
-    python -X utf8 tools/nameplates.py import [--dir nameplates] [--rom build/goemon-court.nds]
+    python -X utf8 tools/nameplates.py import [--dir nameplates] [--rom ROM]
 
 Import ignores PNGs that still match the clean ROM, so only edited plates change.
 Export defaults to the clean original ROM (original graphics); pass
---rom build/goemon-court.nds to export the current translated graphics.
+--rom with the built ROM to export the current translated graphics.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -25,7 +25,7 @@ import struct
 
 from PIL import Image
 
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 from plates import (
     OVERRIDES,
     _grid,
@@ -284,7 +284,7 @@ def main():
     ex.add_argument("--rom", default=str(ROOT / "rom/goemon.nds"))
     im = sub.add_parser("import", help="reinsert edited nameplate PNGs")
     im.add_argument("--dir", default=str(ROOT / "nameplates"))
-    im.add_argument("--rom", default=str(ROOT / "build/goemon-court.nds"))
+    im.add_argument("--rom", default=str(BUILT))
     args = ap.parse_args()
     if args.command == "export":
         export_plates(args.out, args.rom)

@@ -1,8 +1,8 @@
 """QA only. Dispatch the later hearing in place of the first on a scratch ROM."""
-from check_rom import ROOT
+from check_rom import BUILT, ROOT
 import struct
 
-image=bytearray((ROOT/"build/goemon-court.nds").read_bytes())
+image=bytearray(BUILT.read_bytes())
 fat=struct.unpack_from("<I",image,0x48)[0]
 base=struct.unpack_from("<I",image,fat+8*1458)[0]
 assert struct.unpack_from("<II",image,base+0xa8)==(0x800012b8,0xb02)

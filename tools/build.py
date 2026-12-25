@@ -10,7 +10,7 @@ import storyart
 import storybook
 import ndspy.rom
 from ndspy import _common
-from check_rom import ROOT, check
+from check_rom import BUILT, ROOT, check
 import lettering
 from lettering import CHARS, tile
 from plates import plate_writes
@@ -209,7 +209,7 @@ def build():
     struct.pack_into("<I", rom, 0x80, stop)
     struct.pack_into("<H", rom, 0x15e, _common.crc16(rom[:0x15e]))
     (ROOT/"build").mkdir(exist_ok=True)
-    (ROOT/"build/goemon-court.nds").write_bytes(rom)
+    BUILT.write_bytes(rom)
     print(len(CHARS), "new glyphs")
 
 

@@ -1,109 +1,48 @@
-# Goemon DS English translation
+# Goemon DS en español
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 8 (RC8)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+Traducción al español latinoamericano del juego de Nintendo DS *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). La versión actual es la **release candidate 1 (RC1)**: la historia completa, los pueblos, las tiendas, los minijuegos, los menús, los gráficos con texto y los créditos están en español. Se conservan los honoríficos (-san, -dono, -han).
 
-| Title screen | Storybook | Storybook dialogue | Chapter card |
+The English translation is on the [`master` branch](https://github.com/Ashnard/goemon-ds-english).
+
+| Título | Libro ilustrado | Capítulo | Diálogo |
 | :---: | :---: | :---: | :---: |
-| ![Title screen with a START plaque](docs/screenshots/title.png) | ![Storybook: A calm, sunny afternoon here in Hagure, a town in Great Edo.](docs/screenshots/storybook.png) | ![Ebisumaru in the storybook: Goemon, I went and bought this! It's tasty oden! Want some? Too bad, it's mine!](docs/screenshots/storybook-speaker.png) | ![1st Chapter: Goemon Returns?](docs/screenshots/chapter.png) |
-| **Magistrate Kin'emon** | **Exploring** | **Controls and pause menu** | **Pottery minigame** |
-| ![Kin'emon: You can't play dumb with me! These blossoms...](docs/screenshots/trial.png) | ![Tunnel map with its English sign and item slots](docs/screenshots/tunnel.png) | ![Controls list above the pause menu](docs/screenshots/controls.png) | ![Pottery wheel with the model board, tilt and speed gauges, DONE and REDO](docs/screenshots/pottery.png) |
-| **Impact controls** | **Goemon Impact** | **Impact battle** | **Impact phone mail** |
-| ![Tengu Rock title card above the Impact controls](docs/screenshots/impact-intro.png) | ![VS card: Goemon Impact, west, against Tengu Rock, east](docs/screenshots/impact-versus.png) | ![Impact punches Tengu Rock: 3 hits, above the phone controller](docs/screenshots/impact-battle.png) | ![Mail from Wise Old Man: Open with R PUNCH to start a combo.](docs/screenshots/impact-mail.png) |
+| ![Pantalla de título: Enredo Tengu en el Tokaido](docs/screenshots/es/title.png) | ![Libro: Una tarde tranquila y soleada, aquí en Hagure, un barrio del Gran Edo.](docs/screenshots/es/storybook.png) | ![Capítulo 1: Goemon ¿ha vuelto?](docs/screenshots/es/chapter.png) | ![Goemon: Tal vez sea obra de los mismos que perseguimos.](docs/screenshots/es/dialogue.png) |
+| **Alfarería** | **Goemon Impact** | **Batalla** | **Victoria** |
+| ![Torno de alfarero con el modelo, el tiempo y los botones FIN y OTRA](docs/screenshots/es/pottery.png) | ![Goemon Impact contra el maestro Nabe Dai-Chanko](docs/screenshots/es/impact-versus.png) | ![Impact golpea a Roca Tengu](docs/screenshots/es/impact-battle.png) | ![Victoria contra Dai-Chanko](docs/screenshots/es/impact-victory.png) |
 
-- [RC8 notes](docs/rc8.md): checksums, screenshots and test coverage
-- [Status](docs/status.md): what is done and what is left to check
-- [Decisions](docs/decisions.md): wording and layout choices, and why
-- [Testing scenes](docs/qa.md): how to reach any scene in an emulator
-- [Fonts](docs/fonts.md), [graphics formats](docs/re/graphics.md), [Impact battle files](docs/re/impact.md), [script format](docs/re/scripts.md), [glossary](glossary.md)
-- Earlier releases: [RC7](docs/rc7.md), [RC6](docs/rc6.md), [RC5](docs/rc5.md), [RC4](docs/rc4.md), [RC3](docs/rc3.md), [RC2](docs/rc2.md) (tag `rc2`), [RC1](docs/rc1.md) (tag `rc1`), [Beta 2](docs/beta2.md) (tag `beta2`)
+## Jugar
 
-## Play
+1. Descarga el parche de la [página de la versión](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc1).
+2. Aplícalo con Delta Patcher, u otro programa compatible con xdelta3, a una copia limpia del juego con SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`.
+3. Abre el resultado en un emulador o en tu DS y empieza una partida nueva.
 
-Apply `goemon-ds-english-rc8.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+El repositorio no contiene el juego.
 
-## Build
+## Problemas conocidos
 
-You need Python 3.14 with `ndspy` and `Pillow`, and the clean dump at `rom/goemon.nds`.
+- Se probó en un emulador, no en una DS real, y la mayoría de las escenas se revisó como texto, sin jugarlas.
+- En una DS real, versiones anteriores en inglés mostraban a veces un destello blanco entre diálogos. No se conoce la causa.
+- Algunos letreros del escenario y los dos minijuegos que se envían a otra DS siguen en japonés.
 
-```powershell
-python -X utf8 tools/check.py    # clean dump, byte-identical rebuild
-python -X utf8 tools/fit.py      # dialogue and menus fit their space
-python -X utf8 tools/build.py    # writes build/goemon-court.nds
-python -X utf8 tools/verify.py   # reads everything back, finds stray writes
-```
+Las correcciones son bienvenidas.
 
-To package a release, put an xdelta3 executable in `tools/xdelta3/` and run `python -X utf8 tools/release.py VERSION`. It repeats the checks above, tests the patch and writes `VERSION/` in a releases folder beside the repository (`goemonds-releases/` for a repository in `goemonds/`).
+## Para colaborar
 
-`tools/check.py` is also the pre-commit hook. Enable it in a new clone with `git config core.hooksPath tools/hooks`.
+Los documentos técnicos están en inglés:
 
-## Edit the text
+- [Notas de la RC1](docs/es-rc1.md): archivos, pruebas y lo que falta por ver
+- [Guía de estilo y glosario](docs/es.md)
+- [Cómo llegar a cada escena](docs/qa.md)
+- [Cómo compilar y editar los textos](https://github.com/Ashnard/goemon-ds-english#build): igual que en la versión inglesa, con las tablas de `translation/` de esta rama
 
-The tables in `translation/` hold all the text. Vertical bars separate lines or options.
+`python -X utf8 tools/build.py` crea `build/Ganbare Goemon - Enredo Tengu en el Tokaido.nds`.
 
-| Table | Contents |
-| --- | --- |
-| `dialogue.tsv`, `court.tsv` | Dialogue; `court.tsv` has the two court hearings |
-| `storybook.tsv` | The illustrated storybook |
-| `menus.tsv` | Choices such as Yes/No |
-| `plates.tsv` | Speaker nameplates |
-| `interface.tsv`, `controls.tsv`, `guides.tsv`, `title.txt` | Menus, controls, guide screens, title |
-| `gear.tsv`, `bosses.tsv`, `pottery.tsv` | Item cards, boss cards, pottery minigame |
-| `impact.tsv` | Goemon Impact battles: controller, mails, cards, pop-ups |
-| `locations.tsv`, `towns.tsv`, `stations.tsv` | Signs and route maps |
+## Créditos
 
-- Offsets are hexadecimal positions in the game file.
-- A dialogue page has at most three lines, 160, 160 and 144 pixels wide.
-- The storybook wraps its words by itself; a bar starts a new line. `python -X utf8 tools/storybook.py` prints every page as laid out.
-- Keep the padding spaces in quiz options; those records have a fixed length.
-- `python -X utf8 tools/pages.py ss_demo_a1_n1.dat` lists a script's pages with the Japanese.
+- **Juego original:** Konami, 2005. Esta es una traducción no oficial hecha por fans, sin relación con Konami.
+- **Fuentes:** GrapeSoda, Microserif y Comicoro de [jeti](https://fontenddev.com/fonts/) (CC BY 4.0); 04B_03 de [Yuji Oshimoto](http://www.dsg4.com/04/extra/bitmap/about.html) (gratuita, solo para distribución no comercial); Impactful Bits y Nano Bits de [SpicyGame Studios](https://spicygame.itch.io/fonts) (CC0). Más detalles en [fonts/LICENSES.md](fonts/LICENSES.md).
+- **Herramientas:** [ndspy](https://github.com/RoadrunnerWMC/ndspy), [Pillow](https://python-pillow.org/), [xdelta3](https://github.com/jmacd/xdelta), [DeSmuME](https://desmume.org/) y [translate-retro-game](https://github.com/mtlgames/translate-retro-game).
 
-Chapter-card titles are in `tools/cardlayout.py` and the end credits in `tools/credits.py`.
+## Aviso sobre IA
 
-## Edit the graphics by hand
-
-`nameplates/` and `graphics/` hold the original Japanese graphics as PNGs, named after their English text. Identical graphics share one file, so one edit changes every copy. `(2)` marks different artwork with the same name. Each folder's `manifest.tsv` lists where every file is used. Keep the canvas size and palette.
-
-To start from the English version of a graphic, export the current build to another folder, then copy the PNG you want over the Japanese one:
-
-```powershell
-python -X utf8 tools/nameplates.py export --out work/english/nameplates --rom build/goemon-court.nds
-python -X utf8 tools/textgraphics.py export --dir work/english/graphics --rom build/goemon-court.nds
-```
-
-After editing, put the PNGs back into the game:
-
-```powershell
-python -X utf8 tools/nameplates.py import
-python -X utf8 tools/textgraphics.py import
-```
-
-Files that still match the Japanese original are skipped and keep their generated English art. Edits are stored in `translation/plate_overrides.json` and `translation/graphic_overrides.json`, and later builds use them.
-
-**Guides, chapter cards, end credits and location signs go in as a whole section.** Their files share tiles, so once you edit one, every file still in Japanese in that folder shows in Japanese in the game. Redraw the whole folder, or change the text tables instead.
-
-To undo your edits, run both `export` commands without options, which restores the Japanese PNGs, then import again.
-
-| `graphics/` folder | Files | Canvas | Contents |
-|---|---:|---|---|
-| `interface/` | 61 | 192x48 | Title plaques, file select, pause, options, sound, tabs |
-| `controls/` | 2 | 256x192 | Controls and Impact controls |
-| `guides/` | 6 | 256x192 | Guide screens |
-| `chapters/` | 28 | varies | Chapter-card labels, titles and credits |
-| `credits/` | 25 | 256x192 | End-credit pages |
-| `stations/` | 7 | 256x192 | File-screen route maps |
-| `gear/` | 39 | 64x64 | Item cards |
-| `bosses/` | 14 | 64x64 | Boss cards |
-| `locations/` | 96 | 61x132 | Location signs |
-| `title/` | 1 | 256x192 | Title screen |
-
-`nameplates/` has 102 files on a 72x16 canvas for all 130 speaker labels. The six Hyottoko brothers share one half of their plate, so keep that half identical. An edit that needs more tiles than the original graphic has is rejected; [graphics formats](docs/re/graphics.md) gives the limits.
-
-## Credits
-
-- **Original game:** Konami, 2005. This is an unofficial fan translation, not affiliated with or endorsed by Konami.
-- **Fonts:** GrapeSoda, Microserif and Comicoro by [jeti](https://fontenddev.com/fonts/) (CC BY 4.0); 04B_03 by [Yuji Oshimoto](http://www.dsg4.com/04/extra/bitmap/about.html) (freeware, non-commercial distribution only); Impactful Bits and Nano Bits by [SpicyGame Studios](https://spicygame.itch.io/fonts) (CC0). See [fonts/LICENSES.md](fonts/LICENSES.md).
-- **Tools:** [ndspy](https://github.com/RoadrunnerWMC/ndspy), [Pillow](https://python-pillow.org/), [xdelta3](https://github.com/jmacd/xdelta), [DeSmuME](https://desmume.org/) and [translate-retro-game](https://github.com/mtlgames/translate-retro-game).
-
-## AI disclaimer
-
-This translation, its tools and its documentation were made largely with AI agents, under human direction. Expect some mistakes: most later scenes have not been played through. Corrections are welcome.
+Esta traducción, sus herramientas y su documentación se hicieron en gran parte con agentes de IA, bajo dirección humana. Puede haber errores.
