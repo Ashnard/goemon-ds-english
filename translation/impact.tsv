@@ -49,6 +49,7 @@ pop	special	SP
 pop	shield	INV
 pop	reading	IN MAIL
 pop	full	SPECIAL
+pop	stunned	STUN!
 mail	0	Wise Old Man|Words of Wisdom|Open with R PUNCH to start a combo.|R > L > R  or  R > R > L|will do heavy damage!
 mail	1	Wise Old Man|Words of Wisdom|Watch your signal!|You can't control Impact|when it says NO SIGNAL.
 mail	2	Wise Old Man|Words of Wisdom|Never, ever press the @ button!

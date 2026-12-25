@@ -510,17 +510,17 @@ def versus(text):
     lettering(grid, "WEST", (4, 24, 64, 16), 13, across(WEST), BLACK)
     lettering(grid, "EAST", (188, 24, 64, 16), 13, across(EAST), BLACK)
     lettering(grid, "VS", (92, 40, 76, 48), 38, across(VERSUS), BLACK, 2)
-    for side, colours, x in zip(text.split("/"), (WEST, EAST), (2, 130)):
+    for side, colours, x in zip(text.split("/"), (WEST, EAST), (4, 126)):
         lines = side.split("|")
         # A title such as "TOUCH ROBOT:" is a smaller line above the name.
         lead = lines.pop(0)[:-1] if lines[0][-1] == ":" else None
         # Rows of whole tiles: the cards share one sheet of 1024.
         y = 104
         if lead:
-            lettering(grid, lead, (x, y, 124, 16), 12, across(colours), BLACK)
+            lettering(grid, lead, (x, y, 122, 16), 12, across(colours), BLACK)
             y += 16
         for name in lines:
-            lettering(grid, name, (x, y, 124, 24), 17, across(colours), BLACK)
+            lettering(grid, name, (x, y, 122, 24), 17, across(colours), BLACK)
             y += 24
     return grid
 
@@ -682,6 +682,17 @@ POPS = {530: ("here", slice(0, 1), (0, 0, 32, 16)), 540: ("take", slice(3, 4), (
 FLAME, SPLAT = 11, 1
 
 
+def tiny(grid, points, left, top, shade):
+    """Pixel letters with a white rim."""
+    for i, j in points:
+        for a in (-1, 0, 1):
+            for b in (-1, 0, 1):
+                if 0 <= left + i + a < len(grid[0]):
+                    grid[top + j + b][left + i + a] = RIM
+    for i, j in points:
+        grid[top + j][left + i] = shade(j)
+
+
 def pop(tiles, group, key, part, box):
     text = texts()["pop"][key]
     view = Sprites(tiles, group[part])
@@ -711,19 +722,32 @@ def pop(tiles, group, key, part, box):
         left, top = x + (w - wide + 1) // 2, y + (h - high) // 2
         if w == 16:
             left = 16 - wide         # the plus sign covers the first two columns
-        for i, j in points:
-            for a in (-1, 0, 1):
-                for b in (-1, 0, 1):
-                    if 0 <= left + i + a < view.width:
-                        grid[top + j + b][left + i + a] = RIM
-        for i, j in points:
-            grid[top + j][left + i] = shade(j / high)
+        tiny(grid, points, left, top, lambda j: shade(j / high))
     else:
         lettering(grid, text, box, 12 if key != "ouch" else 15, lambda u, v: shade(v), RIM)
     for j, row in enumerate(grid):
         for i, v in enumerate(row):
             if v:
                 view[i, j] = v
+
+
+# The boss-is-stunned pop-up has its own block: five tiles of a gauge, then the
+# word as one 32x16 sprite.
+STUNNED, STUNNED_WORD = 0x35dc, 5
+
+
+def stunned(tiles):
+    grid = [[0] * 32 for _ in range(16)]
+    shade = ramp(9, 9, 8, 7, 6, 6)
+    text = texts()["pop"]["stunned"]
+    if len(text) < 6:
+        lettering(grid, text, (0, 0, 32, 16), 12, lambda u, v: shade(v), RIM)
+    else:
+        points, wide, high = small(text, "04B_03__.TTF", 8)
+        assert wide <= 30, (text, wide)
+        tiny(grid, points, (32 - wide) // 2, (16 - high) // 2, lambda j: shade(j / high))
+    tiles[32 * STUNNED_WORD:] = b"".join(tiles_of(grid))
+    return tiles
 
 
 def popups(raw):
@@ -736,6 +760,7 @@ def popups(raw):
     for start, (key, part, box) in POPS.items():
         pop(tiles, groups[start], key, part, box)
     out.replace(0xd30, tiles)
+    out.replace(STUNNED, stunned(out.block(STUNNED)))
     return out.finish()
 
 
