@@ -1,0 +1,10 @@
+WHAT'S NEW IN RC13
+RC13 includes the complete English RC12 translation.
+
+- Smoother brush lettering on the title logo, subtitle and wooden menu signs.
+- Rounded outlines and softer edges on all eight chapter cards, including
+  the chapter numbers, titles and small production credits.
+- All changes use the game's existing colors.
+
+Apply this patch directly to a clean Japanese A5EJ dump. Start the game
+from a cold boot. The Mitsuke sign can still overlap some map markers.

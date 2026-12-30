@@ -1,8 +1,8 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). **[Release candidate 12 (RC12)](docs/rc12.md)** adds horizontal signs, compact speaker labels and smoother dialogue lettering to RC11. All eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). **[Release candidate 13 (RC13)](docs/rc13.md)** smooths the lettering on the title screen, main menu and all eight chapter cards. All eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
-**En español:** la traducción al español latinoamericano está en la [rama `es-latam`](https://github.com/Ashnard/goemon-ds-english/tree/es-latam) ([descarga](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc1)).
+**En español:** la traducción al español latinoamericano está en la [rama `es-latam`](https://github.com/Ashnard/goemon-ds-english/tree/es-latam) ([descarga](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc3)).
 
 | Title screen | Storybook | Storybook dialogue | Chapter card |
 | :---: | :---: | :---: | :---: |
@@ -12,7 +12,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 | **Impact controls** | **Goemon Impact** | **Impact battle** | **Impact phone mail** |
 | ![Tengu Rock title card above the Impact controls](docs/screenshots/impact-intro.png) | ![VS card: Goemon Impact, west, against Tengu Rock, east](docs/screenshots/impact-versus.png) | ![Impact punches Tengu Rock: 3 hits, above the phone controller](docs/screenshots/impact-battle.png) | ![Mail from Wise Old Man: Open with R PUNCH to start a combo.](docs/screenshots/impact-mail.png) |
 
-- [RC11 notes](docs/rc11.md): checksums, corrections and test coverage
+- [RC13 notes](docs/rc13.md) with checksums and test coverage, plus [RC12](docs/rc12.md) and [RC11](docs/rc11.md)
 - [Status](docs/status.md): what is done and what is left to check
 - [Decisions](docs/decisions.md): wording and layout choices, and why
 - [Testing scenes](docs/qa.md): how to reach any scene in an emulator
@@ -21,7 +21,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 
 ## Play
 
-Apply `goemon-ds-english-rc12.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Download [the RC13 ZIP](https://github.com/Ashnard/goemon-ds-english/releases/tag/rc13) and apply `goemon-ds-english-rc13.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 

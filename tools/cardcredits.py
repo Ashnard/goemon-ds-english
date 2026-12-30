@@ -30,6 +30,13 @@ def credits(files):
                      size=recommended_size(FALLBACK_FONT))
         for y, row in enumerate(ink):
             for x, value in enumerate(row):
+                if value == 1:
+                    # Keep one-pixel stems white. Soften the inside corners
+                    # of the shadow with the mountain palette's grey steps.
+                    neighbours = sum(ink[j][i] == 15
+                                     for i, j in ((x-1,y),(x+1,y),(x,y-1),(x,y+1))
+                                     if 0 <= i < 160 and 0 <= j < 16)
+                    value = (1, 2, 4, 5, 5)[neighbours]
                 if value:
                     grid[top+y][x] = value
     return {(975, offset): pack(grid, x, y) for offset, x, y in tiles}
