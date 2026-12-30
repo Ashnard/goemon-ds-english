@@ -1,6 +1,6 @@
 # Traducción al español latinoamericano
 
-Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Everything is translated. The current release is [RC3](es-rc3.md), tag `es-rc3`.
+Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Everything is translated. The current release is [RC4](es-rc4.md), tag `es-rc4`.
 
 ## Progress
 

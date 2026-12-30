@@ -7,7 +7,7 @@ import struct
 from stations import strips
 from PIL import Image, ImageDraw
 import brushfont
-from cardstyle import brush_mask, fit, palette, soften, stamp
+from cardstyle import brush_mask, fit, menu_mask, paint_menu, palette, soften, stamp
 from fontrender import bitmap, line_mask
 from pottery import ROW, fill
 
@@ -63,9 +63,9 @@ def pause_letter(ch,wide,high):
     weight=.5 if ch in "AMNRV" else .72
     narrow=1.0
     while True:
-        ink=brushfont.draw((48,high+6),[(ch,8,2,high,narrow,0)],weight,.2)
-        ink=ink.point(lambda v:255 if v>=120 else 0)
-        left,_,right,_=ink.getbbox()
+        ink=brushfont.draw((48,high+6),[(ch,8,2,high,narrow,0)],weight,.2,
+                           detail=16,feather=.22)
+        left,_,right,_=ink.point(lambda v:255 if v>=120 else 0).getbbox()
         if right-left<=wide: return ink.crop((left,2,right,2+high))
         narrow-=.02
 
@@ -95,9 +95,10 @@ def pause_button(text,data,tile):
         for m in letters:
             mask.paste(m,(x,y))
             x+=m.width+1
-    label=[row[3:29] for row in grid[3:29]]
-    stamp(label,mask,1)
-    paste(grid,3,3,label)
+    # All five wave palettes at 0xde28 use 1 for black and 14 for
+    # their lightest dye. Keep narrow stems dark on the coloured waves.
+    mask=mask.point([min(255,round(v*1.24)) for v in range(256)])
+    paint_menu(grid,mask,range(14,0,-1),3,3)
     return grid
 
 def controls(files,base,labels):
@@ -393,9 +394,14 @@ def plaque(style,text,art,scale,files):
         art=[[0]*w for _ in range(h)]
         # The original leaves the right end of the sprites empty.
         stamp(art,brush_mask(text,w*23//25,18,scale),1,[(15,2)],0,OPTION_ROW[text]-9)
+    elif style=="file":
+        # The selected and disabled palettes at 0x8490 and 0x84b0
+        # share the same index order, from dark ink to white paper.
+        art=[[0]*w for _ in range(h)]
+        soften(art,menu_mask(text,w,h,scale,2),1,15,2,palette(files[1453],0x8490))
     elif style=="choice":
         mirrored(art,(10,0,w-4,h),1,10)
-        stamp(art,brush_mask(text,w,h,scale,0),15)
+        paint_menu(art,menu_mask(text,w,h,scale,0),range(1,16))
     elif colours:
         # Like the original, the lettering sits in the upper part of its sprite.
         art=[[0]*w for _ in range(h)]
@@ -542,7 +548,11 @@ def writes(files):
             for j in range(y+1,y+14):
                 for i in range(36,101):
                     if grid[j][i]>3: grid[j][i]=1
-            stamp(grid,brush_mask(text,64,15,1.3,0),15,(),36,y-1)
+            # Only these entries in save.dat's paper palette follow the red ink.
+            mask=menu_mask(text,60,15,1.05,0)
+            mask=mask.crop(mask.getbbox())
+            assert mask.height<=13 and mask.width<=60, text
+            paint_menu(grid,mask,(1,4,8,11,15),68-mask.width//2,y+(15-mask.height)//2)
             for j in range(y//8,(y+14)//8+1):
                 for i in range(4,13):
                     put(bank,(j*32+i)*32,pack(grid,i*8,j*8))
@@ -571,8 +581,12 @@ def writes(files):
                 # The music tab has the widest clean ends of the shared pattern.
                 for t,x in ((0xb4,128),(0xd4,64),(0xf4,0)):
                     paste(art,x,0,unpack(files[bank],start+t*32,64,32))
-            # Only the sound menu's own labels are known to use these palettes.
-            how="shaded" if bank==1065 else "plain" if style in ("title","file") and bank!=1289 else style
+            # Back buttons share the file style but use other palettes.
+            how=style
+            if bank==1065:
+                how="shaded"
+            elif style in ("title","file") and bank not in (1289,1453):
+                how="plain"
             grid=title_label(text,art,palette(files[bank],0x2c640)) if bank==1061 else plaque(how,text,art,
                         game_scale(text) if style=="game" else scales[key],files)
         else:

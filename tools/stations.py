@@ -19,11 +19,20 @@ def panel(name, w, h):
     y0 = 1 + (h-2 - bw) // 2
     for y in range(bh):
         for x in range(bw):
-            if mp[x, y]:
+            # Keep the tiny station lettering at native resolution. Use
+            # the map's ochre shades to soften stair steps between stems.
+            value = 1 if mp[x, y] else 14
+            if value == 14:
+                sides = sum(bool(mp[i, j]) for i, j in
+                            ((x-1,y), (x+1,y), (x,y-1), (x,y+1))
+                            if 0 <= i < bw and 0 <= j < bh)
+                if sides >= 2:
+                    value = 10
+            if value != 14:
                 gx = x0 + (bh - 1 - y)
                 gy = y0 + x
                 if 0 < gx < w-1 and 0 < gy < h-1:
-                    grid[gy][gx] = 1
+                    grid[gy][gx] = value
     return grid
 
 def strips(d):

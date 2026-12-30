@@ -125,6 +125,28 @@ def brush_mask(text, width, height, scale, halo=2, soft=False, weight=None):
     return out
 
 
+def menu_mask(text, width, height, scale, halo=1):
+    """Recover linear coverage from brush_mask's self-masked paste.
+
+    Favor solid ink on the small menu labels so thin stems survive.
+    """
+    mask = brush_mask(text, width, height, scale, halo, soft=True)
+    return mask.point([round(255 * (v / 255) ** .40) for v in range(256)])
+
+
+def paint_menu(grid, mask, ramp, x=0, y=0):
+    """Blend through a shared palette ramp, including dimmed button states."""
+    levels = {v: i for i, v in enumerate(ramp)}
+    px = mask.load()
+    for j in range(mask.height):
+        row = grid[y+j]
+        for i in range(mask.width):
+            a = px[i, j]
+            if a:
+                start = levels.get(row[x+i], 0)
+                row[x+i] = ramp[start + round((len(ramp)-1-start)*a/255)]
+
+
 def grown(mask, n):
     """Grow a mask by n pixels with rounded corners."""
     for step in range(n):
