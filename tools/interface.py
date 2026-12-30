@@ -219,9 +219,9 @@ def logo(d):
     for ch,(y,high,narrow,tilt) in zip(name,LOGO_LETTERS):
         letters.append((ch,x,y,high,narrow,tilt))
         x+=brushfont.LOGO[ch][0]*narrow*high/100+LOGO_GAP
-    big=brushfont.draw(image.size,letters,.95,.4,glyphs=brushfont.LOGO)
+    big=brushfont.draw(image.size,letters,.95,.4,glyphs=brushfont.LOGO,detail=12,feather=.22)
     small=brushfont.draw(image.size,[l for text,at in zip(lines,SUBTITLE,strict=True)
-                                     for l in brushfont.row(text,*at)],.95,.35)
+                                     for l in brushfont.row(text,*at)],1,.35,detail=16,feather=.27)
     # Soft edges are blended with the emblem and matched to its own palette.
     flat=image.getpalette()
     colour=[tuple(flat[3*i:3*i+3]) for i in range(256)]
@@ -231,7 +231,7 @@ def logo(d):
         return [(mask,Image.new("RGB",image.size,colour[INK if dark else WHITE])) for mask,dark in layers]
     layers=flat_layers(brushfont.raised(big))
     for letter in letters:
-        mask=brushfont.draw(image.size,[letter],.95,.4,glyphs=brushfont.LOGO)
+        mask=brushfont.draw(image.size,[letter],.95,.4,glyphs=brushfont.LOGO,detail=12,feather=.22)
         layers+=brushfont.painted(mask,LOGO_FIRE,LOGO_SHINE)
     layers+=flat_layers([(brushfont.grow(small,1.3),False),(small,True)])
     layers=[(mask.load(),paint.load()) for mask,paint in layers]
@@ -274,7 +274,7 @@ def logo(d):
 # Title plaques: cream lettering on a dark edge; the others are the reverse.
 PALE_TITLES={"MINIJUEGOS","OPCIONES","JEFES","IMPACT"}
 
-def title_label(text,art):
+def title_label(text,art,colours):
     """One wooden plaque of the title screen, over the empty plank."""
     h,w=len(art),len(art[0])
     main=w>=120
@@ -291,18 +291,24 @@ def title_label(text,art):
     x=centre-natural*narrow/2
     # Condensed lines need lighter strokes to keep the letters open.
     weight=max(.8,min(1.1,1.1*narrow+.15))
-    ink=brushfont.draw((w,h),brushfont.row(text,x,middle-high/2,high,narrow),weight,.35)
+    ink=brushfont.draw((w,h),brushfont.row(text,x,middle-high/2,high,narrow),
+                       weight,.35,detail=16,feather=.36)
     rim=brushfont.grow(ink,2).load()
     ink=ink.load()
-    # Dark to light in the plaque palette; the main menu's light is cream.
-    ramp=[1,3,5,8,13,14 if main else 15]
-    level=[0,55,110,140,217,235]
+    # Use the plank's warm shades from shadow through cream. The plank
+    # animates separately, so fade the rim towards mid-brown at its edge.
+    ramp=(1,2,3,5,8,11,12,13,14) if main else (1,2,3,5,8,12,13,14,15)
+    levels=[sum(colours[i]) for i in ramp]
+    shades=[ramp[min(range(len(ramp)),key=lambda i:abs(levels[i]-v*levels[-1]/255))]
+            for v in range(256)]
+    pale=text in PALE_TITLES
     grid=[[0]*w for _ in range(h)]
     for y in range(h):
         for x in range(w):
-            if rim[x,y]<128: continue
-            light=ink[x,y] if text in PALE_TITLES else 255-ink[x,y]
-            grid[y][x]=ramp[min(range(6),key=lambda i:abs(level[i]-light*235/255))]
+            a=rim[x,y]
+            if a<55: continue
+            light=ink[x,y] if pale else 255-ink[x,y]
+            grid[y][x]=shades[(light*a+116*(255-a))//255]
     return grid
 
 def mirrored(grid,box,x0,x1):
@@ -567,7 +573,7 @@ def writes(files):
                     paste(art,x,0,unpack(files[bank],start+t*32,64,32))
             # Only the sound menu's own labels are known to use these palettes.
             how="shaded" if bank==1065 else "plain" if style in ("title","file") and bank!=1289 else style
-            grid=title_label(text,art) if bank==1061 else plaque(how,text,art,
+            grid=title_label(text,art,palette(files[bank],0x2c640)) if bank==1061 else plaque(how,text,art,
                         game_scale(text) if style=="game" else scales[key],files)
         else:
             grid=[[colors[style][2]]*w for _ in range(h)]

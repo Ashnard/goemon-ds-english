@@ -1,7 +1,7 @@
 """Build, check and package a release into <repo>-releases/<version>/,
 a folder beside the repository.
 
-    python -X utf8 tools/release.py es-rc2
+    python -X utf8 tools/release.py es-rc3
 
 Runs check, fit, build and verify, makes the xdelta patch, re-applies it to the
 clean dump and compares, then writes a zip holding only the patch and a readme.
@@ -52,7 +52,7 @@ Goemon Impact, las tarjetas de capítulo y los créditos. Se conservan los
 honoríficos (-san, -dono, -han).
 
 PROBLEMAS CONOCIDOS
-- La RC2 se probó en DeSmuME. En una DS real se han observado en versiones
+- La RC3 se probó en DeSmuME. En una DS real se han observado en versiones
   anteriores un destello blanco entre diálogos y un retrato incorrecto en Yui.
 - La mayoría de las escenas se revisó como texto, sin jugarlas.
 - Algunos letreros del escenario siguen en japonés.

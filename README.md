@@ -1,6 +1,6 @@
 # Goemon DS en español
 
-Traducción al español latinoamericano del juego de Nintendo DS *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). La versión actual es la **release candidate 2 (RC2)**: la historia completa, los pueblos, las tiendas, los minijuegos, los menús, los gráficos con texto y los créditos están en español. Se conservan los honoríficos (-san, -dono, -han).
+Traducción al español latinoamericano del juego de Nintendo DS *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). La **RC3** suaviza las letras del menú principal, la pantalla de título y los ocho capítulos. La historia completa, los pueblos, las tiendas, los minijuegos, los menús, los gráficos con texto y los créditos están en español. Se conservan los honoríficos (-san, -dono, -han).
 
 The English translation is on the [`master` branch](https://github.com/Ashnard/goemon-ds-english).
 
@@ -12,7 +12,7 @@ The English translation is on the [`master` branch](https://github.com/Ashnard/g
 
 ## Jugar
 
-1. Descarga el parche de la [página de la versión](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc2).
+1. Descarga el parche de la [página de la versión](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc3).
 2. Aplícalo con Delta Patcher, u otro programa compatible con xdelta3, a una copia limpia del juego con SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`.
 3. Abre el resultado en un emulador o en tu DS y empieza una partida nueva.
 
@@ -20,7 +20,7 @@ El repositorio no contiene el juego.
 
 ## Problemas conocidos
 
-- La RC2 se probó en DeSmuME. La mayoría de las escenas se revisó como texto, sin jugarlas.
+- La RC3 se probó en DeSmuME. La mayoría de las escenas se revisó como texto, sin jugarlas.
 - En una DS real se han observado en versiones anteriores un destello blanco entre diálogos y un retrato incorrecto en Yui.
 - Algunos letreros del escenario y los dos minijuegos que se envían a otra DS siguen en japonés.
 
@@ -28,9 +28,9 @@ Las correcciones son bienvenidas.
 
 ## Para colaborar
 
-Los documentos técnicos están en inglés:
+Las notas de la versión están en español y las guías técnicas están en inglés.
 
-- [Notas de la RC2](docs/es-rc2.md): archivos, pruebas y lo que falta por ver
+- [Notas de la RC3](docs/es-rc3.md) con los archivos y las pruebas realizadas
 - [Guía de estilo y glosario](docs/es.md)
 - [Cómo llegar a cada escena](docs/qa.md)
 - [Cómo compilar y editar los textos](https://github.com/Ashnard/goemon-ds-english#build): igual que en la versión inglesa, con las tablas de `translation/` de esta rama

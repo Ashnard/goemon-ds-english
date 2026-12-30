@@ -47,20 +47,43 @@ def line(text, sx, sy, weight=None, soft=False):
 
 def lettering(text, scale=2.0, narrow=.9):
     """Return a card-size mask cropped sideways, with the full line height."""
-    return line(text, scale * narrow, scale, 1.08)[0]
+    return line(text, scale * narrow, scale, 1.08, soft=True)[0]
 
 
 def shade(mask, ramp, top, bottom):
     """Colour a mask with ramp between rows top and bottom, plus the halo."""
-    border = mask.filter(ImageFilter.MaxFilter(5))
-    edge = border.filter(ImageFilter.MaxFilter(3))
+    # env_eyecatch palettes 0x1f8e0 and 0x1f900. Keep the transitions
+    # within the ink's hue. Neither palette has a neutral grey ramp.
+    blends = {RED: (15, 13, 12, 11, 9), PURPLE: (15, 13, 11, 7),
+              GREEN: (15, 14, 12, 9)}
+    tints = blends[ramp]
+    # Muted colours for partial outline coverage against the pale sky.
+    outline = {RED: (12, 10, 8), PURPLE: (13, 11, 7), GREEN: (14, 9, 4)}[ramp]
+    border = brushfont.grow(mask, 1.75)
+    edge = brushfont.grow(mask, HALO)
     m, b, e = mask.load(), border.load(), edge.load()
     grid = []
     for y in range(mask.height):
         step = (y - top) * len(ramp) // (bottom - top)
         ink = ramp[max(0, min(len(ramp) - 1, step))]
-        grid.append([ink if m[x, y] else BORDER if b[x, y] else
-                     EDGE if e[x, y] else 0 for x in range(mask.width)])
+        row = []
+        for x in range(mask.width):
+            coverage = m[x, y]
+            if coverage:
+                # Bias towards solid ink to retain the narrow brush tips.
+                v = ink if coverage >= 185 else tints[coverage * len(tints) // 185]
+            elif b[x, y] >= 208:
+                v = BORDER
+            else:
+                dark = e[x, y] - b[x, y]
+                if dark < 40:
+                    v = BORDER if b[x, y] else 0
+                elif dark >= 192:
+                    v = EDGE
+                else:
+                    v = outline[(dark - 40) * 3 // 152]
+            row.append(v)
+        grid.append(row)
     return grid
 
 
