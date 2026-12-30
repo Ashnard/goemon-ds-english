@@ -376,7 +376,7 @@ def plaque(style,text,art,scale,files):
                 for y in range(h-5-roof,h-5):
                     window=x%3==1 and (h-y)%3==0 and (x*7+y*5)%11<7
                     art[y][x]=6 if window else 1
-        mask=brush_mask(text,x1-x0,h-10-2*city,scale,soft=True,
+        mask=menu_mask(text,x1-x0,h-10-2*city,scale,2,
                         weight=1.2 if city else 1 if text in RAYS else None)
         soften(art,mask,1,15,2,colours,x0,5)
     elif style=="tab":
@@ -384,16 +384,17 @@ def plaque(style,text,art,scale,files):
             mirrored(art,(30,3,160,21),8,30)
         else:
             for y in range(4,20): art[y][10:78]=[art[y][9]]*68
-        soften(art,brush_mask(text,w-24,24,scale,soft=True),1,15,2,colours,8)
+        soften(art,menu_mask(text,w-24,24,scale,2),1,15,2,colours,8)
     elif style=="heading":
         ramp=row_ramp([row[24:136] for row in art],{0,1,2,3,15})
         art=[[row[0]]*w for row in art]
-        mask=brush_mask(text,w-10,26,scale,soft=True,weight=.95)
+        mask=menu_mask(text,w-10,26,scale,2,weight=.95)
         soften(art,mask,ramped(ramp,mask),1,2,colours,5)
     elif style=="option":
         art=[[0]*w for _ in range(h)]
         # The original leaves the right end of the sprites empty.
-        stamp(art,brush_mask(text,w*23//25,18,scale),1,[(15,2)],0,OPTION_ROW[text]-9)
+        mask=menu_mask(text,w*23//25,18,scale,2)
+        soften(art,mask,1,15,2,palette(files[1289],0x11df0),0,OPTION_ROW[text]-9)
     elif style=="file":
         # The selected and disabled palettes at 0x8490 and 0x84b0
         # share the same index order, from dark ink to white paper.
@@ -405,7 +406,9 @@ def plaque(style,text,art,scale,files):
     elif colours:
         # Like the original, the lettering sits in the upper part of its sprite.
         art=[[0]*w for _ in range(h)]
-        soften(art,brush_mask(text,w,24,scale,soft=True),SPEAKER.get(text,1),15,2,colours)
+        # Plain Back buttons elsewhere share a caption with the Options tab.
+        mask=menu_mask(text,w,24,scale,2) if style=="title" else brush_mask(text,w,24,scale,soft=True)
+        soften(art,mask,SPEAKER.get(text,1),15,2,colours)
     else:
         ramp=row_ramp(art,{0,1,15}) if style=="shaded" else [1]
         art=[[0]*w for _ in range(h)]

@@ -125,12 +125,12 @@ def brush_mask(text, width, height, scale, halo=2, soft=False, weight=None):
     return out
 
 
-def menu_mask(text, width, height, scale, halo=1):
+def menu_mask(text, width, height, scale, halo=1, weight=None):
     """Recover linear coverage from brush_mask's self-masked paste.
 
     Favor solid ink on the small menu labels so thin stems survive.
     """
-    mask = brush_mask(text, width, height, scale, halo, soft=True)
+    mask = brush_mask(text, width, height, scale, halo, soft=True, weight=weight)
     return mask.point([round(255 * (v / 255) ** .40) for v in range(256)])
 
 
