@@ -1,0 +1,15 @@
+WHAT'S NEW IN RC12
+This English release candidate includes RC11 and the following visual updates. Apply
+the patch directly to a clean Japanese A5EJ dump.
+
+- All 96 location signs now read horizontally. Long names can wrap.
+- The seven town choices use two rows and retain left/right navigation.
+- Location and town lettering uses smoother edges.
+- All 130 speaker labels use a compact brush font with a white outline.
+- Dialogue uses smoother, slightly bolder strokes than the first
+  antialiasing preview. Spacing and line breaks are unchanged.
+
+PLAYTEST NOTES
+Please check speaker labels against their portraits, especially in later
+chapters. The Mitsuke sign can cover part of the top map markers. If you
+report a problem, include the chapter, location and a screenshot.

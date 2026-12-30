@@ -46,7 +46,7 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - The controls screens keep their artwork too: the same console drawing and red seals, and on IMPACT CONTROLS the red GOEMON and blue IMPACT plaques (ゴエモン操作, インパクト操作).
 - STEREO is red and MONO blue-grey, as in the original.
 - The guide screens keep the brush drawing of the console, the paper title strip and the red button seals. The drawing is rebuilt from the five guides and the controls screen, which share it, because each one covers a different part with text; what none of them shows is blended in.
-- Location and town signs use the brush letters, fitted into the part of the sign that stays visible above the dialogue box. Long place names split into two columns where the Japanese name divides (SHINA|GAWA); names that would still be too small use a plain pixel alphabet. The Tengu Cult signs read TENGU BRANCH and TENGU HOME, because the full name does not fit.
+- Location and town signs read left to right on horizontal boards with the original border and brush capitals. Long location names can wrap at a word boundary. Town names stay on one line. The Tengu Cult signs read TENGU BRANCH and TENGU HOME.
 - The pause buttons use black brush letters on the coloured wave pattern, as in the original. ITEM is singular because five letters filled the button too tightly.
 - Other small text keeps the 16 px or smaller faces: its boxes have no room for more.
 
@@ -69,6 +69,6 @@ Natural English, official English names where they exist and Hepburn otherwise. 
 - The pixel fonts in `fonts/` are drawn only at native size. Large lettering is hand-drawn. See [fonts.md](fonts.md).
 - Labels shown together share one face and size.
 - Small Japanese sub-captions stay blank on purpose: the ミニゲーム/サウンド/データ headers and the GAME OVER sub-line.
-- Nameplates use one hand-drawn alphabet at one size, `tools/platefont.py`. Suzu, Guest and Bushi have a 16 px plate and use narrower letters of the same height.
+- All 130 nameplates use compact brush letters and an antialiased transition to the white outline. The tightest names use individually fitted strokes, including Suzu, Guest and Bushi on 16 px plates.
 - Nameplate corrections: 織田さん MR. ODA (was MR. KANDA; neighbours call him Oda), 今川さん MR. IMAGAWA, 萬屋だんな and おかみ SHOPKEEPER and SHOP LADY (were BATH CLERK and BATH OWNER), 飯屋おかみ DINER LADY (was COOK), 呉服屋だんな and おかみ KIMONO DEALER and KIMONO LADY (were CLOTH DEALER and CLOTHIER), 棟梁 BUILDER (was SAILOR), かご屋 BEARER (was PORTER), すりすり地蔵 RUBBING JIZO, 旅人 TRAVELER (was HIKER), 新世代 NEW GEN (was NEW AGE).
 - `graphics/` and `nameplates/` hold the Japanese originals, so that hand edits start from the original art.

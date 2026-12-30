@@ -20,7 +20,21 @@ Add `--smoke` with `--frames 900` and no route for a cold-boot check.
 | `chapter-card.txt` | Any chapter card, with the script below |
 | `scene-warp.txt` | The scene chosen with `scene_warp.py` |
 
+## Compact brush nameplates
+
+Cold boot the built ROM with `--out work/brush-test/final --route tools/routes/ui.txt --frames 14100 --shot-every 150 --state-every 6000`. Frames 5550, 7500, 7650 and 13050 show Kin'emon, Goemon, Ebisumaru and Yae.
+
+Run `python tools/plate_tour.py` to decode all 130 labels from the ROM and generate the staging script. Run the same ROM with `--out work/brush-test/tour --state-in work/brush-test/final/s006000.dst --script work/brush-test/tour.lua --frames 390 --shot-every 3`. Then run `python tools/plate_tour.py --check` to check each visible label pixel against the portrait palette. This tests graphics on a shared courtroom portrait, leaving individual portrait placement to playtesting.
+
 ## Jump to a scene
+
+### Town maps
+
+Cold boot the current ROM with `--route tools/routes/ui.txt --frames 3000 --state-every 500`. Resume the resulting `s003000.dst` with a fresh output directory and `--state-in PATH/s003000.dst --route tools/routes/town-enter.txt --script tools/lua/town_warp.lua --var MAP=10800 --frames 400 --shots 400`. This overrides the opening destination before the game loads the map. It keeps new-game progress and inventory.
+
+Use 10800 for Hagure, 20200 for Kanagawa, 30801 for Yui Ninja Village, 40202 for Ejiri, 50300 for Mitsuke, 60300 for Fujikawa and 71000 for Kyoto.
+
+### Other scenes
 
 | Command | Result |
 | --- | --- |

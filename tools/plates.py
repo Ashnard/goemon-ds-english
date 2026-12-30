@@ -1,7 +1,7 @@
 """Court/character speaker nameplates in env_sub_chara.dat. OAM stores right sprite first."""
 import json
 from check_rom import ROOT
-from platefont import lettering
+from platebrush import grid as _grid
 
 OVERRIDES = ROOT / "translation/plate_overrides.json"
 
@@ -21,22 +21,6 @@ PLATES = {
     0x1705c: ("Horohoro Monk", 64),
     0x17ff0: ("Mr. Goemon", 64),
 }
-
-def _grid(name, width):
-    ink, wide = lettering(name, width)
-    if name.startswith("Hyottoko ") and name[-1].isdigit():
-        # Six labels share one left sprite, so they must start at the same x.
-        wide = lettering("Hyottoko 2", width)[1]
-    left = (width - wide) // 2
-    grid = [[0]*width for _ in range(16)]
-    for i, j in ink:
-        for y in range(j+1, j+4):
-            for x in range(max(0, left+i-1), min(width, left+i+2)):
-                grid[y][x] = 15
-    for i, j in ink:
-        grid[j+2][left+i] = 1
-    return grid
-
 
 def _serialize(grid, begin, width):
     buf = bytearray()

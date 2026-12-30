@@ -46,7 +46,7 @@ Patched game:
 Start a fresh game from a cold boot; do not load an old savestate. To keep a
 normal save from an earlier version, give it the same name as the game file.
 
-TRANSLATED
+{changes}TRANSLATED
 Story, towns, shops, storybook, menus, item and boss cards, signs, minigame and
 Goemon Impact graphics, chapter cards and end credits.
 
@@ -106,7 +106,9 @@ def main(version):
     clean = CLEAN.read_bytes()
     clean_crc, clean_md5, clean_sha = digests(clean)
     built_crc, _, built_sha = digests(built)
-    readme = README.format(version=version.upper(), patch=patch.name, rom=rom.name, clean_size=len(clean),
+    notes = ROOT / "docs" / f"{version}-changes.txt"
+    changes = notes.read_text(encoding="utf8").strip() + "\n\n" if notes.exists() else ""
+    readme = README.format(version=version.upper(), changes=changes, patch=patch.name, rom=rom.name, clean_size=len(clean),
                            clean_crc=clean_crc, clean_md5=clean_md5, clean_sha=clean_sha,
                            built_crc=built_crc, built_sha=built_sha)
     (out / "README.txt").write_text(readme, encoding="utf8", newline="\r\n")

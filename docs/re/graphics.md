@@ -28,7 +28,7 @@ The nameplates are shared across scenes. `tools/platefont.py` draws every name w
 
 Hand edits go through `tools/nameplates.py`; the workflow is in the [README](../../README.md#edit-the-graphics-by-hand). Each PNG is a 72x16 transparent canvas with the plate anchored top-left. `nameplates/manifest.tsv` lists the pieces and every offset group. Edited pieces are stored in `translation/plate_overrides.json` and laid over the generated plates by `tools/build.py` and `tools/verify.py`.
 
-The vertical location signs come from env_sub_ko04f.dat, file 1007; see [Location and town signs](#location-and-town-signs-toolssignspy).
+The location signs come from env_sub_ko04f.dat, file 1007. See [Location and town signs](#location-and-town-signs-toolssignspy).
 
 ## Interface and title graphics
 
@@ -97,7 +97,11 @@ Many files keep 16-colour palettes (32 bytes) right beside the tiles they colour
 
 ## Location and town signs (`tools/signs.py`)
 
-Both kinds use stacked brush capitals in one or two columns, or pixel capitals for the longest names. The dialogue box covers the location signs from about 65 px below their top edge, so the build stops if a name does not fit above that; the formats are in the module's header. `translation/locations.tsv` and `translation/towns.tsv` hold the names (`|` splits columns).
+Both sign sets use the supersampled brush mask. The original 120 cutoff determines layout bounds. Inside those bounds, edge pixels use intermediate shades from the existing board and lettering palette (indices 1–15). The frame and transparent inset stay sharp.
+
+The 96 generated location signs extend left from the original upper-right corner. The board and brush lettering share up to three sprites. Single lines use a 24 px high board and two lines use 32 px. In `translation/locations.tsv`, `|` marks a space where the name can wrap if it would exceed 96 px. Keep single words together. The manual PNG override still uses the original vertical layout.
+
+The seven town names in `translation/towns.tsv` are choices in a single menu. Overlay 8 at offset `0x15718` creates seven sprites at x = 20 + 36n, y = 48. The selected sprite rises 12 pixels. Their cells in `env_sub_ko05c.dat` (1008) change from 32×64 to 64×32 and offset the sprites into two rows of three and four. Left and right still follow the original order. Each sign uses 32 tiles in `env_sub_ko05f.dat` (1009). Run `python -X utf8 tools/signs.py preview` to compare both sets against the originals in `work/signs/`.
 
 ## Finding sprite layouts
 

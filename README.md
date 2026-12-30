@@ -1,6 +1,6 @@
 # Goemon DS English translation
 
-An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). The current build is the **release candidate 11 (RC11)**: all eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
+An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki* (A5EJ). **[Release candidate 12 (RC12)](docs/rc12.md)** adds horizontal signs, compact speaker labels and smoother dialogue lettering to RC11. All eight chapters, the ending, towns, shops, minigames, menus, text graphics and end credits are in English.
 
 **En español:** la traducción al español latinoamericano está en la [rama `es-latam`](https://github.com/Ashnard/goemon-ds-english/tree/es-latam) ([descarga](https://github.com/Ashnard/goemon-ds-english/releases/tag/es-rc1)).
 
@@ -21,7 +21,7 @@ An English translation of the Nintendo DS game *Ganbare Goemon: Tōkaidōchū Ō
 
 ## Play
 
-Apply `goemon-ds-english-rc11.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
+Apply `goemon-ds-english-rc12.xdelta` to a clean A5EJ dump with SHA-1 `a90e1c3491a3120567385245fdb7302c9866fcd4`, then open the result in a DS emulator. ROMs, patches and other build output are not in Git.
 
 ## Build
 

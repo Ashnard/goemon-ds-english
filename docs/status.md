@@ -1,6 +1,8 @@
 # Status
 
-The current release is release candidate 11 (RC11). Checksums, corrections and evidence are in [rc11.md](rc11.md).
+The local [release candidate 12 (RC12)](rc12.md) builds on [RC11](rc11.md).
+
+The working build has 96 horizontal location signs and seven horizontal town menu choices. All 96 location signs passed sprite reconstruction checks. DeSmuME showed COURT, JAIL and TUNNEL in gameplay. The [town warp](qa.md#town-maps) verified all seven town maps and their upper-right labels. Yui uses YUI NINJA VILLAGE on two lines. The Mitsuke label partly covers red map markers at the top edge. The separate town-selection menu was tested during the opening scene.
 
 ## Translated
 
@@ -42,7 +44,8 @@ Text graphics are also done: title, menus, guides, route maps, chapter cards, th
 ## Still to check
 
 - A normal playthrough. Most story and NPC pages have been checked as data, not in play. That includes the quiz branches and the shop menu in `ss_demo_a1_n11.dat`.
-- Graphics seen only as rendered images: pottery rank titles and clay choice, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, town signs, most nameplates, item, boss and minigame cards, every guide screen except PLAY MINIGAMES.
+- All 130 compact brush nameplates passed the staged DeSmuME pixel check. Kin'emon, Goemon, Ebisumaru and Yae were also checked in normal dialogue. Other portrait placements still need playtesting.
+- Graphics seen only as rendered images: pottery rank titles and clay choice, GREAT and GOOD stamps, the IMPACT and SPACE MANBOW plaques, the title's BOSS, IMPACT and TEST planks, BOSS label on the health gauge, item, boss and minigame cards, every guide screen except PLAY MINIGAMES.
 - Goemon Impact graphics seen only as rendered images: 28 of the 29 mails, the VICTORY and DEFEAT cards, some item pop-ups, and the release-date and time-trial screen (file 1089), whose place in the game is unknown.
 - Plasma's festival clue (`ss_purazuma.dat` at 18A8).
 - Real hardware. A build shortly before RC6 was tried on a DS; the storybook faults found there are fixed in RC6 but have only been rechecked in the emulator.

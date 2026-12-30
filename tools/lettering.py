@@ -50,15 +50,19 @@ def glyph(ch):
     """(step to the next letter, 16 rows of ink levels 0-15)."""
     if ch in BLANKS:
         return BLANKS[ch], ((0,) * 8,) * 16
-    image = brushfont.draw((24, 16), [(ch, 3, TOP, HIGH, NARROW, 0)], soft=.3)
-    left, _, right, _ = image.point(lambda v: 255 if v > 70 else 0).getbbox()
+    strokes = [(ch, 3, TOP, HIGH, NARROW, 0)]
+    # Keep the established advances independent of the softer edge pixels.
+    layout = brushfont.draw((24, 16), strokes, soft=.3)
+    left, _, right, _ = layout.point(lambda v: 255 if v > 70 else 0).getbbox()
     left -= 1                    # a blank column first keeps lines clear of the portraits
     step = right - left
     cell = 8 if step <= 8 else 16
     assert step <= cell, ch
-    # Slightly over-inked, without the faintest edge.
+    # Filter at 16x before reducing coverage to the dialogue palette.
+    # Use the full brush width with no extra darkening after filtering.
+    image = brushfont.draw((24, 16), strokes, weight=1.0, soft=.25, detail=16, feather=.24)
     rows = tuple(tuple(
-        min(15, round(max(0, image.getpixel((x, y)) / 255 * 1.15 - .06) * 15)) if left < x < right else 0
+        round(image.getpixel((x, y)) * 15 / 255) if left < x < right else 0
         for x in range(left, left + cell)) for y in range(16))
     return step, rows
 

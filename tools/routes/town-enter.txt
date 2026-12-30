@@ -1,0 +1,4 @@
+# Resume the frame 3000 state from ui.txt with town_warp.lua.
+26 -
+6 a
+400 -
