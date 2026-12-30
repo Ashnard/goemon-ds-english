@@ -1,0 +1,9 @@
+WHAT'S NEW IN RC14
+RC14 includes the complete English RC13 translation.
+
+- File numbers fit inside their red frames. New Game, Erase, Copy and
+  the confirmation buttons have smoother edges.
+- The pause menu uses the existing shades of each colored button to
+  smooth the lettering. The controls list is easier to read.
+
+Apply the patch to a clean Japanese A5EJ dump and start from a cold boot.

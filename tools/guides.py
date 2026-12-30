@@ -17,7 +17,7 @@ from functools import lru_cache
 import struct
 import sys
 
-from cardstyle import brush_mask, fit, stamp
+from cardstyle import brush_mask, fit, menu_mask, paint_menu, palette, soften, stamp
 from check_rom import ROOT
 
 MENU, HERO, CONTROLS = 1637, 974, 983
@@ -95,7 +95,7 @@ def drawing(guides, controls, strip=True):
     return out
 
 
-def _seal(text, screens):
+def _seal(text, screens, smooth=False):
     """An original seal, or one of the same make around another text."""
     screen, x, y = SEALS.get(text, SEALS["A"])
     art = [row[x:x + SEAL] for row in screens[screen][y:y + SEAL]]
@@ -113,7 +113,10 @@ def _seal(text, screens):
         for i in range(half - 1, wide - half + 1):
             art[j][i] = value
     scale = 1.7 if len(text) == 1 else 1.0
-    stamp(art, brush_mask(text, wide - 6, SEAL - 6, scale, 0), PAPER, (), 3, 3)
+    if smooth:
+        paint_menu(art, menu_mask(text, wide - 6, SEAL - 6, scale, 0), (RED, 7, PAPER), 3, 3)
+    else:
+        stamp(art, brush_mask(text, wide - 6, SEAL - 6, scale, 0), PAPER, (), 3, 3)
     return art
 
 
@@ -203,14 +206,15 @@ def controls_page(files, labels):
     screens, _, clean = pages(files)
     grid = [row[:] for row in clean]
     spots = [(8 + 124 * (n % 2), 14 + 32 * (n // 2)) for n in range(8)] + [(46, 142)]
-    seals = [_seal({"PAD": "+"}.get(key, key), screens) for key, _ in labels]
+    seals = [_seal({"PAD": "+"}.get(key, key), screens, smooth=True) for key, _ in labels]
+    colours = palette(files[CONTROLS], 0x6000)
     rooms = [(action, (129 if n % 2 == 0 and n < 8 else 247) - x - len(art[0]) - 4, SEAL)
              for n, ((_, action), art, (x, _)) in enumerate(zip(labels, seals, spots))]
     scale = fit(rooms, 1, 1.25)
     for art, (action, room, high), (x, y) in zip(seals, rooms, spots):
         _place(grid, art, x, y)
-        mask = brush_mask(action, room, high, scale, 1)
-        stamp(grid, mask, INK, [(PAPER, 2)], x + len(art[0]) + 6 - mask.getbbox()[0], y)
+        mask = menu_mask(action, room, high, scale)
+        soften(grid, mask, INK, PAPER, 2, colours, x + len(art[0]) + 6 - mask.getbbox()[0], y)
     return grid
 
 
