@@ -1,7 +1,7 @@
 """Build, check and package a release into <repo>-releases/<version>/,
 a folder beside the repository.
 
-    python -X utf8 tools/release.py es-rc1
+    python -X utf8 tools/release.py es-rc2
 
 Runs check, fit, build and verify, makes the xdelta patch, re-applies it to the
 clean dump and compares, then writes a zip holding only the patch and a readme.
@@ -43,7 +43,7 @@ Juego con el parche:
     CRC32 {built_crc}
     SHA-1 {built_sha}
 
-Empieza una partida nueva; no cargues un savestate antiguo.
+Empieza una partida nueva. Evita cargar estados guardados con otra versión.
 
 QUÉ ESTÁ TRADUCIDO
 La historia, los pueblos, las tiendas, el libro ilustrado, los menús, las
@@ -52,8 +52,8 @@ Goemon Impact, las tarjetas de capítulo y los créditos. Se conservan los
 honoríficos (-san, -dono, -han).
 
 PROBLEMAS CONOCIDOS
-- Se probó en el emulador DeSmuME, no en una DS real. En una DS real, versiones
-  anteriores en inglés mostraban a veces un destello blanco entre diálogos.
+- La RC2 se probó en DeSmuME. En una DS real se han observado en versiones
+  anteriores un destello blanco entre diálogos y un retrato incorrecto en Yui.
 - La mayoría de las escenas se revisó como texto, sin jugarlas.
 - Algunos letreros del escenario siguen en japonés.
 - Los dos minijuegos que se envían a otra DS siguen en japonés.

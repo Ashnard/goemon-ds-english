@@ -207,17 +207,19 @@ class _Place:
         return x + (mid * narrow + u * c - v * s) * self.scale, y + (50 + u * s + v * c) * self.scale
 
 
-def draw(size, letters, weight=1.0, soft=.45, glyphs=GLYPHS):
+def draw(size, letters, weight=1.0, soft=.45, glyphs=GLYPHS, *, detail=DETAIL, feather=0):
     """Greyscale mask of letters: [(character, x, y, height, narrow, tilt)]."""
-    image = Image.new("L", (size[0] * DETAIL, size[1] * DETAIL))
+    image = Image.new("L", (size[0] * detail, size[1] * detail))
     pen = ImageDraw.Draw(image)
     for ch, x, y, high, narrow, tilt in letters:
         width, strokes = glyphs[ch]
-        place = _Place(x * DETAIL, y * DETAIL, high * DETAIL, narrow, tilt, width)
+        place = _Place(x * detail, y * detail, high * detail, narrow, tilt, width)
         for stroke in strokes:
             _stroke(pen, [tuple(map(float, p.split(","))) for p in stroke.split()], place, weight)
     # Rounding the outline slightly gives the soaked-ink corners.
-    image = image.filter(ImageFilter.GaussianBlur(soft * DETAIL)).point(lambda v: 255 if v > 127 else 0)
+    image = image.filter(ImageFilter.GaussianBlur(soft * detail)).point(lambda v: 255 if v > 127 else 0)
+    if feather:
+        image = image.filter(ImageFilter.GaussianBlur(feather * detail))
     return image.resize(size, Image.Resampling.BOX)
 
 

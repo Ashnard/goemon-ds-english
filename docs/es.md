@@ -1,6 +1,6 @@
 # Traducción al español latinoamericano
 
-Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Everything is translated. The current release is [RC1](es-rc1.md), tag `es-rc1`.
+Branch `es-latam`. It uses the tools of `master` with Spanish text in `translation/`. Everything is translated. The current release is [RC2](es-rc2.md), tag `es-rc2`.
 
 ## Progress
 
@@ -162,6 +162,8 @@ Names of people and bosses are the same as in the English [glossary](../glossary
 
 ## Technical
 
+- The Spanish build uses the English RC12 dialogue stroke weight and antialiasing. `tools/platebrush.py` draws all 130 nameplates, with custom spacing for the narrow labels `Sra.`, `Bushi` and `Suzu`.
+- Location and town signs now read horizontally. In `translation/locations.tsv`, `|` separates lines. The travel menu puts three towns above four to leave room for the current location and the screen borders.
 - Sixteen letters and signs were added: `á é í ó ú ü ñ ¿ ¡` and the accented capitals. `tools/brushfont.py` makes them from the plain letters.
 - The glyph table `ssssf.dat` (file 1630) had room for 84 new letters and now needs 94. The build moves it to the ROM padding after the Impact files.
 - `python -X utf8 tools/settext.py FILE` wraps new text to the box, checks each page's room and writes the tables. It saves nothing if a page does not fit.

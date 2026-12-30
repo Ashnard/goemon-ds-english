@@ -1,6 +1,6 @@
 # Status
 
-This page describes the English release. For Spanish, see [es.md](es.md) and [es-rc1.md](es-rc1.md).
+This page describes the English release. For Spanish, see [es.md](es.md) and [es-rc2.md](es-rc2.md).
 
 ## Translated
 
