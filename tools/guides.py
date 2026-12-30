@@ -130,8 +130,16 @@ def rows():
     return out
 
 
-def page(background, screens, title, prompt, controls):
+def page(background, screens, title, prompt, controls, colours=None):
     grid = [row[:] for row in background]
+    label = menu_mask if colours else brush_mask
+
+    def caption(mask, x, y):
+        if colours:
+            soften(grid, mask, INK, PAPER, 2, colours, x, y)
+        else:
+            stamp(grid, mask, INK, [(PAPER, 2)], x, y)
+
     # Strip: one capital per row, like the game's own signs.
     x0, x1 = STRIP
     steps = sum(1 if ch != " " else .6 for ch in title)
@@ -141,14 +149,19 @@ def page(background, screens, title, prompt, controls):
         if ch == " ":
             y += pitch * .6
             continue
-        mask = brush_mask(ch, x1 - x0, round(pitch), min(1.45, (pitch - 1.5) / 10), 0, weight=1.2)
-        stamp(grid, mask, INK, (), x0, round(y))
+        mask = label(ch, x1 - x0, round(pitch), min(1.45, (pitch - 1.5) / 10), 0, weight=1.2)
+        if colours:
+            # Skip the red seal and yellow paper shades on the vertical strip.
+            paint_menu(grid, mask, (15, 14, 13, 10, 9, 8, 6, 5, 3, 2, 1), x0, round(y))
+        else:
+            stamp(grid, mask, INK, (), x0, round(y))
         y += pitch
     left, right = PANEL
     prompts = [(p, right - left - 16, 46) for _, p, _ in rows()]
-    stamp(grid, brush_mask(prompt, right - left, 50, fit(prompts, 2, 1.9), 2), INK,
-          [(PAPER, 2)], left, 14)
-    seals = [_seal(key, screens) for key, _ in controls]
+    # Leave a visible gap between the slanted strokes in GAME.
+    caption(label(prompt, right - left, 50, fit(prompts, 2, 1.9), 2,
+                  weight=1.07 if colours else None), left, 14)
+    seals = [_seal(key, screens, smooth=bool(colours)) for key, _ in controls]
     scale = 1.35
     step = 30 if len(controls) < 4 else 26
     top = 126 - step * len(controls) // 2
@@ -160,9 +173,9 @@ def page(background, screens, title, prompt, controls):
             for i, value in enumerate(row):
                 grid[y + j][start + seal_width - len(row) + i] = value
         room = right - start - seal_width - 6
-        mask = brush_mask(action, room, SEAL, min(scale, fit([(action, room, SEAL)], 1)), 1)
+        mask = label(action, room, SEAL, min(scale, fit([(action, room, SEAL)], 1)), 1)
         x = start + seal_width + 8 - mask.getbbox()[0]
-        stamp(grid, mask, INK, [(PAPER, 2)], x, y)
+        caption(mask, x, y)
     return grid
 
 
@@ -185,7 +198,10 @@ def _pages(menu, hero, controls):
     screens = [decode(data[bank], bank, base, at) for bank, base, maps, _ in SETS for at in maps]
     screens.append(decode(controls, CONTROLS, 0, MAP))
     clean = drawing(screens[:5], screens[6])
-    result = [page(clean, screens, *row) for row in rows()]
+    # Sound Test, Play and Send. The remaining guides keep their original rendering.
+    palettes = [palette(menu, at) for at in (0x6000, 0xe620, 0xe620)]
+    result = [page(clean, screens, *row, colours=palettes[i] if i < 3 else None)
+              for i, row in enumerate(rows())]
     # The hero screen has the same drawing in another palette.
     table = _translate(clean, screens[5])
     result[5] = [[table[v] for v in row] for row in result[5]]

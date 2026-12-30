@@ -1,0 +1,8 @@
+WHAT'S NEW IN RC15
+RC15 includes the full English RC14 translation.
+
+- Smoother lettering on the Sound Options heading, settings and wooden buttons.
+- Smoother prompts, vertical labels and controls in the Play and Send menus.
+- Updated lettering on the minigame plaques and Sound Test instructions.
+
+Apply the patch to a clean Japanese A5EJ dump and start from a cold boot.

@@ -1,6 +1,6 @@
 # Status
 
-[Release candidate 14 (RC14)](rc14.md) builds on [RC13](rc13.md). DeSmuME comparisons cover the file selection screen, new game prompt, pause menu and controls list.
+[Release candidate 15 (RC15)](rc15.md) builds on [RC14](rc14.md). DeSmuME comparisons cover Sound Options and the Play and Send menus. The Sound Test guide and the Impact and Space Manbow plaques were checked directly in the ROM graphics.
 
 The working build has 96 horizontal location signs and seven horizontal town menu choices. All 96 location signs passed sprite reconstruction checks. DeSmuME showed COURT, JAIL and TUNNEL in gameplay. The [town warp](qa.md#town-maps) verified all seven town maps and their upper-right labels. Yui uses YUI NINJA VILLAGE on two lines. The Mitsuke label partly covers red map markers at the top edge. The separate town-selection menu was tested during the opening scene.
 
